@@ -10,17 +10,32 @@ Last updated: 7 November 2026. File paths are relative to `reference/` unless th
 
 Decision 6: use what the current site shows. The other figures are listed here so they can be checked.
 
+**Counts rule (CLAUDE.md, added 7 November 2026):** no count is hard-coded anywhere on the site. Every count (projects, provinces, regions, countries, conferences, photos and any other) is computed from the data. The figures below are what the data produces, except for countries; see the note there.
+
 ### Provinces: **46** (used)
 | Figure | Where it comes from |
 |---|---|
 | **46** (used) | Home stat, About stat ("45 provinces plus Al Ain"), `assets/wmc-network.js` summary, `assets/wmc-finder.js` (46 records), KB §5.1. These 46 are WMC's official list of 41 plus five more: Sussex (Souvenir p33, p60, "newly inaugurated"), Al Ain (added in the mockup; `assets/seo/migration.js` says it is not on the official list), Coimbatore and Dadra and Nagar Haveli & Daman and Diu (Souvenir office-bearer pages p165, p167), and Pune (India Region report, Souvenir p33). |
 | 45 | `assets/wmc-units.js` has 45 province records (the 46 without Al Ain). The Souvenir says "45 provinces" on p17 and p21 (handover sheet 2, row 23). The handover recommended showing "45+". |
-| 43 | `assets/province-coords.json` has map pins for 43 provinces: WMC's official list of 41 plus Coimbatore and Dadra and Nagar Haveli & Daman and Diu. **Sussex, Pune and Al Ain have no map coordinates.** Coordinates won't be made up, so those three get no pin until WMC or a source supplies a location. |
+| 43 | `assets/province-coords.json` (used by the Global Network map) has pins for 43 provinces: WMC's official list of 41 plus Coimbatore and Dadra and Nagar Haveli & Daman and Diu. Sussex, Pune and Al Ain were missing. They now take public coordinates; see "Map pins" below. |
 | 41 | WMC's official province list, `assets/provinces.pdf` (same as `uploads/List of Provinces.pdf`): America 12, Europe 8, Middle East 12, India 9. |
 | 42 | Handover sheet 2, row 23: "42 have pages/reports" in the Souvenir. |
 | "more than fifty" | Souvenir p28 ("more than fifty Provincial Councils"); this is the text of article art-1 in `assets/wmc-articles.js`. |
 
-Open item: handover sheet 2, row 18 asks WMC to "confirm Pollachi vs Coimbatore". Both are in the 46.
+Open item: handover sheet 2, row 18 asks WMC to "confirm Pollachi vs Coimbatore". Both are in the 46. This is question 25 in [questions-for-wmc.md](questions-for-wmc.md).
+
+#### Map pins for Sussex, Pune and Al Ain
+Public coordinates, taken from each place's Wikipedia article (title coordinates, fetched 7 November 2026):
+
+| Province | Source | Latitude, longitude | Map position (left %, top %) |
+|---|---|---|---|
+| Al Ain | https://en.wikipedia.org/wiki/Al_Ain (24°12′27″N 55°44′41″E) | 24.20750, 55.74472 | 64.86, 41.71 |
+| Pune | https://en.wikipedia.org/wiki/Pune (18°31′16″N 73°51′19″E) | 18.52111, 73.85528 | 69.90, 45.43 |
+| Sussex | https://en.wikipedia.org/wiki/Sussex (51°N 0°E; Sussex is a county, and the article gives only whole degrees) | 51, 0 | 49.96, 24.37 |
+
+How latitude and longitude became map positions: `province-coords.json` stores positions as percentages of the map image (`assets/world-map-gold.png`, 3200 × 1560), not as latitude and longitude. For each new pin, the map position was fitted from the nearest existing pins: Gulf pins for Al Ain, south and west India pins for Pune, and Ireland, Belfast and Frankfurt pins for Sussex. The fit reproduces the existing pins to within 0.03 points in the Gulf and India and 0.23 points in Europe.
+
+Check: the home-page map in `WMC Landing Page.dc.html` already had its own pins for these three (Al Ain 64.86/41.72, Pune 69.92/45.44, Sussex 49.93/24.41). The new positions match them to within 0.05 points.
 
 ### Countries: **30+** (used)
 | Figure | Where it comes from |
@@ -30,18 +45,18 @@ Open item: handover sheet 2, row 18 asks WMC to "confirm Pollachi vs Coimbatore"
 | 45+ | History page and KB §5.1: "delegates from 45+ countries" at Trivandrum 2024. This counts delegates, not member countries, so it is a different fact and stays. |
 | 53 | `worldmalayaleecouncilglobal.com`, an unverified site (`assets/seo/migration.js`). Not used. |
 
-Action: the new SEO descriptions say 30+. The article texts keep "more than 50" and "more than fifty" because they are the authors' words.
+Action: the new SEO descriptions don't state a country figure (see the counts rule). The article texts keep "more than 50" and "more than fifty" because they are the authors' words.
 
-### Projects: **19 projects in 8 themes**. Needs a decision before building.
+**Conflict with the counts rule, needs your call.** "30+" can't be computed from the data. The province data covers **10 countries**: United States, Canada, Germany, United Kingdom, Ireland, United Arab Emirates, Bahrain, Saudi Arabia, Oman, India. "30+" comes from the Souvenir ("over 30 countries", p28) and presumably includes countries with members but no province. The options are: show the computed figure (for example "Provinces in 10 countries"), add a list of countries with members as data and count that, or drop the country figure.
+
+### Projects: **all 28, in 8 themes** (decided 7 November 2026)
 | Figure | Where it comes from |
 |---|---|
-| **19** (used) | Only a fixed label: the home mega-menu "Eight themes, 19 projects" (`WMC Landing Page.dc.html` line 380) and KB §2.2 and §4.7. **No list of 19 projects exists in any file.** |
-| 28 | `WMC Impact.dc.html` `P` array: 28 project records across the 8 themes. The Impact page displays "All projects 28" (counted from the data). Handover sheet 15 also has 28 rows, but it groups them differently (for example, hospital work is split into two rows). |
+| **28** (used) | `WMC Impact.dc.html` `P` array: 28 project records across the 8 themes. The Impact page displays "All projects 28" (counted from the data). Handover sheet 15 also has 28 rows, but it groups them differently (for example, hospital work is split into two rows). |
+| 19 | Only a fixed label: the home mega-menu "Eight themes, 19 projects" (`WMC Landing Page.dc.html` line 380) and KB §2.2 and §4.7. No list of 19 projects exists in any file. **The label is removed.** Where the menu shows a count, it is computed from the project data. |
 | 13 | `assets/impact-p1.json`: an early subset of the Impact records. |
 | 6 | Projects with a full detail page in the mockup (`DETAIL`: karunya, altius, mangalyam, poonthura, ihmf, sharjah). |
 | 5 | Home page "Impact and flagship projects" list (`PROJECTS` in `WMC Landing Page.dc.html`). |
-
-**Conflict:** the current site shows "19" in the menu, but the Impact page lists and counts 28. Showing 19 means deciding which 9 to leave out, and nothing in the sources says which. The 28 records are listed below. **Needs your call or WMC's:** which 19, or change the label to match the list.
 
 <details><summary>The 28 records in the Impact page</summary>
 
@@ -72,7 +87,7 @@ karunya (Karunya Bhavanam), north-texas-house (Sponsored houses), wayanad (Wayan
 | Region | 6 | `assets/wmc-network.js` (`REG`) |
 | Province | 46 | `assets/wmc-finder.js` + `assets/wmc-units.js` (activities, status) + `assets/province-coords.json` (map pins) |
 | Forum | 9 forums + IWCC affiliate | `WMC Forums.dc.html` (`F`); handover sheet 10; `assets/_forums.txt` |
-| Project + Theme | 28 records (see §1), 8 themes | `WMC Impact.dc.html` (`P`, `THEMES`, `DETAIL`) |
+| Project + Theme | 28 records, 8 themes | `WMC Impact.dc.html` (`P`, `THEMES`, `DETAIL`) |
 | News item | 15 | `WMC News.dc.html` (`SAMPLE_NEWS`). The variable is called "sample" but the items are real, sourced news; the word "sample" must not appear on the site. |
 | Press coverage | online, social, print lists | `WMC News.dc.html` (`PRESS_ONLINE`, `PRESS_SOCIAL`, `PRESS_PRINT`) |
 | Milestone | 15 dated + undated list | `WMC History.dc.html` (`M`, `UNDATED`) |
@@ -102,8 +117,9 @@ The script applies these while copying content out of `reference/`. `reference/`
 4. **Delete the label "Not on the official 2026–28 poster"** (Chief NEC card, `WMC Governance.dc.html`). Only the label is deleted. Whether the Chief NEC card (James John) belongs on that page under "groupings follow the official poster only" is a separate question for WMC.
 5. **Remove editorial guesses.** The India territory text in `assets/wmc-network.js` adds `["Mali" as printed in the By-Laws; probably Maldives.]`. Keep "Mali" as printed and drop the bracketed guess.
 6. **Remove demo values.** For example, the no-results search default `'karunya 1994'` in `WMC Legal.dc.html`, and the example.com demo users in `assets/wmc-store.js`.
-7. **Normalise names** to the "Use" column in [name-conflicts.md](name-conflicts.md). Names marked "Ask WMC" keep their current spelling until WMC answers. Article text is never changed.
-8. **Replace em-dashes (—).** Only punctuation changes; the words stay. En-dashes in ranges (2026–28, 21–24 August) are not em-dashes and stay. Every em-dash in site text:
+7. **Normalise names** to the "Use" column in [name-conflicts.md](name-conflicts.md). Names waiting for WMC keep the spelling the current site shows until WMC answers. Article text is never changed.
+8. **Remove hard-coded counts** from the copied text, such as the menu label "Eight themes, 19 projects" and the stat values "46", "6" and "30+". The page computes them from the data instead (counts rule).
+9. **Replace em-dashes (—).** Only punctuation changes; the words stay. En-dashes in ranges (2026–28, 21–24 August) are not em-dashes and stay. Every em-dash in site text:
 
 | Where | Text around it | Replace with |
 |---|---|---|
@@ -130,4 +146,5 @@ The Malayalam replacements should be checked during the native-language review a
 - Every form shows a reference `WMC-ENQ-2026-XXXXXX` made in the browser: six random characters, not a sequence. The mockup used digits only; keep digits unless told otherwise. The reference is included in the payload sent through `src/lib/forms/submit.ts`.
 - The membership form says it is a registration of interest, not membership approval. No payment fields.
 - Newsletter sign-up goes through the same adapter, with a required consent checkbox. No double opt-in in Phase 1.
+- Unsubscribe also goes through the same adapter (approved 7 November 2026).
 - Track my enquiry is hidden in Phase 1 (see [route-map.md](route-map.md)).

@@ -18,6 +18,16 @@ Audit date: 7 November 2026. Below the decisions, the report is kept as original
 7. **Content clean-up at extraction:** remove Souvenir page citations, replace "TBC" with `<NeedData />`, delete "verification in progress" strings, and delete the "Not on the official 2026–28 poster" label.
 8. **CLAUDE.md** now points to the real knowledge base file name, `reference/WMC Project Knowledge Base.md`.
 
+## Decisions, second round (7 November 2026)
+
+9. **Projects:** show all 28. The hard-coded "19" label is removed.
+10. **Counts rule** (now in CLAUDE.md): never hard-code a count anywhere on the site. Every count is computed from the data.
+11. **Name ranking, corrected** (now in CLAUDE.md, applied in [name-conflicts.md](name-conflicts.md)). For 2026–28 roles: poster > 2026–28 lists in the mockup > handover > Souvenir. For 2024–26 and older roles: handover > Souvenir. Never shorten a name; if sources differ only because one is the fuller form, keep the fuller form.
+12. **Open questions don't block the build.** The site uses the spelling it shows now until WMC answers [questions-for-wmc.md](questions-for-wmc.md).
+13. **Map pins** for Sussex, Pune and Al Ain use public coordinates; the source is recorded in [content-inventory.md](content-inventory.md).
+14. **Unsubscribe** goes through the same form adapter.
+15. **Editor:** `.vscode/settings.json` opens `reference/` read-only, so no formatter or save action can change it.
+
 ---
 
 ## (a) Hash routes and new paths

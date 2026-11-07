@@ -1,0 +1,8 @@
+{
+  // reference/ is the original mockup and must never change.
+  // VS Code can't turn off format-on-save for one folder, so the folder is
+  // opened read-only instead: no formatter, save action or edit can write to it.
+  "files.readonlyInclude": {
+    "reference/**": true
+  }
+}

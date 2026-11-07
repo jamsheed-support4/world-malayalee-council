@@ -54,6 +54,12 @@ reference/                original mockup export (read-only)
 - No em-dashes (—) anywhere in site text.
 - No Souvenir page citations ("Souvenir p.", "verified against...").
 - Names exactly as printed in WMC sources; never translate names.
+- Name spelling, when sources disagree (details and every resolved case in `docs/name-conflicts.md`):
+  - 2026–28 roles: official poster > 2026–28 lists in the mockup > `handover.json` > Souvenir.
+  - 2024–26 and older roles: `handover.json` > Souvenir.
+  - Never shorten a name. If sources differ only because one is the fuller form, use the fuller form.
+  - Open questions are in `docs/questions-for-wmc.md`; until WMC answers, use the spelling the current site shows.
+- Never hard-code a count anywhere on the site. Every count (projects, provinces, regions, countries, conferences, photos, and any other) is computed from the data.
 - No personal phone numbers or personal emails on the site. Only designation emails and the helpdesk.
 - Membership form is "registration of interest", not membership approval. No payment fields.
 - Leadership groupings follow the official 2026–28 poster only.

@@ -67,7 +67,7 @@ Last updated: 7 November 2026. Source: [audit.md](audit.md) part (a), plus the d
 | `/contact` | Contact and helpdesk | |
 | `/faq` | Frequently asked questions | |
 | `/newsletter` | Newsletter sign-up | Goes through the form adapter with a consent checkbox; no double opt-in in Phase 1 |
-| `/newsletter/unsubscribe` | Unsubscribe | Mockup page `#ct-unsubscribe`. It's kept as a form through the same adapter (my assumption, since the decision only covers sign-up). |
+| `/newsletter/unsubscribe` | Unsubscribe | Mockup page `#ct-unsubscribe`. A form through the same adapter (approved 7 November 2026). |
 | `/search` | Site search (Pagefind) | Empty state comes from the mockup's `#lg-noresults` |
 | `/privacy` | Privacy policy | |
 | `/terms` | Terms of use | |
@@ -317,7 +317,7 @@ Kerala Council provinces live under `india`, the same as the other India provinc
 | middle-east | Abu Dhabi `abu-dhabi` · Al Ain `al-ain` · Dubai `dubai` · Sharjah `sharjah` · Ajman `ajman` · Umm Al Quwain `umm-al-quwain` · Fujairah `fujairah` · Ras Al Khaimah `ras-al-khaimah` · Bahrain `bahrain` · Oman `oman` · Riyadh `riyadh` · Jeddah `jeddah` · Dammam `dammam` |
 | india | South Kerala `south-kerala` · Central Kerala `central-kerala` · North Central Kerala `north-central-kerala` · North Kerala `north-kerala` · Delhi `delhi` · Bangalore `bangalore` · Mumbai `mumbai` · Mysuru `mysuru` · Coimbatore `coimbatore` · Dadra and Nagar Haveli & Daman and Diu `dadra-and-nagar-haveli-and-daman-and-diu` · Pollachi `pollachi` · Pune `pune` |
 
-Five province names are "Ask WMC" in [name-conflicts.md](name-conflicts.md) (Alberta, UK North West, Cork Ireland, Mysuru, North Central Kerala). The slugs above use the current spellings. If WMC picks the other spelling, change the slug and add a 301 from the old one.
+Five province names are waiting for WMC (question 23 in [questions-for-wmc.md](questions-for-wmc.md): Alberta, UK North West, Cork Ireland, Mysuru, North Central Kerala). The slugs above use the current spellings. If WMC picks the other spelling, change the slug and add a 301 from the old one.
 
 ### C. Forums
 | Forum | Slug | Old hash key |
