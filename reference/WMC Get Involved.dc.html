@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-finder.js"></script>
+<script src="assets/wmc-store.js"></script>
+<script src="assets/wmc-geo-states.js"></script>
+<script src="assets/wmc-geo.js"></script>
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3','Manjari',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-gi-root]{min-width:0}
+[data-gi-root] :where(div,section,form,label,li,a,p,h1,h2,h3,ul,ol){min-width:0}
+[data-gi-root] button{flex:none}
+[data-gi-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-gi-two]{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;align-items:start}
+[data-gi-f]{width:100%;border:1px solid #CFD8D2;border-radius:6px;padding:12px 13px;font:400 15.5px/1.3 'Source Sans 3','Manjari',sans-serif;color:#14231D;background:#FFFFFF;outline-color:#C9A227}
+@media (max-width:900px){[data-gi-two]{grid-template-columns:minmax(0,1fr)}[data-gi-two]>nav{position:static !important;display:flex !important;overflow-x:auto;gap:8px;padding-bottom:4px}[data-gi-two]>nav>*{flex:0 0 220px}[data-gi-wrap]{padding:0 18px}[data-gi-h1]{font-size:38px !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-gi-root lang="{{ L.code }}" style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">പങ്കാളികളാകൂ</span>
+<div data-gi-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase">Get involved</p>
+<h1 data-gi-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond','Manjari',serif;color:#FFFFFF">{{ L.hero }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4','Manjari',serif;color:#D6E0DA;max-width:64ch">{{ L.heroSub }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<div data-gi-wrap style="padding-top:32px;padding-bottom:64px">
+<div data-gi-two>
+<nav aria-label="Ways to get involved" style="display:grid;gap:8px;position:sticky;top:calc(var(--site-head,0px) + 12px)">
+<sc-for list="{{ routes }}" as="r" hint-placeholder-count="6">
+<a href="{{ r.href }}" aria-current="{{ r.current }}" style="display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:{{ r.bg }};color:{{ r.fg }};border:1px solid {{ r.border }};border-left:4px solid {{ r.bar }};padding:14px" style-hover="text-decoration:none;border-color:#C9A227">
+<span style="display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:{{ r.numBg }};color:{{ r.numFg }};font:700 14px/1 'Source Sans 3',sans-serif">{{ r.n }}</span>
+<span><strong style="display:block;font:600 {{ r.size }}/1.2 'Cormorant Garamond','Manjari',serif">{{ r.label }}</strong><span style="display:block;margin-top:3px;font:400 13px/1.45 'Source Sans 3','Manjari',sans-serif;opacity:.85">{{ r.sub }}</span></span>
+</a>
+</sc-for>
+<p style="margin:6px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">No payment is taken on this website.</p>
+</nav>
+
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:5px solid #C9A227;padding:26px 28px">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start;margin-bottom:14px">
+<div><h2 style="margin:0 0 4px;font:600 32px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ R.title }}</h2><p style="margin:0;font:400 15px/1.55 'Source Sans 3','Manjari',sans-serif;color:#5E6F67">{{ R.intro }}</p></div>
+<sc-if value="{{ isMember }}" hint-placeholder-val="{{ true }}"><span style="display:inline-flex;gap:3px;background:#F3EEE0;border-radius:999px;padding:3px"><button type="button" onClick="{{ toEn }}" style="border:0;border-radius:999px;padding:7px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;cursor:pointer;background:{{ enBg }};color:{{ enFg }}">English</button><button type="button" onClick="{{ toMl }}" style="border:0;border-radius:999px;padding:7px 12px;font:600 12.5px/1 'Manjari',sans-serif;cursor:pointer;background:{{ mlBg }};color:{{ mlFg }}">മലയാളം</button></span></sc-if>
+</div>
+
+<form onSubmit="{{ submit }}" novalidate style="display:grid;gap:16px">
+<sc-if value="{{ isMember }}" hint-placeholder-val="{{ true }}">
+<fieldset style="margin:0;border:1px solid #EADFBC;background:#FBF9F3;padding:16px 18px">
+<legend style="padding:0 6px;font:700 15px/1 'Source Sans 3','Manjari',sans-serif;color:#043D32">{{ L.whoTitle }}</legend>
+<ul style="margin:6px 0 12px;padding:0 0 0 20px;font:400 14.5px/1.7 'Source Sans 3','Manjari',sans-serif;color:#33443C"><sc-for list="{{ L.cats }}" as="c" hint-placeholder-count="5"><li>{{ c }}</li></sc-for></ul>
+<label style="display:flex;gap:10px;align-items:flex-start;font:600 14.5px/1.45 'Source Sans 3','Manjari',sans-serif;color:#043D32"><input type="checkbox" name="eligible" checked="{{ v.eligible }}" onChange="{{ onField }}" style="margin-top:3px;width:18px;height:18px">{{ L.eligibleLabel }}</label>
+<p style="margin:8px 0 0;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ L.eligSource }}</p>
+<sc-if value="{{ e.eligible }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:6px 0 0;font:600 13px/1.4 'Source Sans 3','Manjari',sans-serif;color:#A2270F">{{ e.eligible }}</p></sc-if>
+</fieldset>
+</sc-if>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px">
+<sc-for list="{{ fields }}" as="f" hint-placeholder-count="4">
+<label style="display:block;grid-column:{{ f.span }}">
+<span style="display:block;margin:0 0 6px;font:600 13.5px/1.2 'Source Sans 3','Manjari',sans-serif;color:#043D32">{{ f.label }}{{ f.req }}</span>
+<sc-if value="{{ f.isInput }}" hint-placeholder-val="{{ true }}"><input data-gi-f name="{{ f.name }}" type="{{ f.type }}" inputmode="{{ f.mode }}" autocomplete="{{ f.ac }}" value="{{ f.value }}" onInput="{{ onField }}" onBlur="{{ onBlur }}" aria-invalid="{{ f.invalid }}" style="border-color:{{ f.border }}"></sc-if>
+<sc-if value="{{ f.isArea }}" hint-placeholder-val="{{ false }}"><textarea data-gi-f name="{{ f.name }}" rows="4" value="{{ f.value }}" onInput="{{ onField }}" onBlur="{{ onBlur }}" style="resize:vertical;border-color:{{ f.border }}"></textarea></sc-if>
+<sc-if value="{{ f.isCountry }}" hint-placeholder-val="{{ false }}"><select data-gi-f name="{{ f.name }}" value="{{ f.value }}" onChange="{{ onCountry }}" onBlur="{{ onBlur }}" style="border-color:{{ f.border }}"><option value="">{{ L.selectCountry }}</option><sc-for list="{{ countries }}" as="c" hint-placeholder-count="10"><option value="{{ c }}">{{ c }}</option></sc-for></select></sc-if>
+<sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><select data-gi-f name="{{ f.name }}" value="{{ f.value }}" onChange="{{ onField }}" onBlur="{{ onBlur }}" style="border-color:{{ f.border }}"><option value="">-</option><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="4"><option value="{{ o }}">{{ o }}</option></sc-for></select></sc-if>
+<sc-if value="{{ f.isPhone }}" hint-placeholder-val="{{ false }}"><span style="display:grid;grid-template-columns:100px minmax(0,1fr);gap:8px"><select data-gi-f name="dial" aria-label="Country code" value="{{ v.dial }}" onChange="{{ onField }}"><option value="">+, </option><sc-for list="{{ dials }}" as="d" hint-placeholder-count="6"><option value="{{ d }}">{{ d }}</option></sc-for></select><input data-gi-f name="phone" type="tel" inputmode="tel" autocomplete="tel-national" value="{{ v.phone }}" onInput="{{ onField }}" onBlur="{{ onBlur }}" style="border-color:{{ f.border }}"></span></sc-if>
+<span style="display:block;margin-top:5px;font:400 12.5px/1.4 'Source Sans 3','Manjari',sans-serif;color:#6B7A72">{{ f.hint }}</span>
+<sc-if value="{{ f.hasErr }}" hint-placeholder-val="{{ false }}"><span role="alert" style="display:block;margin-top:4px;font:600 13px/1.35 'Source Sans 3','Manjari',sans-serif;color:#A2270F">{{ f.err }}</span></sc-if>
+</label>
+</sc-for>
+</div>
+
+<sc-if value="{{ isMember }}" hint-placeholder-val="{{ true }}">
+<div data-gi-two-sel style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ L.regionLabel }} *
+<select data-gi-f name="region" value="{{ v.region }}" onChange="{{ onRegion }}" onBlur="{{ onBlur }}" aria-invalid="{{ regionInv }}"><option value="">{{ L.selectRegion }}</option><sc-for list="{{ regionOpts }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<sc-if value="{{ e.region }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.35 'Source Sans 3','Manjari',sans-serif;color:#A2270F">{{ e.region }}</span></sc-if>
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ L.provinceLabel }} *
+<select data-gi-f name="province" value="{{ v.province }}" onChange="{{ onField }}" onBlur="{{ onBlur }}" disabled="{{ noRegion }}" aria-invalid="{{ provinceInv }}"><option value="">{{ provPlaceholder }}</option><sc-for list="{{ provOpts }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<sc-if value="{{ e.province }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.35 'Source Sans 3','Manjari',sans-serif;color:#A2270F">{{ e.province }}</span></sc-if>
+<span style="font:400 12.5px/1.5 'Source Sans 3','Manjari',sans-serif;color:#6B7A72">{{ L.provinceHelp }}</span>
+</label>
+</div>
+</sc-if>
+<sc-if value="{{ isMember }}" hint-placeholder-val="{{ true }}"><p style="margin:0;background:#EEF3F0;border:1px solid #D9E3DC;padding:12px 14px;font:600 14px/1.55 'Source Sans 3','Manjari',sans-serif;color:#043D32">{{ L.heldThrough }}</p></sc-if>
+
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><input name="website" tabindex="-1" autocomplete="off" value="{{ v.website }}" onInput="{{ onField }}"></div>
+<label style="display:flex;gap:10px;align-items:flex-start;font:400 13.5px/1.55 'Source Sans 3','Manjari',sans-serif;color:#33443C"><input type="checkbox" name="consent" checked="{{ v.consent }}" onChange="{{ onField }}" style="margin-top:3px;width:18px;height:18px"><span>{{ L.consent }} <a href="#lg-privacy">{{ L.privacy }}</a>.</span></label>
+<sc-if value="{{ e.consent }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:-8px 0 0;font:600 13px/1.4 'Source Sans 3','Manjari',sans-serif;color:#A2270F">{{ e.consent }}</p></sc-if>
+<sc-if value="{{ hasTopErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.4 'Source Sans 3','Manjari',sans-serif;color:#A2270F">{{ topErr }}</p></sc-if>
+<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:15px 24px;font:600 15.5px/1 'Source Sans 3','Manjari',sans-serif;cursor:pointer">{{ R.submit }}</button><span style="font:500 12.5px/1.4 'Source Sans 3','Manjari',sans-serif;color:#6B7A72">{{ L.noPay }}</span></div>
+</form>
+</sc-if>
+
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status">
+<p style="margin:0 0 6px;font:700 12px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.14em;text-transform:uppercase">{{ L.received }}</p>
+<h2 style="margin:0 0 14px;font:600 32px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ L.thanks }}, {{ v.name }}.</h2>
+<div style="display:flex;gap:10px 28px;flex-wrap:wrap;background:#FBF9F3;border:1px solid #EADFBC;padding:14px 16px;margin-bottom:14px">
+<div><p style="margin:0 0 4px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.12em;text-transform:uppercase">{{ L.refLabel }}</p><p style="margin:0;font:700 22px/1 'Source Sans 3',sans-serif;color:#043D32;letter-spacing:.03em">{{ rec.ref }}</p>
+<p style="margin:6px 0 0;font:500 13.5px/1.4 'Source Sans 3',sans-serif"><a href="#ct-track">Track this request →</a></p></div>
+<div><p style="margin:0 0 4px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.12em;text-transform:uppercase">{{ L.office }}</p><p style="margin:0;font:600 15px/1.3 'Source Sans 3',sans-serif">{{ rec.owner }}</p></div>
+</div>
+<p style="margin:0 0 12px;font:400 16px/1.6 'Source Serif 4','Manjari',serif;color:#33443C">{{ L.contactWithin }}</p>
+<sc-if value="{{ isMember }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 14px;background:#FDF0DC;border:1px solid #E8C79A;padding:12px 14px;font:700 15px/1.55 'Source Sans 3','Manjari',sans-serif;color:#8A4B00">{{ L.notApproval }}</p></sc-if>
+<p style="margin:0 0 18px;font:500 13px/1.5 'Source Sans 3','Manjari',sans-serif;color:#5E6F67">{{ L.keepRef }}</p>
+<button onClick="{{ again }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:12px 16px;font:600 14px/1 'Source Sans 3','Manjari',sans-serif;color:#043D32;cursor:pointer">{{ L.again }}</button>
+</div>
+</sc-if>
+</section>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const EN = { code: 'en', hero: 'Get involved', heroSub: 'Six ways to take part in the World Malayalee Council, wherever you live.', whoTitle: 'Who can join', cats: ['Malayalee by birth (born to a Malayalee parent or parents)', 'A person who has adopted Kerala, India, as their state', 'A person born in Kerala', 'A person who speaks Malayalam', 'The spouse of a Malayalee or Keralite'], eligibleLabel: 'I meet at least one of these', eligSource: 'Source: By-Laws, Article IV §III', selectCountry: 'Select your country', regionLabel: 'Region', provinceLabel: 'Province', selectRegion: 'Select your region', selectProvince: 'Select your province', pickRegionFirst: 'Select a region first', provinceHelp: 'Choose the province you want to join. It can be near you, or where your friends and family are.', matchKicker: 'Your nearest WMC community', heldThrough: 'Membership is held through your province. Your province will confirm your membership and the biennial dues.', consent: 'I agree that WMC may use these details only to handle this request. See the', privacy: 'privacy notice', noPay: 'No payment is taken on this website.', received: 'Request received', thanks: 'Thank you', refLabel: 'Reference number', office: 'Sent to', contactWithin: 'The relevant office will contact you within 5 working days.', notApproval: 'This is a registration of interest, not membership approval. Your province will review it and contact you.', keepRef: 'Keep your reference number. A copy has been sent to your email.', again: 'Send another request',
+  f: { name: 'Full name', email: 'Email', phone: 'Phone', country: 'Country', city: 'City or town', area: 'Area the province would cover', contact: 'Group contact person', members: 'Estimated number of eligible members', note: 'A short note about you and your community', skills: 'How would you like to help?', org: 'Organisation', proposal: 'What would you like to do together?', project: 'Project', message: 'Message' },
+  err: { req: 'This field is required.', email: 'Enter a valid email address, like name@example.com.', phone: 'Enter 6–14 digits, without the country code.', dial: 'Choose your country code.', num: 'Enter a number.', eligible: 'Please confirm that you meet at least one category.', consent: 'Please agree so we can reply to you.', spam: 'Submission blocked by spam protection.', top: 'Please correct the highlighted fields.' },
+  match: { found: (p) => [p.name + ' Province', p.country + ' · ' + p.region + ' Regional Council. Your request will go to this province.'], amb: (c) => ['WMC Ambassador for ' + c, 'There is no province here yet; your request will go to the Ambassador through the Global office.'], none: (r) => ['No province here yet', (r ? 'This area is covered by the ' + r + ' Regional Council. ' : '') + 'We will still register your interest and let you know when a province forms, or you can start one.'] } };
+const ML = Object.assign({}, EN, { code: 'ml', hero: 'പങ്കാളികളാകൂ', heroSub: 'നിങ്ങൾ എവിടെയായാലും വേൾഡ് മലയാളി കൗൺസിലിൽ പങ്കുചേരാൻ ആറു വഴികൾ.', whoTitle: 'ആർക്കൊക്കെ ചേരാം', cats: ['ജന്മനാ മലയാളി (മലയാളി മാതാവിനോ പിതാവിനോ ജനിച്ചവർ)', 'കേരളം (ഇന്ത്യ) സ്വന്തം സംസ്ഥാനമായി സ്വീകരിച്ചവർ', 'കേരളത്തിൽ ജനിച്ചവർ', 'മലയാളം സംസാരിക്കുന്നവർ', 'മലയാളിയുടെയോ കേരളീയന്റെയോ ജീവിതപങ്കാളി'], eligibleLabel: 'ഇവയിൽ ഒന്നെങ്കിലും എനിക്ക് ബാധകമാണ്', eligSource: 'ഉറവിടം: ബൈലോ, ആർട്ടിക്കിൾ IV §III', selectCountry: 'നിങ്ങളുടെ രാജ്യം തിരഞ്ഞെടുക്കുക', regionLabel: 'മേഖല', provinceLabel: 'പ്രവിശ്യ', selectRegion: 'മേഖല തിരഞ്ഞെടുക്കുക', selectProvince: 'പ്രവിശ്യ തിരഞ്ഞെടുക്കുക', pickRegionFirst: 'ആദ്യം മേഖല തിരഞ്ഞെടുക്കുക', provinceHelp: 'ചേരാൻ ആഗ്രഹിക്കുന്ന പ്രവിശ്യ തിരഞ്ഞെടുക്കുക — അടുത്തുള്ളതോ സുഹൃത്തുക്കളും കുടുംബവും ഉള്ളതോ.', matchKicker: 'നിങ്ങൾക്ക് ഏറ്റവും അടുത്ത WMC കൂട്ടായ്മ', heldThrough: 'അംഗത്വം നിങ്ങളുടെ പ്രവിശ്യ വഴിയാണ്. അംഗത്വവും ദ്വൈവാർഷിക വരിസംഖ്യയും നിങ്ങളുടെ പ്രവിശ്യ സ്ഥിരീകരിക്കും.', consent: 'ഈ അപേക്ഷ കൈകാര്യം ചെയ്യാൻ മാത്രം WMC ഈ വിവരങ്ങൾ ഉപയോഗിക്കുന്നതിന് ഞാൻ സമ്മതിക്കുന്നു. കാണുക:', privacy: 'സ്വകാര്യതാ അറിയിപ്പ്', noPay: 'ഈ വെബ്സൈറ്റിൽ പണമടവ് ഇല്ല.', received: 'അപേക്ഷ ലഭിച്ചു', thanks: 'നന്ദി', refLabel: 'റഫറൻസ് നമ്പർ', office: 'അയച്ചത്', contactWithin: 'ബന്ധപ്പെട്ട ഓഫീസ് 5 പ്രവൃത്തി ദിവസത്തിനകം നിങ്ങളെ ബന്ധപ്പെടും.', notApproval: 'ഇത് താൽപ്പര്യ രജിസ്ട്രേഷൻ മാത്രമാണ്, അംഗത്വ അംഗീകാരമല്ല. നിങ്ങളുടെ പ്രവിശ്യ ഇത് പരിശോധിച്ച് നിങ്ങളെ ബന്ധപ്പെടും.', keepRef: 'റഫറൻസ് നമ്പർ സൂക്ഷിക്കുക. ഒരു പകർപ്പ് നിങ്ങളുടെ ഇമെയിലിലേക്ക് അയച്ചിട്ടുണ്ട്.', again: 'മറ്റൊരു അപേക്ഷ അയയ്ക്കുക',
+  f: Object.assign({}, EN.f, { name: 'പൂർണ്ണനാമം', email: 'ഇമെയിൽ', phone: 'ഫോൺ', country: 'രാജ്യം', city: 'നഗരം / പട്ടണം' }),
+  err: { req: 'ഈ വിവരം നിർബന്ധമാണ്.', email: 'ശരിയായ ഇമെയിൽ വിലാസം നൽകുക.', phone: 'രാജ്യ കോഡ് ഇല്ലാതെ 6–14 അക്കങ്ങൾ നൽകുക.', dial: 'രാജ്യ കോഡ് തിരഞ്ഞെടുക്കുക.', num: 'ഒരു സംഖ്യ നൽകുക.', eligible: 'ഒരു വിഭാഗമെങ്കിലും ബാധകമാണെന്ന് സ്ഥിരീകരിക്കുക.', consent: 'മറുപടി നൽകാൻ സമ്മതം നൽകുക.', spam: 'സ്പാം സംരക്ഷണം തടഞ്ഞു.', top: 'അടയാളപ്പെടുത്തിയ വിവരങ്ങൾ തിരുത്തുക.' },
+  match: { found: (p) => [p.name + ' പ്രവിശ്യ', p.country + ' · ' + p.region + ' റീജിയണൽ കൗൺസിൽ. നിങ്ങളുടെ അപേക്ഷ ഈ പ്രവിശ്യയിലേക്ക് പോകും.'], amb: (c) => [c + ', WMC അംബാസഡർ', 'ഇവിടെ ഇതുവരെ പ്രവിശ്യയില്ല; അപേക്ഷ ഗ്ലോബൽ ഓഫീസ് വഴി അംബാസഡർക്ക് പോകും.'], none: (r) => ['ഇവിടെ ഇതുവരെ പ്രവിശ്യയില്ല', (r ? 'ഈ പ്രദേശം ' + r + ' റീജിയണൽ കൗൺസിലിന്റെ കീഴിലാണ്. ' : '') + 'നിങ്ങളുടെ താൽപ്പര്യം രേഖപ്പെടുത്തും; പ്രവിശ്യ രൂപീകരിക്കുമ്പോൾ അറിയിക്കും.'] } });
+
+const ROUTES = [
+  { key: 'membership', topic: 'membership', label: 'Register membership interest', labelMl: 'അംഗത്വ താൽപ്പര്യം രജിസ്റ്റർ ചെയ്യുക', sub: 'Join through your province', intro: 'Tell us who you are and where you live. We’ll connect you with your province.', submit: 'Register my interest', fields: [['name', 'text', 1], ['email', 'email', 1], ['phone', 'phone', 1], ['country', 'country', 1], ['city', 'text', 0]] },
+  { key: 'province', topic: 'province', label: 'Start a province', sub: 'At least 15 eligible members', intro: 'Tell us about your community. Your request goes to the Regional office, which approves new provinces through the Regional Cabinet.', submit: 'Send to the Regional office', fields: [['country', 'country', 1], ['area', 'text', 1, 'Cities or districts, e.g. “Greater Manchester”'], ['contact', 'text', 1], ['email', 'email', 1], ['phone', 'phone', 0], ['members', 'number', 1, 'A province needs at least 15 eligible members (By-Laws, Art. X §II).']] },
+  { key: 'ambassador', topic: 'ambassador', label: 'Become a WMC Ambassador', sub: 'Where there is no province yet', intro: 'Ambassadors represent the Council where no province exists. Your request goes to the Global office.', submit: 'Send to the Global office', fields: [['name', 'text', 1], ['email', 'email', 1], ['country', 'country', 1], ['city', 'text', 1], ['note', 'area', 1, 'A few lines, up to 500 characters.']] },
+  { key: 'volunteer', topic: 'volunteer', label: 'Volunteer', sub: 'Give time to a forum or project', intro: 'Tell us how you’d like to help and we’ll match you with a forum, project or province.', submit: 'Offer to volunteer', fields: [['name', 'text', 1], ['email', 'email', 1], ['country', 'country', 1], ['skills', 'area', 1]] },
+  { key: 'partner', topic: 'partner', label: 'Partner with WMC', sub: 'For institutions and organisations', intro: 'For governments, institutions, businesses and community organisations.', submit: 'Send partnership enquiry', fields: [['org', 'text', 1], ['contact', 'text', 1], ['email', 'email', 1], ['country', 'country', 1], ['proposal', 'area', 1]] },
+  { key: 'support', topic: 'support', label: 'Support a project', sub: 'Help a housing, health or education project', intro: 'Tell us which project you’d like to support. The project team will explain how, no payment is taken here.', submit: 'Send support enquiry', fields: [['name', 'text', 1], ['email', 'email', 1], ['project', 'select', 1], ['message', 'area', 0]] }
+];
+const PROJECTS = ['Karunya Bhavanam Housing Programme', 'Wayanad Rehabilitation Support', 'Children’s Heart Surgery Support', 'Education and Back to School Support', 'Any project'];
+const BLANK = { eligible: false, name: '', email: '', dial: '', phone: '', country: '', city: '', area: '', contact: '', members: '', note: '', skills: '', org: '', proposal: '', project: '', message: '', consent: false, website: '' };
+const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+
+class Component extends DCLogic {
+  state = { key: 'membership', lang: 'en', v: Object.assign({}, BLANK), touched: {}, tried: false, rec: null };
+  sync() { const m = (location.hash || '').match(/^#gi-([a-z]+)$/); if (m && ROUTES.some(r => r.key === m[1]) && m[1] !== this.state.key) this.setState({ key: m[1], v: Object.assign({}, BLANK), touched: {}, tried: false, rec: null }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  errors(R, v, L) {
+    const e = {};
+    if (R.key === 'membership' && !v.eligible) e.eligible = L.err.eligible;
+    if (R.key === 'membership' && !v.region) e.region = L.err.req;
+    if (R.key === 'membership' && !v.province) e.province = L.err.req;
+    R.fields.forEach(([n, t, req]) => {
+      if (t === 'phone') { const d = v.phone.replace(/[\s().-]/g, ''); if (req || d) { if (!v.dial) e.phone = L.err.dial; else if (!/^\d{6,14}$/.test(d)) e.phone = L.err.phone; } return; }
+      const val = String(v[n] || '').trim();
+      if (req && !val) e[n] = L.err.req;
+      else if (t === 'email' && val && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val)) e[n] = L.err.email;
+      else if (t === 'number' && val && !/^\d+$/.test(val)) e[n] = L.err.num;
+    });
+    if (!v.consent) e.consent = L.err.consent;
+    return e;
+  }
+  renderVals() {
+    const st = this.state, R = ROUTES.find(r => r.key === st.key), isMember = R.key === 'membership';
+    const L = isMember && st.lang === 'ml' ? ML : EN, v = st.v;
+    const E = this.errors(R, v, L), show = (n) => st.tried || st.touched[n];
+    const G = window.WMC_GEO, F = window.WMC_FINDER;
+    const onField = (ev) => { const t = ev.target, n = t.name, val = t.type === 'checkbox' ? t.checked : t.value; this.setState(s => ({ v: Object.assign({}, s.v, { [n]: val }) })); };
+    const fields = R.fields.map(([n, t, req, hint]) => { const err = show(n) && E[n]; return { name: n, label: L.f[n] || n, req: req ? ' *' : '', type: t === 'number' ? 'text' : t, mode: t === 'number' ? 'numeric' : t === 'email' ? 'email' : 'text', ac: { name: 'name', email: 'email', city: 'address-level2', org: 'organization' }[n] || 'off', value: v[n], hint: hint || (n === 'city' && isMember ? (L.code === 'ml' ? 'പ്രവിശ്യ കണ്ടെത്താൻ സഹായിക്കും' : 'Optional') : ''), isInput: ['text', 'email', 'number'].includes(t), isArea: t === 'area', isCountry: t === 'country', isSelect: t === 'select', isPhone: t === 'phone', options: n === 'project' ? PROJECTS : [], span: t === 'area' ? '1 / -1' : 'auto', hasErr: !!err, err: err || '', invalid: err ? 'true' : 'false', border: err ? '#A2270F' : '#CFD8D2' }; });
+    let match = null;
+    const q = norm(v.city) || norm(v.country);
+    if ((isMember || R.key === 'ambassador') && v.country && F) {
+      const byCity = v.city ? F.provinces.find(p => norm(p[0]) === norm(v.city) || (p[3] || '').split(',').some(a => a && norm(a) === norm(v.city))) : null;
+      const p = byCity || F.provinces.find(p => norm(p[2]) === norm(v.country));
+      const terr = Object.keys(F.territory).find(r => F.territory[r].split(',').some(t => t && norm(t) === norm(v.country)));
+      if (p) { const [t, x] = L.match.found({ name: p[0], country: p[2], region: p[1] }); match = { title: t, text: x, bg: '#F2F8F3', border: '#BFDFC8', bar: '#0B624A' }; }
+      else { const [t, x] = L.match.none(terr); match = { title: t, text: x, bg: '#FBF9F3', border: '#EADFBC', bar: '#C9A227' }; }
+    }
+    const pill = (on) => ({ bg: on ? '#043D32' : 'transparent', fg: on ? '#FFFFFF' : '#043D32' });
+    const topErr = st.tried && Object.keys(E).length ? L.err.top : '';
+    return {
+      L, R: { title: isMember && st.lang === 'ml' ? R.labelMl : R.label, intro: isMember && st.lang === 'ml' ? 'നിങ്ങൾ ആരാണെന്നും എവിടെ താമസിക്കുന്നുവെന്നും പറയൂ. നിങ്ങളുടെ പ്രവിശ്യയുമായി ബന്ധിപ്പിക്കാം.' : R.intro, submit: isMember && st.lang === 'ml' ? 'താൽപ്പര്യം രജിസ്റ്റർ ചെയ്യുക' : R.submit },
+      isMember, toEn: () => this.setState({ lang: 'en' }), toMl: () => this.setState({ lang: 'ml' }), enBg: pill(st.lang === 'en').bg, enFg: pill(st.lang === 'en').fg, mlBg: pill(st.lang === 'ml').bg, mlFg: pill(st.lang === 'ml').fg,
+      routes: ROUTES.map((r, i) => { const on = r.key === st.key; return { n: i + 1, label: r.label, sub: r.sub, href: '#gi-' + r.key, current: on ? 'page' : 'false', bg: on ? '#043D32' : '#FFFFFF', fg: on ? '#FFFFFF' : '#1F2A2A', border: on ? '#043D32' : '#EADFBC', bar: on ? '#C9A227' : (i === 0 ? '#C9A227' : '#EADFBC'), numBg: on ? '#C9A227' : '#F3EEE0', numFg: '#043D32', size: i === 0 ? '21px' : '18px' }; }),
+      v, e: { eligible: show('eligible') ? E.eligible || '' : '', consent: show('consent') ? E.consent || '' : '', region: show('region') ? E.region || '' : '', province: show('province') ? E.province || '' : '' },
+      fields, countries: G ? G.countries.map(c => c.name) : [], dials: G ? G.dialCodes : [],
+      onField, onBlur: (ev) => { const n = ev.target.name; this.setState(s => ({ touched: Object.assign({}, s.touched, { [n]: true }) })); },
+      onCountry: (ev) => { const val = ev.target.value; this.setState(s => ({ v: Object.assign({}, s.v, { country: val, dial: s.v.dial || (G && G.dialFor(val)) || '' }), touched: Object.assign({}, s.touched, { country: true }) })); },
+      regionOpts: F ? [...new Set(F.provinces.map(p => p[1]))] : [],
+      noRegion: !v.region, regionInv: E.region && show('region') ? 'true' : 'false', provinceInv: E.province && show('province') ? 'true' : 'false',
+      provPlaceholder: v.region ? L.selectProvince : L.pickRegionFirst,
+      provOpts: F && v.region ? F.provinces.filter(p => p[1] === v.region).map(p => p[0] + ' Province' + (v.country && norm(p[2]) !== norm(v.country) ? ' (' + p[2] + ')' : '')) : [],
+      onRegion: (ev) => { const val = ev.target.value; this.setState(s => ({ v: Object.assign({}, s.v, { region: val, province: '' }), touched: Object.assign({}, s.touched, { region: true }) })); },
+      hasTopErr: !!topErr, topErr,
+      notSent: !st.rec, sent: !!st.rec, rec: st.rec || {},
+      submit: (ev) => {
+        ev.preventDefault();
+        if (v.website) return this.setState({ tried: true });
+        if (Object.keys(E).length) return this.setState({ tried: true });
+        if (!window.WMCStore) return;
+        const extra = {}; R.fields.forEach(([n]) => { if (!['name', 'email', 'phone', 'country', 'city'].includes(n)) extra[n] = v[n]; }); if (isMember) { extra.region = v.region; extra.province = v.province; }
+        const rec = window.WMCStore.addEnquiry({ topic: R.topic, topicLabel: R.label, name: v.name || v.contact || v.org, email: v.email, country: v.country, city: v.city || v.area, dial: v.dial, phone: v.phone.replace(/[\s().-]/g, ''), message: v.note || v.skills || v.proposal || v.message || (v.members ? 'Estimated members: ' + v.members : ''), extra });
+        this.setState({ rec });
+      },
+      again: () => this.setState({ v: Object.assign({}, BLANK), touched: {}, tried: false, rec: null })
+    };
+  }
+}
+</script>
+</body>
+</html>

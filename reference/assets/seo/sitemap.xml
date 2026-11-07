@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://worldmalayaleecouncil.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/about"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/about"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/governance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/governance"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/governance"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/governance/by-laws</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/governance/by-laws"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/governance/by-laws"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/global-network</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/global-network"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/global-network"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/forums</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/forums"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/forums"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/projects</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/projects"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/projects"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/news</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/news"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/news"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/events</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/events"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/events"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/history</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/history"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/history"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/get-involved</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/get-involved"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/get-involved"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/contact"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/contact"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/faq"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/faq"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/privacy"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/terms"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/terms"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://worldmalayaleecouncil.org/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://worldmalayaleecouncil.org/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://worldmalayaleecouncil.org/ml/accessibility"/>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+</urlset>

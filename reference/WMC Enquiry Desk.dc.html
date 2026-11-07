@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-finder.js"></script>
+<script src="assets/wmc-store.js"></script>
+<script src="assets/wmc-geo.js"></script>
+<style>
+body{margin:0;background:#F6F4EE;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09}
+[data-embedded="yes"] [data-desk-head]{display:none}
+[data-kpis]{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+[data-filters]{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+[data-break]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+[data-trow]{display:grid;grid-template-columns:34px 128px 118px minmax(150px,1.1fr) minmax(150px,1.2fr) minmax(130px,1fr) minmax(170px,1.3fr) 112px 104px 88px;align-items:center;column-gap:12px}
+[data-exmenu]{display:none}
+[data-exwrap]:hover [data-exmenu],[data-exwrap]:focus-within [data-exmenu]{display:block}
+@media (max-width:1180px){[data-kpis]{grid-template-columns:repeat(3,minmax(0,1fr))}[data-filters]{grid-template-columns:repeat(3,minmax(0,1fr))}[data-break]{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){[data-kpis]{grid-template-columns:repeat(2,minmax(0,1fr))}[data-filters]{grid-template-columns:minmax(0,1fr)}}
+@media print{[data-noprint]{display:none !important}body{background:#FFFFFF}[data-tablewrap]{overflow:visible !important}}
+</style>
+</helmet>
+
+<div data-embedded="{{ embedded }}" style="min-height:100vh;background:#F6F4EE">
+<header data-desk-head data-noprint style="background:#043D32;color:#EEF3F0">
+<div style="max-width:1480px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+<span style="font:700 22px/1 'Cormorant Garamond',serif;color:#FAF4E2">WMC Enquiry Desk</span>
+<span style="font:500 12px/1 'Source Sans 3',sans-serif;color:#9FB8AC;border-left:1px solid rgba(250,244,226,.25);padding-left:16px">Global Secretariat · staff only</span>
+<a href="WMC Landing Page.dc.html" style="margin-left:auto;color:#FAF4E2;font:600 13.5px/1 'Source Sans 3',sans-serif">Back to website</a>
+</div>
+</header>
+<div data-desk-head style="height:6px;background:#C9A227"></div>
+
+<sc-if value="{{ notAuthed }}" hint-placeholder-val="{{ true }}">
+<main style="min-height:70vh;display:grid;place-items:center;padding:56px 20px">
+<div style="width:100%;max-width:440px;background:#FFFFFF;border:1px solid #E3DCC8;border-top:6px solid #C9A227;box-shadow:0 18px 44px rgba(4,61,50,.10);padding:32px 30px 28px">
+<p style="margin:0 0 6px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Helpdesk · staff sign-in</p>
+<h1 style="margin:0 0 8px;font:700 34px/1.05 'Cormorant Garamond',serif;color:#043D32">WMC Enquiry Desk</h1>
+<p style="margin:0 0 20px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Sign in with your Secretariat user ID and password to view and manage enquiries.</p>
+<form onSubmit="{{ doLogin }}" style="display:grid;gap:14px">
+<label style="display:block"><span style="display:block;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;margin:0 0 7px">User ID</span><input name="uid" autocomplete="username" value="{{ uid }}" onInput="{{ onUid }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:13px 14px;font:400 15px/1.2 'Source Sans 3',sans-serif;color:#14231D;background:#FFFFFF;outline-color:#C9A227"></label>
+<label style="display:block"><span style="display:block;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;margin:0 0 7px">Password</span>
+<span style="position:relative;display:block"><input name="pwd" type="{{ pwdType }}" autocomplete="current-password" value="{{ pwd }}" onInput="{{ onPwd }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:13px 64px 13px 14px;font:400 15px/1.2 'Source Sans 3',sans-serif;color:#14231D;background:#FFFFFF;outline-color:#C9A227"><button type="button" onClick="{{ togglePwd }}" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:transparent;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer;padding:6px">{{ pwdToggleLabel }}</button></span></label>
+<sc-if value="{{ hasLoginErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ loginErr }}</p></sc-if>
+<button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:15px 22px;font:600 15px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Sign in</button>
+</form>
+<div style="margin-top:20px;background:#FBF4E1;border:1px dashed #D8C79F;padding:12px 14px">
+<p style="margin:0 0 6px;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.12em;text-transform:uppercase">Test account · prototype only</p>
+<p style="margin:0;font:500 13.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">User ID <strong>helpdesk@wmc.test</strong><br>Password <strong>WMC-Helpdesk-2026</strong></p>
+<p style="margin:6px 0 0;font:400 12px/1.5 'Source Sans 3',sans-serif;color:#7A857F">Pre-filled for review. Remove before launch; real accounts are issued by the Global Secretariat.</p>
+</div>
+</div>
+</main>
+</sc-if>
+
+<sc-if value="{{ authed }}" hint-placeholder-val="{{ false }}">
+<main style="max-width:1480px;margin:0 auto;padding:22px 28px 56px">
+
+<div data-noprint style="display:flex;justify-content:flex-end;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;font:500 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">
+<span>Signed in as <strong style="color:#043D32">{{ who }}</strong></span>
+<button onClick="{{ doLogout }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:8px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer" style-hover="background:#FFFDF8">Sign out</button>
+</div>
+
+<div style="display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:18px">
+<div style="flex:1 1 440px;min-width:0">
+<h1 style="margin:0 0 6px;font:700 40px/1.05 'Cormorant Garamond',serif;color:#043D32">Enquiries</h1>
+<p style="margin:0;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Submission → Validation → Reference → Acknowledgment → Assigned → Follow-up → Closure. Records are saved before any email is attempted.</p>
+</div>
+<div data-noprint style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<sc-if value="{{ canSeed }}" hint-placeholder-val="{{ true }}">
+<button onClick="{{ seed }}" style="border:1px dashed #C9A227;background:#FFFDF8;border-radius:5px;padding:11px 14px;font:600 13px/1 'Source Sans 3',sans-serif;color:#7C5A00;cursor:pointer">Load test enquiries</button>
+</sc-if>
+<sc-if value="{{ hasDemo }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ clearDemo }}" style="border:1px dashed #C9A227;background:#FFFDF8;border-radius:5px;padding:11px 14px;font:600 13px/1 'Source Sans 3',sans-serif;color:#7C5A00;cursor:pointer">Remove test enquiries</button>
+</sc-if>
+<button onClick="{{ printReport }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:11px 14px;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer" style-hover="background:#FFFDF8">Print / PDF</button>
+<div data-exwrap style="position:relative">
+<button style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:12px 16px;font:600 13.5px/1 'Source Sans 3',sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px">Download {{ exportScope }}<span aria-hidden="true">▾</span></button>
+<div data-exmenu style="position:absolute;right:0;top:100%;z-index:30;min-width:280px;padding-top:6px">
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;border-top:3px solid #C9A227;box-shadow:0 14px 34px rgba(4,61,50,.14);padding:6px 0">
+<button onClick="{{ exCsv }}" style="display:block;width:100%;text-align:left;border:0;background:transparent;padding:11px 16px;font:500 14px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer" style-hover="background:#FFFDF8">Spreadsheet (.csv)<span style="display:block;font-size:12px;color:#7A857F">Opens in Excel, Numbers or Google Sheets</span></button>
+<button onClick="{{ exHistory }}" style="display:block;width:100%;text-align:left;border:0;background:transparent;padding:11px 16px;font:500 14px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer" style-hover="background:#FFFDF8">Full audit trail (.csv)<span style="display:block;font-size:12px;color:#7A857F">One row per follow-up entry</span></button>
+<button onClick="{{ exJson }}" style="display:block;width:100%;text-align:left;border:0;background:transparent;padding:11px 16px;font:500 14px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer" style-hover="background:#FFFDF8">Data backup (.json)<span style="display:block;font-size:12px;color:#7A857F">Complete records for archiving</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div data-kpis style="margin-bottom:18px">
+<sc-for list="{{ kpis }}" as="k" hint-placeholder-count="6">
+<button onClick="{{ k.apply }}" style="text-align:left;background:#FFFFFF;border:1px solid #E3DCC8;border-top:3px solid {{ k.accent }};padding:12px 14px;cursor:pointer;font:inherit" style-hover="background:#FFFDF8">
+<span style="display:block;margin:0 0 6px;font:600 11px/1 'Source Sans 3',sans-serif;color:{{ k.color }};letter-spacing:.12em;text-transform:uppercase">{{ k.label }}</span>
+<span style="display:block;font:700 26px/1 'Source Sans 3',sans-serif;color:{{ k.color }}">{{ k.value }}</span>
+</button>
+</sc-for>
+</div>
+
+<section data-noprint style="background:#FFFFFF;border:1px solid #E3DCC8;padding:16px 18px 14px;margin-bottom:14px">
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px">
+<input type="search" value="{{ q }}" onInput="{{ onQ }}" placeholder="Search reference, name, email, phone, city, message" style="flex:1 1 320px;min-width:0;border:1px solid #D9E3DC;border-radius:6px;padding:11px 12px;font:400 14.5px/1 'Source Sans 3',sans-serif;background:#FFFFFF">
+<label style="display:flex;align-items:center;gap:7px;font:500 13.5px/1 'Source Sans 3',sans-serif;color:#33443C;cursor:pointer"><input type="checkbox" checked="{{ fOverdue }}" onChange="{{ onFOverdue }}">Overdue only</label>
+<label style="display:flex;align-items:center;gap:7px;font:500 13.5px/1 'Source Sans 3',sans-serif;color:#33443C;cursor:pointer"><input type="checkbox" checked="{{ fFailed }}" onChange="{{ onFFailed }}">Email failed</label>
+<button onClick="{{ resetFilters }}" style="border:0;background:transparent;padding:6px;font:600 13px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer;text-decoration:underline">Clear all filters</button>
+</div>
+<div data-filters>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Topic</span>
+<select value="{{ fTopic }}" onChange="{{ onFTopic }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-for list="{{ topicOpts }}" as="o" hint-placeholder-count="8"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+</select></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Status</span>
+<select value="{{ fStatus }}" onChange="{{ onFStatus }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-for list="{{ statusOpts }}" as="o" hint-placeholder-count="7"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+</select></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Owner</span>
+<select value="{{ fOwner }}" onChange="{{ onFOwner }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-for list="{{ ownerOpts }}" as="o" hint-placeholder-count="6"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+</select></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Region</span>
+<select value="{{ fRegion }}" onChange="{{ onFRegion }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-for list="{{ regionOpts }}" as="o" hint-placeholder-count="7"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+</select></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Priority</span>
+<select value="{{ fPriority }}" onChange="{{ onFPriority }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-for list="{{ priorityOpts }}" as="o" hint-placeholder-count="4"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+</select></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Received</span>
+<select value="{{ fDate }}" onChange="{{ onFDate }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-for list="{{ dateOpts }}" as="o" hint-placeholder-count="7"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+</select></label>
+</div>
+<sc-if value="{{ isCustom }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-top:12px;padding-top:12px;border-top:1px dashed #EADFBC">
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">From (date and time)</span><input type="datetime-local" value="{{ fFrom }}" onChange="{{ onFFrom }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">To (date and time)</span><input type="datetime-local" value="{{ fTo }}" onChange="{{ onFTo }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+<span style="font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F;padding-bottom:10px">Leave either end blank for an open range.</span>
+</div>
+</sc-if>
+<sc-if value="{{ hasChips }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+<sc-for list="{{ chips }}" as="c" hint-placeholder-count="2">
+<button onClick="{{ c.clear }}" style="display:flex;align-items:center;gap:6px;border:1px solid #E6D9AE;background:#FFFDF8;border-radius:999px;padding:6px 10px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">{{ c.label }}<span aria-hidden="true" style="color:#9A6B09">×</span></button>
+</sc-for>
+</div>
+</sc-if>
+</section>
+
+<div data-break style="margin-bottom:14px">
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:16px 18px">
+<h2 style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">By topic</h2>
+<sc-for list="{{ byTopic }}" as="b" hint-placeholder-count="7">
+<button onClick="{{ b.apply }}" style="display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:4px 10px;width:100%;border:0;background:transparent;padding:5px 0;text-align:left;cursor:pointer;font:inherit">
+<span style="font:500 13px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A">{{ b.label }}</span><span style="font:700 13px/1.2 'Source Sans 3',sans-serif;color:#043D32;text-align:right">{{ b.n }}</span>
+<span style="grid-column:1 / -1;height:6px;background:#F1ECDD;border-radius:3px;overflow:hidden"><span style="display:block;height:100%;width:{{ b.pct }}%;background:#C9A227"></span></span>
+</button>
+</sc-for>
+</section>
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:16px 18px">
+<h2 style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">By status</h2>
+<sc-for list="{{ byStatus }}" as="b" hint-placeholder-count="5">
+<button onClick="{{ b.apply }}" style="display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:4px 10px;width:100%;border:0;background:transparent;padding:5px 0;text-align:left;cursor:pointer;font:inherit">
+<span style="font:500 13px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A">{{ b.label }}</span><span style="font:700 13px/1.2 'Source Sans 3',sans-serif;color:#043D32;text-align:right">{{ b.n }}</span>
+<span style="grid-column:1 / -1;height:6px;background:#EEF3F0;border-radius:3px;overflow:hidden"><span style="display:block;height:100%;width:{{ b.pct }}%;background:#0B624A"></span></span>
+</button>
+</sc-for>
+</section>
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:16px 18px">
+<h2 style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">By region</h2>
+<sc-for list="{{ byRegion }}" as="b" hint-placeholder-count="6">
+<button onClick="{{ b.apply }}" style="display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:4px 10px;width:100%;border:0;background:transparent;padding:5px 0;text-align:left;cursor:pointer;font:inherit">
+<span style="font:500 13px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A">{{ b.label }}</span><span style="font:700 13px/1.2 'Source Sans 3',sans-serif;color:#043D32;text-align:right">{{ b.n }}</span>
+<span style="grid-column:1 / -1;height:6px;background:#EEF0F4;border-radius:3px;overflow:hidden"><span style="display:block;height:100%;width:{{ b.pct }}%;background:#43829F"></span></span>
+</button>
+</sc-for>
+<p style="margin:10px 0 0;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">Average age of open enquiries: <strong style="color:#043D32">{{ avgAge }}</strong></p>
+</section>
+</div>
+
+<section style="background:#FFFFFF;border:1px solid #E3DCC8">
+<div data-noprint style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid #EFE9DA;background:{{ bulkBg }}">
+<span style="font:600 13.5px/1 'Source Sans 3',sans-serif;color:#043D32">{{ viewLabel }}</span>
+<sc-if value="{{ hasPicked }}" hint-placeholder-val="{{ false }}">
+<span style="width:1px;height:18px;background:#E3DCC8"></span>
+<select value="" onChange="{{ bulkOwner }}" style="border:1px solid #D9E3DC;border-radius:5px;padding:8px;font:400 13px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">Assign to…</option><sc-for list="{{ owners }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="" onChange="{{ bulkStatus }}" style="border:1px solid #D9E3DC;border-radius:5px;padding:8px;font:400 13px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">Set status…</option><sc-for list="{{ openStatuses }}" as="o" hint-placeholder-count="4"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<button onClick="{{ clearPick }}" style="border:0;background:transparent;font:600 13px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer;text-decoration:underline">Clear selection</button>
+</sc-if>
+<span style="margin-left:auto;font:500 12.5px/1 'Source Sans 3',sans-serif;color:#7A857F">Click a column to sort · click a row to open</span>
+</div>
+<div data-tablewrap style="overflow-x:auto">
+<div style="min-width:1180px">
+<div data-trow style="padding:10px 16px;border-bottom:1px solid #EFE9DA;background:#FBF9F3;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase">
+<input type="checkbox" aria-label="Select all in view" checked="{{ allPicked }}" onChange="{{ pickAll }}" data-noprint>
+<button onClick="{{ sRef }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Reference{{ arRef }}</button>
+<button onClick="{{ sCreated }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Received{{ arCreated }}</button>
+<button onClick="{{ sName }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Sender{{ arName }}</button>
+<button onClick="{{ sTopic }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Topic{{ arTopic }}</button>
+<button onClick="{{ sCountry }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Location{{ arCountry }}</button>
+<button onClick="{{ sOwner }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Owner{{ arOwner }}</button>
+<button onClick="{{ sStatus }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Status{{ arStatus }}</button>
+<button onClick="{{ sDue }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Due{{ arDue }}</button>
+<button onClick="{{ sPriority }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer">Priority{{ arPriority }}</button>
+</div>
+<sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ false }}">
+<div style="padding:48px 28px;text-align:center">
+<p style="margin:0 0 8px;font:700 24px/1.2 'Cormorant Garamond',serif;color:#043D32">No enquiries yet</p>
+<p style="margin:0 0 18px;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">Submissions from the website's forms appear here with their reference numbers. Load the test enquiries to try the filters and downloads.</p>
+<a href="{{ formHref }}" style="display:inline-block;background:#0B624A;color:#FFFFFF;border-radius:5px;padding:12px 18px;font:600 14px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Open the enquiry form</a>
+</div>
+</sc-if>
+<sc-if value="{{ noMatch }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;padding:28px 16px;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">No enquiries match these filters. <button onClick="{{ resetFilters }}" style="border:0;background:transparent;padding:0;font:600 14.5px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer;text-decoration:underline">Clear all filters</button></p>
+</sc-if>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+<div data-trow onClick="{{ r.open }}" style="padding:11px 16px;border-bottom:1px solid #F1ECDD;border-left:3px solid {{ r.accent }};background:{{ r.bg }};cursor:pointer;font:400 13.5px/1.35 'Source Sans 3',sans-serif" style-hover="background:#FFFDF8">
+<input type="checkbox" aria-label="Select" checked="{{ r.picked }}" onChange="{{ r.pick }}" onClick="{{ r.stop }}" data-noprint>
+<span style="font:700 13px/1.2 'Source Sans 3',sans-serif;color:#043D32;letter-spacing:.02em">{{ r.ref }}</span>
+<span style="color:#33443C">{{ r.date }}<span style="display:block;font-size:12px;color:#7A857F">{{ r.time }}</span></span>
+<span style="min-width:0"><span style="display:block;font-weight:600;color:#1F2A2A;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ r.name }}</span><span style="display:block;font-size:12px;color:#7A857F;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ r.email }}</span></span>
+<span style="color:#33443C">{{ r.topicLabel }}</span>
+<span style="color:#33443C">{{ r.place }}</span>
+<span style="font-size:12.5px;color:#5E6F67">{{ r.owner }}</span>
+<span><span style="display:inline-block;font:600 11.5px/1 'Source Sans 3',sans-serif;color:{{ r.statusColor }};background:{{ r.statusBg }};border-radius:999px;padding:5px 9px;white-space:nowrap">{{ r.status }}</span><span style="display:block;margin-top:4px;font-size:11.5px;color:#8A4B00">{{ r.mailNote }}</span></span>
+<span style="font:600 12.5px/1.3 'Source Sans 3',sans-serif;color:{{ r.dueColor }}">{{ r.dueLabel }}</span>
+<span style="font:600 12px/1 'Source Sans 3',sans-serif;color:{{ r.prColor }}">{{ r.priority }}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="margin-top:28px;background:#FFFFFF;border:1px solid #E3DCC8">
+<div style="padding:16px 18px;border-bottom:1px solid #EFE9DA;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap">
+<h2 style="margin:0;font:700 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Newsletter subscribers</h2>
+<span style="font:500 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">{{ nlSummary }}</span>
+<button data-noprint onClick="{{ exSubs }}" style="margin-left:auto;border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:9px 13px;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer" style-hover="background:#FFFDF8">Download confirmed list (.csv)</button>
+</div>
+<sc-if value="{{ nlEmpty }}" hint-placeholder-val="{{ true }}">
+<p style="margin:0;padding:20px;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">No subscriptions yet. Only confirmed addresses receive the newsletter.</p>
+</sc-if>
+<sc-for list="{{ subs }}" as="s" hint-placeholder-count="2">
+<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 20px;border-bottom:1px solid #F3EFE4">
+<span style="flex:1 1 240px;font:500 14px/1.3 'Source Sans 3',sans-serif;word-break:break-all">{{ s.email }}</span>
+<span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:{{ s.color }};background:{{ s.bg }};border-radius:999px;padding:5px 9px">{{ s.label }}</span>
+<span style="font:400 12.5px/1 'Source Sans 3',sans-serif;color:#5E6F67">{{ s.when }}</span>
+</div>
+</sc-for>
+</section>
+
+<p style="margin:22px 0 0;font:400 12.5px/1.6 'Source Sans 3',sans-serif;color:#7A857F">Prototype: records are kept in this browser to demonstrate the workflow. At launch the same fields live in the Secretariat database with server-side validation, spam protection and staff-only access. Downloads contain personal data, store them securely and delete when no longer needed.</p>
+</main>
+
+<sc-if value="{{ hasSel }}" hint-placeholder-val="{{ false }}">
+<div data-noprint onClick="{{ closeSel }}" style="position:fixed;inset:0;z-index:150;background:rgba(4,35,29,.35)"></div>
+<aside data-noprint role="dialog" aria-label="Enquiry details" style="position:fixed;top:0;right:0;bottom:0;z-index:151;width:min(560px,100%);background:#FFFFFF;border-left:4px solid #C9A227;box-shadow:-18px 0 44px rgba(0,0,0,.18);overflow-y:auto">
+<div style="position:sticky;top:0;z-index:2;background:#FFFFFF;border-bottom:1px solid #EFE9DA;padding:16px 22px;display:flex;align-items:flex-start;gap:12px">
+<div style="flex:1;min-width:0">
+<p style="margin:0 0 4px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">{{ sel.topicLabel }}</p>
+<h2 style="margin:0;font:700 28px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ sel.ref }}</h2>
+</div>
+<button onClick="{{ exOne }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:8px 11px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">Download</button>
+<button onClick="{{ closeSel }}" aria-label="Close" style="border:0;background:transparent;width:34px;height:34px;font:400 26px/1 'Source Sans 3',sans-serif;color:#5E6F67;cursor:pointer">×</button>
+</div>
+<div style="padding:18px 22px 28px">
+<ol style="margin:0 0 18px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px">
+<sc-for list="{{ selStages }}" as="g" hint-placeholder-count="7">
+<li style="display:flex;align-items:center;gap:6px;font:600 12px/1.2 'Source Sans 3',sans-serif;color:{{ g.color }}"><span style="width:16px;height:16px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:10px;background:{{ g.dotBg }};color:#FFFFFF;border:1.5px solid {{ g.dotBorder }}">{{ g.mark }}</span>{{ g.label }}</li>
+</sc-for>
+</ol>
+<dl style="margin:0 0 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font:400 14px/1.4 'Source Sans 3',sans-serif">
+<dt style="color:#5E6F67">Received</dt><dd style="margin:0">{{ selCreated }}</dd>
+<dt style="color:#5E6F67">Name</dt><dd style="margin:0;font-weight:600">{{ sel.name }}</dd>
+<dt style="color:#5E6F67">Email</dt><dd style="margin:0;word-break:break-all"><a href="{{ selMailto }}">{{ sel.email }}</a></dd>
+<dt style="color:#5E6F67">Phone</dt><dd style="margin:0"><a href="{{ selTel }}">{{ selPhone }}</a></dd>
+<dt style="color:#5E6F67">Location</dt><dd style="margin:0">{{ selPlace }}</dd>
+<dt style="color:#5E6F67">Region</dt><dd style="margin:0">{{ selRegion }}</dd>
+<dt style="color:#5E6F67">Consent</dt><dd style="margin:0">Given {{ selConsent }}</dd>
+<dt style="color:#5E6F67">Notification</dt><dd style="margin:0;color:{{ selNotifyColor }};font-weight:600">{{ selNotify }}</dd>
+<dt style="color:#5E6F67">Age</dt><dd style="margin:0">{{ selAge }}</dd>
+</dl>
+<sc-if value="{{ selHasMsg }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 16px;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#33443C;background:#FFFDF8;border:1px solid #EFE7D4;padding:12px 14px;white-space:pre-wrap">{{ sel.message }}</p>
+</sc-if>
+<sc-if value="{{ selFailed }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:#FDF0DC;border:1px solid #E8C79A;padding:10px 12px;margin:0 0 16px">
+<span style="flex:1;font:500 13px/1.45 'Source Sans 3',sans-serif;color:#8A4B00">Notification failed. The record is safe; retry the email.</span>
+<button onClick="{{ retryEmail }}" style="border:0;background:#8A4B00;color:#FFFFFF;border-radius:5px;padding:9px 14px;font:600 13px/1 'Source Sans 3',sans-serif;cursor:pointer">Retry email</button>
+</div>
+</sc-if>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px">
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Owner</span>
+<select value="{{ sel.owner }}" onChange="{{ onOwner }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><sc-for list="{{ owners }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Status</span>
+<select value="{{ sel.status }}" onChange="{{ onStatus }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><sc-for list="{{ statuses }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Priority</span>
+<select value="{{ selPriority }}" onChange="{{ onPriority }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><sc-for list="{{ priorities }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Response due</span>
+<input type="date" value="{{ selDueInput }}" onChange="{{ onDue }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 14px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+</div>
+<form onSubmit="{{ addNote }}" style="display:grid;gap:8px;margin-bottom:18px">
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Add follow-up note</span>
+<textarea rows="3" value="{{ note }}" onInput="{{ onNote }}" placeholder="e.g. Called the sender; passed to Dubai Province secretary." style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14px/1.45 'Source Sans 3',sans-serif;resize:vertical"></textarea></label>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button type="submit" style="border:0;background:#0B624A;color:#FFFFFF;border-radius:5px;padding:11px 16px;font:600 13.5px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Save note</button>
+<sc-if value="{{ selOpen }}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{ closeCase }}" style="border:1px solid #D8C79F;background:#FFFFFF;color:#043D32;border-radius:5px;padding:10px 16px;font:600 13.5px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#FFFDF8">Close enquiry</button>
+</sc-if>
+<sc-if value="{{ selClosed }}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{ reopenCase }}" style="border:1px solid #D8C79F;background:#FFFFFF;color:#043D32;border-radius:5px;padding:10px 16px;font:600 13.5px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#FFFDF8">Reopen</button>
+</sc-if>
+</div>
+<sc-if value="{{ closeErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">Add a closing note describing the outcome before closing.</p></sc-if>
+</form>
+<h3 style="margin:0 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Follow-up history</h3>
+<ol style="margin:0;padding:0;list-style:none;border-left:2px solid #EADFBC">
+<sc-for list="{{ selHistory }}" as="h" hint-placeholder-count="3">
+<li style="position:relative;padding:0 0 12px 16px">
+<span style="position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:#C9A227"></span>
+<p style="margin:0 0 2px;font:500 12px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ h.when }} · {{ h.by }}</p>
+<p style="margin:0;font:400 14px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A">{{ h.action }}</p>
+</li>
+</sc-for>
+</ol>
+</div>
+</aside>
+</sc-if>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const TEST_UID = 'helpdesk@wmc.test', TEST_PWD = 'WMC-Helpdesk-2026', AUTH_KEY = 'wmc.desk.session';
+const STATUS_STYLE = { 'New': ['#043D32', '#E6EEF0'], 'Acknowledged': ['#043D32', '#E6EEF0'], 'Assigned': ['#0B624A', '#E4F1EA'], 'In follow-up': ['#7C5A00', '#FBF1D6'], 'Closed': ['#1F5B34', '#E3F0E6'] };
+const STAGES = ['Submitted', 'Validated', 'Reference issued', 'Acknowledged', 'Assigned', 'Follow-up', 'Closed'];
+const PR_ORDER = { Urgent: 0, High: 1, Normal: 2 };
+const ST_ORDER = { 'New': 0, 'Acknowledged': 1, 'Assigned': 2, 'In follow-up': 3, 'Closed': 4 };
+const REGIONS = ['America', 'Europe', 'Middle East', 'India', 'Far East & Australia', 'Africa', 'Global'];
+const DEF = { q: '', fTopic: 'all', fStatus: 'all', fOwner: 'all', fRegion: 'all', fPriority: 'all', fDate: 'all', fFrom: '', fTo: '', fOverdue: false, fFailed: false };
+const pad = (n) => String(n).padStart(2, '0');
+const dDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const dTime = (iso) => new Date(iso).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+const dFull = (iso) => iso ? dDate(iso) + ', ' + dTime(iso) : '';
+const csvDate = (iso) => { if (!iso) return ''; const d = new Date(iso); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes()); };
+const regionOf = (e) => { const r = REGIONS.find(x => x !== 'Global' && (e.owner || '').indexOf(x + ' Regional') === 0); return r || 'Global'; };
+const isOver = (e) => e.status !== 'Closed' && new Date(e.dueAt) < new Date();
+const ageText = (ms) => { const d = ms / 86400000; return d < 1 ? Math.max(1, Math.round(d * 24)) + ' hours' : d.toFixed(1).replace('.0', '') + ' days'; };
+const cell = (v) => { const s = String(v == null ? '' : v); return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+const toCsv = (head, rows) => '\uFEFF' + [head].concat(rows).map(r => r.map(cell).join(',')).join('\r\n');
+const download = (name, text, type) => { const b = new Blob([text], { type }); const u = URL.createObjectURL(b); const a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 1500); };
+const stamp = () => { const d = new Date(); return d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()); };
+
+class Component extends DCLogic {
+  state = Object.assign({ tick: 0, sel: null, note: '', closeErr: false, sort: 'created', dir: -1, picked: {},
+    authed: (() => { try { return sessionStorage.getItem(AUTH_KEY) === TEST_UID; } catch (e) { return false; } })(),
+    uid: TEST_UID, pwd: TEST_PWD, showPwd: false, loginErr: '' }, DEF);
+
+  componentDidMount() {
+    this._st = () => this.setState(s => ({ tick: s.tick + 1 }));
+    window.addEventListener('storage', this._st);
+    this._iv = setInterval(() => { if (window.WMCStore && !this._ready) { this._ready = true; this._st(); } }, 150);
+    this._esc = (e) => { if (e.key === 'Escape' && this.state.sel) this.setState({ sel: null }); };
+    window.addEventListener('keydown', this._esc);
+  }
+  componentWillUnmount() { window.removeEventListener('storage', this._st); window.removeEventListener('keydown', this._esc); clearInterval(this._iv); }
+
+  upd(ref, patch, note, by) { if (!window.WMCStore) return; window.WMCStore.update(ref, patch, note, by || TEST_UID); this.setState(s => ({ tick: s.tick + 1 })); }
+
+  dateRange() {
+    const s = this.state, now = new Date(), day0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    switch (s.fDate) {
+      case 'today': return [day0, null];
+      case 'yesterday': return [new Date(day0.getTime() - 86400000), day0];
+      case '7': return [new Date(now.getTime() - 7 * 86400000), null];
+      case '30': return [new Date(now.getTime() - 30 * 86400000), null];
+      case 'month': return [new Date(now.getFullYear(), now.getMonth(), 1), null];
+      case 'custom': return [s.fFrom ? new Date(s.fFrom) : null, s.fTo ? new Date(s.fTo) : null];
+      default: return [null, null];
+    }
+  }
+
+  filtered(all) {
+    const s = this.state, q = s.q.trim().toLowerCase(), [from, to] = this.dateRange();
+    return all.filter(e => {
+      if (s.fTopic !== 'all' && e.topic !== s.fTopic) return false;
+      if (s.fStatus === 'open' && e.status === 'Closed') return false;
+      if (!['all', 'open'].includes(s.fStatus) && e.status !== s.fStatus) return false;
+      if (s.fOwner !== 'all' && e.owner !== s.fOwner) return false;
+      if (s.fRegion !== 'all' && regionOf(e) !== s.fRegion) return false;
+      if (s.fPriority !== 'all' && (e.priority || 'Normal') !== s.fPriority) return false;
+      if (s.fOverdue && !isOver(e)) return false;
+      if (s.fFailed && e.notify !== 'failed') return false;
+      const c = new Date(e.createdAt);
+      if (from && c < from) return false;
+      if (to && c > to) return false;
+      if (q && ![e.ref, e.name, e.email, e.phone, e.country, e.state, e.city, e.message, e.topicLabel, e.owner].join(' ').toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }
+
+  sorted(list) {
+    const { sort, dir } = this.state;
+    const key = {
+      ref: e => e.ref, created: e => e.createdAt, name: e => (e.name || '').toLowerCase(), topic: e => e.topicLabel, country: e => (e.country + e.city).toLowerCase(),
+      owner: e => e.owner, status: e => ST_ORDER[e.status], due: e => e.dueAt, priority: e => PR_ORDER[e.priority || 'Normal']
+    }[sort] || (e => e.createdAt);
+    return list.slice().sort((a, b) => { const x = key(a), y = key(b); return (x > y ? 1 : x < y ? -1 : 0) * dir; });
+  }
+
+  exportRows(list) {
+    return toCsv(['Reference', 'Received', 'Topic', 'Status', 'Priority', 'Owner', 'Region', 'Name', 'Email', 'Phone', 'Country', 'State / region', 'City', 'Message', 'Response due', 'Overdue', 'Closed', 'Email notification', 'Consent given', 'Follow-up entries', 'Last update'],
+      list.map(e => { const last = e.history[e.history.length - 1] || {}; return [e.ref, csvDate(e.createdAt), e.topicLabel, e.status, e.priority || 'Normal', e.owner, regionOf(e), e.name, e.email, e.phone ? (e.dial || '') + ' ' + e.phone : '', e.country, e.state || '', e.city, e.message, csvDate(e.dueAt), isOver(e) ? 'Yes' : 'No', csvDate(e.closedAt), e.notify, csvDate(e.consentAt), e.history.length, last.action || '']; }));
+  }
+  exportHistory(list) {
+    const rows = [];
+    list.forEach(e => e.history.forEach(h => rows.push([e.ref, e.topicLabel, e.name, e.status, e.owner, csvDate(h.at), h.by, h.action])));
+    return toCsv(['Reference', 'Topic', 'Sender', 'Current status', 'Current owner', 'Entry time', 'By', 'Action'], rows);
+  }
+
+  renderVals() {
+    const S = window.WMCStore, st = this.state;
+    const all = S ? S.listEnquiries() : [];
+    const TOPICS = S ? S.TOPICS : {};
+    const list = this.sorted(this.filtered(all));
+    const picked = st.picked, pickedList = list.filter(e => picked[e.ref]);
+    const exportList = pickedList.length ? pickedList : list;
+    const set = (k) => (e) => this.setState({ [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value, picked: {} });
+    const sortBy = (k) => () => this.setState(s => ({ sort: k, dir: s.sort === k ? -s.dir : (k === 'created' || k === 'due' ? -1 : 1) }));
+    const arrow = (k) => st.sort === k ? (st.dir > 0 ? ' ↑' : ' ↓') : '';
+    const pct = (n, max) => max ? Math.round(n / max * 100) : 0;
+
+    const count = (fn) => list.filter(fn).length;
+    const now = new Date(), endToday = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    const kpi = (label, value, color, accent, patch) => ({ label, value, color, accent, apply: () => this.setState(Object.assign({}, DEF, patch, { picked: {} })) });
+    const kpis = [
+      kpi('In view', list.length, '#043D32', '#C9A227', {}),
+      kpi('Open', count(e => e.status !== 'Closed'), '#043D32', '#0B624A', { fStatus: 'open' }),
+      kpi('Overdue', count(isOver), '#A2270F', '#A2270F', { fOverdue: true }),
+      kpi('Due today', count(e => e.status !== 'Closed' && new Date(e.dueAt) >= now && new Date(e.dueAt) < endToday), '#8A4B00', '#E8A33D', { fStatus: 'open' }),
+      kpi('Email failed', count(e => e.notify === 'failed'), '#8A4B00', '#C9A227', { fFailed: true }),
+      kpi('Closed', count(e => e.status === 'Closed'), '#1F5B34', '#1F5B34', { fStatus: 'Closed' })
+    ];
+    if (st.fStatus !== 'all' || st.fOverdue || st.fFailed) kpis.forEach(k => { if (k.label !== 'In view') k.value = count({ Open: e => e.status !== 'Closed', Overdue: isOver, 'Due today': e => e.status !== 'Closed' && new Date(e.dueAt) >= now && new Date(e.dueAt) < endToday, 'Email failed': e => e.notify === 'failed', Closed: e => e.status === 'Closed' }[k.label]); });
+
+    const tally = (fn, labels, key) => { const m = {}; list.forEach(e => { const k = fn(e); m[k] = (m[k] || 0) + 1; }); const mx = Math.max(0, ...Object.values(m)); return labels.map(([v, l]) => ({ label: l, n: m[v] || 0, pct: pct(m[v] || 0, mx), apply: () => this.setState({ [key]: v, picked: {} }) })).filter(x => x.n > 0 || list.length === 0); };
+    const openAges = list.filter(e => e.status !== 'Closed').map(e => now - new Date(e.createdAt));
+
+    const chips = [];
+    const chip = (on, label, patch) => { if (on) chips.push({ label, clear: () => this.setState(Object.assign({ picked: {} }, patch)) }); };
+    chip(st.q.trim(), 'Search: “' + st.q.trim() + '”', { q: '' });
+    chip(st.fTopic !== 'all', 'Topic: ' + (TOPICS[st.fTopic] || ''), { fTopic: 'all' });
+    chip(st.fStatus !== 'all', 'Status: ' + (st.fStatus === 'open' ? 'Open' : st.fStatus), { fStatus: 'all' });
+    chip(st.fOwner !== 'all', 'Owner: ' + st.fOwner, { fOwner: 'all' });
+    chip(st.fRegion !== 'all', 'Region: ' + st.fRegion, { fRegion: 'all' });
+    chip(st.fPriority !== 'all', 'Priority: ' + st.fPriority, { fPriority: 'all' });
+    const dl = { today: 'Today', yesterday: 'Yesterday', '7': 'Last 7 days', '30': 'Last 30 days', month: 'This month', custom: 'Custom range' };
+    chip(st.fDate !== 'all', 'Received: ' + (st.fDate === 'custom' ? (st.fFrom ? dFull(st.fFrom) : '…') + ' – ' + (st.fTo ? dFull(st.fTo) : '…') : dl[st.fDate]), { fDate: 'all', fFrom: '', fTo: '' });
+    chip(st.fOverdue, 'Overdue only', { fOverdue: false });
+    chip(st.fFailed, 'Email failed', { fFailed: false });
+
+    const rows = list.map(e => {
+      const [c, bg] = STATUS_STYLE[e.status] || STATUS_STYLE['New'];
+      const d = Math.ceil((new Date(e.dueAt) - now) / 86400000), over = isOver(e), pr = e.priority || 'Normal';
+      return {
+        ref: e.ref, date: dDate(e.createdAt), time: dTime(e.createdAt), name: e.name, email: e.email, topicLabel: e.topicLabel,
+        place: [e.city, e.state, e.country].filter(Boolean).join(', '), owner: e.owner, status: e.status, statusColor: c, statusBg: bg,
+        mailNote: e.notify === 'failed' ? 'Email failed' : '',
+        dueLabel: e.status === 'Closed' ? 'Closed ' + (e.closedAt ? dDate(e.closedAt) : '') : over ? 'Overdue ' + Math.abs(d) + 'd' : d <= 0 ? 'Due today' : 'In ' + d + 'd',
+        dueColor: e.status === 'Closed' ? '#1F5B34' : over ? '#A2270F' : d <= 1 ? '#8A4B00' : '#5E6F67',
+        priority: pr, prColor: pr === 'Urgent' ? '#A2270F' : pr === 'High' ? '#8A4B00' : '#7A857F',
+        accent: over ? '#A2270F' : pr === 'Urgent' ? '#E5177E' : e.notify === 'failed' ? '#C9A227' : 'transparent',
+        bg: picked[e.ref] ? '#FFFBEF' : '#FFFFFF', picked: !!picked[e.ref],
+        pick: (ev) => { const v = ev.target.checked; this.setState(s => ({ picked: Object.assign({}, s.picked, { [e.ref]: v }) })); },
+        stop: (ev) => ev.stopPropagation(),
+        open: () => this.setState({ sel: e.ref, note: '', closeErr: false })
+      };
+    });
+
+    const sel = st.sel && all.find(e => e.ref === st.sel);
+    const stageDone = sel ? { 'Closed': 7, 'In follow-up': 6 }[sel.status] || 5 : 0;
+    const nl = { pending: ['Awaiting confirmation', '#7C5A00', '#FBF1D6'], confirmed: ['Confirmed', '#1F5B34', '#E3F0E6'], unsubscribed: ['Unsubscribed', '#5E6F67', '#EEF0EE'] };
+    const subsRaw = S ? S.listSubscribers() : [];
+    const nCount = (x) => subsRaw.filter(s => s.status === x).length;
+    const bulk = (patch, note) => { pickedList.forEach(e => S && S.update(e.ref, patch, note, TEST_UID)); this.setState(s => ({ tick: s.tick + 1, picked: {} })); };
+
+    return {
+      authed: st.authed, notAuthed: !st.authed, who: TEST_UID,
+      uid: st.uid, pwd: st.pwd, pwdType: st.showPwd ? 'text' : 'password', pwdToggleLabel: st.showPwd ? 'Hide' : 'Show',
+      onUid: (e) => this.setState({ uid: e.target.value, loginErr: '' }), onPwd: (e) => this.setState({ pwd: e.target.value, loginErr: '' }),
+      togglePwd: () => this.setState(s => ({ showPwd: !s.showPwd })), loginErr: st.loginErr, hasLoginErr: !!st.loginErr,
+      doLogin: (e) => { e.preventDefault(); if (st.uid.trim().toLowerCase() !== TEST_UID || st.pwd !== TEST_PWD) return this.setState({ loginErr: 'User ID or password is incorrect.' }); try { sessionStorage.setItem(AUTH_KEY, TEST_UID); } catch (err) {} this.setState({ authed: true, loginErr: '' }); },
+      doLogout: () => { try { sessionStorage.removeItem(AUTH_KEY); } catch (err) {} this.setState({ authed: false, sel: null, uid: TEST_UID, pwd: TEST_PWD }); },
+      embedded: this.props.embedded ? 'yes' : 'no',
+      formHref: this.props.embedded ? '#enquiry-general' : 'WMC Landing Page.dc.html#enquiry-general',
+
+      canSeed: !!S && !S.hasDemo(), hasDemo: !!S && S.hasDemo(),
+      seed: () => { S && S.seedDemo(); this.setState(s => ({ tick: s.tick + 1 })); },
+      clearDemo: () => { S && S.clearDemo(); this.setState(s => ({ tick: s.tick + 1, sel: null, picked: {} })); },
+      printReport: () => window.print(),
+      exportScope: pickedList.length ? '(' + pickedList.length + ' selected)' : '(' + list.length + ')',
+      exCsv: () => download('wmc-enquiries-' + stamp() + '.csv', this.exportRows(exportList), 'text/csv;charset=utf-8'),
+      exHistory: () => download('wmc-enquiry-audit-trail-' + stamp() + '.csv', this.exportHistory(exportList), 'text/csv;charset=utf-8'),
+      exJson: () => download('wmc-enquiries-' + stamp() + '.json', JSON.stringify({ exportedAt: new Date().toISOString(), exportedBy: TEST_UID, filters: Object.fromEntries(Object.keys(DEF).map(k => [k, st[k]])), count: exportList.length, enquiries: exportList }, null, 2), 'application/json'),
+      exSubs: () => download('wmc-newsletter-confirmed-' + stamp() + '.csv', toCsv(['Email', 'Status', 'Subscribed', 'Confirmed'], subsRaw.filter(s => s.status === 'confirmed').map(s => [s.email, s.status, csvDate(s.at), csvDate(s.confirmedAt)])), 'text/csv;charset=utf-8'),
+
+      kpis,
+      q: st.q, onQ: set('q'), fOverdue: st.fOverdue, onFOverdue: set('fOverdue'), fFailed: st.fFailed, onFFailed: set('fFailed'),
+      resetFilters: () => this.setState(Object.assign({}, DEF, { picked: {} })),
+      fTopic: st.fTopic, onFTopic: set('fTopic'), topicOpts: [{ v: 'all', label: 'All topics' }].concat(Object.keys(TOPICS).map(k => ({ v: k, label: TOPICS[k] }))),
+      fStatus: st.fStatus, onFStatus: set('fStatus'), statusOpts: [{ v: 'all', label: 'All statuses' }, { v: 'open', label: 'Open (not closed)' }].concat((S ? S.STATUSES : []).map(x => ({ v: x, label: x }))),
+      fOwner: st.fOwner, onFOwner: set('fOwner'), ownerOpts: [{ v: 'all', label: 'All owners' }].concat((S ? S.OWNERS : []).map(x => ({ v: x, label: x }))),
+      fRegion: st.fRegion, onFRegion: set('fRegion'), regionOpts: [{ v: 'all', label: 'All regions' }].concat(REGIONS.map(x => ({ v: x, label: x === 'Global' ? 'Global offices' : x }))),
+      fPriority: st.fPriority, onFPriority: set('fPriority'), priorityOpts: [{ v: 'all', label: 'Any priority' }].concat(['Urgent', 'High', 'Normal'].map(x => ({ v: x, label: x }))),
+      fDate: st.fDate, onFDate: set('fDate'), dateOpts: [['all', 'Any time'], ['today', 'Today'], ['yesterday', 'Yesterday'], ['7', 'Last 7 days'], ['30', 'Last 30 days'], ['month', 'This month'], ['custom', 'Custom date and time…']].map(([v, label]) => ({ v, label })),
+      isCustom: st.fDate === 'custom', fFrom: st.fFrom, fTo: st.fTo, onFFrom: set('fFrom'), onFTo: set('fTo'),
+      chips, hasChips: chips.length > 0,
+
+      byTopic: tally(e => e.topic, Object.keys(TOPICS).map(k => [k, TOPICS[k]]), 'fTopic'),
+      byStatus: tally(e => e.status, (S ? S.STATUSES : []).map(x => [x, x]), 'fStatus'),
+      byRegion: tally(regionOf, REGIONS.map(x => [x, x === 'Global' ? 'Global offices' : x]), 'fRegion'),
+      avgAge: openAges.length ? ageText(openAges.reduce((a, b) => a + b, 0) / openAges.length) : '-',
+
+      viewLabel: pickedList.length ? pickedList.length + ' selected of ' + list.length : list.length + ' of ' + all.length + ' enquiries',
+      bulkBg: pickedList.length ? '#FFFBEF' : '#FFFFFF', hasPicked: pickedList.length > 0,
+      allPicked: list.length > 0 && pickedList.length === list.length,
+      pickAll: (e) => { const v = e.target.checked; const p = {}; if (v) list.forEach(x => { p[x.ref] = true; }); this.setState({ picked: p }); },
+      clearPick: () => this.setState({ picked: {} }),
+      bulkOwner: (e) => { const v = e.target.value; if (v) bulk({ owner: v }, 'Owner changed to ' + v + ' (bulk)'); },
+      bulkStatus: (e) => { const v = e.target.value; if (v) bulk({ status: v }, 'Status changed to ' + v + ' (bulk)'); },
+      openStatuses: (S ? S.STATUSES : []).filter(x => x !== 'Closed'),
+      sRef: sortBy('ref'), sCreated: sortBy('created'), sName: sortBy('name'), sTopic: sortBy('topic'), sCountry: sortBy('country'), sOwner: sortBy('owner'), sStatus: sortBy('status'), sDue: sortBy('due'), sPriority: sortBy('priority'),
+      arRef: arrow('ref'), arCreated: arrow('created'), arName: arrow('name'), arTopic: arrow('topic'), arCountry: arrow('country'), arOwner: arrow('owner'), arStatus: arrow('status'), arDue: arrow('due'), arPriority: arrow('priority'),
+      isEmpty: all.length === 0, noMatch: all.length > 0 && rows.length === 0, rows,
+
+      hasSel: !!sel, sel: sel || {}, closeSel: () => this.setState({ sel: null }),
+      selStages: STAGES.map((l, i) => { const on = i < stageDone; return { label: l, mark: on ? '✓' : '', color: on ? '#043D32' : '#8C968F', dotBg: on ? '#0B624A' : '#FFFFFF', dotBorder: on ? '#0B624A' : '#CFD8D2' }; }),
+      selCreated: sel ? dFull(sel.createdAt) : '', selConsent: sel ? dFull(sel.consentAt) : '',
+      selPlace: sel ? [sel.city, sel.state, sel.country].filter(Boolean).join(', ') : '',
+      selPhone: sel && sel.phone ? (sel.dial || '') + ' ' + sel.phone : 'Not given', selTel: sel && sel.phone ? 'tel:' + (sel.dial || '') + sel.phone : '#', selRegion: sel ? regionOf(sel) : '',
+      selAge: sel ? ageText((sel.closedAt ? new Date(sel.closedAt) : now) - new Date(sel.createdAt)) + (sel.closedAt ? ' to close' : ' open') : '',
+      selMailto: sel ? 'mailto:' + sel.email + '?subject=' + encodeURIComponent('Your WMC enquiry ' + sel.ref) : '',
+      selHasMsg: !!(sel && sel.message),
+      selNotify: sel ? ({ sent: 'Acknowledgment sent', failed: 'Failed, retry needed', queued: 'Queued' }[sel.notify] || sel.notify) : '',
+      selNotifyColor: sel && sel.notify === 'failed' ? '#8A4B00' : '#1F5B34', selFailed: !!(sel && sel.notify === 'failed'),
+      selOpen: !!(sel && sel.status !== 'Closed'), selClosed: !!(sel && sel.status === 'Closed'),
+      selDueInput: sel ? sel.dueAt.slice(0, 10) : '', selPriority: sel ? sel.priority || 'Normal' : 'Normal',
+      selHistory: sel ? sel.history.slice().reverse().map(h => ({ when: dFull(h.at), by: h.by, action: h.action })) : [],
+      owners: S ? S.OWNERS : [], statuses: S ? S.STATUSES : [], priorities: S ? S.PRIORITIES : ['Normal', 'High', 'Urgent'],
+      onOwner: (e) => this.upd(st.sel, { owner: e.target.value }, 'Owner changed to ' + e.target.value),
+      onPriority: (e) => this.upd(st.sel, { priority: e.target.value }, 'Priority set to ' + e.target.value),
+      onStatus: (e) => {
+        const v = e.target.value;
+        if (v === 'Closed' && !st.note.trim()) return this.setState({ closeErr: true });
+        this.upd(st.sel, v === 'Closed' ? { status: v, closedAt: new Date().toISOString() } : { status: v }, 'Status changed to ' + v + (v === 'Closed' ? ': ' + st.note.trim() : ''));
+        if (v === 'Closed') this.setState({ note: '', closeErr: false });
+      },
+      onDue: (e) => { if (e.target.value) this.upd(st.sel, { dueAt: new Date(e.target.value + 'T17:00:00').toISOString() }, 'Response due date set to ' + dDate(e.target.value + 'T12:00:00')); },
+      note: st.note, onNote: (e) => this.setState({ note: e.target.value, closeErr: false }), closeErr: st.closeErr,
+      addNote: (e) => { e.preventDefault(); const n = st.note.trim(); if (!n) return; const cur = sel && sel.status; this.upd(st.sel, ['Assigned', 'New', 'Acknowledged'].includes(cur) ? { status: 'In follow-up' } : {}, 'Follow-up: ' + n); this.setState({ note: '' }); },
+      closeCase: () => { const n = st.note.trim(); if (!n) return this.setState({ closeErr: true }); this.upd(st.sel, { status: 'Closed', closedAt: new Date().toISOString() }, 'Closed, ' + n); this.setState({ note: '', closeErr: false }); },
+      reopenCase: () => this.upd(st.sel, { status: 'In follow-up', closedAt: null }, 'Reopened'),
+      retryEmail: () => this.upd(st.sel, { notify: 'sent' }, 'Email notification retried and sent', 'Mailer'),
+      exOne: () => sel && download(sel.ref + '.csv', this.exportRows([sel]) + '\r\n\r\n' + this.exportHistory([sel]).slice(1), 'text/csv;charset=utf-8'),
+
+      nlEmpty: subsRaw.length === 0,
+      nlSummary: nCount('confirmed') + ' confirmed · ' + nCount('pending') + ' awaiting confirmation · ' + nCount('unsubscribed') + ' unsubscribed',
+      subs: subsRaw.slice().reverse().map(s => { const [label, color, bg] = nl[s.status] || nl.pending; return { email: s.email, label, color, bg, when: dFull(s.unsubscribedAt || s.confirmedAt || s.at) }; })
+    };
+  }
+}
+</script>
+</body>
+</html>

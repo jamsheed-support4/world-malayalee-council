@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-lg-root]{min-width:0}
+[data-lg-root] :where(div,section,article,aside,li,a,p,h1,h2,h3,ul,ol,dl,dd,dt,form,label){min-width:0}
+[data-lg-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-lg-doc]{display:grid;grid-template-columns:250px minmax(0,1fr);gap:48px;align-items:start}
+[data-lg-toc]{position:sticky;top:calc(var(--site-head,0px) + 20px)}
+[data-lg-body] h2{scroll-margin-top:calc(var(--site-head,0px) + 20px)}
+[data-lg-sw]{appearance:none;-webkit-appearance:none;flex:none;width:46px;height:26px;border-radius:999px;background:#CFD8D2;position:relative;cursor:pointer;margin:0;transition:background .15s}
+[data-lg-sw]::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+[data-lg-sw]:checked{background:#0B624A}
+[data-lg-sw]:checked::after{transform:translateX(20px)}
+[data-lg-sw]:disabled{background:#8FB5A5;cursor:not-allowed}
+[data-lg-sw]:focus-visible{outline:3px solid #C9A227;outline-offset:2px}
+@media (max-width:900px){[data-lg-doc]{grid-template-columns:minmax(0,1fr);gap:20px}[data-lg-toc]{position:static}[data-lg-wrap]{padding:0 18px}[data-lg-h1]{font-size:38px !important}[data-lg-big]{font-size:110px !important}}
+@media print{[data-lg-toc],[data-lg-noprint]{display:none !important}[data-lg-doc]{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+
+<div data-lg-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+
+<sc-if value="{{ isDoc }}" hint-placeholder-val="{{ true }}">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">{{ doc.watermark }}</span>
+<div data-lg-wrap style="position:relative;padding-top:46px;padding-bottom:34px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase">Policies</p>
+<h1 data-lg-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond',serif;color:#FFFFFF">{{ doc.title }}</h1>
+<p style="margin:0 0 18px;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ doc.lede }}</p>
+<p style="margin:0;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font:500 13.5px/1.4 'Source Sans 3',sans-serif;color:#EEF3F0"><span>Last updated <strong><time datetime="{{ doc.updatedIso }}">{{ doc.updated }}</time></strong></span><span aria-hidden="true" style="color:#C9A227">·</span><span>Next review {{ doc.review }}</span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#E8C76A;border-radius:999px;padding:5px 9px">Draft, awaiting Council approval</span></p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+<nav data-lg-noprint aria-label="Policies" style="background:#FFFFFF;border-bottom:1px solid #EADFBC">
+<div data-lg-wrap style="display:flex;gap:2px;overflow-x:auto">
+<sc-for list="{{ docTabs }}" as="t" hint-placeholder-count="4"><a href="{{ t.href }}" aria-current="{{ t.current }}" style="flex:none;padding:15px 12px 12px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="text-decoration:none;color:#0B624A">{{ t.label }}</a></sc-for>
+</div>
+</nav>
+
+<div data-lg-wrap style="padding-top:36px;padding-bottom:70px">
+<div data-lg-doc>
+<nav data-lg-toc aria-label="On this page">
+<p style="margin:0 0 10px;font:700 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">On this page</p>
+<ol style="margin:0 0 18px;padding:0;list-style:none;display:grid;gap:2px;border-left:2px solid #EADFBC">
+<sc-for list="{{ doc.sections }}" as="s" hint-placeholder-count="8"><li><a href="{{ s.href }}" onClick="{{ s.go }}" style="display:block;padding:7px 0 7px 14px;margin-left:-2px;border-left:2px solid transparent;font:500 14px/1.35 'Source Sans 3',sans-serif;color:#33443C" style-hover="border-left-color:#C9A227;color:#043D32;text-decoration:none">{{ s.n }}. {{ s.title }}</a></li></sc-for>
+</ol>
+<button type="button" onClick="{{ printDoc }}" data-lg-noprint style="background:#FFFFFF;border:1px solid #D8C79F;border-radius:5px;padding:10px 14px;font:600 13.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">Print or save as PDF</button>
+</nav>
+
+<article data-lg-body style="max-width:72ch">
+<section style="background:#FBF4E1;border:1px solid #E8D39A;padding:18px 20px;margin-bottom:30px">
+<h2 style="margin:0 0 8px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">In short</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 15.5px/1.7 'Source Sans 3',sans-serif;color:#33443C"><sc-for list="{{ doc.short }}" as="x" hint-placeholder-count="4"><li>{{ x }}</li></sc-for></ul>
+</section>
+
+<sc-if value="{{ isCookies }}" hint-placeholder-val="{{ false }}">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:22px;margin-bottom:34px">
+<h2 style="margin:0 0 6px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Your choices</h2>
+<p style="margin:0 0 14px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Optional cookies stay off until you switch them on. You can change your mind at any time on this page.</p>
+<ul style="margin:0 0 18px;padding:0;list-style:none">
+<sc-for list="{{ cookieCats }}" as="c" hint-placeholder-count="4">
+<li style="display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:16px 0;border-top:1px solid #F1ECDD">
+<label for="{{ c.id }}" style="flex:1;cursor:pointer"><strong style="display:block;font:600 16px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A">{{ c.name }} <span style="font:600 12px/1 'Source Sans 3',sans-serif;color:{{ c.stateColor }}">· {{ c.state }}</span></strong><span style="display:block;margin-top:4px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#4A5751">{{ c.desc }}</span><span style="display:block;margin-top:4px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ c.examples }}</span></label>
+<input data-lg-sw id="{{ c.id }}" type="checkbox" role="switch" checked="{{ c.on }}" disabled="{{ c.locked }}" onChange="{{ c.toggle }}" aria-describedby="{{ c.id }}">
+</li>
+</sc-for>
+</ul>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<button type="button" onClick="{{ ckSave }}" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:13px 20px;font:600 14.5px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Save my choices</button>
+<button type="button" onClick="{{ ckAll }}" style="background:#FFFFFF;color:#043D32;border:1px solid #0B624A;border-radius:5px;padding:12px 18px;font:600 14.5px/1 'Source Sans 3',sans-serif;cursor:pointer">Accept all</button>
+<button type="button" onClick="{{ ckNone }}" style="background:#FFFFFF;color:#043D32;border:1px solid #0B624A;border-radius:5px;padding:12px 18px;font:600 14.5px/1 'Source Sans 3',sans-serif;cursor:pointer">Reject optional</button>
+</div>
+<p role="status" aria-live="polite" style="margin:12px 0 0;font:600 13.5px/1.4 'Source Sans 3',sans-serif;color:#1F5B34">{{ ckMsg }}</p>
+</section>
+</sc-if>
+
+<sc-for list="{{ doc.sections }}" as="s" hint-placeholder-count="8">
+<section style="margin-bottom:28px">
+<h2 id="{{ s.id }}" tabindex="-1" style="margin:0 0 10px;font:600 28px/1.15 'Cormorant Garamond',serif;color:#043D32;outline:none"><span style="color:#B08A29;margin-right:8px">{{ s.n }}</span>{{ s.title }}</h2>
+<sc-for list="{{ s.paras }}" as="p" hint-placeholder-count="2"><p style="margin:0 0 12px;font:400 17px/1.75 'Source Serif 4',serif;color:#26332E;text-wrap:pretty">{{ p }}</p></sc-for>
+<sc-if value="{{ s.hasList }}" hint-placeholder-val="{{ false }}"><ul style="margin:0 0 12px;padding:0 0 0 22px;font:400 16.5px/1.75 'Source Serif 4',serif;color:#26332E"><sc-for list="{{ s.list }}" as="l" hint-placeholder-count="3"><li style="margin-bottom:4px">{{ l }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ s.hasNote }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font:600 12.5px/1.5 'Source Sans 3',sans-serif;color:#8A4B00">{{ s.note }}</p></sc-if>
+</section>
+</sc-for>
+
+<section style="border-top:1px solid #EADFBC;padding-top:22px;margin-top:10px">
+<p style="margin:0 0 6px;font:500 14px/1.6 'Source Sans 3',sans-serif;color:#33443C">Questions about this page? <a href="#ct-contact">Contact the helpdesk</a> or write to <a href="mailto:wmcglobalnrk@worldmalayaleecouncil.org">wmcglobalnrk@worldmalayaleecouncil.org</a>.</p>
+<p style="margin:0;font:500 13px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Version history: {{ doc.history }}</p>
+</section>
+</article>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isState }}" hint-placeholder-val="{{ false }}">
+<section style="position:relative;overflow:hidden;background:#FFFDF8">
+<span aria-hidden="true" style="position:absolute;left:-3%;bottom:-40px;font:700 220px/0.8 'Manjari',sans-serif;color:#B08A29;opacity:.06;white-space:nowrap;pointer-events:none">{{ sp.watermark }}</span>
+<div data-lg-wrap style="position:relative;padding-top:64px;padding-bottom:70px;text-align:center">
+<p data-lg-big aria-hidden="true" style="margin:0 0 4px;font:700 160px/0.9 'Cormorant Garamond',serif;color:#C9A227;letter-spacing:-.02em">{{ sp.big }}</p>
+<p style="margin:0 0 10px;font:700 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.18em;text-transform:uppercase">{{ sp.kicker }}</p>
+<h1 data-lg-h1 style="margin:0 auto 14px;max-width:22ch;font:600 50px/1.08 'Cormorant Garamond',serif;color:#043D32;text-wrap:balance">{{ sp.title }}</h1>
+<p style="margin:0 auto 26px;max-width:58ch;font:400 18px/1.65 'Source Serif 4',serif;color:#33443C">{{ sp.body }}</p>
+
+<sc-if value="{{ sp.hasStatus }}" hint-placeholder-val="{{ false }}">
+<div style="margin:0 auto 26px;max-width:560px;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:16px 18px;text-align:left">
+<dl style="margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font:400 14.5px/1.45 'Source Sans 3',sans-serif"><sc-for list="{{ sp.status }}" as="r" hint-placeholder-count="3"><dt style="font-weight:700;color:#1F2A2A">{{ r.k }}</dt><dd style="margin:0;color:#33443C">{{ r.v }}</dd></sc-for></dl>
+</div>
+</sc-if>
+
+<form role="search" onSubmit="{{ doSearch }}" style="margin:0 auto 18px;max-width:560px;display:flex;gap:8px">
+<label style="flex:1;position:relative;text-align:left"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search the website</span>
+<input type="search" name="q" value="{{ sq }}" onInput="{{ onSq }}" placeholder="Search pages, events, projects, provinces" style="width:100%;border:1px solid #CFD8D2;border-radius:6px;padding:14px 14px 14px 42px;font:400 16px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF;color:#14231D;outline-color:#C9A227">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#6B7A72"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+</label>
+<button type="submit" style="flex:none;background:#0B624A;color:#FFFFFF;border:0;border-radius:6px;padding:0 20px;font:600 15px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Search</button>
+</form>
+
+<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:34px">
+<sc-if value="{{ sp.retry }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ reload }}" style="background:#043D32;color:#FFFFFF;border:0;border-radius:5px;padding:14px 22px;font:600 15px/1 'Source Sans 3',sans-serif;cursor:pointer">Try again</button></sc-if>
+<a href="#top" style="background:#0B624A;color:#FFFFFF;border-radius:5px;padding:14px 22px;font:600 15px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Go to the home page</a>
+<a href="#ct-contact" style="background:#FFFFFF;color:#043D32;border:1px solid #B08A29;border-radius:5px;padding:13px 22px;font:600 15px/1 'Source Sans 3',sans-serif" style-hover="background:#FBF4E1;text-decoration:none">Contact the helpdesk</a>
+</div>
+
+<div style="margin:0 auto;max-width:760px;text-align:left;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;border-top:1px solid #EADFBC;padding-top:22px">
+<div>
+<h2 style="margin:0 0 8px;font:600 20px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ sp.tipsTitle }}</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C"><sc-for list="{{ sp.tips }}" as="x" hint-placeholder-count="3"><li>{{ x }}</li></sc-for></ul>
+</div>
+<div>
+<h2 style="margin:0 0 8px;font:600 20px/1.2 'Cormorant Garamond',serif;color:#043D32">Popular pages</h2>
+<ul style="margin:0;padding:0;list-style:none;display:grid;gap:6px;font:600 14.5px/1.4 'Source Sans 3',sans-serif"><sc-for list="{{ popular }}" as="l" hint-placeholder-count="5"><li><a href="{{ l.href }}">{{ l.label }} →</a></li></sc-for></ul>
+</div>
+</div>
+<p style="margin:26px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#7A857F">{{ sp.foot }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#FFFDF8"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const UPDATED = '23 September 2026', UPDATED_ISO = '2026-09-23', REVIEW = 'September 2027';
+const S = (title, paras, list, note) => ({ title, paras: paras || [], list: list || [], note: note || '' });
+const DOCS = {
+  privacy: { title: 'Privacy policy', watermark: 'സ്വകാര്യത', lede: 'How the World Malayalee Council collects, uses and protects your personal information.', history: 'Version 1.0 · first published ' + UPDATED,
+    short: ['We collect only what we need to answer you, manage membership interest or send the newsletter.', 'We never sell your information or use it for advertising.', 'Your enquiry is seen only by the office responsible for it.', 'You can ask to see, correct or delete your information at any time.'],
+    sections: [
+      S('Who we are', ['The World Malayalee Council (WMC) is a non-sectarian, non-political community organisation founded in 1995. The Global Secretariat, under the Office of the General Secretary, is responsible for the personal information collected through this website.']),
+      S('What we collect', ['We collect information you give us directly:'], ['Enquiries: your name, email, region, the category and your message.', 'Membership interest and other Get Involved requests: your name, contact details, country and city, and the answers you give on the form.', 'Newsletter: your email, and optionally your first name, language and region.', 'Technical information: necessary cookies and basic server logs used to keep the site secure.'], 'We do not collect payment details. No payment is taken on this website.'),
+      S('How we use it', ['We use your information only for the purpose you gave it for: to reply to your enquiry, to pass your membership interest to your province, to send the newsletter you asked for, and to keep the website secure and working.']),
+      S('Our legal basis', ['We rely on your consent for enquiries and the newsletter, and on our legitimate interest in running and protecting the website. You can withdraw consent at any time.']),
+      S('Who can see it', ['Your information is seen only by the office handling your request, for example the Regional Council secretary for membership, or the Global Projects Office for project support. We may use trusted service providers, such as email delivery, who act only on our instructions.'], [], 'We never sell or rent personal information.'),
+      S('How long we keep it', [], ['Enquiries: 24 months after the enquiry is closed.', 'Membership interest not taken forward: 12 months.', 'Newsletter: until you unsubscribe.', 'Server logs: up to 90 days.'], 'Retention periods: need data from WMC.'),
+      S('International transfers', ['WMC works across six regions, so information may be handled by offices in other countries. We take reasonable steps to protect it wherever it is handled.']),
+      S('Your rights', ['You can ask us to:'], ['see the information we hold about you;', 'correct anything that is wrong;', 'delete your information;', 'stop sending you the newsletter, using the link in every issue.'], ''),
+      S('Children', ['Our forms are intended for people aged 16 and over. Younger people should ask a parent or guardian to contact us for them.']),
+      S('Changes to this policy', ['If we change this policy, we will update the “Last updated” date at the top of this page. Significant changes will also be announced in the newsletter.'])
+    ] },
+  terms: { title: 'Terms of use', watermark: 'നിബന്ധന', lede: 'The rules for using this website and its content.', history: 'Version 1.0 · first published ' + UPDATED,
+    short: ['You may read, share and link to our pages for non-commercial purposes.', 'The WMC name, logo and tagline may not be used without permission.', 'Nothing on this website takes payment.', 'Only worldmalayaleecouncil.org speaks for the Council online.'],
+    sections: [
+      S('About these terms', ['By using worldmalayaleecouncil.org you agree to these terms. If you do not agree, please do not use the website.']),
+      S('Using the website', ['You may use this website to learn about the Council, contact us and take part in its work. Please do not misuse it, for example by trying to break its security, sending spam through its forms or pretending to be someone else.']),
+      S('Content and trademarks', ['Text and photographs on this website belong to the World Malayalee Council or are used with permission, and each photograph carries its credit. You may share short extracts with a link back to the page.', 'The WMC name, logo and tagline are trademarks of the Council and may not be used without written permission from the Office of the General Secretary.']),
+      S('What you send us', ['When you send an enquiry, article proposal or photograph, you confirm that it is accurate and that you have the right to share it. We may edit submissions for length and clarity before publishing, and we credit the author.']),
+      S('No payments on this website', ['This website never asks for card or bank details. Membership dues and project support are handled through your province or the project team, using official channels they will explain to you.']),
+      S('Other websites', ['We link to other websites for your convenience, including regional and province pages. We are not responsible for their content. Some websites use the WMC name without the Council’s authority; only this website and the channels listed on it are official.']),
+      S('Accuracy', ['We work hard to publish only verified information, and we show when a fact is still being checked. Even so, we cannot guarantee that every detail is complete or current. Please tell us if you find an error.']),
+      S('Governing law', ['These terms are governed by the law of the jurisdiction in which the Council is registered.'], [], 'Jurisdiction: need data from WMC.'),
+      S('Changes to these terms', ['We may update these terms. The “Last updated” date shows when they last changed.'])
+    ] },
+  accessibility: { title: 'Accessibility statement', watermark: 'പ്രാപ്യത', lede: 'Our commitment to a website that everyone can use, in English and Malayalam.', history: 'Version 1.0 · first published ' + UPDATED,
+    short: ['We aim to meet WCAG 2.2 level AA across the website.', 'Every page works with a keyboard and a screen reader, and can be zoomed to 200%.', 'A few known limitations are listed below, with the alternatives we offer.', 'Report a barrier and we will reply within 5 working days.'],
+    sections: [
+      S('Our commitment', ['The World Malayalee Council wants every Malayalee, wherever they live and whatever their abilities, to be able to use this website. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA.']),
+      S('What you can expect', [], ['Every function can be used with a keyboard alone, with a visible focus outline.', 'Pages have one main heading and a logical order of headings and landmarks.', 'Images carry text alternatives; decorative patterns are hidden from screen readers.', 'Text and controls meet colour-contrast requirements.', 'Pages can be zoomed to 200% and reflow on small screens without sideways scrolling.', 'Animations stop when your device asks for reduced motion.', 'Forms have visible labels, clear error messages and do not time out.']),
+      S('Languages', ['Most public pages can be read in English and Malayalam using the language switch at the top of the page. Malayalam text is set in the Manjari typeface and marked with the correct language so screen readers pronounce it correctly.']),
+      S('Known limitations', [], ['The home page banner includes its lettering in the image. Its full wording is provided as a text alternative.', 'The world map is visual; the same information is listed in the directory of regions and provinces.', 'Some older souvenirs and documents are scanned PDFs without tagged text. Ask us and we will provide an accessible copy.', 'Some newer pages are available in English only for now.', 'Some videos do not yet have captions. We add captions before new videos are published.']),
+      S('Report a barrier', ['If something on this website stops you from using it, please tell us. Send a Technical enquiry through the contact page, describing the page and the problem. We will reply within 5 working days.']),
+      S('How we test', ['We test with keyboards, screen readers (NVDA, VoiceOver and TalkBack), browser zoom and automated checks, and we include accessibility in every new page before it is published.']),
+      S('Review of this statement', ['This statement was prepared on ' + UPDATED + ' and will be reviewed by ' + REVIEW + ', or sooner if the website changes significantly.'])
+    ] },
+  cookies: { title: 'Cookie preferences', watermark: 'കുക്കി', lede: 'Choose which optional cookies this website may use. Necessary cookies are always on.', history: 'Version 1.0 · first published ' + UPDATED,
+    short: ['Necessary cookies keep the website working and secure. They are always on.', 'Everything else is off until you choose to switch it on.', 'We do not use advertising or tracking cookies.', 'Your choice is saved on this device for 12 months.'],
+    sections: [
+      S('What cookies are', ['Cookies are small files a website stores on your device. Some are needed for the site to work; others are optional and help us remember your choices or understand how the site is used.']),
+      S('The cookies we use', [], ['Necessary: remember your cookie choice, keep forms secure and protect against spam.', 'Preferences: remember your language (English or Malayalam).', 'Anonymous statistics: count visits to each page, without identifying you.', 'Video and media: load videos from YouTube only after you press play.']),
+      S('Changing your mind', ['You can change your choices at any time on this page. The link to Cookie preferences is also in the footer of every page. You can also delete cookies in your browser’s settings.']),
+      S('More information', ['How we handle personal information is explained in our privacy policy.'])
+    ] }
+};
+const STATES = {
+  '404': { big: '404', watermark: 'വഴി', kicker: 'Page not found', title: 'We can’t find that page', body: 'The page may have moved during the move to our new website, or the address may be mistyped. Try searching, or use one of the links below.', tipsTitle: 'What you can do', tips: ['Check the address for typing errors.', 'Old WMC links are being redirected, search for the page title.', 'Tell the helpdesk which link brought you here, so we can fix it.'], foot: 'Error 404 · Page not found' },
+  '500': { big: '500', watermark: 'ക്ഷമിക്കൂ', kicker: 'Something went wrong', title: 'Something went wrong on our side', body: 'It isn’t anything you did. Please try again in a few minutes. If it keeps happening, let the helpdesk know and include the time below.', retry: true, tipsTitle: 'What you can do', tips: ['Try again, the problem is often brief.', 'If you were sending a form, check your email for a reference before sending it again.', 'Contact the helpdesk if the problem continues.'], foot: '' },
+  maintenance: { big: '', watermark: 'നവീകരണം', kicker: 'Scheduled maintenance', title: 'We’re making improvements', body: 'The website is briefly unavailable while we carry out planned work. Forms are paused, and nothing you sent before the work began has been lost.', status: true, tipsTitle: 'While you wait', tips: ['Official announcements continue on our listed social channels.', 'Urgent matters can be sent to wmcglobalnrk@worldmalayaleecouncil.org.', 'Please try again after the time shown.'], foot: 'Planned maintenance · the notice time is shown in UTC' },
+  noresults: { big: '', watermark: 'തിരയൽ', kicker: 'Search', title: '', body: 'We couldn’t find anything that matches. Try a different word, or browse the sections below.', tipsTitle: 'Search tips', tips: ['Check the spelling, or try fewer words.', 'Search in English or മലയാളം, names are matched in both.', 'Try a place, year or theme, such as “Dubai”, “2026” or “housing”.'], foot: '' }
+};
+const POPULAR = [['Our global network', '#net-directory'], ['Upcoming events', '#ev-upcoming'], ['Global Council 2026–28', '#gov-leaders'], ['Register membership interest', '#gi-membership'], ['Frequently asked questions', '#ct-faq']];
+const CK_KEY = 'wmc.cookies';
+const CK = [
+  { key: 'necessary', name: 'Necessary', locked: true, desc: 'Keep the website working and secure. These cannot be switched off.', examples: 'Cookie choice · form security · spam protection' },
+  { key: 'preferences', name: 'Preferences', desc: 'Remember your language and similar choices between visits.', examples: 'Language: English or മലയാളം' },
+  { key: 'statistics', name: 'Anonymous statistics', desc: 'Count page visits so we know which pages help people most. You are not identified.', examples: 'Privacy-friendly analytics, no advertising' },
+  { key: 'media', name: 'Video and media', desc: 'Allow YouTube videos to load inside our pages. Off means videos open on YouTube instead.', examples: 'YouTube (privacy-enhanced mode)' }
+];
+const readCk = () => { try { return JSON.parse(localStorage.getItem(CK_KEY)) || null; } catch (e) { return null; } };
+
+class Component extends DCLogic {
+  state = { page: 'privacy', sq: '', q: '', ck: (readCk() || {}).choices || { preferences: false, statistics: false, media: false }, ckMsg: '' };
+  sync() {
+    const h = (location.hash || '').slice(1), m = h.match(/^lg-([a-z0-9]+)(?:\?(.*))?$/);
+    if (!m) return;
+    const map = { privacy: 'privacy', terms: 'terms', accessibility: 'accessibility', cookies: 'cookies', '404': '404', '500': '500', maintenance: 'maintenance', noresults: 'noresults' };
+    const page = map[m[1]] || '404';
+    const q = new URLSearchParams(m[2] || '').get('q') || '';
+    const saved = readCk();
+    this.setState({ page, q: page === 'noresults' ? (q || 'karunya 1994') : '', sq: page === 'noresults' ? (q || 'karunya 1994') : '', ckMsg: page === 'cookies' && saved ? 'Choices last saved on ' + new Date(saved.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.' : '' });
+  }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  saveCk(choices, label) {
+    const at = Date.now();
+    try { localStorage.setItem(CK_KEY, JSON.stringify({ choices, at, necessary: true })); } catch (e) {}
+    this.setState({ ck: choices, ckMsg: label + ' Saved on ' + new Date(at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.' });
+  }
+  renderVals() {
+    const st = this.state, pg = st.page, isDoc = !!DOCS[pg], d = DOCS[pg] || DOCS.privacy;
+    const slug = (t) => 'lgs-' + pg + '-' + t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const doc = Object.assign({}, d, { updated: UPDATED, updatedIso: UPDATED_ISO, review: REVIEW,
+      sections: d.sections.map((s, i) => { const id = slug(s.title); return Object.assign({}, s, { n: i + 1, id, href: '#' + id, hasList: s.list.length > 0, hasNote: !!s.note,
+        go: (ev) => { ev.preventDefault(); const el = document.getElementById(id); if (!el) return; const off = (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--site-head')) || 0) + 20; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - off, behavior: (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'instant' : 'smooth' }); el.focus({ preventScroll: true }); } }); }) });
+    const s0 = STATES[pg] || STATES['404'];
+    const sp = Object.assign({ retry: false, status: false }, s0, {
+      title: pg === 'noresults' ? 'No results for “' + st.q + '”' : s0.title,
+      foot: pg === '500' ? 'Error 500 · ' + new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC · reference WMC-ERR-' + String(Date.now()).slice(-6) : s0.foot,
+      hasStatus: !!s0.status,
+      status: s0.status ? [{ k: 'Started', v: '23 September 2026, 21:00 UTC' }, { k: 'Expected back', v: '23 September 2026, 23:00 UTC' }, { k: 'What’s changing', v: 'Security updates and faster page loading' }] : []
+    });
+    return {
+      isDoc, isState: !isDoc, isCookies: pg === 'cookies', doc, sp,
+      docTabs: [['privacy', 'Privacy policy'], ['terms', 'Terms of use'], ['accessibility', 'Accessibility statement'], ['cookies', 'Cookie preferences']].map(([k, l]) => ({ href: '#lg-' + k, label: l, current: pg === k ? 'page' : 'false', bar: pg === k ? '#C9A227' : 'transparent', color: pg === k ? '#043D32' : '#5E6F67' })),
+      printDoc: () => window.print(),
+      cookieCats: CK.map(c => { const on = c.locked ? true : !!st.ck[c.key]; return { id: 'ck-' + c.key, name: c.name, desc: c.desc, examples: c.examples, on, locked: !!c.locked, state: c.locked ? 'Always on' : on ? 'On' : 'Off', stateColor: on ? '#1F5B34' : '#6B7A72', toggle: (ev) => { const v = ev.target.checked; this.setState(s => ({ ck: Object.assign({}, s.ck, { [c.key]: v }), ckMsg: 'Changes not saved yet.' })); } }; }),
+      ckSave: () => this.saveCk(Object.assign({}, st.ck), 'Your choices have been saved.'),
+      ckAll: () => this.saveCk({ preferences: true, statistics: true, media: true }, 'All cookies accepted.'),
+      ckNone: () => this.saveCk({ preferences: false, statistics: false, media: false }, 'Optional cookies rejected.'),
+      ckMsg: st.ckMsg,
+      sq: st.sq, onSq: (ev) => this.setState({ sq: ev.target.value }),
+      doSearch: (ev) => { ev.preventDefault(); const q = st.sq.trim(); if (!q) return; try { sessionStorage.setItem('wmc.search.q', q); } catch (e) {} location.hash = 'net-find'; },
+      reload: () => location.reload(),
+      popular: POPULAR.map(([label, href]) => ({ label, href }))
+    };
+  }
+}
+</script>
+</body>
+</html>

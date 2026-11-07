@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-cms.js"></script>
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-ev-root]{min-width:0}
+[data-ev-root] :where(div,section,article,aside,li,a,p,h1,h2,h3,ul,ol,dl,dd,dt){min-width:0}
+[data-ev-root] button,[data-ev-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-ev-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-ev-two]{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(min(280px,100%),1fr);gap:28px;align-items:start}
+[data-ev-row]{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:20px;align-items:center}
+@media (max-width:820px){[data-ev-two]{grid-template-columns:minmax(0,1fr)}[data-ev-row]{grid-template-columns:minmax(0,1fr)}[data-ev-wrap]{padding:0 18px}[data-ev-h1]{font-size:38px !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-ev-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">പരിപാടികൾ</span>
+<div data-ev-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase"><a href="#ev-upcoming" style="color:#E8C76A">Events</a>{{ crumb }}</p>
+<h1 data-ev-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+<nav aria-label="Events" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);border-bottom:1px solid #EADFBC">
+<div data-ev-wrap style="display:flex;gap:2px;overflow-x:auto">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="2"><a href="{{ t.href }}" style="flex:none;padding:16px 12px 13px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="text-decoration:none;color:#0B624A">{{ t.label }} · {{ t.n }}</a></sc-for>
+</div>
+</nav>
+
+<div data-ev-wrap style="padding-top:32px;padding-bottom:64px">
+<sc-if value="{{ isList }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;background:#FFFFFF;border:1px solid #EADFBC;padding:12px">
+<select value="{{ fRegion }}" onChange="{{ onRegion }}" aria-label="Region" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All regions</option><sc-for list="{{ regionOpts }}" as="o" hint-placeholder-count="7"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fType }}" onChange="{{ onType }}" aria-label="Type" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All types</option><sc-for list="{{ typeOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fYear }}" onChange="{{ onYear }}" aria-label="Year" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All years</option><sc-for list="{{ yearOpts }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<span style="align-self:center;font:500 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">{{ countLabel }}</span>
+</div>
+<sc-if value="{{ noEvents }}" hint-placeholder-val="{{ false }}"><p style="margin:0;background:#FFFFFF;border:1px dashed #D8C79F;padding:18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ emptyText }}</p></sc-if>
+<sc-for list="{{ events }}" as="e" hint-placeholder-count="4">
+<article data-ev-row style="padding:18px 0;border-top:1px solid #EADFBC">
+<div style="display:grid;place-items:center;text-align:center;background:{{ e.dBg }};color:{{ e.dFg }};padding:12px 8px;border-bottom:3px solid #C9A227"><strong style="display:block;font:600 30px/1 'Cormorant Garamond',serif">{{ e.day }}</strong><span style="display:block;margin-top:4px;font:700 11.5px/1.2 'Source Sans 3',sans-serif;letter-spacing:.06em;text-transform:uppercase">{{ e.monthYear }}</span></div>
+<div>
+<p style="margin:0 0 6px;display:flex;gap:6px;flex-wrap:wrap"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ e.region }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;background:#FBF4E1;border-radius:999px;padding:4px 8px">{{ e.type }}</span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:{{ e.stC }};background:{{ e.stB }};border-radius:999px;padding:4px 8px">{{ e.state }}</span><sc-if value="{{ e.sample }}" hint-placeholder-val="{{ false }}"></sc-if></p>
+<a href="{{ e.href }}" style="display:block;font:600 23px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ e.title }}</a>
+<p style="margin:4px 0 0;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ e.place }} · {{ e.host }} · date precision: {{ e.precision }}</p>
+</div>
+<a href="{{ e.href }}" style="font:600 13.5px/1 'Source Sans 3',sans-serif;white-space:nowrap">{{ e.cta }}</a>
+</article>
+</sc-for>
+</sc-if>
+
+<sc-if value="{{ isEvent }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:{{ ev.stC }};background:{{ ev.stB }};border-radius:999px;padding:6px 10px">{{ ev.state }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:6px 10px">{{ ev.type }}</span><sc-if value="{{ ev.sample }}" hint-placeholder-val="{{ false }}"></sc-if></div>
+<div data-ev-two>
+<div>
+<p style="margin:0 0 6px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Summary</p>
+<p style="margin:0 0 22px;font:400 18px/1.7 'Source Serif 4',serif;color:#26332E">{{ ev.summary }}</p>
+<sc-if value="{{ ev.hasObj }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0 0 8px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Objectives</h2>
+<ul style="margin:0 0 22px;padding:0 0 0 20px;font:400 15.5px/1.7 'Source Sans 3',sans-serif;color:#33443C"><sc-for list="{{ ev.objectives }}" as="o" hint-placeholder-count="3"><li>{{ o }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ ev.hasAct }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0 0 8px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Activities</h2>
+<ul style="margin:0 0 22px;padding:0 0 0 20px;font:400 15.5px/1.7 'Source Sans 3',sans-serif;color:#33443C"><sc-for list="{{ ev.activities }}" as="o" hint-placeholder-count="3"><li>{{ o }}</li></sc-for></ul></sc-if>
+<sc-if value="{{ ev.isPast }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ ev.hasReport }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0 0 8px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Report</h2>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:16px 18px;margin-bottom:22px"><p style="margin:0 0 8px;font:400 15.5px/1.65 'Source Serif 4',serif;color:#33443C">{{ ev.report }}</p><p style="margin:0;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ ev.reportSource }}</p></div></sc-if>
+<sc-if value="{{ ev.hasOutcomes }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0 0 8px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Evidenced outcomes</h2>
+<ul style="margin:0 0 22px;padding:0;list-style:none;display:grid;gap:8px"><sc-for list="{{ ev.outcomes }}" as="o" hint-placeholder-count="2"><li style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#FFFFFF;border:1px solid #EADFBC;padding:12px 14px;font:500 14.5px/1.4 'Source Sans 3',sans-serif"><span>{{ o.what }}</span><span style="color:{{ o.c }};font-weight:700;font-style:{{ o.s }}">{{ o.value }}</span></li></sc-for></ul></sc-if>
+<sc-if value="{{ ev.hasAlbum }}" hint-placeholder-val="{{ false }}"><h2 style="margin:0 0 8px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">Album</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:8px"><sc-for list="{{ ev.album }}" as="a" hint-placeholder-count="4"><div role="img" aria-label="{{ a.alt }}" style="aspect-ratio:4 / 3;background-color:#EEF3F0;background-image:{{ a.bg }};background-size:cover;background-position:center;border:1px solid #EADFBC;display:grid;place-items:end start"><span style="margin:6px;font:600 10.5px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:rgba(4,61,50,.8);border-radius:3px;padding:3px 6px">{{ a.credit }}</span></div></sc-for></div>
+<p style="margin:0 0 22px;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">Photographs published with consent · credit shown on each image</p></sc-if>
+</sc-if>
+<sc-for list="{{ ev.lists }}" as="l" hint-placeholder-count="4">
+<section style="margin-bottom:18px"><h2 style="margin:0 0 8px;font:600 24px/1.15 'Cormorant Garamond',serif;color:#043D32">{{ l.title }}</h2>
+<sc-if value="{{ l.empty }}" hint-placeholder-val="{{ true }}"><div style="background:#FFFFFF;border:1px dashed #D8C79F;padding:12px 14px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ l.emptyText }}</div></sc-if>
+<ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ l.items }}" as="i" hint-placeholder-count="0"><li style="padding:8px 0;border-bottom:1px solid #F3EFE4;font:500 14.5px/1.4 'Source Sans 3',sans-serif"><a href="{{ i.href }}">{{ i.label }}</a> <span style="color:#7A857F;font-size:12.5px">{{ i.meta }}</span></li></sc-for></ul>
+</section>
+</sc-for>
+</div>
+<aside style="display:grid;gap:14px">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:18px">
+<dl style="margin:0;display:grid;gap:12px;font:400 14px/1.45 'Source Sans 3',sans-serif">
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Date</dt><dd style="margin:4px 0 0;font-weight:600">{{ ev.date }}<span style="display:block;font-weight:400;font-size:12.5px;color:#7A857F">Precision: {{ ev.precision }}</span></dd></div>
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Venue</dt><dd style="margin:4px 0 0">{{ ev.venue }}</dd></div>
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Host</dt><dd style="margin:4px 0 0">{{ ev.host }}</dd></div>
+<sc-if value="{{ ev.hasCoorg }}" hint-placeholder-val="{{ true }}"><div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Co-organisers (one record, all credited)</dt><dd style="margin:4px 0 0">{{ ev.coorg }}</dd></div></sc-if>
+</dl>
+</section>
+<sc-if value="{{ ev.isOpen }}" hint-placeholder-val="{{ true }}">
+<section style="background:#043D32;color:#FAF4E2;padding:20px">
+<p style="margin:0 0 6px"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#E8C76A;border-radius:999px;padding:5px 9px">Registration open</span></p>
+<h2 style="margin:8px 0 8px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#FFFFFF">Register or enquire</h2>
+<p style="margin:0 0 12px;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#C6D6CD">Send your details and the host will confirm your place. No payment is taken on this website.</p>
+<a href="#enquiry-event" style="display:inline-block;background:#C9A227;color:#043D32;border-radius:5px;padding:12px 16px;font:700 14px/1 'Source Sans 3',sans-serif" style-hover="background:#E8C76A;color:#043D32;text-decoration:none">Register interest</a>
+</section>
+</sc-if>
+<sc-if value="{{ ev.isPast }}" hint-placeholder-val="{{ false }}">
+<section style="background:#EEF0EE;border:1px solid #CFD8D2;padding:18px"><p style="margin:0;font:600 14px/1.5 'Source Sans 3',sans-serif;color:#3F4A44">This event has taken place. Registration is closed.</p></section>
+</sc-if>
+<p style="margin:0;font:500 12px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Sources: {{ ev.sources }}</p>
+</aside>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const SAMPLES = [{"id":"dallas-2026","title":"15th Biennial Global Conference, Dallas","start":"2026-08-21","end":"2026-08-24","precision":"day range","region":"Global","type":"Global conference","venue":"Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA","host":"Host Committee: Conference Chairman Gopala Pillai, General Convener Johnson Thalachelloor","coorg":"Co-Conveners Ninan Mathai, Jolly M Padayattil, Babu Thanglathil, Prof. Sam Mannikarottu, Adv. M.G. Sreejith, Anish James","summary":"Delegates from WMC’s regions and provinces met at the Wyndham DFW Airport, Dallas, to mark WMC’s 30th anniversary and 31 years of service. Hosted by the America Region and Dallas Province, the conference celebrated the Wayanad housing fund, Karunya Bhavanam, the mass community marriages and support for Gandhi Bhavan, and released a commemorative souvenir.","objectives":["Elect the Global Council 2026–28","Mark 30 years of the World Malayalee Council","Review the work of the 2024–26 term"],"activities":["Global Cabinet and Executive Council meetings","Global General Council and elections","Cultural, reception and registration programmes","Release of the 2026 Souvenir"],"report":"Delegates from WMC’s regions and provinces met at the Wyndham DFW Airport, Dallas, to mark WMC’s 30th anniversary and 31 years of service. Hosted by the America Region and Dallas Province, the conference celebrated the Wayanad housing fund, Karunya Bhavanam, the mass community marriages and support for Gandhi Bhavan, and released a commemorative souvenir.","reportSource":"WMC records; official poster","outcomes":[["Global Council 2026–28 elected (16 office bearers)","Official poster"]],"sources":"WMC records; official poster"},
+{"id":"somerset-2026","title":"America Region Biennial Conference, Somerset, New Jersey","start":"2026-05-15","end":"2026-05-17","precision":"day range","region":"America","type":"Regional conference","venue":"Delta Hotels by Marriott Somerset, New Jersey, USA","host":"America Region · North Jersey Province","coorg":"","summary":"Held at Delta Hotels by Marriott Somerset, with North Jersey Province playing a key role.","objectives":[],"activities":[],"report":"Held at Delta Hotels by Marriott Somerset, with North Jersey Province playing a key role.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"kochi-2026","title":"India Region Biennial Conference elects 2026–28 office bearers","start":"2026-05-14","end":"2026-05-14","precision":"day","region":"India","type":"Regional conference","venue":"Mercy Hotel, Kochi, Kerala","host":"India Region","coorg":"","summary":"Held at Mercy Hotel, Kochi, and inaugurated by Global General Secretary Christopher Varghese, with guests including Dr. P.B. Boss, Raju Partekse from Sri Lanka and Adv. K.P. Sebastian, and around 100 members. Chairman Adv. K.V. Sabu, President Adv. M.G. Sreejith, Secretary Dr. R.K. Nair, Treasurer Ginnymon Thomas. Plans began for new provinces in Sri Lanka, Nepal, Bhutan and Myanmar.","objectives":[],"activities":[],"report":"Held at Mercy Hotel, Kochi, and inaugurated by Global General Secretary Christopher Varghese, with guests including Dr. P.B. Boss, Raju Partekse from Sri Lanka and Adv. K.P. Sebastian, and around 100 members. Chairman Adv. K.V. Sabu, President Adv. M.G. Sreejith, Secretary Dr. R.K. Nair, Treasurer Ginnymon Thomas. Plans began for new provinces in Sri Lanka, Nepal, Bhutan and Myanmar.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"bw-amsterdam-2026","title":"Baden-Württemberg Youth Forum trip to Amsterdam","start":"2026-04-26","end":"2026-04-26","precision":"day","region":"Europe","type":"Community event","venue":"Amsterdam, Netherlands","host":"Baden-Württemberg Province Youth Forum","coorg":"","summary":"A community trip for Malayalees from Stuttgart, organised by the province’s Youth Forum.","objectives":[],"activities":[],"report":"A community trip for Malayalees from Stuttgart, organised by the province’s Youth Forum.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"belfast-inauguration-2025","title":"Belfast Province officially inaugurated","start":"2025-11-21","end":"2025-11-21","precision":"day","region":"Europe","type":"Community event","venue":"Belfast, Northern Ireland","host":"Belfast Province","coorg":"","summary":"Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award.","objectives":[],"activities":[],"report":"Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"mangalyam-2025","title":"“Mangalyam”: 25 couples wed at Gandhi Bhavan","start":"2025-10-02","end":"2025-10-02","precision":"day","region":"America","type":"Community event","venue":"Gandhi Bhavan, Pathanapuram, Kerala","host":"Philadelphia Province","coorg":"","summary":"Philadelphia Province sponsored the weddings of 25 couples at Gandhi Bhavan, Pathanapuram, marking WMC’s 30th anniversary. More than 3,000 people attended; V.D. Satheesan inaugurated the ceremony.","objectives":[],"activities":[],"report":"Philadelphia Province sponsored the weddings of 25 couples at Gandhi Bhavan, Pathanapuram, marking WMC’s 30th anniversary. More than 3,000 people attended; V.D. Satheesan inaugurated the ceremony.","reportSource":"WMC records","outcomes":[["25 couples married","WMC records"],["More than 3,000 people attended","WMC records"]],"sources":"WMC records"},
+{"id":"ai-seminar-2025","title":"Virtual seminar on artificial intelligence","start":"2025-08-09","end":"2025-08-09","precision":"day","region":"America","type":"Seminar","venue":"Online","host":"America Region","coorg":"","summary":"A workshop on the impact of AI, with keynote speaker Kurian Anjilimoottil.","objectives":[],"activities":[],"report":"A workshop on the impact of AI, with keynote speaker Kurian Anjilimoottil.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"rak-inauguration-2025","title":"Ras Al Khaimah Province inaugurated","start":"2025-06-08","end":"2025-06-08","precision":"day","region":"Middle East","type":"Community event","venue":"Ras Al Khaimah, UAE","host":"Ras Al Khaimah Province","coorg":"","summary":"Launched with about 120 families; it went on to win prizes at Pratheeksha 2025 and Mazhavill 2025.","objectives":[],"activities":[],"report":"Launched with about 120 families; it went on to win prizes at Pratheeksha 2025 and Mazhavill 2025.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"sharjah-snehavandhanam-2025","title":"Sharjah’s “Snehavandhanam 2025” Province Day","start":"2025-05-25","end":"2025-05-25","precision":"day","region":"Middle East","type":"Cultural festival","venue":"Sharjah, UAE","host":"Sharjah Province","coorg":"","summary":"A self-funded Province Day with 65 members on stage, member ID badges, education support for 22 students and 50 saplings. Jeeja Kishan became WMC’s first woman Province President.","objectives":[],"activities":[],"report":"A self-funded Province Day with 65 members on stage, member ID badges, education support for 22 students and 50 saplings. Jeeja Kishan became WMC’s first woman Province President.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"sunnyvale-inauguration-2025","title":"Sunnyvale Province inaugurated","start":"2025-05-17","end":"2025-05-17","precision":"day","region":"America","type":"Community event","venue":"Online","host":"Sunnyvale Province","coorg":"","summary":"A virtual inauguration, with Hon. Mayor Saji George as guest of honour.","objectives":[],"activities":[],"report":"A virtual inauguration, with Hon. Mayor Saji George as guest of honour.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"stoke-2025","title":"Europe Region Conference, Stoke-on-Trent","start":"2025-05-02","end":"2025-05-04","precision":"day range","region":"Europe","type":"Regional conference","venue":"Crown Hotel, Stoke-on-Trent, UK","host":"UK Province · Europe Region","coorg":"","summary":"Hosted by UK Province at the Crown Hotel. The Social Media Award went to S. Sreekumar (Asianet Europe, Anand TV) and the Social Commitment Award to Roy Joseph Manvettam.","objectives":[],"activities":[],"report":"Hosted by UK Province at the Crown Hotel. The Social Media Award went to S. Sreekumar (Asianet Europe, Anand TV) and the Social Commitment Award to Roy Joseph Manvettam.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"kalikkalam-2025","title":"Women’s Forum “Kalikkalam 2025” Family Fun Day","start":"2025-02-16","end":"2025-02-16","precision":"day","region":"Middle East","type":"Cultural festival","venue":"Al Hamidiya Park, Ajman, UAE","host":"Middle East Region Women’s Forum","coorg":"","summary":"A family sports and cultural day at Al Hamidiya Park, Ajman.","objectives":[],"activities":[],"report":"A family sports and cultural day at Al Hamidiya Park, Ajman.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"trivandrum-2024","title":"14th Biennial Global Conference, Trivandrum","start":"2024-08-02","end":"2024-08-05","precision":"day range","region":"Global","type":"Global conference","venue":"Hyatt Regency, Thiruvananthapuram, Kerala","host":"Global Council","coorg":"","summary":"At the Hyatt Regency, with delegates from over 45 countries: the 2024–26 Global Office Bearers took their oath, CM Pinarayi Vijayan handed over Karunya Bhavanam keys, and the Wayanad Rehabilitation Fund assurance was presented to the Government of Kerala.","objectives":[],"activities":[],"report":"At the Hyatt Regency, with delegates from over 45 countries: the 2024–26 Global Office Bearers took their oath, CM Pinarayi Vijayan handed over Karunya Bhavanam keys, and the Wayanad Rehabilitation Fund assurance was presented to the Government of Kerala.","reportSource":"WMC records","outcomes":[["Delegates from over 45 countries","WMC records"],["Karunya Bhavanam keys handed over by CM Pinarayi Vijayan","WMC records"]],"sources":"WMC records"},
+{"id":"me-oath-2024","title":"Middle East Region 2024–26 office bearers take oath","start":"2024-05-26","end":"2024-05-26","precision":"day","region":"Middle East","type":"Council meeting","venue":"Lavendar Hotel, Dubai, UAE","host":"Middle East Region","coorg":"","summary":"Sworn in by Global President John Mathai at Lavendar Hotel, Dubai, with chief guest M.V. Govindan.","objectives":[],"activities":[],"report":"Sworn in by Global President John Mathai at Lavendar Hotel, Dubai, with chief guest M.V. Govindan.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"},
+{"id":"orlando-2024","title":"America Region Biennial Conference, Orlando","start":"2024-04-05","end":"2024-04-07","precision":"day range","region":"America","type":"Regional conference","venue":"Orlando, Florida, USA","host":"Florida Province · America Region","coorg":"","summary":"Hosted by Florida Province. North Texas Province won the Best Province Award.","objectives":[],"activities":[],"report":"Hosted by Florida Province. North Texas Province won the Best Province Award.","reportSource":"WMC records","outcomes":[],"sources":"WMC records"}].map(e => Object.assign({ sample: false }, e));
+const fmtDay = (d) => new Date(d + 'T12:00:00');
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const long = (d) => fmtDay(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+class Component extends DCLogic {
+  state = { page: 'upcoming', id: '', fRegion: '', fType: '', fYear: '' };
+  sync() { const h = (location.hash || '').slice(1); let m; if ((m = h.match(/^ev-page-(.+)$/))) this.setState({ page: 'event', id: m[1] }); else if (h === 'ev-past') this.setState({ page: 'past' }); else if (h === 'ev-upcoming') this.setState({ page: 'upcoming' }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  all() {
+    const C = window.WMCCms, now = new Date().toISOString().slice(0, 10);
+    const live = C && C.isImported && C.isImported() ? C.published('events').map(e => ({ id: e.id, title: e.title, start: (e.startAt || '').slice(0, 10), end: (e.endAt || '').slice(0, 10), precision: e.startAt ? 'day' : 'unknown', region: e.region || 'Global', type: 'Event', venue: [e.venue, e.city].filter(Boolean).join(', '), host: 'Need data from WMC', coorg: 'None recorded', summary: e.description || '', objectives: [], activities: [], sources: 'Content Studio record ' + e.id, sample: false })) : [];
+    const merged = live.map(e => { const s = SAMPLES.find(x => x.title === e.title); return s ? Object.assign({}, e, { region: s.region, type: s.type, host: s.host, coorg: s.coorg, objectives: s.objectives, activities: s.activities, sources: s.sources, venue: s.venue, summary: s.summary || e.summary, precision: s.precision, sample: false, report: s.report, reportSource: s.reportSource, outcomes: s.outcomes }) : e; });
+    const liveTitles = new Set(live.map(e => e.title));
+    return merged.concat(SAMPLES.filter(e => !liveTitles.has(e.title))).map(e => Object.assign(e, { past: (e.end || e.start) < now, state: (e.end || e.start) < now ? 'past' : 'open' }));
+  }
+  renderVals() {
+    const st = this.state, all = this.all(), pg = st.page;
+    const up = all.filter(e => !e.past).sort((a, b) => a.start > b.start ? 1 : -1), past = all.filter(e => e.past).sort((a, b) => a.start < b.start ? 1 : -1);
+    const base = pg === 'past' ? past : up;
+    const list = base.filter(e => (!st.fRegion || e.region === st.fRegion) && (!st.fType || e.type === st.fType) && (!st.fYear || e.start.slice(0, 4) === st.fYear));
+    const e = all.find(x => x.id === st.id) || all[0] || {};
+    const isPast = !!e.past;
+    const empty = (t, x) => ({ title: t, empty: true, emptyText: x, items: [] });
+    const outcomes = (e.outcomes || []).filter(([, v]) => !!v).map(([what, v]) => ({ what, value: v, c: v ? '#1F5B34' : '#9A8B62', s: v ? 'normal' : 'italic' }));
+    return {
+      isList: pg !== 'event', isEvent: pg === 'event',
+      title: pg === 'event' ? e.title : pg === 'past' ? 'Past events' : 'Upcoming events',
+      crumb: pg === 'event' ? ' · Event' : '',
+      lede: pg === 'event' ? '' : pg === 'past' ? 'Reports, albums and outcomes from events that have taken place.' : 'Conferences, meetings and festivals across the six regions.',
+      tabs: [['#ev-upcoming', 'Upcoming', up.length, pg === 'upcoming' || (pg === 'event' && !isPast)], ['#ev-past', 'Past', past.length, pg === 'past' || (pg === 'event' && isPast)]].map(([href, label, n, on]) => ({ href, label, n, bar: on ? '#C9A227' : 'transparent', color: on ? '#043D32' : '#5E6F67' })),
+      regionOpts: ['Global', 'America', 'Europe', 'Middle East', 'India', 'Far East & Australia', 'Africa'],
+      typeOpts: [...new Set(all.map(x => x.type))], yearOpts: [...new Set(all.map(x => x.start.slice(0, 4)))].sort().reverse(),
+      fRegion: st.fRegion, fType: st.fType, fYear: st.fYear,
+      onRegion: (x) => this.setState({ fRegion: x.target.value }), onType: (x) => this.setState({ fType: x.target.value }), onYear: (x) => this.setState({ fYear: x.target.value }),
+      countLabel: list.length + ' of ' + base.length, noEvents: list.length === 0,
+      emptyText: pg === 'past' ? 'No past events match these filters.' : 'No upcoming events match these filters. New events appear here once approved.',
+      events: list.map(x => { const d = fmtDay(x.start); return { title: x.title, href: '#ev-page-' + x.id, day: isNaN(d) ? '-' : d.getDate(), monthYear: isNaN(d) ? 'TBC' : MON[d.getMonth()] + ' ' + d.getFullYear(), dBg: x.past ? '#F3EEE0' : '#043D32', dFg: x.past ? '#5E6F67' : '#FFFFFF', region: x.region, type: x.type, place: x.venue, host: x.host, precision: x.precision, sample: !!x.sample, state: x.past ? 'Past' : 'Registration open', stC: x.past ? '#5E6F67' : '#1F5B34', stB: x.past ? '#EEF0EE' : '#E3F0E6', cta: x.past ? 'Report and album →' : 'Details and registration →' }; }),
+      ev: { title: e.title, state: isPast ? 'Past event' : 'Registration open', stC: isPast ? '#5E6F67' : '#1F5B34', stB: isPast ? '#EEF0EE' : '#E3F0E6', type: e.type, sample: !!e.sample, isPast, isOpen: !isPast,
+        date: e.start ? long(e.start) + (e.end && e.end !== e.start ? ' – ' + long(e.end) : '') : 'Need data from WMC', precision: e.precision, venue: e.venue || 'Need data from WMC', host: e.host, coorg: e.coorg,
+        summary: e.summary, objectives: e.objectives || [], activities: e.activities || [], hasObj: !!(e.objectives && e.objectives.length), hasAct: !!(e.activities && e.activities.length), hasCoorg: !!e.coorg, hasAlbum: false,
+        report: e.report && e.report !== e.summary ? e.report : '', hasReport: !!(e.report && e.report !== e.summary), reportSource: e.reportSource || '', outcomes, hasOutcomes: outcomes.length > 0,
+        album: [1, 2, 3, 4].map(i => ({ alt: 'Album photograph ' + i, bg: 'none', credit: '' })),
+        lists: [empty('Related projects', 'No related projects linked yet.'), empty('Video links', 'No videos linked yet, official channel links only.'), empty('Press links', 'No press coverage linked yet. Third-party reports appear under News and media → Press coverage.'), empty('Source references', e.sources || 'To be added.')],
+        sources: e.sources }
+    };
+  }
+}
+</script>
+</body>
+</html>

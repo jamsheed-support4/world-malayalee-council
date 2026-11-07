@@ -1,0 +1,10 @@
+# Production — https://worldmalayaleecouncil.org
+User-agent: *
+Allow: /
+Disallow: /staff/
+Disallow: /helpdesk/
+Disallow: /studio/
+Disallow: /api/
+Disallow: /*?*preview=
+
+Sitemap: https://worldmalayaleecouncil.org/sitemap.xml

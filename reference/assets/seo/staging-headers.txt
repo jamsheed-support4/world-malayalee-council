@@ -1,0 +1,25 @@
+# Staging and preview hosts (e.g. staging.worldmalayaleecouncil.org, wmc.creativeclub.in)
+# 1) Send this header on EVERY response, including images and PDFs:
+X-Robots-Tag: noindex, nofollow, noarchive
+
+# 2) Protect staging with HTTP basic authentication (search engines cannot log in).
+
+# nginx
+#   add_header X-Robots-Tag "noindex, nofollow, noarchive" always;
+#   auth_basic "WMC staging"; auth_basic_user_file /etc/nginx/.htpasswd;
+# Apache (.htaccess)
+#   Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+# Netlify (_headers)
+#   /*
+#     X-Robots-Tag: noindex, nofollow, noarchive
+
+# 3) Serve robots-staging.txt as /robots.txt on staging only.
+# 4) The page itself also adds <meta name="robots" content="noindex,nofollow"> on any host that is not the production host.
+
+# Production launch check (do all on launch day):
+#  - Production responses do NOT include X-Robots-Tag noindex
+#  - /robots.txt is the production file and lists the sitemap
+#  - Page source has no noindex meta on public pages
+#  - Canonical URLs point to https://worldmalayaleecouncil.org (not a staging host)
+#  - Sitemap submitted in Google Search Console and Bing Webmaster Tools
+#  - Old staging URLs (wmc.creativeclub.in) removed from Google with the Removals tool

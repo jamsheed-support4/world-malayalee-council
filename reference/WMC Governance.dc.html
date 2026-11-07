@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-cms.js"></script>
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-gv-wrap]{max-width:1240px;margin:0 auto;padding:0 32px}
+[data-gv-tabs]{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+[data-gv-tabs]::-webkit-scrollbar{display:none}
+[data-gv-regions]{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+[data-gv-chart]{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}
+[data-gv-levels]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+[data-gv-cards]{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));grid-auto-rows:1fr;gap:28px 24px;align-items:stretch;max-width:calc(var(--cols,4) * 270px + (var(--cols,4) - 1) * 24px)}
+@media (max-width:900px){[data-gv-cards][data-cols="4"],[data-gv-cards][data-cols="5"]{--cols:2 !important}[data-gv-cards][data-cols="3"]{--cols:3 !important;gap:20px 16px}}
+@media (max-width:620px){[data-gv-cards],[data-gv-cards][data-cols]{--cols:1 !important;max-width:none !important;gap:12px;grid-auto-rows:auto}
+[data-gvc-btn]{flex-direction:row !important;align-items:center}
+[data-gvc-ph]{width:96px !important;flex:none;aspect-ratio:4/5 !important;border-bottom:0 !important;border-right:3px solid #C9A227;font-size:28px !important}
+[data-gvc-tx]{padding:10px 12px !important;flex:1 1 auto}
+[data-gvc-tx]>span:nth-child(2){font-size:20px !important;margin:4px 0 8px !important}
+[data-gv-cards]>article>p:last-child{padding:7px 12px !important}}
+
+[data-gv-cards]>*{min-width:0}
+[data-gv-root]{min-width:0}
+[data-gv-root] :where(div,section,article,aside,li,a,dl,dd,dt,ul,ol,main,nav,header,p,h1,h2,h3){min-width:0}
+[data-gv-root] button,[data-gv-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-gv-root] h1,[data-gv-root] h2,[data-gv-root] strong,[data-gv-root] span{overflow-wrap:anywhere}
+@media (max-width:1000px){[data-gv-regions]{grid-template-columns:repeat(3,minmax(0,1fr))}[data-gv-chart]{grid-template-columns:minmax(0,1fr)}[data-gv-levels]{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:380px){[data-gv-regions]{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:620px){[data-gv-regions]{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}[data-gv-hbar]{margin:0 25% !important}[data-gv-rcard]>div:first-child{padding:11px 8px !important;font-size:14.5px !important}[data-gv-rgroup]>span:first-child{font-size:11px !important;line-height:1.3 !important}[data-gv-wrap]{padding:0 18px}[data-gv-h1]{font-size:38px !important}}
+@media (max-width:760px){[data-bl3]{grid-template-columns:minmax(0,1fr) !important}}
+@media (prefers-reduced-motion:reduce){[data-gv-cards]>article{transition:none !important;transform:none !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-gv-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">ഭരണസംവിധാനം</span>
+<div data-gv-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase">Governance and leadership</p>
+<h1 data-gv-h1 style="margin:0 0 12px;font:600 54px/1.03 'Cormorant Garamond',serif;color:#FFFFFF">{{ page.title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ page.lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<nav aria-label="Governance pages" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);backdrop-filter:blur(6px);border-bottom:1px solid #EADFBC">
+<div data-gv-wrap><div data-gv-tabs>
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="8">
+<a href="{{ t.href }}" aria-current="{{ t.current }}" style="flex:none;padding:16px 12px 13px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="color:#0B624A;text-decoration:none">{{ t.label }}</a>
+</sc-for>
+</div></div>
+</nav>
+
+<div data-gv-wrap style="padding-top:40px;padding-bottom:64px">
+
+<sc-if value="{{ pChart }}" hint-placeholder-val="{{ true }}">
+<div role="tablist" style="display:inline-flex;gap:4px;background:#F3EEE0;border-radius:999px;padding:4px;margin-bottom:24px">
+<button role="tab" aria-selected="{{ chartStructure }}" onClick="{{ toStructure }}" style="border:0;border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer;background:{{ sBg }};color:{{ sFg }}">Structure</button>
+<button role="tab" aria-selected="{{ chartDecisions }}" onClick="{{ toDecisions }}" style="border:0;border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer;background:{{ dBg }};color:{{ dFg }}">How decisions are made</button>
+</div>
+
+<sc-if value="{{ chartStructure }}" hint-placeholder-val="{{ true }}">
+<div data-gv-chart>
+<div>
+<div style="max-width:420px;margin:0 auto;background:#043D32;color:#FFFFFF;text-align:center;padding:18px 20px;border-bottom:4px solid #C9A227">
+<strong style="display:block;font:600 26px/1.1 'Cormorant Garamond',serif">Global Council</strong>
+<span style="display:block;margin-top:4px;font:400 13.5px/1.45 'Source Sans 3',sans-serif;color:#C6D6CD;text-wrap:balance">General Council · Executive Council (Board of Trustees) · Cabinet</span>
+</div>
+<div aria-hidden="true" style="width:2px;height:22px;background:#C9A227;margin:0 auto"></div>
+<div data-gv-hbar aria-hidden="true" style="height:2px;background:#C9A227;margin:0 8%"></div>
+<p style="margin:10px 0 8px;text-align:center;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Six Regional Councils</p>
+<div data-gv-regions>
+<sc-for list="{{ regions }}" as="r" hint-placeholder-count="6">
+<div data-gv-rcard style="display:flex;flex-direction:column;gap:8px;height:100%">
+<div style="background:#0B624A;color:#FFFFFF;padding:12px 10px;text-align:center;font:600 15px/1.2 'Source Sans 3',sans-serif">{{ r.name }}</div>
+<sc-if value="{{ r.kerala }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FFFFFF;border:2px solid #C9A227;padding:9px 8px;text-align:center"><strong style="display:block;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#043D32">Kerala Council</strong><span style="display:inline-block;margin-top:5px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#8A4B00;background:#FDF0DC;border-radius:999px;padding:4px 7px;letter-spacing:.06em;text-transform:uppercase">Special status</span></div>
+</sc-if>
+<div data-gv-rgroup style="flex:1;display:flex;flex-direction:column;justify-content:center;border:1.5px dashed #B7A67A;padding:6px;border-radius:4px"><span style="display:block;margin-bottom:6px;font:600 10.5px/1.2 'Source Sans 3',sans-serif;color:#8A7A4E;text-align:center">Coordination Councils (grouping)</span>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:8px;text-align:center;font:600 13px/1.2 'Source Sans 3',sans-serif;color:#043D32">Provinces</div>
+<div aria-hidden="true" style="width:1.5px;height:10px;background:#D8C79F;margin:0 auto"></div>
+<div style="background:#FBF9F3;border:1px solid #EFE7D4;padding:7px;text-align:center;font:500 12.5px/1.2 'Source Sans 3',sans-serif;color:#5E6F67">Provincial Units</div>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">
+<span style="display:flex;align-items:center;gap:8px"><span style="width:22px;height:12px;background:#0B624A"></span>Tier of the Council</span>
+<span style="display:flex;align-items:center;gap:8px"><span style="width:22px;height:12px;border:1.5px dashed #B7A67A"></span>Coordination Council, groups Provinces in an area; not a tier</span>
+<span style="display:flex;align-items:center;gap:8px"><span style="width:22px;height:12px;border:2px solid #C9A227;background:#FFFFFF"></span>Kerala Council, special status within India</span>
+</div>
+<p style="margin:14px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-X">By-Laws, Article X §I–III</a> (Regions, Coordination Councils, Kerala Council, Provinces, Provincial Units)</p>
+</div>
+<aside style="display:grid;gap:10px">
+<p style="margin:0;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Alongside the Council</p>
+<sc-for list="{{ alongside }}" as="a" hint-placeholder-count="4">
+<a href="{{ a.href }}" style="display:block;background:#FFFFFF;border:1.5px {{ a.line }} {{ a.border }};padding:14px 16px" style-hover="background:#FFFDF8;text-decoration:none">
+<strong style="display:flex;justify-content:space-between;gap:8px;font:600 18px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ a.title }}<span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:{{ a.tagC }};letter-spacing:.06em;text-transform:uppercase">{{ a.tag }}</span></strong>
+<span style="display:block;margin-top:5px;font:400 13.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ a.text }}</span>
+<span style="display:block;margin-top:5px;font:500 11.5px/1.4 'Source Sans 3',sans-serif;color:#8A7A4E">{{ a.source }}</span>
+</a>
+</sc-for>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{ chartDecisions }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 20px;font:400 16.5px/1.65 'Source Serif 4',serif;color:#33443C;max-width:74ch">The same three bodies decide at every level. Members meet in the General Council; the Executive Council sets direction; the Cabinet runs the work day to day.</p>
+<div data-gv-levels>
+<sc-for list="{{ levels }}" as="l" hint-placeholder-count="3">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227">
+<h2 style="margin:0;padding:16px 18px;font:600 24px/1.1 'Cormorant Garamond',serif;color:#043D32;border-bottom:1px solid #F1ECDD">{{ l.level }}</h2>
+<ol style="margin:0;padding:14px 18px 18px;list-style:none;display:grid;gap:8px">
+<sc-for list="{{ l.bodies }}" as="b" hint-placeholder-count="3">
+<li>
+<div style="background:{{ b.bg }};color:{{ b.fg }};padding:12px 14px"><strong style="display:block;font:600 15px/1.25 'Source Sans 3',sans-serif">{{ b.name }}</strong><span style="display:block;margin-top:4px;font:400 13.5px/1.5 'Source Sans 3',sans-serif;opacity:.92">{{ b.text }}</span></div>
+<sc-if value="{{ b.arrow }}" hint-placeholder-val="{{ true }}"><div aria-hidden="true" style="text-align:center;color:#C9A227;font:700 16px/1 'Source Sans 3',sans-serif;padding-top:8px">↓</div></sc-if>
+</li>
+</sc-for>
+</ol>
+</section>
+</sc-for>
+</div>
+<p style="margin:14px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-IV">By-Laws, Article IV §I</a>; <a href="#art-VII">Article VII §I–II</a>; Article II §III (Executive Council as Board of Trustees)</p>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ pLeaders }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:22px">
+<p style="margin:0;flex:1 1 360px;font:400 16px/1.6 'Source Serif 4',serif;color:#33443C;max-width:70ch">Elected at the 15th Biennial Global Conference, Dallas, August 2026. Open a card to read the role’s duties.</p>
+<span style="flex:none;font:700 12px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#0B624A;border-radius:999px;padding:8px 12px;white-space:nowrap">Current term · 2026–28</span>
+</div>
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="4">
+<section style="margin-bottom:52px">
+<h2 style="margin:0 0 22px;display:flex;align-items:baseline;gap:12px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ g.title }}<span style="font:600 13px/1 'Source Sans 3',sans-serif;color:#9A8B62">{{ g.count }}</span></h2>
+<div data-gv-cards data-cols="{{ g.cols }}" style="{{ g.colsVar }}">
+<sc-for list="{{ g.people }}" as="p" hint-placeholder-count="4">
+<article style="position:relative;background:#FFFFFF;border:1px solid #EADFBC;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(4,61,50,.05);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,border-color .25s ease;will-change:transform" style-hover="transform:translateY(-4px) scale(1.035);box-shadow:0 18px 36px rgba(4,61,50,.16);border-color:#C9A227;z-index:2">
+<button data-gvc-btn onClick="{{ p.toggle }}" aria-expanded="{{ p.expanded }}" style="display:flex;flex-direction:column;width:100%;min-width:0;white-space:normal;border:0;background:transparent;padding:0;text-align:left;cursor:pointer;font:inherit">
+<span data-gvc-ph role="img" aria-label="{{ p.name }}" style="display:grid;place-items:center;width:100%;aspect-ratio:4/5;border-bottom:3px solid #C9A227;background-color:#F6F1E3;background-image:{{ p.bg }};background-size:cover;background-position:center 18%;font:600 46px/1 'Cormorant Garamond',serif;color:{{ p.initColor }}">{{ p.initials }}</span>
+<span data-gvc-tx style="display:block;min-width:0;padding:16px 18px 14px;white-space:normal;overflow-wrap:anywhere">
+<span style="display:block;font:700 11px/1.35 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em;text-transform:uppercase">{{ p.role }}</span>
+<span style="display:block;margin:6px 0 10px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">{{ p.name }}</span>
+<span style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span style="font:600 11px/1.2 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:5px 9px">{{ p.region }}</span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#0B624A;border-radius:999px;padding:5px 9px">2026–28</span></span>
+</span>
+</button>
+<sc-if value="{{ p.open }}" hint-placeholder-val="{{ false }}">
+<div style="margin:0 18px;padding:12px 0 14px;border-top:1px dashed #EADFBC">
+<p style="margin:0 0 6px;font:400 14px/1.55 'Source Serif 4',serif;color:#33443C">{{ p.duty }}</p>
+<p style="margin:0;font:500 11.5px/1.4 'Source Sans 3',sans-serif;color:#8A7A4E">Duties: {{ p.dutySource }}</p>
+</div>
+</sc-if>
+<p style="margin:auto 0 0;padding:10px 18px;border-top:1px solid #F1ECDD;font:500 11px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">Source: Global Council 2026–28 announcement</p>
+</article>
+</sc-for>
+</div>
+</section>
+</sc-for>
+<p style="margin:0;font:400 13.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">To contact an office bearer, write to <a href="mailto:wmcglobalnrk@worldmalayaleecouncil.org">wmcglobalnrk@worldmalayaleecouncil.org</a> or use the <a href="#enquiry-general">enquiry form</a>. Personal phone numbers and email addresses are never published.</p>
+</sc-if>
+
+<sc-if value="{{ pPast }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FBF4E1;border:1px solid #E8D39A;padding:14px 16px;margin-bottom:24px;font:500 14px/1.55 'Source Sans 3',sans-serif;color:#5A4A1C">These are past appointments. Nobody listed here holds office now unless they also appear under <a href="#gov-leaders">Current leadership</a>.</div>
+<sc-for list="{{ pastTerms }}" as="t" hint-placeholder-count="2">
+<section style="margin-bottom:30px;background:#FFFFFF;border:1px solid #EADFBC">
+<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;padding:16px 18px;border-bottom:1px solid #F1ECDD;background:#FBF9F3">
+<h2 style="margin:0;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ t.title }}</h2>
+<span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#5E6F67;background:#EEF0EE;border-radius:999px;padding:6px 10px;text-transform:uppercase;letter-spacing:.08em">Past · {{ t.ended }}</span>
+</div>
+<ul style="margin:0;padding:6px 18px 14px;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 20px">
+<sc-for list="{{ t.rows }}" as="r" hint-placeholder-count="4">
+<li style="padding:10px 0;border-bottom:1px solid #F3EFE4"><span style="display:block;font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;text-transform:uppercase;letter-spacing:.04em">{{ r.role }}</span><span style="display:block;margin-top:3px;font:600 17px/1.25 'Cormorant Garamond',serif;color:#9A8B62;font-style:italic">{{ r.name }}</span></li>
+</sc-for>
+</ul>
+<p style="margin:0;padding:10px 18px;border-top:1px solid #F1ECDD;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ t.source }}</p>
+</section>
+</sc-for>
+<p style="margin:0;font:400 14px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">Earlier terms, back to 1995, will be added as the archive is authenticated. The organising committee of the 2026 conference is listed <a href="#gov-dallas">on its own page</a>.</p>
+</sc-if>
+
+<sc-if value="{{ pDallas }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FDF0DC;border:1px solid #E8C79A;padding:14px 16px;margin-bottom:24px;font:600 14px/1.55 'Source Sans 3',sans-serif;color:#8A4B00">This committee organised the 15th Biennial Global Conference. It is not part of the Global Council and does not hold global office.</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px;align-items:start">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;padding:22px">
+<h2 style="margin:0 0 6px;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Host Committee, Dallas 2026</h2>
+<p style="margin:0 0 14px;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">21–24 August 2026 · Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA · Source: WMC records</p>
+<ul style="margin:0;padding:0;list-style:none">
+<sc-for list="{{ dallas }}" as="r" hint-placeholder-count="22">
+<li style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #F3EFE4"><span style="font:600 14px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A">{{ r.role }}</span><span style="font:500 14px/1.3 'Source Sans 3',sans-serif;color:#9A8B62;font-style:italic;text-align:right">{{ r.name }}</span></li>
+</sc-for>
+</ul>
+</section>
+<section style="background:#FBF9F3;border:1px solid #EADFBC;padding:22px">
+<h2 style="margin:0 0 10px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">How a conference is organised</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>A Province or Region hosts the Biennial Global Conference.</li><li>The host forms a Host Committee to organise it.</li><li>The Global Executive Council oversees the conference and approves its programme and budget.</li>
+</ul>
+<p style="margin:10px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-XIII">By-Laws, Article XIII §V–VII</a></p>
+<a href="#journey" style="display:inline-block;margin-top:14px;font:600 14px/1 'Source Sans 3',sans-serif">See the conference in the timeline →</a>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ pElections }}" hint-placeholder-val="{{ false }}">
+<ol style="margin:0 0 30px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;counter-reset:s">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="5">
+<li style="position:relative;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:18px">
+<span style="display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#043D32;color:#E8C76A;font:700 16px/1 'Source Sans 3',sans-serif;margin-bottom:10px">{{ s.n }}</span>
+<strong style="display:block;font:600 20px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ s.title }}</strong>
+<span style="display:block;margin-top:6px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#33443C">{{ s.text }}</span>
+<span style="display:block;margin-top:8px;font:500 11.5px/1.4 'Source Sans 3',sans-serif;color:#8A7A4E">{{ s.source }}</span>
+</li>
+</sc-for>
+</ol>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+<sc-for list="{{ electionRules }}" as="r" hint-placeholder-count="5">
+<div style="background:#043D32;color:#FAF4E2;padding:18px"><strong style="display:block;font:600 22px/1.15 'Cormorant Garamond',serif;color:#FFFFFF">{{ r.title }}</strong><span style="display:block;margin-top:6px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#C6D6CD">{{ r.text }}</span><span style="display:block;margin-top:8px;font:500 11.5px/1.4 'Source Sans 3',sans-serif;color:#9FB8AC">{{ r.source }}</span></div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ pNec }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px;align-items:start">
+<section>
+<h2 style="margin:0 0 14px;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Members, 2026–28</h2>
+<ul style="margin:0;padding:0;list-style:none;display:grid;gap:10px">
+<sc-for list="{{ nec }}" as="m" hint-placeholder-count="7">
+<li style="display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;background:#FFFFFF;border:1px solid {{ m.border }};padding:12px 14px">
+<span role="img" aria-label="{{ m.name }}" style="display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:2px solid #C9A227;background-color:#F6F1E3;background-image:{{ m.bg }};background-size:cover;background-position:center 20%;font:600 16px/1 'Cormorant Garamond',serif;color:{{ m.initColor }}">{{ m.initials }}</span>
+<span><span style="display:block;font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;text-transform:uppercase;letter-spacing:.04em">{{ m.role }}</span><span style="display:block;margin-top:2px;font:600 18px/1.2 'Cormorant Garamond',serif;color:{{ m.nameColor }};font-style:{{ m.nameStyle }}">{{ m.name }}</span></span>
+<span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ m.region }}</span>
+</li>
+</sc-for>
+</ul>
+<p style="margin:14px 0 0;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Previous term 2024–26: Chief NEC Philip Thomas (America – Dallas); Middle East Region NEC Ganesh Naik; America Region NEC Cherian Alexander. Source: WMC records. 2026–28 members are not published until authenticated.</p>
+</section>
+<section style="background:#FBF9F3;border:1px solid #EADFBC;padding:22px">
+<h2 style="margin:0 0 10px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">What the NEC does</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>Seven members: a Chief NEC and one representative from each of the six regions.</li><li>Each Regional Executive Council nominates its member; the Global Executive Council nominates the Chief NEC; the Global General Council ratifies them.</li><li>Receives and reviews every nomination, rejects incomplete or ineligible ones and gives the reason.</li><li>Presents the elected officers to the General Council for ratification.</li>
+</ul>
+<p style="margin:10px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-IX">By-Laws, Article IX §I–IV</a></p>
+<p style="margin:14px 0 0;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Questions about nominations: use the <a href="#enquiry-general">enquiry form</a>, topic “General enquiry”, and mention the NEC.</p>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ pAdvisory }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px;align-items:start">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:22px">
+<div style="display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;margin-bottom:18px">
+<span role="img" aria-label="Gopala Pillai" style="width:84px;height:84px;border-radius:50%;border:2px solid #C9A227;background-color:#F6F1E3;background-image:url('assets/opt/leaders/gopala-pillai.webp');background-size:cover;background-position:center 20%"></span>
+<span><span style="display:block;font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;text-transform:uppercase;letter-spacing:.05em">Chairman, Advisory Board</span><span style="display:block;margin:3px 0 6px;font:600 26px/1.15 'Cormorant Garamond',serif;color:#043D32">Gopala Pillai</span><span style="display:flex;gap:6px"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">America</span></span></span>
+</div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center">
+<div style="background:#FBF9F3;padding:12px 6px"><dt style="font:500 12px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">Members</dt><dd style="margin:4px 0 0;font:600 24px/1 'Cormorant Garamond',serif;color:#043D32">Up to 15</dd></div>
+<div style="background:#FBF9F3;padding:12px 6px"><dt style="font:500 12px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">Term</dt><dd style="margin:4px 0 0;font:600 24px/1 'Cormorant Garamond',serif;color:#043D32">6 years</dd></div>
+<div style="background:#FBF9F3;padding:12px 6px"><dt style="font:500 12px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">Renewal</dt><dd style="margin:4px 0 0;font:600 24px/1 'Cormorant Garamond',serif;color:#043D32">⅓ every 2 yrs</dd></div>
+</dl>
+<p style="margin:14px 0 0;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Gopala Pillai is not on the official 2026–28 poster; the Chairman will be shown as confirmed once the Secretariat approves. Previous term 2024–26: Chairman James John (Middle East – Bahrain). Jolly Thadathil is a former Advisory Board Chairman. Source: WMC records.</p>
+</section>
+<section style="background:#FBF9F3;border:1px solid #EADFBC;padding:22px">
+<h2 style="margin:0 0 10px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">Role of the Advisory Board</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>Senior members who have served as Chairperson, Vice Chairperson or President, and prominent community leaders.</li><li>Nominated by the Executive Council and approved by the Biennial General Council.</li><li>Advises on activities and programmes, helps the NEC conduct elections, and mediates disputes.</li><li>Acts as an appellate tribunal on matters referred by the Executive Council.</li><li>Chaired by the outgoing Chairperson (or an outgoing Vice Chairperson or President).</li>
+</ul>
+<p style="margin:10px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-XII">By-Laws, Article XII §IV</a></p>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ pBylaws }}" hint-placeholder-val="{{ false }}">
+<div data-bl3 style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;border-radius:6px;padding:24px;display:flex;flex-direction:column;min-width:0">
+<p style="margin:0 0 6px;font:700 11px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.1em;text-transform:uppercase">Current version</p>
+<h2 style="margin:0 0 16px;font:600 26px/1.15 'Cormorant Garamond',serif;color:#043D32">By-Laws of the World Malayalee Council</h2>
+<dl style="margin:0 0 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font:400 14.5px/1.4 'Source Sans 3',sans-serif">
+<dt style="color:#5E6F67">Approved by</dt><dd style="margin:0">Executive Council (Article XVIII)</dd>
+<dt style="color:#5E6F67">Articles</dt><dd style="margin:0">23</dd>
+</dl>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto">
+<a href="#bylaws" style="background:#0B624A;color:#FFFFFF;border-radius:5px;padding:13px 18px;font:600 14px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Read online</a>
+<a href="assets/WMC-By-Laws.pdf" download="WMC-By-Laws.pdf" style="border:1px solid #D8C79F;background:#FFFFFF;color:#043D32;border-radius:5px;padding:12px 18px;font:600 14px/1 'Source Sans 3',sans-serif" style-hover="background:#FFFDF8;text-decoration:none">Download PDF</a>
+</div>
+</section>
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;border-radius:6px;padding:24px;display:flex;flex-direction:column;min-width:0">
+<p style="margin:0 0 6px;font:700 11px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.1em;text-transform:uppercase">Changes</p>
+<h2 style="margin:0 0 16px;font:600 26px/1.15 'Cormorant Garamond',serif;color:#043D32">Amendments</h2>
+<p style="margin:0 0 12px;padding:12px 14px;background:#FBF4E1;border:1px dashed #D8C79F;font:500 14px/1.5 'Source Sans 3',sans-serif;color:#5A4A1C">The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat.</p>
+<p style="margin:0;font:400 14px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">By-Laws may be altered, amended or repealed at a regular or special meeting, provided the notice of that meeting contains the proposed change. Some articles need a two-thirds majority.</p>
+<p style="margin:auto 0 0;padding-top:12px;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-XVIII">By-Laws, Article XVIII</a></p>
+</section>
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;border-radius:6px;padding:24px;display:flex;flex-direction:column;min-width:0">
+<p style="margin:0 0 6px;font:700 11px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.1em;text-transform:uppercase">Archive</p>
+<h2 style="margin:0 0 16px;font:600 26px/1.15 'Cormorant Garamond',serif;color:#043D32">Archived versions</h2>
+<ul style="margin:0;padding:0;list-style:none">
+<li style="display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #EFE7D4"><span style="font:600 14px/1.3 'Source Sans 3',sans-serif">Founding By-Laws, 1995</span><span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#9A8B62;font-style:italic">Need data from WMC</span></li>
+<li style="display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #EFE7D4"><span style="font:600 14px/1.3 'Source Sans 3',sans-serif">Earlier amended versions</span><span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#9A8B62;font-style:italic">Need data from WMC</span></li>
+</ul>
+<p style="margin:auto 0 0;padding-top:12px;font:400 13px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Archived versions are kept for the record only. The current version above is the one in force.</p>
+</section>
+</div>
+</sc-if>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;page&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;chart&quot;,&quot;leaders&quot;,&quot;past&quot;,&quot;dallas&quot;,&quot;elections&quot;,&quot;nec&quot;,&quot;advisory&quot;,&quot;bylaws&quot;],&quot;default&quot;:&quot;chart&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+const PAGES = [
+  ['chart', 'Organisation chart', 'How the Council is organised', 'Three tiers, Global, Regional and Provincial, with the same decision-making bodies at every level, as set out in the By-Laws.'],
+  ['leaders', 'Current leadership', 'Global Council 2026–28', 'The officers and executive elected for the current two-year term.'],
+  ['past', 'Past leadership', 'Past leadership', 'Office bearers of earlier terms, kept as a historical record.'],
+  ['dallas', 'Dallas 2026 committee', 'Dallas 2026 organising committee', 'The Host Committee of the 15th Biennial Global Conference.'],
+  ['elections', 'How leaders are chosen', 'How leaders are chosen', 'From nomination to oath of office, every two years at the Biennial Global Conference.'],
+  ['nec', 'Election Commission', 'Nomination and Election Commission', 'The independent body that runs every election of the Council.'],
+  ['advisory', 'Advisory Board', 'Advisory Board', 'Senior members who advise the Council and resolve disputes.'],
+  ['bylaws', 'By-Laws', 'By-Laws', 'The rules the Council is governed by, current version, amendments and archive.']
+].map(([key, label, title, lede]) => ({ key, label, title, lede, href: '#gov-' + key }));
+
+const PH = { 'John Mathai': 'john-mathai-v3.jpg', 'Jolly Thadathil': 'jolly-thadathil-v3.jpg', 'Christopher Varghese': 'christopher-varghese-v2.jpg', 'Johnson Thalachelloor': 'johnson-thalachelloor-v2.jpg', 'Dr. Jimmy Lonappan Moyalan': 'jimmy-moyalan-v2.jpg', 'Dr. Jero Varghese': 'jero-varghese-v2.jpg', 'Prof. Dr. Lalitha Mathew': 'lalitha-mathew-v2.jpg', 'Prof. Lalitha Mathew': 'lalitha-mathew-v2.jpg', 'Sasikumar Nair': 'sasikumar-nair-v2.jpg', 'Jithin Aravindakshan': 'jithin-aravindakshan.jpg', 'Gregory Medayil': 'gregory-medayil-v2.jpg', 'Rajesh Pillai': 'rajesh-pillai-v2.jpg', 'Dr. P. B. Boss': 'pb-boss-v2.jpg', 'Smitha Sony': 'smitha-sony-v2.jpg', 'Prof. Sam Mannikarottu': 'sam-mannikarottu-v2.jpg', 'Sasikumar R Nair': 'sasikumar-nair-v2.jpg', 'James John': 'james-john', 'Sindhu Harikrishnan': 'sindhu-harikrishnan-v3.jpg', 'Salini Binoy': 'salini-binoy.jpg', 'Krishnakiran Kishan': 'krishnakiran-kishan-v2.jpg', 'Sooraj Lal T.S.': 'sooraj-lal', 'Gopala Pillai': 'gopala-pillai', 'Andrew Pappachen': 'andrew-pappachen' };
+const STATIC = [
+  ['Principal officers', [['Chairman', 'John Mathai', 'Middle East – Sharjah'], ['President', 'Jolly Thadathil', 'Europe – Germany'], ['General Secretary', 'Christopher Varghese', 'Middle East – Umm Al Quwain'], ['Treasurer', 'Johnson Thalachelloor', 'America']]],
+  ['Executive', [['Vice Chairman', 'Dr. Jimmy Lonappan Moyalan', 'Europe – London, UK'], ['Vice Chairman', 'Dr. Jero Varghese', 'Middle East'], ['Vice Chairperson', 'Prof. Lalitha Mathew', 'India – Central Kerala'], ['Vice President – Administration', 'Gregory Medayil', 'Europe – Germany'], ['Vice President – Organisation', 'Rajesh Pillai', 'Middle East – Umm Al Quwain'], ['Vice President – Organisation', 'Dr. P. B. Boss', 'India'], ['Associate Secretary', 'Smitha Sony', 'America'], ['Associate Treasurer', 'Prof. Sam Mannikarottu', 'America – New York'], ['Auditor', 'Sasikumar Nair', 'India – South Kerala']]],
+  ['Forum office bearers', [["Women's Forum President", 'Sindhu Harikrishnan', 'Middle East – Umm Al Quwain'], ["Women's Forum Secretary", 'Salini Binoy', 'Middle East – Umm Al Quwain'], ['Youth Forum President', 'Krishnakiran Kishan', 'Middle East – Sharjah'], ['Youth Forum Secretary', 'Jithin Aravindakshan', 'Middle East – Umm Al Quwain']]]
+];
+const PAST_2426 = [['Chairman', 'Gopala Pillai', 'America – North Texas'], ['President', 'John Mathai', 'Middle East – Sharjah'], ['General Secretary', 'Christopher Varghese', 'Middle East – Umm Al Quwain'], ['Treasurer', 'Sasikumar R Nair', 'India – South Kerala'], ['Vice Chairperson', 'Mercy Thadathil', 'Europe – Germany'], ['Vice Chairperson', 'Joseph Gregory Medayil', 'Europe – Germany'], ['Vice Chairperson', 'George K John', 'America – New York'], ['Vice President – Admin', 'Pinto Kannampally', 'America – South Jersey'], ['Vice President – Org', 'Thomas Arambankudy', 'Europe – Germany'], ['Vice President – Org', 'Rajesh Pillai', 'Middle East – Umm Al Quwain'], ['Associate Secretary', 'Sindhu Harikrishnan', 'Middle East – Umm Al Quwain'], ['Associate Treasurer', 'Babu Thangalathil', 'Middle East – Bahrain'], ['Chief NEC', 'Philip Thomas', 'America – Dallas'], ['Global Advisory Board Chairman', 'James John', 'Middle East – Bahrain'], ['Women\u2019s Forum President', 'Prof. Dr. Lalitha Mathew', 'India – Central Kerala'], ['Youth Forum President', 'Krishnakiran Kishan', 'Middle East – Sharjah'], ['Youth Forum Secretary', 'Jithin Aravindakshan', 'Middle East – Umm Al Quwain']];
+const CHAIRS = [['1', 'Dr. T.N. Seshan IAS', 'Chennai', ''], ['2', 'Dr. Babu Paul', 'Kerala', ''], ['3', 'Padmavibhushan Dr. E.C.G. Sudarshan', 'Texas', ''], ['4', 'Mrs. Lekha Sreenivasan', 'Trivandrum', ''], ['5', 'Andrew Pappachen', 'New Jersey', ''], ['6', 'Soman Baby', 'Bahrain', ''], ['7', 'Jolly Thadathil', 'Germany', ''], ['8', 'Dr. Ibrahim Haji (late)', '-', ''], ['9', 'Dr. Vijayalekshmy (Interim)', 'Kerala', ''], ['10', 'Gopala Pillai', 'Dallas / North Texas', '2024–2026']];
+const PRESIDENTS = [['1', 'K.P.P. Nambiar', 'Bangalore', 'First Global President, 1995'], ['2', 'Andrew Pappachen', 'New Jersey', ''], ['3', 'Gopala Pillai', 'Dallas', ''], ['4', 'Jolly Thadathil', 'Germany', ''], ['5', 'Jacob Mathew', 'Germany', ''], ['6', 'John Mathai', 'Sharjah', '2024–2026']];
+const DALLAS = [['Global & Conference Chairman', 'Gopala Pillai'], ['Global President', 'John Mathai'], ['Global General Secretary', 'Christopher Varghese'], ['Global Treasurer', 'Sasikumar R Nair'], ['Conference General Convener', 'Johnson Thalachelloor'], ['Co-Convener & Sponsorship Committee Coordinator', 'Ninan Mathai'], ['Co-Convener', 'Jolly M Padayattil'], ['Co-Convener', 'Babu Thanglathil'], ['Co-Convener & Souvenir Committee Coordinator', 'Prof. Sam Mannikarottu'], ['Co-Convener & Program Committee Coordinator', 'Adv. M.G. Sreejith'], ['Co-Convener', 'Anish James'], ['Cultural Committee Coordinator', 'Ancy Thalachelloor'], ['Souvenir Committee Co-Coordinator', 'Mercy Thadathil'], ['Cultural Committee Co-Coordinator', 'Aji Panicker'], ['Reception Committee Coordinator', 'Ambily Liza Tom'], ['Registration Committee Coordinator', 'Sony Kannottuthara'], ['Program Committee Co-Coordinator', 'Smitha Sony'], ['Reception Committee Co-Coordinator', 'Santha Pillai'], ['Sponsorship Committee Co-Coordinator', 'Suku Varghese'], ['Souvenir Chief Editor', 'Prof. Sam Mannikarottu'], ['Souvenir Associate Editor', 'Mercy Thadathil'], ['Souvenir Editorial Member', 'Smitha Sony'], ['Host Committee General Secretary, Treasurer, Hospitality/Venue', 'Need data from WMC']];
+const DUTY = [
+  [/^chairman$/i, 'Presides over all Executive Council meetings and reports on the affairs of the Council as the Executive Council requires.', 'By-Laws, Article VIII §II'],
+  [/vice chair/i, 'Acts for the Chairman in their absence. One Vice Chairperson oversees the International Forums and one the Regional Executive Councils; one must be a woman.', 'By-Laws, Article VIII §III'],
+  [/^president$/i, 'The Council’s Chief Executive Officer. Presides over the Cabinet, carries out the decisions of the Executive Council and presides over the Biennial General Council.', 'By-Laws, Article VIII §IV'],
+  [/administration/i, 'Acts for the President in their absence. The Chief Administrative Officer and managing directors report to this office.', 'By-Laws, Article VIII §V'],
+  [/organisation|organization/i, 'Responsible for the development activities of the Council, and acts for the Vice President – Administration when needed.', 'By-Laws, Article VIII §V'],
+  [/^general secretary$/i, 'Keeps the records and books, and the minutes of the General Council, Executive Council and Cabinet; sends notices and agendas for every meeting.', 'By-Laws, Article VIII §VI'],
+  [/associate secretary/i, 'Holds the powers and duties of the General Secretary in their absence, or as the Cabinet or Executive Council assigns.', 'By-Laws, Article VIII §VIII'],
+  [/^treasurer$/i, 'Has custody of all funds and securities of the Council, deposits them in the designated banks and signs receipts for money received.', 'By-Laws, Article VIII §VII'],
+  [/associate treasurer/i, 'Supports the Treasurer with the duties assigned by resolution of the Executive Council.', 'By-Laws, Article VIII §IX'],
+  [/auditor/i, 'Audits the accounting books, membership registers and bank records of the Council; officers must provide any document within seven days.', 'By-Laws, Article XXI §I'],
+  [/chief nec/i, 'Leads the Nomination and Election Commission, which reviews nominations and conducts the Council’s elections.', 'By-Laws, Article IX §I'],
+  [/forum/i, 'Leads the forum under its own by-laws, based on the WMC By-Laws. Youth and Women’s Forum presidents sit on the Global Executive Council.', 'By-Laws, Article XI §II–III; Article VII §I'],
+  [/advisory/i, 'Chairs the Advisory Board, which advises the Council, helps conduct elections, mediates disputes and hears appeals.', 'By-Laws, Article XII §IV'],
+  [/ambassador/i, 'Represents the Council’s mission and goodwill, as appointed by the Global Executive Council.', 'Appointment by the Global Executive Council']
+];
+const REGIONS = ['America', 'Europe', 'Middle East', 'India', 'Far East & Australia', 'Africa'];
+const initials = (n) => n.replace(/^(Prof\. Dr\.|Dr\.|Prof\.)\s*/, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('');
+const bgFor = (n) => PH[n] ? "url('assets/opt/leaders/" + (PH[n].indexOf('.') > -1 ? PH[n] : PH[n] + ".webp") + "')" : 'none';
+
+class Component extends DCLogic {
+  state = { key: 'chart', chart: 'structure', open: {} };
+  sync() { const m = (location.hash || '').match(/^#gov-([a-z]+)$/); const k = m && PAGES.some(p => p.key === m[1]) ? m[1] : (this.props.page || 'chart'); if (k !== this.state.key) this.setState({ key: k }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  leaders() {
+    const C = window.WMCCms;
+    if (C && C.isImported && C.isImported()) {
+      const L = C.published('leaders');
+      const AL = { 'Forum office bearers': 'Forum presidents' };
+      if (L.length) return STATIC.map(([g]) => [g, L.filter(x => x.group === g || x.group === AL[g]).sort((a, b) => (parseFloat(a.order) || 99) - (parseFloat(b.order) || 99)).map(x => [x.role, x.name, x.region])]);
+    }
+    return STATIC;
+  }
+  renderVals() {
+    const st = this.state, k = st.key, page = PAGES.find(p => p.key === k) || PAGES[0];
+    const on = st.chart === 'structure';
+    const colsFor = () => 4;
+    const groups = this.leaders().map(([title, list]) => ({ title, cols: String(colsFor(list.length)), colsVar: '--cols:' + colsFor(list.length), count: list.length + (list.length === 1 ? ' person' : ' people'), people: list.map(([role, name, region], i) => {
+      const id = title + i, d = DUTY.find(([re]) => re.test(role)) || [null, 'Duties as assigned by the Executive Council.', 'By-Laws, Article VIII §IX'];
+      return { role, name, region, initials: initials(name), bg: bgFor(name), initColor: PH[name] ? 'transparent' : '#9A8B62', open: !!st.open[id], expanded: st.open[id] ? 'true' : 'false', duty: d[1], dutySource: d[2], toggle: () => this.setState(s => ({ open: Object.assign({}, s.open, { [id]: !s.open[id] }) })) };
+    }) }));
+    const body = (name, text, dark, arrow) => ({ name, text, bg: dark ? '#043D32' : '#EEF3F0', fg: dark ? '#FFFFFF' : '#043D32', arrow });
+    const lvl = (level, gc, ec, cab) => ({ level, bodies: [body('General Council', gc, false, true), body('Executive Council', ec, true, true), body('Cabinet', cab, false, false)] });
+    const TBC = 'Need data from WMC';
+    const nec = [['Chief NEC', 'James John', 'Not on the official 2026–28 poster']].concat(REGIONS.map(r => ['Regional member', TBC, r])).map(([role, name, region]) => ({ role, name, region, initials: name === TBC ? '?' : initials(name), bg: name === TBC ? 'none' : bgFor(name), initColor: name !== TBC && PH[name] ? 'transparent' : '#9A8B62', nameColor: name === TBC ? '#9A8B62' : '#043D32', nameStyle: name === TBC ? 'italic' : 'normal', border: name === TBC ? '#EFE7D4' : '#C9A227' }));
+    const pastRoles = ['Chairman', 'President', 'General Secretary', 'Treasurer', 'Vice Chairpersons', 'Vice Presidents', 'Associate Secretary', 'Associate Treasurer'];
+    return {
+      page,
+      tabs: PAGES.map(p => ({ label: p.label, href: p.href, current: p.key === k ? 'page' : 'false', bar: p.key === k ? '#C9A227' : 'transparent', color: p.key === k ? '#043D32' : '#5E6F67' })),
+      pChart: k === 'chart', pLeaders: k === 'leaders', pPast: k === 'past', pDallas: k === 'dallas', pElections: k === 'elections', pNec: k === 'nec', pAdvisory: k === 'advisory', pBylaws: k === 'bylaws',
+      chartStructure: on, chartDecisions: !on, toStructure: () => this.setState({ chart: 'structure' }), toDecisions: () => this.setState({ chart: 'decisions' }),
+      sBg: on ? '#043D32' : 'transparent', sFg: on ? '#FFFFFF' : '#043D32', dBg: on ? 'transparent' : '#043D32', dFg: on ? '#043D32' : '#FFFFFF',
+      regions: REGIONS.map(name => ({ name, kerala: name === 'India' })),
+      alongside: [
+        { title: 'Forums', tag: 'Global', tagC: '#0B624A', text: 'Women’s and Youth Forums at every level, plus international forums such as Health, Education and Arts.', source: 'Article XI §II–III', href: '#forums', line: 'solid', border: '#EADFBC' },
+        { title: 'Advisory Board', tag: 'Global', tagC: '#0B624A', text: 'Senior members who advise, mediate and hear appeals.', source: 'Article XII §IV', href: '#gov-advisory', line: 'solid', border: '#EADFBC' },
+        { title: 'Election Commission (NEC)', tag: 'Independent', tagC: '#0B624A', text: 'Seven members who review nominations and run elections.', source: 'Article IX §I', href: '#gov-nec', line: 'solid', border: '#EADFBC' },
+        { title: 'IWCC', tag: 'Affiliate', tagC: '#8A4B00', text: 'Indian Worldwide Chamber of Commerce, an independent, non-profit affiliate with its own by-laws and membership.', source: 'Article XI §IV', href: '#art-XI', line: 'dashed', border: '#B7A67A' }
+      ],
+      levels: [
+        lvl('Global', 'All dues-paying members. Meets every two years to ratify elections and hear the President’s report.', 'The Board of Trustees: global officers, regional leaders and forum heads. Sets direction and elects officers.', 'The President’s team with regional presidents, secretaries and treasurers. Carries out the Executive Council’s decisions.'),
+        lvl('Regional', 'Members of the Provinces in the region. Ratifies the election of the Regional Executive Council.', 'Regional officers and provincial leaders. Oversees and co-ordinates the Provinces of the region.', 'Regional President, officers and provincial heads. Runs the region’s programmes day to day.'),
+        lvl('Provincial', 'All members of the Province. Elects the provincial officers by majority vote.', 'Provincial officers and unit leaders. Approves Provincial Units and plans the Province’s work.', 'Provincial President and officers. Delivers activities, membership and dues collection.')
+      ],
+      groups,
+      pastTerms: [
+        { term: '2024–26', title: 'Global Council 2024–26', ended: 'Trivandrum 2024 → Dallas, August 2026', rows: PAST_2426.map(([role, name, region]) => ({ role, name: name + ' · ' + region })), source: 'Global Biennial Report 2024–2026.' },
+        { term: 'chairs', title: 'Global Chairpersons since 1995', ended: 'in the order printed', rows: CHAIRS.map(([n, name, place, term]) => ({ role: n, name: [name, place, term].filter(Boolean).join(' · ') })), source: 'In the order printed. The first Chairman was India’s then Chief Election Commissioner.' },
+        { term: 'presidents', title: 'Global Presidents since 1995', ended: 'in the order printed', rows: PRESIDENTS.map(([n, name, place, term]) => ({ role: n, name: [name, place, term].filter(Boolean).join(' · ') })), source: 'WMC records.' }
+      ],
+      dallas: DALLAS.map(([role, name]) => ({ role, name })),
+      steps: [
+        { n: 1, title: 'Nomination', text: 'A listed, active member is nominated by a member and seconded by an Executive Council member of their Province; the Province certifies their membership.', source: 'Article IX §II' },
+        { n: 2, title: 'NEC review', text: 'The Election Commission checks every nomination and rejects incomplete or ineligible ones, giving reasons.', source: 'Article IX §II' },
+        { n: 3, title: 'Election', text: 'The Executive Council elects the global and regional officers at the Biennial Conference, as the last item of its agenda.', source: 'Article IX §III; Article XIII §II' },
+        { n: 4, title: 'Ratification', text: 'The NEC presents the elected officers to the General Council, which ratifies them by voice vote.', source: 'Article IX §IV' },
+        { n: 5, title: 'Oath of office', text: 'The outgoing Chairperson or a Vice Chairperson administers the oath. The new officers then serve their two-year term.', source: 'Article IX §IV' }
+      ],
+      electionRules: [
+        { title: 'Two-year terms', text: 'Officers serve from one Biennial Conference to the next.', source: 'Article IX §IV' },
+        { title: 'At most two terms', text: 'No officer may be elected to the same office for more than two terms (four years).', source: 'Article VIII §X' },
+        { title: 'Unpaid', text: 'Executive Council and Cabinet members receive no salary; only approved expenses are reimbursed.', source: 'Article VII §V' },
+        { title: 'Who may vote', text: 'Only those who have been members for at least six months before the General Council.', source: 'Article IX §III' },
+        { title: 'Fair campaigning', text: 'No canvassing before the NEC accepts a candidacy, no mass-media campaigns and no personal attacks.', source: 'Article IX §V' }
+      ],
+      nec
+    };
+  }
+}
+</script>
+</body>
+</html>
+];
+const PAST_2426 = [['Chairman', 'Gopala Pillai', 'America – North Texas'], ['President', 'John Mathai', 'Middle East – Sharjah'], ['General Secretary', 'Christopher Varghese', 'Middle East – Umm Al Quwain'], ['Treasurer', 'Sasikumar R Nair', 'India – South Kerala'], ['Vice Chairperson', 'Mercy Thadathil', 'Europe – Germany'], ['Vice Chairperson', 'Joseph Gregory Medayil', 'Europe – Germany'], ['Vice Chairperson', 'George K John', 'America – New York'], ['Vice President – Admin', 'Pinto Kannampally', 'America – South Jersey'], ['Vice President – Org', 'Thomas Arambankudy', 'Europe – Germany'], ['Vice President – Org', 'Rajesh Pillai', 'Middle East – Umm Al Quwain'], ['Associate Secretary', 'Sindhu Harikrishnan', 'Middle East – Umm Al Quwain'], ['Associate Treasurer', 'Babu Thangalathil', 'Middle East – Bahrain'], ['Chief NEC', 'Philip Thomas', 'America – Dallas'], ['Global Advisory Board Chairman', 'James John', 'Middle East – Bahrain'], ['Women\u2019s Forum President', 'Prof. Dr. Lalitha Mathew', 'India – Central Kerala'], ['Youth Forum President', 'Krishnakiran Kishan', 'Middle East – Sharjah'], ['Youth Forum Secretary', 'Jithin Aravindakshan', 'Middle East – Umm Al Quwain']];
+const CHAIRS = [['1', 'Dr. T.N. Seshan IAS', 'Chennai', ''], ['2', 'Dr. Babu Paul', 'Kerala', ''], ['3', 'Padmavibhushan Dr. E.C.G. Sudarshan', 'Texas', ''], ['4', 'Mrs. Lekha Sreenivasan', 'Trivandrum', ''], ['5', 'Andrew Pappachen', 'New Jersey', ''], ['6', 'Soman Baby', 'Bahrain', ''], ['7', 'Jolly Thadathil', 'Germany', ''], ['8', 'Dr. Ibrahim Haji (late)', '-', ''], ['9', 'Dr. Vijayalekshmy (Interim)', 'Kerala', ''], ['10', 'Gopala Pillai', 'Dallas / North Texas', '2024–2026']];
+const PRESIDENTS = [['1', 'K.P.P. Nambiar', 'Bangalore', 'First Global President, 1995'], ['2', 'Andrew Pappachen', 'New Jersey', ''], ['3', 'Gopala Pillai', 'Dallas', ''], ['4', 'Jolly Thadathil', 'Germany', ''], ['5', 'Jacob Mathew', 'Germany', ''], ['6', 'John Mathai', 'Sharjah', '2024–2026']];
+const DALLAS = [['Global & Conference Chairman', 'Gopala Pillai'], ['Global President', 'John Mathai'], ['Global General Secretary', 'Christopher Varghese'], ['Global Treasurer', 'Sasikumar R Nair'], ['Conference General Convener', 'Johnson Thalachelloor'], ['Co-Convener & Sponsorship Committee Coordinator', 'Ninan Mathai'], ['Co-Convener', 'Jolly M Padayattil'], ['Co-Convener', 'Babu Thanglathil'], ['Co-Convener & Souvenir Committee Coordinator', 'Prof. Sam Mannikarottu'], ['Co-Convener & Program Committee Coordinator', 'Adv. M.G. Sreejith'], ['Co-Convener', 'Anish James'], ['Cultural Committee Coordinator', 'Ancy Thalachelloor'], ['Souvenir Committee Co-Coordinator', 'Mercy Thadathil'], ['Cultural Committee Co-Coordinator', 'Aji Panicker'], ['Reception Committee Coordinator', 'Ambily Liza Tom'], ['Registration Committee Coordinator', 'Sony Kannottuthara'], ['Program Committee Co-Coordinator', 'Smitha Sony'], ['Reception Committee Co-Coordinator', 'Santha Pillai'], ['Sponsorship Committee Co-Coordinator', 'Suku Varghese'], ['Souvenir Chief Editor', 'Prof. Sam Mannikarottu'], ['Souvenir Associate Editor', 'Mercy Thadathil'], ['Souvenir Editorial Member', 'Smitha Sony'], ['Host Committee General Secretary, Treasurer, Hospitality/Venue', 'Need data from WMC']];
+const DUTY = [
+  [/^chairman$/i, 'Presides over all Executive Council meetings and reports on the affairs of the Council as the Executive Council requires.', 'By-Laws, Article VIII §II'],
+  [/vice chair/i, 'Acts for the Chairman in their absence. One Vice Chairperson oversees the International Forums and one the Regional Executive Councils; one must be a woman.', 'By-Laws, Article VIII §III'],
+  [/^president$/i, 'The Council’s Chief Executive Officer. Presides over the Cabinet, carries out the decisions of the Executive Council and presides over the Biennial General Council.', 'By-Laws, Article VIII §IV'],
+  [/administration/i, 'Acts for the President in their absence. The Chief Administrative Officer and managing directors report to this office.', 'By-Laws, Article VIII §V'],
+  [/organisation|organization/i, 'Responsible for the development activities of the Council, and acts for the Vice President – Administration when needed.', 'By-Laws, Article VIII §V'],
+  [/^general secretary$/i, 'Keeps the records and books, and the minutes of the General Council, Executive Council and Cabinet; sends notices and agendas for every meeting.', 'By-Laws, Article VIII §VI'],
+  [/associate secretary/i, 'Holds the powers and duties of the General Secretary in their absence, or as the Cabinet or Executive Council assigns.', 'By-Laws, Article VIII §VIII'],
+  [/^treasurer$/i, 'Has custody of all funds and securities of the Council, deposits them in the designated banks and signs receipts for money received.', 'By-Laws, Article VIII §VII'],
+  [/associate treasurer/i, 'Supports the Treasurer with the duties assigned by resolution of the Executive Council.', 'By-Laws, Article VIII §IX'],
+  [/auditor/i, 'Audits the accounting books, membership registers and bank records of the Council; officers must provide any document within seven days.', 'By-Laws, Article XXI §I'],
+  [/chief nec/i, 'Leads the Nomination and Election Commission, which reviews nominations and conducts the Council’s elections.', 'By-Laws, Article IX §I'],
+  [/forum/i, 'Leads the forum under its own by-laws, based on the WMC By-Laws. Youth and Women’s Forum presidents sit on the Global Executive Council.', 'By-Laws, Article XI §II–III; Article VII §I'],
+  [/advisory/i, 'Chairs the Advisory Board, which advises the Council, helps conduct elections, mediates disputes and hears appeals.', 'By-Laws, Article XII §IV'],
+  [/ambassador/i, 'Represents the Council’s mission and goodwill, as appointed by the Global Executive Council.', 'Appointment by the Global Executive Council']
+];
+const REGIONS = ['America', 'Europe', 'Middle East', 'India', 'Far East & Australia', 'Africa'];
+const initials = (n) => n.replace(/^(Prof\. Dr\.|Dr\.|Prof\.)\s*/, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('');
+const bgFor = (n) => PH[n] ? "url('assets/opt/leaders/" + (PH[n].indexOf('.') > -1 ? PH[n] : PH[n] + ".webp") + "')" : 'none';
+
+class Component extends DCLogic {
+  state = { key: 'chart', chart: 'structure', open: {} };
+  sync() { const m = (location.hash || '').match(/^#gov-([a-z]+)$/); const k = m && PAGES.some(p => p.key === m[1]) ? m[1] : (this.props.page || 'chart'); if (k !== this.state.key) this.setState({ key: k }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  leaders() {
+    const C = window.WMCCms;
+    if (C && C.isImported && C.isImported()) {
+      const L = C.published('leaders');
+      const AL = { 'Forum office bearers': 'Forum presidents' };
+      if (L.length) return STATIC.map(([g]) => [g, L.filter(x => x.group === g || x.group === AL[g]).sort((a, b) => (parseFloat(a.order) || 99) - (parseFloat(b.order) || 99)).map(x => [x.role, x.name, x.region])]);
+    }
+    return STATIC;
+  }
+  renderVals() {
+    const st = this.state, k = st.key, page = PAGES.find(p => p.key === k) || PAGES[0];
+    const on = st.chart === 'structure';
+    const colsFor = () => 4;
+    const groups = this.leaders().map(([title, list]) => ({ title, cols: String(colsFor(list.length)), colsVar: '--cols:' + colsFor(list.length), count: list.length + (list.length === 1 ? ' person' : ' people'), people: list.map(([role, name, region], i) => {
+      const id = title + i, d = DUTY.find(([re]) => re.test(role)) || [null, 'Duties as assigned by the Executive Council.', 'By-Laws, Article VIII §IX'];
+      return { role, name, region, initials: initials(name), bg: bgFor(name), initColor: PH[name] ? 'transparent' : '#9A8B62', open: !!st.open[id], expanded: st.open[id] ? 'true' : 'false', duty: d[1], dutySource: d[2], toggle: () => this.setState(s => ({ open: Object.assign({}, s.open, { [id]: !s.open[id] }) })) };
+    }) }));
+    const body = (name, text, dark, arrow) => ({ name, text, bg: dark ? '#043D32' : '#EEF3F0', fg: dark ? '#FFFFFF' : '#043D32', arrow });
+    const lvl = (level, gc, ec, cab) => ({ level, bodies: [body('General Council', gc, false, true), body('Executive Council', ec, true, true), body('Cabinet', cab, false, false)] });
+    const TBC = 'Need data from WMC';
+    const nec = [['Chief NEC', 'James John', 'Not on the official 2026–28 poster']].concat(REGIONS.map(r => ['Regional member', TBC, r])).map(([role, name, region]) => ({ role, name, region, initials: name === TBC ? '?' : initials(name), bg: name === TBC ? 'none' : bgFor(name), initColor: name !== TBC && PH[name] ? 'transparent' : '#9A8B62', nameColor: name === TBC ? '#9A8B62' : '#043D32', nameStyle: name === TBC ? 'italic' : 'normal', border: name === TBC ? '#EFE7D4' : '#C9A227' }));
+    const pastRoles = ['Chairman', 'President', 'General Secretary', 'Treasurer', 'Vice Chairpersons', 'Vice Presidents', 'Associate Secretary', 'Associate Treasurer'];
+    return {
+      page,
+      tabs: PAGES.map(p => ({ label: p.label, href: p.href, current: p.key === k ? 'page' : 'false', bar: p.key === k ? '#C9A227' : 'transparent', color: p.key === k ? '#043D32' : '#5E6F67' })),
+      pChart: k === 'chart', pLeaders: k === 'leaders', pPast: k === 'past', pDallas: k === 'dallas', pElections: k === 'elections', pNec: k === 'nec', pAdvisory: k === 'advisory', pBylaws: k === 'bylaws',
+      chartStructure: on, chartDecisions: !on, toStructure: () => this.setState({ chart: 'structure' }), toDecisions: () => this.setState({ chart: 'decisions' }),
+      sBg: on ? '#043D32' : 'transparent', sFg: on ? '#FFFFFF' : '#043D32', dBg: on ? 'transparent' : '#043D32', dFg: on ? '#043D32' : '#FFFFFF',
+      regions: REGIONS.map(name => ({ name, kerala: name === 'India' })),
+      alongside: [
+        { title: 'Forums', tag: 'Global', tagC: '#0B624A', text: 'Women’s and Youth Forums at every level, plus international forums such as Health, Education and Arts.', source: 'Article XI §II–III', href: '#forums', line: 'solid', border: '#EADFBC' },
+        { title: 'Advisory Board', tag: 'Global', tagC: '#0B624A', text: 'Senior members who advise, mediate and hear appeals.', source: 'Article XII §IV', href: '#gov-advisory', line: 'solid', border: '#EADFBC' },
+        { title: 'Election Commission (NEC)', tag: 'Independent', tagC: '#0B624A', text: 'Seven members who review nominations and run elections.', source: 'Article IX §I', href: '#gov-nec', line: 'solid', border: '#EADFBC' },
+        { title: 'IWCC', tag: 'Affiliate', tagC: '#8A4B00', text: 'Indian Worldwide Chamber of Commerce, an independent, non-profit affiliate with its own by-laws and membership.', source: 'Article XI §IV', href: '#art-XI', line: 'dashed', border: '#B7A67A' }
+      ],
+      levels: [
+        lvl('Global', 'All dues-paying members. Meets every two years to ratify elections and hear the President’s report.', 'The Board of Trustees: global officers, regional leaders and forum heads. Sets direction and elects officers.', 'The President’s team with regional presidents, secretaries and treasurers. Carries out the Executive Council’s decisions.'),
+        lvl('Regional', 'Members of the Provinces in the region. Ratifies the election of the Regional Executive Council.', 'Regional officers and provincial leaders. Oversees and co-ordinates the Provinces of the region.', 'Regional President, officers and provincial heads. Runs the region’s programmes day to day.'),
+        lvl('Provincial', 'All members of the Province. Elects the provincial officers by majority vote.', 'Provincial officers and unit leaders. Approves Provincial Units and plans the Province’s work.', 'Provincial President and officers. Delivers activities, membership and dues collection.')
+      ],
+      groups,
+      pastTerms: [
+        { term: '2024–26', title: 'Global Council 2024–26', ended: 'Trivandrum 2024 → Dallas, August 2026', rows: PAST_2426.map(([role, name, region]) => ({ role, name: name + ' · ' + region })), source: 'Global Biennial Report 2024–2026.' },
+        { term: 'chairs', title: 'Global Chairpersons since 1995', ended: 'in the order printed', rows: CHAIRS.map(([n, name, place, term]) => ({ role: n, name: [name, place, term].filter(Boolean).join(' · ') })), source: 'In the order printed. The first Chairman was India’s then Chief Election Commissioner.' },
+        { term: 'presidents', title: 'Global Presidents since 1995', ended: 'in the order printed', rows: PRESIDENTS.map(([n, name, place, term]) => ({ role: n, name: [name, place, term].filter(Boolean).join(' · ') })), source: 'WMC records.' }
+      ],
+      dallas: DALLAS.map(([role, name]) => ({ role, name })),
+      steps: [
+        { n: 1, title: 'Nomination', text: 'A listed, active member is nominated by a member and seconded by an Executive Council member of their Province; the Province certifies their membership.', source: 'Article IX §II' },
+        { n: 2, title: 'NEC review', text: 'The Election Commission checks every nomination and rejects incomplete or ineligible ones, giving reasons.', source: 'Article IX §II' },
+        { n: 3, title: 'Election', text: 'The Executive Council elects the global and regional officers at the Biennial Conference, as the last item of its agenda.', source: 'Article IX §III; Article XIII §II' },
+        { n: 4, title: 'Ratification', text: 'The NEC presents the elected officers to the General Council, which ratifies them by voice vote.', source: 'Article IX §IV' },
+        { n: 5, title: 'Oath of office', text: 'The outgoing Chairperson or a Vice Chairperson administers the oath. The new officers then serve their two-year term.', source: 'Article IX §IV' }
+      ],
+      electionRules: [
+        { title: 'Two-year terms', text: 'Officers serve from one Biennial Conference to the next.', source: 'Article IX §IV' },
+        { title: 'At most two terms', text: 'No officer may be elected to the same office for more than two terms (four years).', source: 'Article VIII §X' },
+        { title: 'Unpaid', text: 'Executive Council and Cabinet members receive no salary; only approved expenses are reimbursed.', source: 'Article VII §V' },
+        { title: 'Who may vote', text: 'Only those who have been members for at least six months before the General Council.', source: 'Article IX §III' },
+        { title: 'Fair campaigning', text: 'No canvassing before the NEC accepts a candidacy, no mass-media campaigns and no personal attacks.', source: 'Article IX §V' }
+      ],
+      nec
+    };
+  }
+}
+</script>
+</body>
+</html>

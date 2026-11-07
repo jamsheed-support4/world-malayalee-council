@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="assets/seo/pages.js"></script>
+<script src="assets/seo/migration.js"></script>
+<style>
+body{margin:0;background:#F6F4EE;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09}
+[data-embedded="yes"] [data-lr-head]{display:none}
+[data-mrow]{display:grid;grid-template-columns:54px minmax(260px,2fr) 96px minmax(170px,1fr) minmax(220px,1.6fr);column-gap:14px;align-items:start}
+[data-srow]{display:grid;grid-template-columns:minmax(150px,.9fr) minmax(260px,2fr) minmax(260px,2.2fr) minmax(170px,1fr);column-gap:14px;align-items:start}
+</style>
+</helmet>
+
+<div data-embedded="{{ embedded }}" style="background:#F6F4EE">
+<header data-lr-head style="background:#043D32;color:#EEF3F0">
+<div style="max-width:1400px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+<span style="font:700 22px/1 'Cormorant Garamond',serif;color:#FAF4E2">WMC Launch Readiness</span>
+<a href="WMC Landing Page.dc.html" style="margin-left:auto;color:#FAF4E2;font:600 13.5px/1 'Source Sans 3',sans-serif">Back to website</a>
+</div>
+</header>
+<div data-lr-head style="height:6px;background:#C9A227"></div>
+
+<main style="max-width:1400px;margin:0 auto;padding:{{ pad }}">
+<p style="margin:0 0 6px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Staff · performance, SEO and migration</p>
+<h1 style="margin:0 0 8px;font:700 40px/1.05 'Cormorant Garamond',serif;color:#043D32">Launch readiness</h1>
+<p style="margin:0 0 20px;font:400 15px/1.6 'Source Sans 3',sans-serif;color:#5E6F67;max-width:78ch">Everything needed to move from the old website to the new one without losing search visibility, historical records or important links.</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:18px">
+<sc-for list="{{ kpis }}" as="k" hint-placeholder-count="5">
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;border-top:3px solid {{ k.accent }};padding:14px 16px">
+<p style="margin:0 0 6px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.12em;text-transform:uppercase">{{ k.label }}</p>
+<p style="margin:0;font:700 26px/1 'Source Sans 3',sans-serif;color:#043D32">{{ k.value }}</p>
+<p style="margin:6px 0 0;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">{{ k.sub }}</p>
+</div>
+</sc-for>
+</div>
+
+<div style="display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid #E3DCC8;margin-bottom:20px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button onClick="{{ t.go }}" style="border:0;border-bottom:3px solid {{ t.bar }};background:transparent;padding:12px 14px;font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};cursor:pointer">{{ t.label }}</button>
+</sc-for>
+</div>
+
+<sc-if value="{{ tPerf }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px">
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:20px 22px">
+<h2 style="margin:0 0 12px;font:700 24px/1.1 'Cormorant Garamond',serif;color:#043D32">Images</h2>
+<sc-for list="{{ perf }}" as="p" hint-placeholder-count="6">
+<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:9px 0;border-bottom:1px solid #F1ECDD">
+<span style="font:600 14px/1.3 'Source Sans 3',sans-serif">{{ p.label }}</span><span style="font:700 13px/1.3 'Source Sans 3',sans-serif;color:#1F5B34;white-space:nowrap">{{ p.before }} → {{ p.after }}</span>
+<span style="grid-column:1 / -1;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">{{ p.how }}</span>
+</div>
+</sc-for>
+<p style="margin:12px 0 0;font:600 14px/1.4 'Source Sans 3',sans-serif;color:#043D32">Total page images: about 36 MB → about 1.2 MB (≈ 97% smaller).</p>
+</section>
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:20px 22px">
+<h2 style="margin:0 0 12px;font:700 24px/1.1 'Cormorant Garamond',serif;color:#043D32">Loading, fonts and code</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<sc-for list="{{ perfNotes }}" as="n" hint-placeholder-count="6"><li>{{ n }}</li></sc-for>
+</ul>
+<h3 style="margin:18px 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Launch targets (measure on production)</h3>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>Largest contentful paint under 2.5 s on a mid-range phone over 4G</li><li>Cumulative layout shift under 0.1</li><li>Interaction to next paint under 200 ms</li><li>Lighthouse performance, accessibility and SEO scores of 90 or more</li>
+</ul>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ tSeo }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(min(300px,100%),1fr);gap:18px;align-items:start">
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;overflow-x:auto">
+<div style="min-width:900px">
+<div data-srow style="padding:10px 16px;background:#FBF9F3;border-bottom:1px solid #EFE9DA;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase"><span>URL · H1</span><span>Page title</span><span>Meta description</span><span>Canonical</span></div>
+<sc-for list="{{ seoRows }}" as="s" hint-placeholder-count="8">
+<div data-srow style="padding:12px 16px;border-bottom:1px solid #F1ECDD;font:400 13.5px/1.45 'Source Sans 3',sans-serif">
+<span><strong style="color:#043D32">{{ s.path }}</strong><span style="display:block;color:#5E6F67;font-size:12.5px">H1: {{ s.h1 }}</span></span>
+<span>{{ s.title }}<span style="display:block;font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:{{ s.tColor }}">{{ s.tLen }}</span></span>
+<span style="color:#33443C">{{ s.description }}<span style="display:block;font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:{{ s.dColor }}">{{ s.dLen }}</span></span>
+<span style="font-size:12.5px;color:#5E6F67;word-break:break-all">{{ s.canonical }}</span>
+</div>
+</sc-for>
+</div>
+</section>
+<aside style="display:grid;gap:16px">
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:18px 20px">
+<h2 style="margin:0 0 10px;font:700 22px/1.1 'Cormorant Garamond',serif;color:#043D32">Social sharing preview</h2>
+<div style="border:1px solid #DADDE1;border-radius:8px;overflow:hidden;background:#FFFFFF">
+<img src="assets/seo/share-1200x630.jpg" alt="Sharing image" loading="lazy" style="display:block;width:100%;aspect-ratio:1200 / 630;object-fit:cover">
+<div style="padding:10px 12px;background:#F2F3F5">
+<p style="margin:0 0 3px;font:500 11.5px/1.2 'Source Sans 3',sans-serif;color:#606770;text-transform:uppercase">worldmalayaleecouncil.org</p>
+<p style="margin:0 0 3px;font:700 15px/1.3 'Source Sans 3',sans-serif;color:#1C1E21">World Malayalee Council, One community, beyond borders</p>
+<p style="margin:0;font:400 13px/1.35 'Source Sans 3',sans-serif;color:#606770">Connecting Malayalees in more than 50 countries through culture, service and support for Kerala.</p>
+</div>
+</div>
+<p style="margin:10px 0 0;font:400 12.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">Open Graph and X (Twitter) tags, 1200 × 630 image, alt text, English and Malayalam locale. News and events use their own image once published.</p>
+</section>
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:18px 20px">
+<h2 style="margin:0 0 10px;font:700 22px/1.1 'Cormorant Garamond',serif;color:#043D32">Also in place</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>One H1 per page; sections use H2 and H3 in order</li><li>Organisation structured data (schema.org NGO)</li><li>hreflang for English and Malayalam (/ml/…)</li><li>XML sitemap with 16 public URLs</li><li>Staff screens always marked noindex</li>
+</ul>
+</section>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{ tMig }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+<sc-for list="{{ decTabs }}" as="d" hint-placeholder-count="6">
+<button onClick="{{ d.go }}" style="border:1px solid {{ d.border }};background:{{ d.bg }};color:{{ d.color }};border-radius:999px;padding:8px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ d.label }} · {{ d.n }}</button>
+</sc-for>
+<label style="display:flex;align-items:center;gap:7px;font:500 13.5px/1 'Source Sans 3',sans-serif;color:#33443C;cursor:pointer;margin-left:6px"><input type="checkbox" checked="{{ onlyHist }}" onChange="{{ onHist }}">Historical records only</label>
+<input type="search" value="{{ mq }}" onInput="{{ onMq }}" placeholder="Search URL, title or note" style="margin-left:auto;flex:0 1 280px;min-width:0;border:1px solid #D9E3DC;border-radius:6px;padding:9px 12px;font:400 14px/1 'Source Sans 3',sans-serif;background:#FFFFFF">
+</div>
+<p style="margin:0 0 12px;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:90ch">Migrate: move as it is. Update: move and correct. Archive: keep as a historical record, off the main navigation. Redirect: send the old URL permanently (301) to its new home. Review: another domain, confirm who controls it before doing anything.</p>
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;overflow-x:auto">
+<div style="min-width:1000px">
+<div data-mrow style="padding:10px 16px;background:#FBF9F3;border-bottom:1px solid #EFE9DA;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase"><span>ID</span><span>Old URL · content</span><span>Decision</span><span>New URL</span><span>Notes</span></div>
+<sc-for list="{{ migRows }}" as="m" hint-placeholder-count="8">
+<div data-mrow style="padding:11px 16px;border-bottom:1px solid #F1ECDD;font:400 13px/1.45 'Source Sans 3',sans-serif">
+<span style="font-weight:700;color:#043D32">{{ m.id }}</span>
+<span style="min-width:0"><strong style="display:block;color:#1F2A2A">{{ m.title }}</strong><a href="{{ m.oldUrl }}" target="_blank" rel="noopener" style="display:block;font-size:12px;word-break:break-all">{{ m.oldUrl }}</a><span style="font-size:11.5px;color:#7A857F">{{ m.kind }} · {{ m.source }}{{ m.hist }}</span></span>
+<span><span style="display:inline-block;font:600 11.5px/1 'Source Sans 3',sans-serif;color:{{ m.dc }};background:{{ m.db }};border-radius:999px;padding:5px 9px">{{ m.decision }}</span></span>
+<span style="font-size:12.5px;color:#043D32;word-break:break-all">{{ m.target }}</span>
+<span style="color:#5E6F67">{{ m.note }}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ tIdx }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:18px">
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:20px 22px">
+<h2 style="margin:0 0 6px;font:700 24px/1.1 'Cormorant Garamond',serif;color:#043D32">This environment</h2>
+<p style="margin:0 0 14px;font:500 14px/1.5 'Source Sans 3',sans-serif;color:#33443C">Host: <strong>{{ host }}</strong></p>
+<p style="margin:0 0 14px;font:600 14px/1.5 'Source Sans 3',sans-serif;color:{{ envColor }};background:{{ envBg }};border:1px solid {{ envBorder }};padding:12px 14px">{{ envText }}</p>
+<p style="margin:0;font:400 13.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">The page adds a robots noindex tag on every host except worldmalayaleecouncil.org, and on staff screens everywhere. Staging must also send the X-Robots-Tag header and sit behind a password.</p>
+</section>
+<sc-for list="{{ checklists }}" as="c" hint-placeholder-count="2">
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:20px 22px">
+<h2 style="margin:0 0 4px;font:700 24px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ c.title }}</h2>
+<p style="margin:0 0 12px;font:500 13px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">{{ c.done }}</p>
+<sc-for list="{{ c.items }}" as="i" hint-placeholder-count="6">
+<label style="display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #F3EFE4;font:400 14px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer"><input type="checkbox" checked="{{ i.on }}" onChange="{{ i.toggle }}" style="margin-top:3px">{{ i.label }}</label>
+</sc-for>
+</section>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ tFiles }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px">
+<sc-for list="{{ files }}" as="d" hint-placeholder-count="8">
+<a href="{{ d.href }}" download="{{ d.name }}" style="display:block;background:#FFFFFF;border:1px solid #E3DCC8;padding:16px 18px" style-hover="border-color:#C9A227;text-decoration:none">
+<span style="display:block;font:700 15px/1.3 'Source Sans 3',sans-serif;color:#043D32">{{ d.name }}</span>
+<span style="display:block;margin-top:4px;font:400 13px/1.45 'Source Sans 3',sans-serif;color:#5E6F67">{{ d.what }}</span>
+</a>
+</sc-for>
+</div>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const DEC = { Migrate: ['#1F5B34', '#E3F0E6'], Update: ['#0B4F7A', '#E3EEF6'], Archive: ['#6A3D9A', '#EEE6F6'], Redirect: ['#7C5A00', '#FBF1D6'], Review: ['#A2270F', '#FBE7E3'] };
+const KEY = 'wmc.launch.checks';
+const LISTS = [
+  { id: 'staging', title: 'Staging, never indexed', items: ['Staging and wmc.creativeclub.in behind a password', 'X-Robots-Tag: noindex, nofollow on every staging response', 'robots-staging.txt served as /robots.txt on staging', 'Staging not listed in any sitemap', 'Google Search Console: remove wmc.creativeclub.in URLs', 'Old canonical tag pointing to wmc.creativeclub.in removed'] },
+  { id: 'prod', title: 'Production, launch day', items: ['DNS and HTTPS live on worldmalayaleecouncil.org (www redirects to bare domain)', 'No noindex tag or header on public pages', 'Production robots.txt live and lists the sitemap', 'All 301 redirects deployed and tested (no chains, no 404s)', 'Sitemap submitted in Google Search Console and Bing', 'Share preview checked with Facebook and LinkedIn debuggers', 'Lighthouse checks run on production for home, network and news', 'Historical records (archive items) opened and checked', 'Old site backed up in full (database, uploads, payment records) before switch-off'] }
+];
+const PERF = [
+  { label: 'Hero banner', before: '5.3 MB PNG', after: '87–213 KB WebP', how: 'Two sizes (1200 and 2400 px) with srcset, preloaded, high fetch priority.' },
+  { label: '19 leader portraits', before: '≈ 17 MB PNG', after: '≈ 200 KB WebP', how: '480 px wide, lazy-loaded, fixed dimensions to prevent layout shift.' },
+  { label: '10 timeline photographs', before: '≈ 12 MB PNG', after: '≈ 360 KB WebP', how: '640 px wide, lazy-loaded.' },
+  { label: 'World map', before: '264 KB PNG', after: '62 KB WebP', how: '2000 px wide, lazy-loaded.' },
+  { label: 'Project photograph', before: '190 KB JPG', after: '150 KB WebP', how: '1200 px wide, lazy-loaded.' },
+  { label: 'Logo', before: '31 KB PNG', after: '23 KB WebP', how: '520 px wide; transparent background kept.' }
+];
+const NOTES = ['All below-the-fold images use loading="lazy" and decoding="async"', 'Unused font family (Big Shoulders Display) removed from the font request', 'Fonts load with font-display: swap and preconnect to the font servers', 'Heavy staff tools (Enquiry Desk, Content Studio) only load when opened', 'Map pins are small SVGs; country data is loaded once', 'At launch: serve with Brotli compression and long cache headers for /assets/opt/'];
+const FILES = [
+  ['sitemap.xml', 'assets/seo/sitemap.xml', 'XML sitemap, 16 public URLs with English and Malayalam alternates.'],
+  ['robots.txt', 'assets/seo/robots.txt', 'Production robots file.'],
+  ['robots-staging.txt', 'assets/seo/robots-staging.txt', 'Staging only, blocks all crawling.'],
+  ['staging-headers.txt', 'assets/seo/staging-headers.txt', 'noindex header and password set-up for nginx, Apache and Netlify, plus the launch-day checks.'],
+  ['_redirects', 'assets/seo/_redirects', '301 redirects in Netlify / Cloudflare Pages format.'],
+  ['redirects-nginx.conf', 'assets/seo/redirects-nginx.conf', '301 redirects for nginx.'],
+  ['redirects.htaccess', 'assets/seo/redirects.htaccess', '301 redirects for Apache.'],
+  ['migration-inventory.csv', 'assets/seo/migration-inventory.csv', 'Full content and URL inventory with decisions, opens in Excel or Google Sheets.'],
+  ['share-1200x630.jpg', 'assets/seo/share-1200x630.jpg', 'Social sharing image.']
+];
+
+class Component extends DCLogic {
+  state = { tab: 'perf', dec: 'all', mq: '', onlyHist: false, checks: (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })(), ready: 0 };
+  componentDidMount() { this._iv = setInterval(() => { if (window.WMC_SEO && window.WMC_MIGRATION) { clearInterval(this._iv); this.setState({ ready: 1 }); } }, 120); }
+  componentWillUnmount() { clearInterval(this._iv); }
+
+  renderVals() {
+    const S = window.WMC_SEO, M = window.WMC_MIGRATION || [], st = this.state;
+    const tab = (k, l) => ({ label: l, go: () => this.setState({ tab: k }), bar: st.tab === k ? '#C9A227' : 'transparent', color: st.tab === k ? '#043D32' : '#5E6F67' });
+    const cnt = (d) => M.filter(r => r.decision === d).length;
+    const hist = M.filter(r => r.historical).length;
+    const allItems = LISTS.reduce((a, l) => a + l.items.length, 0);
+    const doneAll = LISTS.reduce((a, l) => a + l.items.filter((_, i) => st.checks[l.id + i]).length, 0);
+    const q = st.mq.trim().toLowerCase();
+    const mig = M.filter(r => (st.dec === 'all' || r.decision === st.dec) && (!st.onlyHist || r.historical) && (!q || (r.oldUrl + ' ' + r.title + ' ' + r.note + ' ' + r.target).toLowerCase().includes(q)));
+    const prod = S && S.productionHosts.indexOf(location.hostname) > -1;
+    const len = (s, lo, hi) => { const n = (s || '').length; return [n + ' characters' + (n < lo ? ', short' : n > hi ? ', long' : ''), n < lo || n > hi ? '#8A4B00' : '#1F5B34']; };
+
+    return {
+      embedded: this.props.embedded ? 'yes' : 'no', pad: this.props.embedded ? '22px 22px 32px' : '26px 28px 60px',
+      kpis: [
+        { label: 'Images', value: '−97%', sub: 'About 36 MB down to 1.2 MB', accent: '#1F5B34' },
+        { label: 'Public URLs', value: S ? S.pages.length : '-', sub: 'Each with its own title, description and H1', accent: '#0B624A' },
+        { label: 'Old URLs reviewed', value: M.length, sub: cnt('Migrate') + ' migrate · ' + cnt('Update') + ' update · ' + cnt('Archive') + ' archive · ' + cnt('Redirect') + ' redirect', accent: '#C9A227' },
+        { label: 'Historical records kept', value: hist, sub: 'Archived, never deleted', accent: '#6A3D9A' },
+        { label: 'Launch checklist', value: doneAll + ' / ' + allItems, sub: cnt('Review') + ' domains need an ownership decision', accent: '#A2270F' }
+      ],
+      tabs: [tab('perf', 'Performance'), tab('seo', 'SEO and sharing'), tab('mig', 'Migration inventory'), tab('idx', 'Staging and indexing'), tab('files', 'Download files')],
+      tPerf: st.tab === 'perf', tSeo: st.tab === 'seo', tMig: st.tab === 'mig', tIdx: st.tab === 'idx', tFiles: st.tab === 'files',
+      perf: PERF, perfNotes: NOTES,
+      seoRows: S ? S.pages.map(p => { const [tl, tc] = len(p.title, 30, 65), [dl, dc] = len(p.description, 70, 160); return { path: p.path, h1: p.h1, title: p.title, tLen: tl, tColor: tc, description: p.description, dLen: dl, dColor: dc, canonical: S.origin + p.path }; }) : [],
+      decTabs: ['all', 'Migrate', 'Update', 'Archive', 'Redirect', 'Review'].map(d => { const on = st.dec === d; return { label: d === 'all' ? 'All' : d, n: d === 'all' ? M.length : cnt(d), go: () => this.setState({ dec: d }), bg: on ? '#043D32' : '#FFFFFF', color: on ? '#FFFFFF' : '#043D32', border: on ? '#043D32' : '#E3DCC8' }; }),
+      onlyHist: st.onlyHist, onHist: (e) => this.setState({ onlyHist: e.target.checked }),
+      mq: st.mq, onMq: (e) => this.setState({ mq: e.target.value }),
+      migRows: mig.map(r => { const [dc, db] = DEC[r.decision] || DEC.Review; return Object.assign({}, r, { dc, db, hist: r.historical ? ' · historical record' : '', target: r.target || '-', note: r.note || '-' }); }),
+      host: location.hostname || 'local preview',
+      envText: prod ? 'Production host, public pages are indexable. Staff screens stay noindex.' : 'Not the production host, every page here is marked noindex, nofollow.',
+      envColor: prod ? '#1F5B34' : '#7C5A00', envBg: prod ? '#E3F0E6' : '#FBF1D6', envBorder: prod ? '#BFDFC8' : '#E8D39A',
+      checklists: LISTS.map(l => { const d = l.items.filter((_, i) => st.checks[l.id + i]).length; return { title: l.title, done: d + ' of ' + l.items.length + ' done', items: l.items.map((label, i) => ({ label, on: !!st.checks[l.id + i], toggle: (e) => { const v = e.target.checked; this.setState(s => { const c = Object.assign({}, s.checks, { [l.id + i]: v }); try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (err) {} return { checks: c }; }); } })) }; }),
+      files: FILES.map(([name, href, what]) => ({ name, href, what }))
+    };
+  }
+}
+</script>
+</body>
+</html>

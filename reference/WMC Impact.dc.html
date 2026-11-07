@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-im-root]{min-width:0}
+[data-im-root] :where(div,section,article,aside,li,a,dl,dd,dt,ul,ol,main,nav,header,p,h1,h2,h3){min-width:0}
+[data-im-root] button,[data-im-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-im-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-im-two]{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(min(280px,100%),1fr);gap:28px;align-items:start}
+[data-im-out]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:860px){[data-im-two]{grid-template-columns:minmax(0,1fr)}[data-im-wrap]{padding:0 18px}[data-im-h1]{font-size:38px !important}}
+@media (max-width:560px){[data-im-out]{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-im-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">കരുണ</span>
+<div data-im-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase"><a href="#impact-index" style="color:#E8C76A">Our impact</a>{{ crumb }}</p>
+<h1 data-im-h1 style="margin:0 0 12px;font:600 54px/1.03 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<div data-im-wrap style="padding-top:34px;padding-bottom:64px">
+<details style="background:#FBF4E1;border:1px solid #E8D39A;padding:12px 16px;margin-bottom:26px">
+<summary style="cursor:pointer;font:700 14px/1.4 'Source Sans 3',sans-serif;color:#5A4A1C">How we report outcomes</summary>
+<ul style="margin:10px 0 0;padding:0 0 0 18px;font:400 14px/1.7 'Source Sans 3',sans-serif;color:#4A5751">
+<li><strong>Pledged</strong>, <strong>paid</strong> and <strong>delivered</strong> are always shown separately, never added together.</li>
+<li>Only outcomes backed by a dated source are shown; nothing is estimated.</li>
+<li>Each project has one record. Work reported by both a region and a province appears once, with both credited.</li>
+<li>Projects marked <em>Need data from WMC</em> are being checked by the editorial team.</li>
+</ul>
+</details>
+
+<sc-if value="{{ isIndex }}" hint-placeholder-val="{{ true }}">
+<ul style="margin:0 0 40px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px">
+<sc-for list="{{ themes }}" as="t" hint-placeholder-count="8">
+<li><a href="{{ t.href }}" style="display:flex;flex-direction:column;height:100%;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:20px" style-hover="background:#FFFDF8;text-decoration:none">
+<span style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><strong style="font:600 23px/1.15 'Cormorant Garamond',serif;color:#043D32">{{ t.name }}</strong><span style="font:700 13px/1 'Source Sans 3',sans-serif;color:#9A6B09;white-space:nowrap">{{ t.count }}</span></span>
+<span style="display:block;margin:8px 0 12px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#33443C">{{ t.desc }}</span>
+<span style="margin-top:auto;font:600 13px/1 'Source Sans 3',sans-serif;color:#0B624A">View projects →</span>
+</a></li>
+</sc-for>
+</ul>
+<h2 style="margin:0 0 12px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">All projects <span style="font:600 13px/1 'Source Sans 3',sans-serif;color:#9A8B62">{{ totalCount }}</span></h2>
+</sc-if>
+
+<sc-if value="{{ isList }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px">
+<select value="{{ fRegion }}" onChange="{{ onRegion }}" aria-label="Region" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All regions</option><sc-for list="{{ regionOpts }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fStatus }}" onChange="{{ onStatus }}" aria-label="Status" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All statuses</option><option value="Planned">Planned</option><option value="Ongoing">Ongoing</option><option value="Completed">Completed</option></select>
+<span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ listLabel }}</span>
+</div>
+<sc-if value="{{ noProjects }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 16px;background:#FFFFFF;border:1px dashed #D8C79F;padding:16px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">No project matches. Statuses are being verified during migration. Clear the filters.</p></sc-if>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px">
+<sc-for list="{{ projects }}" as="p" hint-placeholder-count="6">
+<li><a href="{{ p.href }}" style="display:flex;flex-direction:column;height:100%;background:#FFFFFF;border:1px solid #EADFBC;padding:18px" style-hover="background:#FFFDF8;text-decoration:none">
+<span style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:#8A4B00;background:#FDF0DC;border-radius:999px;padding:4px 8px">WMC records</span><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:{{ p.sc }};background:{{ p.sb }};border-radius:999px;padding:4px 8px">{{ p.status }}</span></span>
+<strong style="font:600 21px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ p.name }}</strong>
+<p style="margin:4px 0 0;font:400 14px/1.5 'Source Serif 4',serif;color:#33443C">{{ p.desc }}</p><p style="margin:4px 0 0;font:500 11.5px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A">{{ p.src }}</p>
+<span style="display:block;margin:6px 0 10px;font:400 13.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ p.themes }}</span>
+<span style="margin-top:auto;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ p.region }}</span>
+</a></li>
+</sc-for>
+</ul>
+</sc-if>
+
+<sc-if value="{{ isProject }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 18px"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#7C5A00;background:#FBF4E1;border:1px solid #E6D9AE;border-radius:999px;padding:6px 10px">WMC records</span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#1F5B34;background:#E3F0E6;border-radius:999px;padding:6px 10px">{{ d.status }}</span><a href="{{ d.themeHref }}" style="font:600 12.5px/1 'Source Sans 3',sans-serif">{{ d.theme }}</a></div>
+<div data-im-two>
+<div>
+<h2 style="margin:0 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Purpose</h2>
+<sc-for list="{{ d.purpose }}" as="pp" hint-placeholder-count="2"><p style="margin:0 0 12px;font:400 16px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">{{ pp }}</p></sc-for>
+<sc-if value="{{ d.hasQuote }}" hint-placeholder-val="{{ false }}"><blockquote style="margin:6px 0 14px;padding:14px 18px;border-left:3px solid #C9A227;background:#FFFFFF;font:italic 400 16.5px/1.6 'Source Serif 4',serif;color:#043D32">{{ d.quote }}<span style="display:block;margin-top:6px;font:600 12.5px/1.4 'Source Sans 3',sans-serif;font-style:normal;color:#7C6A3A">{{ d.quoteBy }}</span></blockquote></sc-if>
+<p style="margin:0 0 6px;font:500 12px/1.45 'Source Sans 3',sans-serif;color:#7C6A3A">Source: {{ d.src }}</p>
+<sc-for list="{{ d.sections }}" as="sec" hint-placeholder-count="2">
+<section>
+<h2 style="margin:26px 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ sec.title }}</h2>
+<sc-if value="{{ sec.hasIntro }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 12px;font:400 16px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">{{ sec.intro }}</p></sc-if>
+<ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ sec.rows }}" as="r" hint-placeholder-count="3"><li style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:9px 0;border-top:1px solid #F1ECDD;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span style="min-width:0;flex:1 1 300px">{{ r.a }}</span><span style="font:600 12.5px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A">{{ r.b }}</span></li></sc-for></ul>
+</section>
+</sc-for>
+<sc-if value="{{ d.showOutcomes }}" hint-placeholder-val="{{ true }}">
+<h2 style="margin:26px 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Outcomes</h2>
+<div data-im-out style="margin-bottom:8px">
+<sc-for list="{{ outcomes }}" as="o" hint-placeholder-count="3">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid {{ o.bar }};padding:16px"><p style="margin:0 0 4px;font:700 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.12em;text-transform:uppercase">{{ o.label }}</p><p style="margin:0 0 6px;font:600 13px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">{{ o.what }}</p><p style="margin:0;font:600 20px/1.2 'Cormorant Garamond',serif;color:#9A8B62;font-style:italic">{{ o.ev }}</p></div>
+</sc-for>
+</div>
+<p style="margin:0 0 26px;font:400 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Figures appear only with a dated source: a handover record, audited accounts or a signed report.</p>
+
+<h2 style="margin:26px 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Timeline</h2>
+<ol style="margin:0 0 26px;padding:0;list-style:none;border-left:2px solid #EADFBC">
+<sc-for list="{{ timeline }}" as="t" hint-placeholder-count="3"><li style="position:relative;padding:0 0 16px 20px"><span aria-hidden="true" style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#FFFDF8;border:2.5px solid #C9A227"></span><strong style="display:block;font:600 15px/1.3 'Source Sans 3',sans-serif">{{ t.what }}</strong><span style="font:400 13.5px/1.4 'Source Sans 3',sans-serif;color:#9A8B62;font-style:italic">{{ t.when }}</span> <span style="font:500 12px/1 'Source Sans 3',sans-serif;color:#7A857F">· precision: {{ t.precision }}</span></li></sc-for>
+</ol>
+</sc-if>
+</div>
+<aside style="display:grid;gap:14px;align-content:start">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:20px">
+<dl style="margin:0;display:grid;gap:12px;font:400 14.5px/1.45 'Source Sans 3',sans-serif">
+<sc-for list="{{ d.facts }}" as="k" hint-placeholder-count="4"><div><dt style="font:700 11px/1.3 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">{{ k.k }}</dt><dd style="margin:4px 0 0;color:#1F2A2A">{{ k.v }}</dd></div></sc-for>
+</dl>
+</section>
+<section style="background:#043D32;color:#FAF4E2;padding:20px">
+<h2 style="margin:0 0 8px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#FFFFFF">Support this project</h2>
+<p style="margin:0 0 12px;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#C6D6CD">Send an enquiry and the project team will reply with how to help. No payment is taken on this website.</p>
+<a href="#enquiry-support" style="display:inline-block;background:#C9A227;color:#043D32;border-radius:5px;padding:12px 16px;font:700 14px/1 'Source Sans 3',sans-serif" style-hover="background:#E8C76A;color:#043D32;text-decoration:none">Support this project</a>
+</section>
+<p style="margin:0;font:500 11.5px/1.5 'Source Sans 3',sans-serif;color:#9A8B62">Content owner (internal): Global Projects Office · verified by the editorial team</p>
+
+<nav aria-label="Other projects" style="background:#FBF9F3;border:1px solid #EADFBC;padding:16px 18px"><p style="margin:0 0 8px;font:700 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">More projects</p><ul style="margin:0;padding:0;list-style:none;display:grid;gap:6px"><sc-for list="{{ moreProjects }}" as="mp" hint-placeholder-count="5"><li><a href="{{ mp.href }}" style="font:600 14px/1.35 'Source Sans 3',sans-serif">{{ mp.name }}</a></li></sc-for></ul></nav>
+</aside>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const THEMES = [
+  ['welfare', 'Community Welfare', 'Everyday support for Malayalee families and communities in need.'],
+  ['housing', 'Housing and Disaster Relief', 'Homes, rebuilding and recovery after floods, landslides and other disasters.'],
+  ['education', 'Education and Youth', 'Scholarships, school support and leadership programmes for young people.'],
+  ['women', 'Women and Livelihoods', 'Skills, enterprise and community assistance led by and for women.'],
+  ['health', 'Health and Wellbeing', 'Medical camps, hospital support, surgery assistance and health education.'],
+  ['culture', 'Culture and Heritage', 'Keeping Malayalam arts, language and traditions alive worldwide.'],
+  ['environment', 'Environment', 'Environmental action and sustainable living in Kerala and beyond.'],
+  ['networks', 'Professional Networks', 'Connecting professionals and growing the Council’s network of provinces.']
+];
+const P = [
+  ['karunya', 'Karunya Bhavanam – Home for the Homeless', ['housing', 'welfare'], 'Middle East', 'Ongoing', 'Six complete houses for homeless families in Kerala (Ranni, Kalayapuram in Kollam, Palakkad and others), 2024–25, by the Middle East Region with the Ajman, Dubai, Fujairah, Sharjah and Umm Al Quwain provinces. Keys handed over by CM Pinarayi Vijayan at Trivandrum, August 2024. Ajman (Mr. Shinu, Ranni, 19 Jan 2025) and Umm Al Quwain each built a ₹10 lakh home.', 'PDF p.35, p.189, p.197, p.205, p.209, p.225'],
+  ['north-texas-house', 'Sponsored houses', ['housing'], 'Global', 'Completed', 'One family each, 2024–25: North Texas Province (key handed over 7 January 2024); Florida Province (Pathanamthitta); South Kerala Province (Ranni, Kozhikode and Adoor).', 'PDF p.83, p.109'],
+  ['wayanad', 'Wayanad Rehabilitation Fund', ['housing'], 'Global', 'Rehabilitation fund assurance', 'Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount need data from WMC.', 'PDF p.47'],
+  ['tsunami', 'Tsunami rebuild, Alappad', ['housing'], 'India', 'Completed', 'Public library and community hall rebuilt in tsunami-hit Alappad, Kollam. The Kerala Council was among the first responders to the 2004 tsunami.', 'PDF p.31, p.35'],
+  ['mangalyam', 'Mangalyam – mass wedding for 25 couples', ['welfare'], 'America', 'Completed', 'Philadelphia Province sponsored the weddings of 25 couples at Gandhi Bhavan, Pathanapuram, on 2 October 2025, for WMC’s 30th anniversary. Inaugurated by V.D. Satheesan; more than 3,000 attended.', 'PDF p.30, p.116, p.117'],
+  ['marriage-aid', 'Marriage assistance', ['welfare', 'women'], 'America', 'Completed', 'America Region Women’s Forum gave ₹1,00,000 towards the marriage of a young woman who lost her father to kidney failure. The Kerala Council also runs marriages for underprivileged youth.', 'PDF p.69, p.35'],
+  ['heart', 'Paediatric heart surgeries', ['health'], 'India', 'Ongoing', 'Free heart surgeries for children from poor families, by the Kerala Council with the India Region and earlier by Chennai Province; “hundreds of children” supported. Numbers and hospitals not given.', 'PDF p.31, p.35'],
+  ['hospitals', 'Government hospital upgrades', ['health'], 'India', 'Completed', 'Ranni Government Hospital maternity ward rebuilt; Thiruvalla and Punalur hospitals equipped; twenty-five 32-inch LED TVs for Punalur Taluk Hospital.', 'PDF p.30, p.31, p.35'],
+  ['cancer-rooms', 'Kozhikode Cancer Hospital rooms', ['health', 'welfare'], 'Global', 'Completed', '₹25 lakh for rooms giving free food and accommodation to relatives of cancer patients.', 'PDF p.30'],
+  ['medical-aid', 'Individual medical aid', ['health', 'welfare'], 'America', 'Completed', 'America Region Women’s Forum: ₹10,000 a month for a year (₹1,20,000) for a family caring for a paralysed person. New York Province: ₹1,16,397 for a kidney patient in Thiruvananthapuram.', 'PDF p.69, p.101'],
+  ['ihmf', 'International Health & Medical Forum', ['health', 'networks'], 'Global', 'Ongoing', 'Active since July 2022 under Dr. Jimmy Lonappan Moyalan: about 150 experts, 20 online seminars, conference seminars at Trivandrum, a NIMS MoU, seven helplines, and over the last two years the one-window health tourism system for Kerala.', 'PDF p.35'],
+  ['mobile-hospital', 'Mobile hospital and eye-donation drive', ['health'], 'India', 'Completed', 'WMC’s first mobile hospital in Trivandrum, hearing-aid donations, and a record eye-donation pledge entered in the Limca Book of Records.', 'PDF p.31'],
+  ['poonthura', 'Poonthura coastal women’s training centre', ['women'], 'Europe', 'Ongoing', 'The Europe Region’s flagship: vocational training for about 100 women a year from the Poonthura fishing community, Trivandrum, inaugurated on 6 August 2021 and founded by Mercy Thadathil.', 'PDF p.73'],
+  ['mushroom', 'Mushroom cultivation self-employment', ['women'], 'Global', 'Ongoing', 'Global Women’s Forum mushroom-farming livelihoods for women in Ernakulam, with significant support from Fujairah’s Women’s Forum in 2024.', 'PDF p.35, p.209'],
+  ['livelihood', 'Sewing machines and livelihood distributions', ['women', 'welfare'], 'Middle East', 'Completed', 'Fujairah Province sewing machines at YMCA Hall, Kozhencherry (5 January 2024); a machine from New York Province; sewing machines, goats and cows from the Kerala Council.', 'PDF p.209, p.101, p.35'],
+  ['womens-aid', 'Global Women’s Forum aid', ['women', 'welfare'], 'Global', 'Completed', 'About ₹6 lakh in 2024–26, all from members’ voluntary contributions: mushroom farming, education support, ₹2 lakh of equipment for Sabarmati Special School in Haripad, Alappuzha, and Poonthura training. America Region’s forum reports ₹4.8 lakh more.', 'PDF p.35'],
+  ['navakerala', 'Navakerala village adoption', ['women', 'welfare'], 'India', 'Completed', 'Over 500 women at Chennilode trained and placed in work; Vilanthara supported women entrepreneurs; tailoring schools trained and rehabilitated women.', 'PDF p.31'],
+  ['scholarships', 'Scholarships through Chiramel Achen', ['education'], 'Global', 'Completed', '₹25 lakh in student scholarships, WMC’s largest education commitment.', 'PDF p.30'],
+  ['school-support', 'School and student support', ['education'], 'Global', 'Completed', 'Nursing students (₹50,000 and 2 × ₹25,000), Sabarmati Special School, Haripad, Alappuzha, therapy equipment (₹2 lakh, Global Women’s Forum), a remote Palakkad school (₹45,000), Tiroor school supplies (Alberta), back-to-school aid for 22 students (Sharjah, 25 May 2025), Idukki orphans (Education Forum) and Ajman CBSE awards.', 'PDF p.35, p.69, p.75, p.197, p.221'],
+  ['altius', 'ALTIUS leadership programme', ['education'], 'India', 'Ongoing', 'Non-profit leadership training for selected Kerala college students, to become “Globally Competent and Socially Committed” leaders. First three-day camp: Trivandrum, January 2009.', 'PDF p.31'],
+  ['ramadan', 'Desert Ramadan grocery kits', ['welfare'], 'Middle East', 'Completed', 'Youth Forum groceries for remote UAE desert-camp workers in Ramadan 2025 and 2026; Umm Al Quwain food kits for shepherds; 60+ Dubai Iftar kits; Sharjah kits on 19 March 2025.', 'PDF p.35, p.51, p.189, p.205, p.221, p.225'],
+  ['stranded', 'Stranded NRIs flown home', ['welfare'], 'Middle East', 'Completed', 'Free tickets home to Kerala for 37 NRI Malayalees stranded in the Gulf; Bahrain Province later helped arrange chartered flights during a travel crisis.', 'PDF p.30, p.203'],
+  ['welfare-other', 'Other welfare support', ['welfare'], 'Global', 'Completed', 'Bahrain food supplies for 50 women; Florida orphanage sponsorships; America Women’s Forum old-age home gifts (₹30,000 and ₹17,500); Alberta meals and drives; New York ₹50,000 towards a widow’s house; Ontario Onam proceeds to the CM’s Relief Fund; Cork charity funds.', 'PDF p.69, p.75, p.83, p.101, p.113, p.137, p.203'],
+  ['heritage', 'Malayalee Arts and Cultural Heritage', ['culture'], 'Global', 'Ongoing', 'Arts & Cultural Forum “Prathibha” programmes, carol and reels competitions and Keralolsavam (1 November 2025); Sharjah’s first WMC Chendamelam team (Onam 2025) and Mazhavillu festival.', 'PDF p.51, p.53, p.189'],
+  ['go-green', 'Go-Green and Green Challenge', ['environment'], 'Middle East', 'Completed', 'Global Youth Forum recycling drive (January 2026; Sharjah collected 60 kg on 22 Dec 2025) and Sharjah’s 50-sapling Green Challenge, reviewed on World Environment Day 2026.', 'PDF p.51, p.221'],
+  ['harithajeevanam', 'Clean Kerala and Harithajeevanam', ['environment'], 'India', 'Completed', 'Earlier awareness and integrated domestic-waste campaigns (“waste into wealth and health”) and river-water testing across Kerala.', 'PDF p.31'],
+  ['diaspora', 'Diaspora support abroad', ['networks', 'welfare'], 'Europe', 'Ongoing', 'Baden-Württemberg helped 100+ students with housing and about 50 people into work; German Province integration counselling; Bahrain charter flights; Middle East Women’s Forum career guidance.', 'PDF p.129, p.141, p.203, p.191'],
+  ['sharjah', 'Sharjah Province: education and community programme', ['education', 'women', 'environment'], 'Middle East', 'Ongoing', 'A self-reliant province programme, August 2024 to May 2026: aid for 22 students, the self-funded Snehavandhanam 2025 Province Day, Women for Women training, youth wellness and recycling drives, and WMC’s first woman Province President.', 'PDF p.49, p.220–221']
+].map(([id, name, themes, region, status, desc, src]) => ({ id, name, themes, region, status: /^Completed/.test(status) ? 'Completed' : status, statusLabel: status, desc, src, statusKey: status === 'Rehabilitation fund assurance' ? 'special' : /Ongoing|Completed/.test(status) ? 'known' : 'tbc' }));
+const TN = Object.fromEntries(THEMES.map(([k, n]) => [k, n]));
+const RW = (a, b) => ({ a, b: b || '' });
+const DETAIL = {
+  karunya: { status: 'Ongoing', themes: 'housing', purpose: ['Karunya Bhavanam is a “Home for the Homeless” project started by the World Malayalee Council’s Middle East Region, to give secure, stable and comfortable homes to families facing extreme economic hardship.', 'Six fully built houses are being constructed and donated to carefully selected homeless families across Kerala. Beyond the building itself, the project gives these families a fresh start and restores their dignity, and a safe, permanent home raises local living standards and community stability.', 'WMC lists Karunya Bhavanam among its main charity work, alongside the Wayanad housing fund, mass community marriages and support for orphanages and senior care homes such as Gandhi Bhavan.'], src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Key handover', intro: 'At the WMC Global Conference in Trivandrum (August 2024), the Chief Minister of Kerala, Shri Pinarayi Vijayan, handed over the keys to the project’s beneficiaries.' }, { title: 'Contributions by provinces', rows: [RW('Ajman Province: completed a ₹10 lakh home and handed it over to Mr. Shinu of Ranni', '19 Jan 2025'), RW('Fujairah Province: financial help to build a house for Mrs. Parvathy, Thenkara Grama Panchayath, Manaladi, Palakkad', '2024'), RW('Umm Al Quwain Province: a ₹10 lakh home for Sri. James, Kalayapuram, Kollam; foundation stone by Finance Minister K.N. Balagopal on 28 April 2024', '2024'), RW('Sharjah Province: built a house; keys handed over by CM Pinarayi Vijayan', '2024'), RW('Dubai Province: built and handed over a “Sneha Veedu” (home of love)', 'Date need data from WMC')] }],
+    facts: [['Lead organisation', 'Middle East Regional Council'], ['Contributors (one record, all credited)', 'Ajman, Fujairah, Dubai, Sharjah and Umm Al Quwain provinces'], ['Houses', 'Six complete houses'], ['Location', 'Kerala, India']], outcomes: true },
+  altius: { status: 'Ongoing', themes: 'education', purpose: ['ALTIUS is a non-profit initiative of the World Malayalee Council. It gives quality training to students from colleges across Kerala, preparing them to become the “Globally Competent and Socially Committed” leaders of tomorrow. “Altius” is Latin for “higher”: the programme encourages students to rise higher in thought and life while staying rooted in their values.', 'It works with selected students of high intellectual ability from colleges around Kerala, building their confidence and their sensitivity to the social realities around them, towards a new social order.', 'At the first three-day camp, in Trivandrum in January 2009, participants promised: “I hereby promise the World Malayalee Council that what you have given us through this camp shall reach the entire Kerala society.” That pledge has inspired a growing network of young leaders.'],
+    quote: '“I congratulate WMC for founding the most creative project ALTIUS. It is a unique movement promoting the selected youth with high intellectual capacity from the colleges around Kerala to build and promote the necessary confidence, sensitivity towards the social realities around them and a new social order.”', quoteBy: 'Johnson Thalachelloor, General Convener, WMC Biennial Global Conference 2026', src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Timeline', rows: [RW('First three-day ALTIUS camp, Trivandrum', 'January 2009')] }], facts: [['Lead organisation', 'World Malayalee Council'], ['Who it is for', 'Selected students from colleges across Kerala'], ['Location', 'Kerala, India']] },
+  mangalyam: { status: 'Completed', themes: 'welfare', purpose: ['As part of WMC’s 30th anniversary, the Philadelphia Province sponsored a mass wedding for 25 deserving couples from different parts of Kerala. Called “Mangalyam”, it was organised with Gandhi Bhavan, Pathanapuram, and held on 2 October 2025, making married life possible for financially struggling couples.', 'V.D. Satheesan, then Leader of the Opposition in Kerala, inaugurated the ceremony. Many political, religious, social and community leaders took part, showing a strong spirit of unity. The marriage of 25 couples is a proud milestone in the history of WMC, and especially of the Philadelphia Province.'], src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Guests who blessed the couples', rows: ['K.B. Ganesh Kumar', 'Kodikunnil Suresh', 'N.K. Premachandran', 'Rev. Geevarghese Ramban', 'Janab Thadikkadu Syed Faisy', 'Geethananda Swamy', 'Dr. Punalur Somarajan, Director, Gandhi Bhavan'].map(n => RW(n)) }, { title: 'WMC representatives', rows: [RW('Gopala Pillai', 'Global Chairman'), RW('John Mathai', 'Global President'), RW('Christopher Varghese', 'Global General Secretary'), RW('Johnson Thalachelloor', 'America Region President'), RW('Ninan Mathai', 'Philadelphia Province President'), RW('Sam Luke Mannikarottu', 'New York Province President'), RW('Other WMC leaders, Philadelphia Province officials and members of the North Texas Province')] }],
+    facts: [['Lead organisation', 'Philadelphia Province, America Region'], ['Partner', 'Gandhi Bhavan, Pathanapuram'], ['Date', '2 October 2025'], ['Couples', '25'], ['Attendance', 'More than 3,000 people']] },
+  poonthura: { status: 'Ongoing', themes: 'women', purpose: ['WMC runs a vocational training programme for women of the fishing community in Poonthura, Trivandrum. It is now the Europe Region’s flagship project.', 'The project chooses skill-building over simple charity, creating a self-reliant and prosperous environment for women by working within the community and addressing its deeper challenges. It follows Sree Narayana Guru’s teaching that material aid gives only temporary relief, while education and vocational training make people truly independent.'],
+    quote: '“Our aim is to empower the women to rise and face challenges to build a new society where there is no distinction based on caste, creed and gender.”', quoteBy: 'Project aim', src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Facilities', intro: 'WMC members donated the training centre’s equipment and fund its teachers.', rows: [RW('Advanced sewing and embroidery machines'), RW('Video cameras for teaching'), RW('Salaries for expert teaching staff')] }, { title: 'Impact', rows: [RW('About 100 women trained each year', 'Each year'), RW('Skills to build sustainable careers and earn a dignified living'), RW('At last year’s certificate ceremony, trainees spoke of the self-reliance the training gave them')] }, { title: 'History', rows: [RW('Inaugurated by Adv. Antony Raju, then Kerala Minister for Transport and a native of Poonthura', '6 Aug 2021'), RW('Founded and organised by Mercy Thadathil, Global Vice Chairperson, Europe Region'), RW('Supported by the Global Women’s Forum and the wider WMC family from the start'), RW('Run by the Europe Region: Chairman Jolly Thadathil, President Jolly Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph')] }],
+    facts: [['Lead organisation', 'Europe Regional Council'], ['Local partner', 'Cheru Resmi Centre, led by Sr. Mercy Mathew'], ['Trainees', 'About 100 women a year'], ['Location', 'Poonthura, Trivandrum, Kerala']] },
+  ihmf: { status: 'Ongoing', themes: 'health', purpose: ['The International Health and Medical Forum (IHMF) has been active since July 2022 under its President, Dr. Jimmy Lonappan Moyalan, an orthopaedic surgeon in the UK. It is a global platform for medical education, public health awareness, health tourism, telemedicine support, helplines, professional networking and community service.', 'About 100 members and associates form its coordination network, with a database of about 150 medical and allied-health experts, from doctors, nurses and physiotherapists to Ayurveda professionals, hospital administrators and health tourism partners.'], src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Online medical and health tourism seminars', rows: [['Rehabilitation medicine', 'Dr. Jimi Jose'], ['Replacing lost teeth', 'Dr. Milen Mariam Rajeev'], ['Hidden health biases', 'Psychologist Dia Therese Jose'], ['Kerala health tourism trends and future', 'Dr. K. A. Saju, GM, NIMS'], ['SK Hospital’s vision in health tourism', 'Dr. Sandhya K. S.'], ['Development, marketing and training', 'Eng. Najeeb Kasim'], ['Health tourism investment', 'Mr. Ravi Raj N. A.'], ['Home healthcare in health tourism', 'Mr. Aluvila Prasad Kumar'], ['Diabetes awareness', 'Prof. Dr. Godwin Simon'], ['Psychological stress', 'Dr. Sharaffudheen Kadambot'], ['UK nurse jobs', 'Mr. Jinoy Madan'], ['Infection prevention', 'Dr. Rajesh Rajendran'], ['Diabetes prevention and care', 'Dr. Sadakkathulla'], ['Robotics in medicine and surgery', 'Mr. Akhil'], ['Memory enhancement', 'Dr. Gracious Simon'], ['Learning disability, autism and intellectual disability awareness', 'Mrs. Krupa Lijin'], ['Nursing recruitment and German job training', 'Mr. Jeeson Maliakal'], ['Stroke awareness', 'Dr. V. T. Haridas'], ['Healthy lifestyle motivation', 'Dr. Paul Inasu'], ['Preventive radiology', 'Dr. Rijo Mathew C.']].map(([t, s]) => RW(t, s)) },
+      { title: 'At the Trivandrum Global Conference, 2024', intro: 'The forum launched its health tourism seminars, the WMC organ donation mandate and a demonstration of the one-window system; NIMS presented a medical and educational MoU with WMC; NIMS, SK Hospital and KIMS gave free health checks and sponsored the conference.', rows: [['Organ donation', 'Dr. Noble Gracious, Kerala’s nodal officer'], ['Lifestyle illness', 'Dr. Manju Thampi'], ['Common gynaecological problems', 'Dr. Cemmy Noble'], ['Heart diseases and recent advances', 'Dr. Shifas Babu M.'], ['End-stage liver diseases', 'Dr. Subhash R.'], ['Cosmetic surgery', 'Dr. Sharika Chandran'], ['Health tourism and value travel', 'Mr. Ajay Kumar, Mr. Ravi Raj N. A., Dr. Jimmy']].map(([t, s]) => RW(t, s)) },
+      { title: 'Health Tourism One-Window System', intro: 'wmchealthtourism.org coordinates health, medical, Ayurveda, wellness and tourism services in Kerala and India for expatriate Malayalees, WMC members and the public, with telemedicine where suitable.', rows: ['Surgery and hospital treatment', 'Ayurveda treatment, massage and physiotherapy', 'Wellness and yoga', 'Dental treatment', 'Specialist medical opinions and counselling', 'Home care for parents of expatriates', 'Resort, heritage and cultural tourism', 'Travel and hotel booking, and Golden Triangle tours', 'Recruitment of nurses, carers and students abroad'].map(n => RW(n)) },
+      { title: 'Helplines', intro: 'Send a message with your contact details through the helpdesk and it is passed to the right expert group.', rows: ['Medical opinion from expert doctors across specialties', 'Mental health and counselling', 'Job training and guidance abroad for nurses and carers', 'Job and training guidance abroad for junior doctors', 'Public and community health advice', 'Medical support and care', 'Medical experts for magazines, TV and media'].map(n => RW(n)) },
+      { title: 'Province, unit and community work', rows: ['Unit pilot meetings in Kottayam and Ernakulam, with India Region and Kerala Council office bearers', 'Meetings with Thrissur and Ernakulam officials', 'UK North West Province pioneer meeting', 'Activity inaugurations for Surrey and Sussex, and Northern Ireland provinces', 'Europe Region meeting at Stone, UK; Cologne and the German Province reception', 'WMC Samooha Vivaham (community wedding) in Kerala', 'Speech and press meet at the Kerala Government international tourism exhibition, Trivandrum', 'Trauma and orthopaedics presentation at the Bahrain Global Biennial Conference', 'Short videos in English and Malayalam; the ~950-page book “Be Disaster Ready”, on Amazon'].map(n => RW(n)) },
+      { title: 'Future plans', rows: ['Onsite Medical Forum activities at the Global Biennial Conference in Texas', 'Free medical camps', 'Organ donation awareness', 'More medical and health tourism work', 'Closer work with WMC provinces and forums'].map(n => RW(n)) }],
+    facts: [['Lead', 'International Health & Medical Forum · President Dr. Jimmy Lonappan Moyalan'], ['Network', 'About 100 members · about 150 experts'], ['Services', '11 health tourism packages · 7 helpline categories'], ['Conference sponsors', 'NIMS, SK Hospital and KIMS']] },
+  'womens-aid': { status: 'Completed', themes: 'women', purpose: ['The Global Women’s Forum (“Snehitha”) works under the vision “Social Betterment through Women Empowerment”. In the 2024–2026 term it gave about ₹6 lakh in charity, all from WMC members’ voluntary contributions, with no outside sponsorship or corporate funding.'], src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Global Women’s Forum', rows: [RW('Mushroom farming for women: a self-employment project in Ernakulam district; members joined the harvest', 'Ernakulam'), RW('Education support so that students from poor families could continue their studies', 'Kerala'), RW('Sabarmati Special School, Haripad: therapy equipment for children with disabilities, handed over before about 1,000 people with Home Minister Ramesh Chennithala', '₹2,00,000'), RW('Poonthura Women’s Training: supporting the centre since it started', 'Trivandrum')] },
+      { title: 'America Region Women’s Forum', intro: 'The forum reports ₹4.8 lakh in medical, education and marriage aid across Kerala; the items listed below add up to ₹4.125 lakh.', rows: [RW('Family caring for a paralysed person: ₹10,000 a month for a year', '₹1,20,000'), RW('Marriage of a young woman who lost her father to kidney failure', '₹1,00,000'), RW('Single-parent nursing student, to finish her final year', '₹50,000'), RW('Two nursing students from a poor family, ₹25,000 each', '₹50,000'), RW('A remote school in Palakkad: desks, benches, uniforms, books and supplies', '₹45,000'), RW('Christmas gift to an old age home in Kerala', '₹30,000'), RW('Snehalaya Old Age Home', '₹17,500'), RW('Seminars: parenting (Dr. Suja Koshy), AI in healthcare and cardiology awareness (Dr. Jayapal), self-grooming and saree draping (Preethi Susan Alexander)')] },
+      { title: 'Province women’s forums', rows: [RW('Bahrain: food supplies for 50 low-income women (Charity Drive 2024); Women’s Day Charity Drive 2025; honoured the Sisters Network', 'Bahrain'), RW('Fujairah: supported the Mushroom Cultivation Project', 'Fujairah'), RW('Sharjah: eco-friendly candle and soap-making training', '13 Oct 2024')] }],
+    facts: [['Lead', 'Global Women’s Forum (“Snehitha”)'], ['Global total, 2024–26', 'About ₹6 lakh, member-funded'], ['America Region', '₹4.8 lakh reported']] },
+  sharjah: { status: 'Ongoing', themes: 'education', purpose: ['Sharjah Province has grown into a mature, self-reliant and community-focused unit of WMC, with an emphasis on involving everyone and running programmes that sustain themselves.', 'Shri John Mathai, from Sharjah, is WMC Global President; Krishnakiran Kishan is Global Youth Forum President; Riya Bijith served as Global Education Forum General Secretary; and on 22 December 2024 Jeeja Kishan became the first woman Province President in WMC.'], src: 'WMC project details, Nov 2026',
+    sections: [{ title: 'Snehavandhanam 2025, Province Day (25 May 2025)', rows: [RW('A self-funded Province Day with 65 members taking part, most on stage for the first time'), RW('Lifetime Achievement honour presented to the Global President'), RW('Member ID badges introduced; 50 saplings given out under the Green Challenge'), RW('Covered the programme costs, student support and the province’s running costs for the whole year')] },
+      { title: 'Education support', rows: [RW('Educational aid for 22 students in Kerala, through back-to-school and Snehavandhanam 2025', '22 students'), RW('Financial awareness session by Nikhil Gopalakrishnan')] },
+      { title: 'Women’s Forum: “Women for Women”', rows: [RW('Eco-friendly candle and soap-making training', '13 Oct 2024'), RW('Barbecue Day Out', '9 Feb 2025'), RW('Wellness and ergonomics session', '13 Jul 2025'), RW('Regular dance training, performances and leadership roles')] },
+      { title: 'Youth, wellness and sustainability', rows: [RW('WMC’s first-ever Kerala Piravi Day celebration', '1 Nov 2024'), RW('Iftar kit distribution', '19 Mar 2025'), RW('International Yoga Day session on mindful living', '21 Jun 2025'), RW('First Chendamelam team in WMC history, at Onam', '5 Oct 2025'), RW('Recycling drive: 60 kg to authorised UAE centres', '22 Dec 2025')] },
+      { title: 'Culture, awards and environment', rows: [RW('Onam, Diwali and Eid celebrations', '2024 · 2025'), RW('2nd place, Pratheeksha 2025 global carol competition', '2025'), RW('Four Group Dance titles in a row at Mazhavil Middle East'), RW('Karunya Bhavanam house built; keys handed over by CM Pinarayi Vijayan', '2024'), RW('Members recognised as Green Champions; Snehavandhanam saplings checked', 'World Environment Day 2026')] }],
+    facts: [['Lead', 'Sharjah Province, Middle East Region'], ['Period', 'August 2024 to May 2026'], ['Students supported', '22'], ['Vision', 'Sustainability, women’s empowerment and youth leadership']] }
+};
+
+
+class Component extends DCLogic {
+  state = { page: 'index', theme: '', fRegion: '', fStatus: '', pid: 'karunya' };
+  sync() {
+    const h = (location.hash || '').slice(1); let m;
+    if (h === 'impact-project') return this.setState({ page: 'project', pid: 'karunya' });
+    if ((m = h.match(/^impact-project-([a-z-]+)$/)) && DETAIL[m[1]]) return this.setState({ page: 'project', pid: m[1] });
+    if ((m = h.match(/^impact-theme-([a-z]+)$/)) && TN[m[1]]) return this.setState({ page: 'theme', theme: m[1], fRegion: '', fStatus: '' });
+    if (/^impact-/.test(h) || !h) this.setState({ page: this.props.page || 'index' });
+  }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  renderVals() {
+    const st = this.state, pg = st.page;
+    const base = pg === 'theme' ? P.filter(p => p.themes.includes(st.theme)) : P;
+    const list = base.filter(p => (!st.fRegion || p.region === st.fRegion) && (!st.fStatus || (st.fStatus === 'tbc' ? p.statusKey !== 'known' : p.status === st.fStatus)));
+    const PJ = P.find(p => p.id === st.pid) || P[0], DD = DETAIL[PJ.id] || DETAIL.karunya;
+    const d = { status: DD.status || PJ.statusLabel, theme: TN[DD.themes] || TN[PJ.themes[0]], themeHref: '#impact-theme-' + (DD.themes || PJ.themes[0]), purpose: DD.purpose, quote: DD.quote || '', quoteBy: DD.quoteBy || '', hasQuote: !!DD.quote, src: DD.src, showOutcomes: !!DD.outcomes,
+      sections: (DD.sections || []).map(s => ({ title: s.title, intro: s.intro || '', hasIntro: !!s.intro, rows: s.rows || [] })), facts: DD.facts.map(([k, v]) => ({ k, v })) };
+    return { totalCount: String(P.length), d,
+      moreProjects: Object.keys(DETAIL).filter(k => k !== PJ.id).map(k => ({ name: (P.find(p => p.id === k) || {}).name || k, href: '#impact-project-' + k })),
+      isIndex: pg === 'index', isList: pg === 'index' || pg === 'theme', isProject: pg === 'project',
+      title: pg === 'theme' ? TN[st.theme] : pg === 'project' ? PJ.name : 'Our impact',
+      crumb: pg === 'theme' ? ' · Theme' : pg === 'project' ? ' · Project' : '',
+      lede: pg === 'theme' ? (THEMES.find(t => t[0] === st.theme) || [])[2] : pg === 'project' ? PJ.desc : 'Projects of the Council across eight themes and six regions, reported with evidence.',
+      themes: THEMES.map(([k, name, desc]) => { const n = P.filter(p => p.themes.includes(k)).length; return { name, desc, count: n + (n === 1 ? ' project' : ' projects'), href: '#impact-theme-' + k }; }),
+      regionOpts: [...new Set(P.map(p => p.region))],
+      fRegion: st.fRegion, onRegion: (e) => this.setState({ fRegion: e.target.value }),
+      fStatus: st.fStatus, onStatus: (e) => this.setState({ fStatus: e.target.value }),
+      listLabel: list.length + ' of ' + base.length + ' projects', noProjects: list.length === 0,
+      projects: list.map(p => ({ name: p.name, themes: p.themes.map(t => TN[t]).join(' · '), region: 'Region: ' + p.region, status: p.statusLabel, desc: p.desc, src: 'Source: WMC project details' + p.src, sc: p.statusKey === 'special' ? '#0B4F7A' : p.statusKey === 'known' ? '#1F5B34' : '#5E6F67', sb: p.statusKey === 'special' ? '#E3EEF6' : p.statusKey === 'known' ? '#E3F0E6' : '#EEF0EE', href: DETAIL[p.id] ? '#impact-project-' + p.id : '#impact-theme-' + p.themes[0] })),
+      outcomes: [{ label: 'Pledged', what: 'Homes or funds promised', ev: 'Need data from WMC', bar: '#E8C76A' }, { label: 'Paid', what: 'Funds actually transferred', ev: 'Need data from WMC', bar: '#C9A227' }, { label: 'Delivered', what: 'Homes handed over to families', ev: 'Keys handed over, Trivandrum 2024 · 4 of 6 houses traced · PDF p.35', bar: '#0B624A' }].filter(o => !/^Need data from WMC$/i.test(o.ev)),
+      timeline: [{ what: 'Fujairah Province: construction support for Mrs. Parvathy, Manaladi, Palakkad', when: '2024', precision: 'year' }, { what: 'Keys handed over by CM Pinarayi Vijayan at the 14th Global Biennial Conference', when: 'Trivandrum, August 2024', precision: 'month' }, { what: 'Ajman Province: ₹10 lakh home for Mr. Shinu, Ranni, handed over', when: '19 January 2025', precision: 'day' }, { what: 'Dubai Province: “Sneha Veedu” at Nenmara, Palakkad', when: 'Date need data from WMC', precision: 'unknown' }, { what: 'Remaining houses, total cost and completion', when: 'Need data from WMC', precision: 'unknown' }],
+      blocks: [{ title: 'Album', empty: 'No verified photographs yet. Handover photographs need the families’ consent before publication.' }, { title: 'Documents', empty: 'No documents published yet, handover records and accounts will be listed here.' }, { title: 'Related events', empty: 'No related events published yet.' }]
+    };
+  }
+}
+</script>
+</body>
+</html>

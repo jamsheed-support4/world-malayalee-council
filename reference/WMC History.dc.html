@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-hi-root]{min-width:0}
+[data-hi-root] :where(div,section,article,aside,li,a,dl,dd,dt,ul,ol,main,nav,header,p,h1,h2,h3){min-width:0}
+[data-hi-root] button,[data-hi-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-hi-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-hi-conf]{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+[data-hi-feature]{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+@media (max-width:760px){[data-hi-feature]{grid-template-columns:minmax(0,1fr)}[data-hi-wrap]{padding:0 18px}[data-hi-h1]{font-size:38px !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-hi-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">ചരിത്രം</span>
+<div data-hi-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase"><a href="#hist-milestones" style="color:#E8C76A">History and archive</a>{{ crumb }}</p>
+<h1 data-hi-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+<nav aria-label="History pages" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);border-bottom:1px solid #EADFBC">
+<div data-hi-wrap style="display:flex;gap:2px;overflow-x:auto">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3"><a href="{{ t.href }}" style="flex:none;padding:16px 12px 13px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="text-decoration:none;color:#0B624A">{{ t.label }}</a></sc-for>
+</div>
+</nav>
+
+<div data-hi-wrap style="padding-top:32px;padding-bottom:64px">
+
+<sc-if value="{{ isMilestones }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+<sc-for list="{{ cats }}" as="c" hint-placeholder-count="6"><button onClick="{{ c.go }}" style="border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:999px;padding:8px 13px;font:600 13px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ c.label }} · {{ c.n }}</button></sc-for>
+</div>
+<p style="margin:0 0 24px;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:80ch">Milestones are meaningful firsts, major launches, verified achievements and organisational changes. Routine meetings and events are kept in the event archive.</p>
+<sc-if value="{{ noMilestones }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 24px;background:#FFFFFF;border:1px dashed #D8C79F;padding:16px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">No verified milestones in this category yet. Items are added once the editorial team confirms them.</p></sc-if>
+<ol style="margin:0 0 40px;padding:0 0 0 30px;list-style:none;position:relative;border-left:0">
+<span aria-hidden="true" style="position:absolute;left:6px;top:0;bottom:0;width:10px;background:linear-gradient(to right,#C9A227 0 5px,#FFFDF8 5px 7px,#C9A227 7px 8px,transparent 8px)"></span>
+<sc-for list="{{ milestones }}" as="m" hint-placeholder-count="6">
+<li style="position:relative;padding:0 0 26px 18px">
+<span aria-hidden="true" style="position:absolute;left:-30px;top:4px;width:22px;height:22px;border-radius:50%;background:#FFFDF8;border:3px solid #C9A227"></span>
+<p style="margin:0 0 4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><strong style="font:700 14px/1 'Source Sans 3',sans-serif;color:#9A6B09;white-space:nowrap">{{ m.date }}</strong><span style="font:500 11.5px/1 'Source Sans 3',sans-serif;color:#7A857F;white-space:nowrap">precision: {{ m.precision }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ m.cat }}</span><sc-if value="{{ m.flag }}" hint-placeholder-val="{{ false }}"><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:#8A4B00;background:#FDF0DC;border-radius:999px;padding:4px 8px">Source under review</span></sc-if></p>
+<a href="{{ m.href }}" style="display:block;font:600 24px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ m.title }}</a>
+<p style="margin:4px 0 4px;font:400 15px/1.6 'Source Serif 4',serif;color:#33443C">{{ m.text }}</p>
+<p style="margin:0;font:500 12px/1.45 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ m.source }}</p>
+</li>
+</sc-for>
+</ol>
+<section style="background:#FBF9F3;border:1px solid #EADFBC;padding:22px 24px">
+<h2 style="margin:0 0 6px;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Undated historical initiatives</h2>
+<p style="margin:0 0 14px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Work the Council is known for, whose start date is not yet established. Each moves onto the timeline once a dated source is found.</p>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px">
+<sc-for list="{{ undated }}" as="u" hint-placeholder-count="6"><li style="background:#FFFFFF;border:1px solid #EADFBC;padding:14px 16px"><strong style="display:block;font:600 18px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ u.title }}</strong><span style="display:block;margin-top:4px;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#9A8B62">Date not yet established · {{ u.cat }}</span></li></sc-for>
+</ul>
+</section>
+</sc-if>
+
+<sc-if value="{{ isMilestone }}" hint-placeholder-val="{{ false }}">
+<article style="max-width:760px">
+<p style="margin:0 0 8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><strong style="font:700 15px/1 'Source Sans 3',sans-serif;color:#9A6B09">{{ ms.date }}</strong><span style="font:500 12px/1 'Source Sans 3',sans-serif;color:#7A857F">precision: {{ ms.precision }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ ms.cat }}</span></p>
+<p style="margin:0 0 18px;font:400 19px/1.7 'Source Serif 4',serif;color:#26332E">{{ ms.text }}</p>
+<sc-if value="{{ ms.hasPhoto }}" hint-placeholder-val="{{ false }}"><figure style="margin:0 0 16px"><img src="{{ ms.photo }}" alt="{{ ms.title }}" loading="lazy" style="display:block;width:100%;max-height:420px;object-fit:cover;border:1px solid #EADFBC"><figcaption style="margin-top:6px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ ms.photoCap }}</figcaption></figure></sc-if>
+<p style="margin:0;font:500 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">Source: {{ ms.source }}</p>
+<a href="#hist-milestones" style="display:inline-block;margin-top:18px;font:600 14px/1 'Source Sans 3',sans-serif">← All milestones</a>
+</article>
+</sc-if>
+
+<sc-if value="{{ isConferences }}" hint-placeholder-val="{{ false }}">
+<div data-hi-conf>
+<sc-for list="{{ confs }}" as="c" hint-placeholder-count="15">
+<a href="{{ c.href }}" data-hi-feature="{{ c.featureAttr }}" style="grid-column:{{ c.span }};display:flex;flex-direction:{{ c.dir }};background:{{ c.bg }};color:{{ c.fg }};border:1px solid #EADFBC;border-top:4px solid #C9A227" style-hover="text-decoration:none;box-shadow:0 8px 22px rgba(4,61,50,.1)">
+<span role="img" aria-label="{{ c.alt }}" style="flex:{{ c.imgFlex }};display:grid;place-items:center;aspect-ratio:{{ c.ratio }};background-color:#EEF3F0;background-image:{{ c.img }};background-size:cover;background-position:center;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ c.imgNote }}</span>
+<span style="flex:1;display:flex;flex-direction:column;gap:6px;padding:16px 18px">
+<span style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><strong style="font:600 {{ c.yearSize }}/1 'Cormorant Garamond',serif;color:{{ c.yearColor }}">{{ c.year }}</strong><span style="font:700 11px/1.2 'Source Sans 3',sans-serif;color:{{ c.edColor }};text-align:right">{{ c.edition }}</span></span>
+<span style="font:600 {{ c.citySize }}/1.2 'Source Sans 3',sans-serif">{{ c.city }}</span>
+<span style="font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:{{ c.noteColor }}">{{ c.report }}</span>
+</span>
+</a>
+</sc-for>
+</div>
+<p style="margin:16px 0 0;font:400 13px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">No conference was held in 2020. Edition numbers are shown only where the Council has approved them.</p>
+</sc-if>
+
+<sc-if value="{{ isConference }}" hint-placeholder-val="{{ false }}">
+<article style="max-width:820px">
+<div role="img" aria-label="{{ cf.alt }}" style="width:100%;aspect-ratio:16 / 7;margin:0 0 18px;display:grid;place-items:center;background-color:#EEF3F0;background-image:{{ cf.img }};background-size:cover;background-position:center;border:1px solid #EADFBC;font:500 13px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ cf.imgNote }}</div>
+<p style="margin:0 0 16px;font:600 15px/1.4 'Source Sans 3',sans-serif;color:#1F2A2A">{{ cf.edition }} · {{ cf.city }} · {{ cf.year }}</p>
+<sc-for list="{{ cf.blocks }}" as="b" hint-placeholder-count="4"><section style="margin-bottom:16px"><h2 style="margin:0 0 8px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">{{ b.t }}</h2><div style="background:#FFFFFF;border:1px dashed #D8C79F;padding:12px 14px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ b.e }}</div></section></sc-for>
+<a href="#hist-conferences" style="display:inline-block;margin-top:6px;font:600 14px/1 'Source Sans 3',sans-serif">← All conferences</a>
+</article>
+</sc-if>
+
+<sc-if value="{{ isAnniv }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 22px;background:#FBF4E1;border:1px solid #E8D39A;padding:12px 14px;font:500 14px/1.55 'Source Sans 3',sans-serif;color:#5A4A1C;max-width:86ch">Each publication is listed with its own original wording. Figures such as “30th anniversary” and “31 years” are kept exactly as printed and are not combined or restated.</p>
+<sc-for list="{{ anniv }}" as="y" hint-placeholder-count="3">
+<section style="display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid #EADFBC">
+<strong style="font:600 34px/1 'Cormorant Garamond',serif;color:#9A6B09">{{ y.year }}</strong>
+<ul style="margin:0;padding:0;list-style:none;display:grid;gap:10px">
+<sc-for list="{{ y.items }}" as="p" hint-placeholder-count="1">
+<li style="display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;background:#FFFFFF;border:1px solid #EADFBC;padding:14px">
+<span aria-hidden="true" style="height:96px;background:#F6F1E3;border:1px solid #EADFBC;display:grid;place-items:center;font:500 10.5px/1.3 'Source Sans 3',sans-serif;color:#9A8B62;text-align:center;padding:4px">Cover scan awaited</span>
+<span><span style="display:block;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">{{ p.kind }}</span><strong style="display:block;margin:5px 0 4px;font:600 20px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ p.title }}</strong><span style="display:block;font:400 14px/1.5 'Source Serif 4',serif;color:#33443C">Original wording: <q>{{ p.wording }}</q></span><span style="display:block;margin-top:6px;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ p.note }}</span></span>
+</li>
+</sc-for>
+</ul>
+</section>
+</sc-for>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const CATS = [['all', 'All'], ['conferences', 'Conferences'], ['growth', 'Institutional growth'], ['projects', 'Projects'], ['partnerships', 'Partnerships'], ['recognition', 'Recognition']];
+const CN = Object.fromEntries(CATS);
+const M = [
+  { id: 'founding', date: '3 July 1995', precision: 'day', cat: 'conferences', title: 'Council founded at the first World Malayalee Convention', text: 'WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. (The Chairman’s letter on p17 says 5 July, treated as a typo.)', source: 'By-Laws, Articles XVII and XXIII; WMC records' },
+  { id: 'first-province', date: '1995', precision: 'year', cat: 'growth', title: 'First province formed in Germany, then Austria and London', text: 'Germany formed WMC’s first Province, followed by Austria and London.', source: 'WMC records' },
+  { id: 'journal', date: '1995 onward', precision: 'approximate', cat: 'growth', title: '“World Malayalee Journal” monthly started from Germany', text: 'Chief Editor Jolly Thadathil.', source: 'WMC records' },
+  { id: 'dingden', date: '2002', precision: 'year', cat: 'conferences', title: 'Global Conference at Dingden, Germany', text: 'Delegates came from Japan to America.', source: 'WMC records' },
+  { id: 'gibs', date: '2008', precision: 'year', cat: 'partnerships', title: 'Global Business Summit (GIBS), Cologne', text: 'About ₹500 crore of investment projects for Kerala announced.', source: 'WMC records' },
+  { id: 'altius', date: 'January 2009', precision: 'month', cat: 'projects', title: 'First three-day ALTIUS camp, Trivandrum', text: 'Launch of the youth leadership programme “Globally Competent and Socially Committed”.', source: 'WMC records' },
+  { id: 'split', date: '2010', precision: 'year', cat: 'growth', title: 'A breakaway group formed using the WMC name', text: 'As described in the organisation’s own account.', source: 'WMC records' },
+  { id: 'gc2016', date: '4 August 2016', precision: 'day', cat: 'growth', title: 'General Council meeting, Trivandrum', text: 'Inaugurated by Minister K. Raju; new officers elected and the Sri Lanka conference declared, described as a turning point.', source: 'WMC records' },
+  { id: 'ihmf', date: 'July 2022', precision: 'month', cat: 'growth', title: 'International Health & Medical Forum became active', text: 'Expert database, health tourism portal and free medical camps followed.', source: 'WMC records' },
+  { id: 'youth', date: '2022', precision: 'year', cat: 'growth', title: 'Youth Forum revived through Sharjah Province', text: 'A bottom-up model, aligned to the UN Sustainable Development Goals.', source: 'WMC records' },
+  { id: 'trademark', date: '2022–2026', precision: 'period', cat: 'recognition', title: 'WMC name and logo protected', text: 'Stipulated judgement in Texas confirming ownership; trademarks registered in the USA, Europe, UK, Russia, Oman, UAE, Singapore, Canada, Australia, India, Africa and the Philippines. The Legal Forum won unauthorised-use cases in Ernakulam and Trivandrum (2024–26).', source: 'WMC records' },
+  { id: 'tvm2024', cat: 'conferences', title: '14th Global Biennial Conference, Trivandrum', date: '2–5 August 2024', precision: 'day range', text: 'At the Hyatt Regency with delegates from 45+ countries: 2024–26 office bearers ratified, Karunya Bhavanam keys handed over by CM Pinarayi Vijayan, Wayanad Rehabilitation Fund assurance presented.', source: 'WMC records' },
+  { id: 'anniv30', date: '2025', precision: 'year', cat: 'recognition', title: 'WMC 30th anniversary', text: 'Marked with a mass wedding of 25 couples by the Philadelphia Province at Gandhi Bhavan, 2 October 2025.', source: 'WMC records' },
+  { id: 'india2026', date: 'March–May 2026', precision: 'month range', cat: 'growth', title: 'India Region reorganised', text: 'Provinces formed in Mumbai, Dadra & Nagar Haveli and Daman & Diu, Bangalore, Delhi, Mysuru and Coimbatore (Pollachi and Pune also named).', source: 'WMC records' },
+  { id: 'dallas', date: '21–24 August 2026', precision: 'day range', cat: 'conferences', title: '15th Biennial Global Conference, Dallas', text: 'At the Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA, in the Council’s 30th-anniversary year; the 2026–28 Global Council was elected.', source: 'WMC records; official 2026–28 poster' }
+];
+const UNDATED = [['Community Recovery after the Tsunami, Alappad, Kollam (after 2004)', 'projects'], ['Children’s Heart Surgery Support, Chennai Province', 'projects'], ['Navakerala village adoption, Chennilode and Vilanthara', 'projects'], ['Eye-donation pledge, Limca Book of Records', 'recognition'], ['Health Education and Health Tourism portal, NIMS Hospital MoU', 'partnerships']];
+const IMG = { 1995: '1995-liberty', 1998: '1998-kochi-nets', 2000: '2000-reunion-tower', 2002: '2002-dingden-windmill', 2004: '2004-bab-al-bahrain', 2006: '2006-mattancherry', 2008: '2008-merlion', 2010: '2010-doha-mia', 2012: '2012-hunt-hill-bridge', 2014: '2014-vembanad-houseboat' };
+const MPH = { founding: ['assets/opt/journey/1995-liberty.webp', 'New Jersey, where the Council was founded in 1995'], 'first-province': ['assets/opt/journey/2002-dingden-windmill.webp', 'Germany, home of the first WMC province'], dingden: ['assets/opt/journey/2002-dingden-windmill.webp', 'Dingden, Germany'], gc2016: ['assets/x/gallery/2016/general-council-trivandrum.webp', 'Minister K. Raju inaugurates the General Council, Trivandrum, 4 August 2016'], tvm2024: ['assets/x/gallery/2024/office-bearers-2024-26.webp', 'Global Office Bearers 2024–26, Trivandrum'], anniv30: ['assets/x/gallery/regions/philadelphia-wedding-p115.webp', 'Mass wedding of 25 couples at Gandhi Bhavan, 2 October 2025'], dallas: ['assets/x/journey/2026-wyndham-dfw.webp', 'Wyndham DFW Airport, Dallas, venue of the 15th conference'], altius: ['assets/x/journey/2024-napier-museum.webp', 'Thiruvananthapuram'], trademark: ['', ''] };
+const CONF = [[1995, 'New Jersey, USA', '1st · July 1995 · WMC formed on its final day'], [1998, 'Kochi, India', '2nd · January 1998'], [2000, 'Dallas, USA', '3rd'], [2002, 'Dingden, Germany', '4th · delegates from Japan to America'], [2004, 'Bahrain', '5th'], [2006, 'Kochi, India', '6th'], [2008, 'Singapore', '7th · same year: GIBS, Cologne'], [2010, 'Doha, Qatar', '8th'], [2012, 'Dallas, USA', '9th'], [2014, 'Kumarakom, India', '10th'], [2016, 'Colombo, Sri Lanka', '11th · declared at the 4 Aug 2016 General Council'], [2018, 'Bonn, Germany', '12th · August 2018 · “Dr. George Sudarshan Nagar”'], [2022, 'Bahrain', '13th · no conference in 2020'], [2024, 'Thiruvananthapuram, India', '14th · 2–5 Aug 2024 · Hyatt Regency · delegates from 45+ countries'], [2026, 'Dallas, USA', '15th · 21–24 Aug 2026 · Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062 · 30th anniversary']];
+const ANNIV = [
+  { year: 2026, items: [{ kind: 'WMC records', title: '15th Biennial Global Conference Souvenir, Dallas', wording: 'Celebrating 31 Years of Community Service', note: 'Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony' }] },
+  { year: 2025, items: [{ kind: 'Commemorative material', title: 'Anniversary publication, 2025', wording: '30th anniversary', note: 'Wording as printed · publisher and copy: need data from WMC' }] },
+  { year: 1995, items: [{ kind: 'Convention programme', title: 'First World Malayalee Convention, New Jersey', wording: 'To be transcribed from the original', note: 'Need data from WMC from the founding records' }] }
+];
+
+class Component extends DCLogic {
+  state = { page: 'milestones', id: '', cat: 'all' };
+  sync() { const h = (location.hash || '').slice(1); let m;
+    if ((m = h.match(/^hist-m-(.+)$/))) this.setState({ page: 'milestone', id: m[1] });
+    else if ((m = h.match(/^hist-c-(\d{4})$/))) this.setState({ page: 'conference', id: m[1] });
+    else if (h === 'hist-conferences') this.setState({ page: 'conferences' });
+    else if (h === 'hist-anniversary') this.setState({ page: 'anniv' });
+    else if (h === 'hist-milestones') this.setState({ page: 'milestones' }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  renderVals() {
+    const st = this.state, pg = st.page;
+    const list = M.filter(m => st.cat === 'all' || m.cat === st.cat);
+    const ms0 = M.find(m => m.id === st.id) || M[0]; const mp = MPH[ms0.id] || ['', '']; const ms = Object.assign({}, ms0, { photo: mp[0], photoCap: mp[1], hasPhoto: !!mp[0] });
+    const cf = CONF.find(c => String(c[0]) === st.id) || CONF[CONF.length - 1];
+    const tabOn = (k) => (k === 'milestones' && (pg === 'milestones' || pg === 'milestone')) || (k === 'conferences' && (pg === 'conferences' || pg === 'conference')) || (k === 'anniv' && pg === 'anniv');
+    const IMG2 = { 2016: 'assets/x/journey/2016-colombo-parliament.webp', 2018: 'assets/x/journey/2018-bonn-town-hall.webp', 2022: 'assets/x/journey/2022-bahrain-wtc.webp', 2024: 'assets/x/journey/2024-napier-museum.webp', 2026: 'assets/x/journey/2026-wyndham-dfw.webp' };
+    const img = (y) => IMG[y] ? "url('assets/opt/journey/" + IMG[y] + ".webp')" : IMG2[y] ? "url('" + IMG2[y] + "')" : 'none';
+    const T = { milestones: ['Milestones since 1995', 'Meaningful firsts, launches, achievements and organisational changes, each with its source.'], milestone: [ms.title, ''], conferences: ['Global Conferences', 'Every Biennial Global Conference since the founding convention in 1995.'], conference: [cf[1] + ', ' + cf[0], ''], anniv: ['Anniversary Archives', 'Souvenirs and commemorative publications, by year, in their original wording.'] }[pg];
+    return {
+      title: T[0], lede: T[1], crumb: pg === 'milestone' ? ' · Milestone' : pg === 'conference' ? ' · Conference' : '',
+      tabs: [['#hist-milestones', 'Milestones', 'milestones'], ['#hist-conferences', 'Global Conferences', 'conferences'], ['#hist-anniversary', 'Anniversary Archives', 'anniv']].map(([href, label, k]) => ({ href, label, bar: tabOn(k) ? '#C9A227' : 'transparent', color: tabOn(k) ? '#043D32' : '#5E6F67' })),
+      isMilestones: pg === 'milestones', isMilestone: pg === 'milestone', isConferences: pg === 'conferences', isConference: pg === 'conference', isAnniv: pg === 'anniv',
+      cats: CATS.map(([k, l]) => { const on = st.cat === k; return { label: l, n: k === 'all' ? M.length : M.filter(m => m.cat === k).length, go: () => this.setState({ cat: k }), bg: on ? '#043D32' : '#FFFFFF', fg: on ? '#FFFFFF' : '#043D32', border: on ? '#043D32' : '#E3DCC8' }; }),
+      milestones: list.map(m => Object.assign({}, m, { cat: CN[m.cat], flag: !!m.flag, href: '#hist-m-' + m.id })), noMilestones: list.length === 0,
+      undated: UNDATED.map(([title, c]) => ({ title, cat: CN[c] })),
+      ms: Object.assign({}, ms, { cat: CN[ms.cat] }),
+      confs: CONF.map(([y, city, ed]) => { const big = y === 2026; return { year: y, city, edition: big ? (ed + ' · Current') : (ed || ''), href: '#hist-c-' + y, img: img(y), imgNote: IMG[y] ? '' : 'Photograph being collected', alt: city + ' ' + y, report: big ? 'Report and photographs being collected' : 'Report being collected', span: big ? '1 / -1' : 'auto', dir: big ? 'row' : 'column', featureAttr: big ? 'yes' : 'no', imgFlex: big ? '1.3' : 'none', ratio: big ? '16 / 8' : '16 / 9', bg: big ? '#043D32' : '#FFFFFF', fg: big ? '#FFFFFF' : '#1F2A2A', yearSize: big ? '56px' : '34px', yearColor: big ? '#E8C76A' : '#9A6B09', citySize: big ? '22px' : '15px', edColor: big ? '#E8C76A' : '#0B624A', noteColor: big ? '#C6D6CD' : '#9A8B62' }; }),
+      cf: { year: cf[0], city: cf[1], edition: cf[2] || 'Biennial conference (edition number to be approved)', img: img(cf[0]), imgNote: IMG[cf[0]] ? '' : 'Photograph being collected', alt: cf[1] + ' ' + cf[0], blocks: [{ t: 'Report', e: 'Report being collected.' }, { t: 'Officers elected', e: 'To be added from the authenticated archive.' }, { t: 'Photographs', e: 'Album being collected, published only with consent and credit.' }, { t: 'Souvenir and documents', e: 'To be added once a copy is received.' }] },
+      anniv: ANNIV
+    };
+  }
+}
+</script>
+</body>
+</html>

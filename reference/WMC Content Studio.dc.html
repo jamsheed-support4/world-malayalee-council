@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-cms.js"></script>
+<style>
+body{margin:0;background:#F6F4EE;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09}
+[data-embedded="yes"] [data-cs-head]{display:none}
+[data-cs]{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start}
+[data-crow]{display:grid;grid-template-columns:96px minmax(220px,2fr) 150px minmax(130px,1fr) 128px 150px;column-gap:14px;align-items:center}
+@media (max-width:980px){[data-cs]{grid-template-columns:minmax(0,1fr)}[data-cs-side]{position:static !important}}
+</style>
+</helmet>
+
+<div data-embedded="{{ embedded }}" style="min-height:100vh;background:#F6F4EE">
+<header data-cs-head style="background:#043D32;color:#EEF3F0">
+<div style="max-width:1480px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+<span style="font:700 22px/1 'Cormorant Garamond',serif;color:#FAF4E2">WMC Content Studio</span>
+<span style="font:500 12px/1 'Source Sans 3',sans-serif;color:#9FB8AC;border-left:1px solid rgba(250,244,226,.25);padding-left:16px">Authorised editorial team</span>
+<a href="WMC Landing Page.dc.html" style="margin-left:auto;color:#FAF4E2;font:600 13.5px/1 'Source Sans 3',sans-serif">Back to website</a>
+</div>
+</header>
+<div data-cs-head style="height:6px;background:#C9A227"></div>
+
+<sc-if value="{{ notAuthed }}" hint-placeholder-val="{{ true }}">
+<main style="min-height:72vh;display:grid;place-items:center;padding:48px 20px">
+<div style="width:100%;max-width:760px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px">
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;border-top:6px solid #C9A227;box-shadow:0 18px 44px rgba(4,61,50,.10);padding:30px 28px">
+<p style="margin:0 0 6px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Staff sign-in</p>
+<h1 style="margin:0 0 8px;font:700 34px/1.05 'Cormorant Garamond',serif;color:#043D32">Content Studio</h1>
+<p style="margin:0 0 18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Update news, events, leaders, provinces, forums, projects, images and documents. What you can do depends on your role.</p>
+<form onSubmit="{{ doLogin }}" style="display:grid;gap:14px">
+<label style="display:block"><span style="display:block;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;margin:0 0 7px">User ID</span><input value="{{ uid }}" onInput="{{ onUid }}" autocomplete="username" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:13px 14px;font:400 15px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+<label style="display:block"><span style="display:block;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;margin:0 0 7px">Password</span><input type="password" value="{{ pwd }}" onInput="{{ onPwd }}" autocomplete="current-password" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:13px 14px;font:400 15px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+<sc-if value="{{ hasLoginErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ loginErr }}</p></sc-if>
+<button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:15px 22px;font:600 15px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Sign in</button>
+</form>
+</div>
+<div style="background:#FBF4E1;border:1px dashed #D8C79F;padding:22px 22px">
+<p style="margin:0 0 4px;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.12em;text-transform:uppercase">Test accounts · prototype only</p>
+<p style="margin:0 0 14px;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">Pick one to fill the form. Sign in as each role to walk an item through the workflow.</p>
+<sc-for list="{{ testUsers }}" as="u" hint-placeholder-count="3">
+<button onClick="{{ u.pick }}" style="display:block;width:100%;text-align:left;background:{{ u.bg }};border:1px solid #E6D9AE;border-radius:6px;padding:12px 14px;margin:0 0 8px;cursor:pointer;font:inherit" style-hover="background:#FFFFFF">
+<span style="display:flex;justify-content:space-between;gap:8px;font:700 14px/1.2 'Source Sans 3',sans-serif;color:#043D32">{{ u.name }}<span style="font:600 11px/1 'Source Sans 3',sans-serif;color:{{ u.roleColor }};background:{{ u.roleBg }};border-radius:999px;padding:4px 8px">{{ u.role }}</span></span>
+<span style="display:block;margin-top:5px;font:500 12.5px/1.45 'Source Sans 3',sans-serif;color:#33443C">{{ u.id }} · {{ u.pwd }}</span>
+<span style="display:block;margin-top:3px;font:400 12px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ u.does }}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</main>
+</sc-if>
+
+<sc-if value="{{ authed }}" hint-placeholder-val="{{ false }}">
+<main style="max-width:1480px;margin:0 auto;padding:22px 28px 56px">
+<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;font:500 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">
+<span>Signed in as <strong style="color:#043D32">{{ me.name }}</strong></span>
+<span style="font:600 11px/1 'Source Sans 3',sans-serif;color:{{ me.roleColor }};background:{{ me.roleBg }};border-radius:999px;padding:5px 9px;text-transform:uppercase;letter-spacing:.08em">{{ me.role }}</span>
+<button onClick="{{ doLogout }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:8px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">Switch user / sign out</button>
+</div>
+
+<div data-cs>
+<aside data-cs-side style="position:sticky;top:16px;display:grid;gap:14px">
+<nav style="background:#FFFFFF;border:1px solid #E3DCC8;padding:8px 0">
+<button onClick="{{ goQueue }}" style="display:flex;justify-content:space-between;align-items:center;width:100%;border:0;border-left:3px solid {{ queueAccent }};background:{{ queueBg }};padding:12px 16px;font:700 14px/1.2 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer;text-align:left">My queue<span style="font:700 12px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#E5177E;border-radius:999px;padding:4px 8px">{{ queueCount }}</span></button>
+<p style="margin:10px 16px 6px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Content</p>
+<sc-for list="{{ typeNav }}" as="n" hint-placeholder-count="8">
+<button onClick="{{ n.go }}" style="display:flex;justify-content:space-between;align-items:center;width:100%;border:0;border-left:3px solid {{ n.accent }};background:{{ n.bg }};padding:10px 16px;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer;text-align:left" style-hover="background:#FFFDF8">{{ n.label }}<span style="font:600 12px/1 'Source Sans 3',sans-serif;color:#7A857F">{{ n.count }}</span></button>
+</sc-for>
+<p style="margin:10px 16px 6px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Governance</p>
+<button onClick="{{ goRoles }}" style="display:block;width:100%;border:0;border-left:3px solid {{ rolesAccent }};background:{{ rolesBg }};padding:10px 16px;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer;text-align:left">Roles and publishing rules</button>
+<sc-if value="{{ canLogs }}" hint-placeholder-val="{{ false }}"><button onClick="{{ goActivity }}" style="display:block;width:100%;border:0;border-left:3px solid {{ actAccent }};background:{{ actBg }};padding:10px 16px;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer;text-align:left">Activity log</button></sc-if>
+<button onClick="{{ goTeam }}" style="display:block;width:100%;border:0;border-left:3px solid {{ teamAccent }};background:{{ teamBg }};padding:10px 16px;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer;text-align:left">Team and roles</button>
+<sc-if value="{{ canLaunch }}" hint-placeholder-val="{{ false }}"><button onClick="{{ goLaunch }}" style="display:block;width:100%;border:0;border-left:3px solid {{ launchAccent }};background:{{ launchBg }};padding:10px 16px;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#1F2A2A;cursor:pointer;text-align:left">Launch readiness</button></sc-if>
+</nav>
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;border-top:3px solid {{ me.roleColor }};padding:14px 16px">
+<p style="margin:0 0 8px;display:flex;justify-content:space-between;align-items:center;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Your access<span style="color:{{ me.roleColor }};background:{{ me.roleBg }};border-radius:999px;padding:4px 8px;letter-spacing:.06em">{{ me.roleLabel }}</span></p>
+<ul style="margin:0 0 8px;padding:0;list-style:none">
+<sc-for list="{{ myCan }}" as="x" hint-placeholder-count="4"><li style="display:flex;gap:8px;font:500 13px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A;padding:2px 0"><span style="color:#1F5B34;font-weight:700">✓</span>{{ x }}</li></sc-for>
+</ul>
+<ul style="margin:0;padding:8px 0 0;list-style:none;border-top:1px dashed #EADFBC">
+<sc-for list="{{ myCant }}" as="x" hint-placeholder-count="3"><li style="display:flex;gap:8px;font:400 12.5px/1.45 'Source Sans 3',sans-serif;color:#8C968F;padding:2px 0"><span>-</span>{{ x }}</li></sc-for>
+</ul>
+</div>
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;padding:14px 16px">
+<p style="margin:0 0 8px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Publishing SOP</p>
+<ol style="margin:0;padding:0 0 0 18px;font:500 13px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>Draft · author</li><li>Verification · reviewer</li><li>Approval · publisher</li><li>Publish now or schedule</li><li>Review, expire or archive</li>
+</ol>
+</div>
+<sc-if value="{{ canSeedR }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ seed }}" style="border:1px dashed #C9A227;background:#FFFDF8;border-radius:5px;padding:11px 14px;font:600 13px/1 'Source Sans 3',sans-serif;color:#7C5A00;cursor:pointer">Load test content</button>
+</sc-if>
+<sc-if value="{{ hasDemoR }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ clearDemo }}" style="border:1px dashed #C9A227;background:#FFFDF8;border-radius:5px;padding:11px 14px;font:600 13px/1 'Source Sans 3',sans-serif;color:#7C5A00;cursor:pointer">Remove test content</button>
+</sc-if>
+</aside>
+
+<section style="min-width:0">
+<sc-if value="{{ vActivity }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;gap:14px">
+<div style="display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap">
+<div style="flex:1 1 380px"><h1 style="margin:0 0 6px;font:700 36px/1.05 'Cormorant Garamond',serif;color:#043D32">Activity log</h1>
+<p style="margin:0;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Everything every role has done: content changes, verifications, approvals, team changes and sign-ins. Visible only to the website owner and administrators. Entries cannot be edited or deleted.</p></div>
+<button onClick="{{ actDownload }}" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:12px 16px;font:600 13.5px/1 'Source Sans 3',sans-serif;cursor:pointer">Download (.csv)</button>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<sc-for list="{{ actSummary }}" as="r" hint-placeholder-count="5"><button onClick="{{ r.go }}" style="display:flex;align-items:center;gap:8px;border:1px solid #E3DCC8;background:#FFFFFF;border-radius:999px;padding:7px 12px;cursor:pointer;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#1F2A2A"><span style="color:{{ r.rc }};background:{{ r.rb }};border-radius:999px;padding:3px 7px;font-size:11px">{{ r.label }}</span>{{ r.n }}</button></sc-for>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#FFFFFF;border:1px solid #E3DCC8;padding:12px 14px">
+<input type="search" value="{{ aq }}" onInput="{{ onAq }}" placeholder="Search action, note or item" style="flex:1 1 220px;min-width:0;border:1px solid #D9E3DC;border-radius:6px;padding:9px 11px;font:400 13.5px/1.2 'Source Sans 3',sans-serif">
+<select value="{{ ap }}" onChange="{{ onAp }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 13.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><sc-for list="{{ apOpts }}" as="o" hint-placeholder-count="4"><option value="{{ o.v }}">{{ o.l }}</option></sc-for></select>
+<select value="{{ ar }}" onChange="{{ onAr }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 13.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="all">All roles</option><option value="author">Author</option><option value="reviewer">Reviewer</option><option value="publisher">Publisher</option><option value="admin">Administrator</option><option value="owner">Website owner</option><option value="system">System</option></select>
+<select value="{{ ak }}" onChange="{{ onAk }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 13.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="all">All activity</option><option value="content">Content</option><option value="team">Team and roles</option><option value="access">Sign-ins</option></select>
+<select value="{{ ad }}" onChange="{{ onAd }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 13.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="all">Any time</option><option value="today">Today</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select>
+<button onClick="{{ actReset }}" style="border:0;background:transparent;font:600 13px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer;text-decoration:underline">Clear</button>
+<span style="margin-left:auto;font:500 12.5px/1 'Source Sans 3',sans-serif;color:#7A857F">{{ actCount }}</span>
+</div>
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;overflow-x:auto">
+<div style="min-width:900px">
+<div style="display:grid;grid-template-columns:150px minmax(150px,1fr) 130px 90px minmax(240px,2fr) minmax(200px,1.4fr);column-gap:12px;padding:10px 16px;background:#FBF9F3;border-bottom:1px solid #EFE9DA;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase"><span>Time</span><span>Person</span><span>Role</span><span>Type</span><span>Action</span><span>Item</span></div>
+<sc-if value="{{ actEmpty }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:26px 16px;text-align:center;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">No activity matches these filters.</p></sc-if>
+<sc-for list="{{ actRows }}" as="a" hint-placeholder-count="6">
+<div style="display:grid;grid-template-columns:150px minmax(150px,1fr) 130px 90px minmax(240px,2fr) minmax(200px,1.4fr);column-gap:12px;align-items:start;padding:10px 16px;border-bottom:1px solid #F1ECDD;font:400 13px/1.45 'Source Sans 3',sans-serif">
+<span style="color:#5E6F67">{{ a.when }}</span>
+<span style="font-weight:600;color:#1F2A2A">{{ a.who }}</span>
+<span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:{{ a.rc }};background:{{ a.rb }};border-radius:999px;padding:4px 8px">{{ a.roleLabel }}</span></span>
+<span style="color:#5E6F67">{{ a.kind }}</span>
+<span style="color:#1F2A2A">{{ a.action }}<span style="display:block;color:#5E6F67">{{ a.note }}</span></span>
+<span style="color:#5E6F67;word-break:break-word">{{ a.item }}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</div>
+</sc-if>
+<sc-if value="{{ vTeam }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;gap:18px">
+<div>
+<h1 style="margin:0 0 6px;font:700 36px/1.05 'Cormorant Garamond',serif;color:#043D32">Team and roles</h1>
+<p style="margin:0;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:80ch">Give each person one role: Author writes, Reviewer verifies, Publisher approves. Keep at least one active person in each role so nothing gets stuck. Only an administrator can add people or change roles.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px">
+<sc-for list="{{ roleCards }}" as="r" hint-placeholder-count="4">
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;border-top:3px solid {{ r.color }};padding:14px 16px">
+<p style="margin:0 0 6px;display:flex;justify-content:space-between;align-items:center"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:{{ r.color }};background:{{ r.bg }};border-radius:999px;padding:4px 8px;text-transform:uppercase;letter-spacing:.08em">{{ r.label }}</span><span style="font:700 22px/1 'Source Sans 3',sans-serif;color:#043D32">{{ r.n }}</span></p>
+<p style="margin:6px 0 0;font:400 12.5px/1.45 'Source Sans 3',sans-serif;color:#5E6F67">{{ r.does }}</p>
+<p style="margin:6px 0 0;font:600 12px/1.3 'Source Sans 3',sans-serif;color:#A2270F">{{ r.warn }}</p>
+</div>
+</sc-for>
+</div>
+
+<sc-if value="{{ isAdmin }}" hint-placeholder-val="{{ false }}">
+<form onSubmit="{{ addUser }}" style="background:#FFFFFF;border:1px solid #E3DCC8;border-top:4px solid #C9A227;padding:18px 20px">
+<h2 style="margin:0 0 12px;font:700 22px/1.1 'Cormorant Garamond',serif;color:#043D32">Add a team member</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end">
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Full name *</span><input value="{{ nuName }}" onInput="{{ onNuName }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px 12px;font:400 14.5px/1.2 'Source Sans 3',sans-serif"></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">User ID (email) *</span><input type="email" value="{{ nuId }}" onInput="{{ onNuId }}" placeholder="name@worldmalayaleecouncil.org" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px 12px;font:400 14.5px/1.2 'Source Sans 3',sans-serif"></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Role *</span><select value="{{ nuRole }}" onChange="{{ onNuRole }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:10px 12px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="author">Author</option><option value="reviewer">Reviewer</option><option value="publisher">Publisher</option><option value="admin">Administrator</option>{{ ownerOpt }}</select></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Temporary password *</span><span style="display:flex;gap:6px"><input value="{{ nuPwd }}" onInput="{{ onNuPwd }}" style="flex:1;min-width:0;border:1px solid #D9E3DC;border-radius:6px;padding:10px 12px;font:500 14px/1.2 ui-monospace,Menlo,monospace"><button type="button" onClick="{{ genPwd }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:6px;padding:0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">New</button></span></label>
+</div>
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px">
+<button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:12px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Create account</button>
+<span style="font:400 12.5px/1.45 'Source Sans 3',sans-serif;color:#7A857F">Share the temporary password privately. In the live system the person sets their own password on first sign-in.</span>
+</div>
+<sc-if value="{{ hasTeamMsg }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:12px 0 0;font:600 13.5px/1.45 'Source Sans 3',sans-serif;color:{{ teamMsgColor }}">{{ teamMsg }}</p></sc-if>
+</form>
+</sc-if>
+<sc-if value="{{ notAdmin }}" hint-placeholder-val="{{ true }}">
+<p style="margin:0;font:500 13.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67;background:#FFFFFF;border:1px dashed #D8C79F;padding:12px 14px">You can see the team. Sign in as an administrator (test account admin@wmc.test) to add people or change roles.</p>
+</sc-if>
+
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;overflow-x:auto">
+<div style="min-width:860px">
+<div style="display:grid;grid-template-columns:minmax(180px,1.2fr) minmax(220px,1.4fr) 170px 120px minmax(200px,1.2fr);column-gap:14px;padding:10px 16px;background:#FBF9F3;border-bottom:1px solid #EFE9DA;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase"><span>Name</span><span>User ID</span><span>Role</span><span>Status</span><span>Actions</span></div>
+<sc-for list="{{ team }}" as="u" hint-placeholder-count="4">
+<div style="display:grid;grid-template-columns:minmax(180px,1.2fr) minmax(220px,1.4fr) 170px 120px minmax(200px,1.2fr);column-gap:14px;align-items:center;padding:11px 16px;border-bottom:1px solid #F1ECDD;font:400 13.5px/1.4 'Source Sans 3',sans-serif;opacity:{{ u.op }}">
+<span><strong style="color:#1F2A2A">{{ u.name }}</strong><span style="display:block;font-size:11.5px;color:#7A857F">{{ u.meta }}</span></span>
+<span style="word-break:break-all;color:#33443C">{{ u.id }}</span>
+<span><sc-if value="{{ u.canEdit }}" hint-placeholder-val="{{ false }}"><select value="{{ u.role }}" onChange="{{ u.setRole }}" style="border:1px solid #D9E3DC;border-radius:5px;padding:7px 8px;font:500 13px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="author">Author</option><option value="reviewer">Reviewer</option><option value="publisher">Publisher</option><option value="admin">Administrator</option></select></sc-if><sc-if value="{{ u.readOnly }}" hint-placeholder-val="{{ true }}"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:{{ u.rc }};background:{{ u.rb }};border-radius:999px;padding:5px 9px;text-transform:uppercase;letter-spacing:.06em">{{ u.roleLabel }}</span></sc-if></span>
+<span style="font:600 12.5px/1 'Source Sans 3',sans-serif;color:{{ u.sc }}">{{ u.status }}</span>
+<span style="display:flex;gap:8px;flex-wrap:wrap"><sc-if value="{{ u.canEdit }}" hint-placeholder-val="{{ false }}"><button onClick="{{ u.toggle }}" style="border:1px solid {{ u.tBorder }};background:#FFFFFF;border-radius:5px;padding:7px 10px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:{{ u.tColor }};cursor:pointer">{{ u.toggleLabel }}</button><button onClick="{{ u.reset }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:7px 10px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">Reset password</button></sc-if></span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="background:#FFFFFF;border:1px solid #E3DCC8;padding:16px 18px">
+<h2 style="margin:0 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Access changes</h2>
+<sc-if value="{{ noUserLog }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font:400 13.5px/1.5 'Source Sans 3',sans-serif;color:#7A857F">No changes yet.</p></sc-if>
+<sc-for list="{{ userLog }}" as="l" hint-placeholder-count="3">
+<p style="margin:0;padding:7px 0;border-bottom:1px solid #F3EFE4;font:400 13.5px/1.45 'Source Sans 3',sans-serif;color:#33443C"><span style="color:#7A857F">{{ l.when }} · {{ l.by }}, </span> {{ l.action }}</p>
+</sc-for>
+</section>
+</div>
+</sc-if>
+<sc-if value="{{ vLaunch }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FFFFFF;border:1px solid #E3DCC8">
+<dc-import name="WMC Launch Readiness" embedded="{{ true }}" hint-size="100%,900px"></dc-import>
+</div>
+</sc-if>
+<sc-if value="{{ vRoles }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;padding:24px 26px">
+<h1 style="margin:0 0 8px;font:700 34px/1.05 'Cormorant Garamond',serif;color:#043D32">Roles and publishing rules</h1>
+<p style="margin:0 0 20px;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67;max-width:74ch">Author, reviewer and publisher are separate people. Nobody can verify or publish their own work, and anything not fully verified stays in draft.</p>
+<div style="overflow-x:auto">
+<div style="min-width:640px;display:grid;grid-template-columns:minmax(220px,1.6fr) repeat(3,minmax(110px,1fr));border:1px solid #EFE9DA">
+<span style="padding:10px 12px;background:#FBF9F3;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;text-transform:uppercase;letter-spacing:.08em">Action</span>
+<span style="padding:10px 12px;background:#FBF9F3;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;text-transform:uppercase;letter-spacing:.08em">Author</span>
+<span style="padding:10px 12px;background:#FBF9F3;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;text-transform:uppercase;letter-spacing:.08em">Reviewer</span>
+<span style="padding:10px 12px;background:#FBF9F3;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;text-transform:uppercase;letter-spacing:.08em">Publisher</span>
+<sc-for list="{{ matrix }}" as="m" hint-placeholder-count="9">
+<span style="padding:10px 12px;border-top:1px solid #F1ECDD;font:500 14px/1.35 'Source Sans 3',sans-serif">{{ m.action }}</span>
+<span style="padding:10px 12px;border-top:1px solid #F1ECDD;font:700 14px/1 'Source Sans 3',sans-serif;color:{{ m.aC }}">{{ m.a }}</span>
+<span style="padding:10px 12px;border-top:1px solid #F1ECDD;font:700 14px/1 'Source Sans 3',sans-serif;color:{{ m.rC }}">{{ m.r }}</span>
+<span style="padding:10px 12px;border-top:1px solid #F1ECDD;font:700 14px/1 'Source Sans 3',sans-serif;color:{{ m.pC }}">{{ m.p }}</span>
+</sc-for>
+</div>
+</div>
+<ul style="margin:20px 0 0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>Every save creates a version. Any earlier version can be restored as a new draft.</li>
+<li>Scheduled items go live automatically at their publication time and come down at their expiry time.</li>
+<li>Editing live content: the author opens the live item and chooses “Edit live content”. A copy is created as a draft; the live version stays on the website until the update is verified and approved, then the update replaces it automatically.</li>
+<li>Urgent corrections: a publisher can unpublish an item immediately; it returns to draft for fixing.</li>
+<li>Archived content is removed from the website but kept with its full history.</li>
+</ul>
+</div>
+</sc-if>
+
+<sc-if value="{{ vList }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:14px">
+<div style="flex:1 1 360px;min-width:0">
+<h1 style="margin:0 0 4px;font:700 36px/1.05 'Cormorant Garamond',serif;color:#043D32">{{ listTitle }}</h1>
+<p style="margin:0;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ listSub }}</p>
+</div>
+<sc-if value="{{ canCreate }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ createNew }}" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:13px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">+ New {{ singular }}</button>
+</sc-if>
+</div>
+<sc-if value="{{ listReadOnly }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 12px;font:500 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67;background:#FFFFFF;border:1px dashed #D8C79F;padding:10px 12px">{{ listReadOnlyText }}</p></sc-if>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px">
+<sc-for list="{{ statusTabs }}" as="s" hint-placeholder-count="8">
+<button onClick="{{ s.go }}" style="border:1px solid {{ s.border }};background:{{ s.bg }};color:{{ s.color }};border-radius:999px;padding:8px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ s.label }} · {{ s.n }}</button>
+</sc-for>
+<input type="search" value="{{ q }}" onInput="{{ onQ }}" placeholder="Search title or ID" style="margin-left:auto;flex:0 1 260px;min-width:0;border:1px solid #D9E3DC;border-radius:6px;padding:9px 12px;font:400 14px/1 'Source Sans 3',sans-serif;background:#FFFFFF">
+</div>
+<div style="background:#FFFFFF;border:1px solid #E3DCC8;overflow-x:auto">
+<div style="min-width:920px">
+<div data-crow style="padding:10px 16px;background:#FBF9F3;border-bottom:1px solid #EFE9DA;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase">
+<span>ID</span><span>Title</span><span>Stage</span><span>Author</span><span>Updated</span><span>Live window</span>
+</div>
+<sc-if value="{{ listEmpty }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;padding:34px 18px;text-align:center;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">{{ emptyText }}</p>
+</sc-if>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+<div data-crow onClick="{{ r.open }}" style="padding:12px 16px;border-bottom:1px solid #F1ECDD;border-left:3px solid {{ r.accent }};cursor:pointer;font:400 13.5px/1.35 'Source Sans 3',sans-serif" style-hover="background:#FFFDF8">
+<span style="font:700 12.5px/1.2 'Source Sans 3',sans-serif;color:#043D32">{{ r.id }}</span>
+<span style="min-width:0"><span style="display:block;font-weight:600;color:#1F2A2A;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ r.title }}</span><span style="display:block;font-size:12px;color:#7A857F">{{ r.typeLabel }} · v{{ r.v }}</span></span>
+<span><span style="display:inline-block;font:600 11.5px/1 'Source Sans 3',sans-serif;color:{{ r.sc }};background:{{ r.sb }};border-radius:999px;padding:5px 9px;white-space:nowrap">{{ r.status }}</span><span style="display:block;margin-top:4px;font-size:11.5px;color:#A2270F">{{ r.flag }}</span></span>
+<span style="font-size:12.5px;color:#5E6F67">{{ r.author }}</span>
+<span style="font-size:12.5px;color:#5E6F67">{{ r.updated }}</span>
+<span style="font-size:12px;color:#5E6F67">{{ r.window }}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</section>
+</div>
+</main>
+
+<sc-if value="{{ hasSel }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeSel }}" style="position:fixed;inset:0;z-index:150;background:rgba(4,35,29,.35)"></div>
+<aside role="dialog" aria-label="Edit content" style="position:fixed;top:0;right:0;bottom:0;z-index:151;width:min(760px,100%);background:#FFFFFF;border-left:4px solid #C9A227;box-shadow:-18px 0 44px rgba(0,0,0,.18);display:flex;flex-direction:column">
+<div style="padding:16px 24px 12px;border-bottom:1px solid #EFE9DA">
+<div style="display:flex;align-items:flex-start;gap:12px">
+<div style="flex:1;min-width:0">
+<p style="margin:0 0 4px;font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">{{ sel.typeLabel }} · {{ sel.id }}</p>
+<h2 style="margin:0;font:700 26px/1.12 'Cormorant Garamond',serif;color:#043D32;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ sel.title }}</h2>
+</div>
+<span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:{{ sel.sc }};background:{{ sel.sb }};border-radius:999px;padding:6px 10px;white-space:nowrap">{{ sel.status }}</span>
+<button onClick="{{ closeSel }}" aria-label="Close" style="border:0;background:transparent;width:34px;height:34px;font:400 26px/1 'Source Sans 3',sans-serif;color:#5E6F67;cursor:pointer">×</button>
+</div>
+<ol style="margin:14px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px">
+<sc-for list="{{ steps }}" as="g" hint-placeholder-count="5">
+<li style="border-top:3px solid {{ g.bar }};padding-top:6px;font:600 11.5px/1.25 'Source Sans 3',sans-serif;color:{{ g.color }}">{{ g.label }}<span style="display:block;font-weight:400;font-size:11px;color:#7A857F">{{ g.who }}</span></li>
+</sc-for>
+</ol>
+<div style="display:flex;gap:4px;margin-top:14px;border-bottom:1px solid #EFE9DA;margin-bottom:-13px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<button onClick="{{ t.go }}" style="border:0;border-bottom:3px solid {{ t.bar }};background:transparent;padding:10px 12px;font:600 13.5px/1 'Source Sans 3',sans-serif;color:{{ t.color }};cursor:pointer">{{ t.label }}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="flex:1;overflow-y:auto;padding:20px 24px">
+<sc-if value="{{ readOnly }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 16px;font:500 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67;background:#F6F4EE;border:1px solid #E3DCC8;padding:10px 12px">{{ readOnlyWhy }}</p>
+</sc-if>
+
+<sc-if value="{{ tContent }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;gap:16px">
+<sc-for list="{{ fields }}" as="f" hint-placeholder-count="5">
+<div>
+<label style="display:block;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32;margin:0 0 7px">{{ f.label }}{{ f.req }}</label>
+<sc-if value="{{ f.isText }}" hint-placeholder-val="{{ true }}"><input value="{{ f.value }}" onInput="{{ f.onInput }}" disabled="{{ f.disabled }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:11px 12px;font:400 15px/1.3 'Source Sans 3',sans-serif;background:{{ f.bg }};color:#14231D"></sc-if>
+<sc-if value="{{ f.isDate }}" hint-placeholder-val="{{ false }}"><input type="date" value="{{ f.value }}" onInput="{{ f.onInput }}" disabled="{{ f.disabled }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px 12px;font:400 15px/1.2 'Source Sans 3',sans-serif;background:{{ f.bg }}"></sc-if>
+<sc-if value="{{ f.isDateTime }}" hint-placeholder-val="{{ false }}"><input type="datetime-local" value="{{ f.value }}" onInput="{{ f.onInput }}" disabled="{{ f.disabled }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px 12px;font:400 15px/1.2 'Source Sans 3',sans-serif;background:{{ f.bg }}"></sc-if>
+<sc-if value="{{ f.isArea }}" hint-placeholder-val="{{ false }}"><textarea rows="{{ f.rows }}" value="{{ f.value }}" onInput="{{ f.onInput }}" disabled="{{ f.disabled }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:11px 12px;font:400 15px/1.55 'Source Sans 3',sans-serif;background:{{ f.bg }};resize:vertical"></textarea></sc-if>
+<sc-if value="{{ f.isSelect }}" hint-placeholder-val="{{ false }}"><select value="{{ f.value }}" onChange="{{ f.onInput }}" disabled="{{ f.disabled }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:11px 12px;font:400 15px/1.2 'Source Sans 3',sans-serif;background:{{ f.bg }}"><option value="">Select…</option><sc-for list="{{ f.options }}" as="o" hint-placeholder-count="4"><option value="{{ o }}">{{ o }}</option></sc-for></select></sc-if>
+<sc-if value="{{ f.isImage }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+<sc-if value="{{ f.hasValue }}" hint-placeholder-val="{{ false }}"><div role="img" aria-label="Image preview" style="width:160px;height:100px;border:1px solid #E3DCC8;background-color:#F6F4EE;background-position:center;background-size:cover;background-repeat:no-repeat;background-image:{{ f.bgImage }}"></div></sc-if>
+<sc-if value="{{ f.noValue }}" hint-placeholder-val="{{ true }}"><span style="display:grid;place-items:center;width:160px;height:100px;border:1px dashed #D8C79F;background:#FFFDF8;font:500 12px/1.3 'Source Sans 3',sans-serif;color:#9A8B62;text-align:center">No image</span></sc-if>
+<sc-if value="{{ f.editable }}" hint-placeholder-val="{{ true }}">
+<span style="display:grid;gap:6px">
+<input type="file" accept="image/*" onChange="{{ f.onFile }}" style="font:400 13px/1.2 'Source Sans 3',sans-serif">
+<sc-if value="{{ f.hasValue }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ f.clear }}" style="justify-self:start;border:0;background:transparent;padding:0;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#A2270F;cursor:pointer;text-decoration:underline">Remove image</button></sc-if>
+<span style="font:400 12px/1.4 'Source Sans 3',sans-serif;color:#7A857F">JPG, PNG or WebP, up to 1.5 MB in this prototype.</span>
+</span>
+</sc-if>
+</div>
+</sc-if>
+<sc-if value="{{ f.isMap }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px">
+<input type="search" value="{{ mapQ }}" onInput="{{ onMapQ }}" placeholder="Find text in this section" style="flex:1 1 240px;min-width:0;border:1px solid #D9E3DC;border-radius:6px;padding:9px 11px;font:400 14px/1.2 'Source Sans 3',sans-serif">
+<span style="font:500 12.5px/1 'Source Sans 3',sans-serif;color:#7A857F">{{ f.mapCount }}</span>
+</div>
+<div style="display:grid;gap:10px">
+<sc-for list="{{ f.rows }}" as="w" hint-placeholder-count="4">
+<div style="border:1px solid {{ w.border }};background:{{ w.bg }};padding:12px">
+<div style="display:flex;justify-content:space-between;gap:8px;margin:0 0 8px"><span style="font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A">{{ w.label }}</span><span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#E5177E">{{ w.changed }}</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px">
+<label style="display:block"><span style="display:block;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#5E6F67;margin:0 0 5px">English</span><textarea rows="{{ w.rows }}" value="{{ w.en }}" onInput="{{ w.onEn }}" disabled="{{ f.disabled }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:8px 10px;font:400 14px/1.5 'Source Sans 3',sans-serif;background:{{ f.bg }};resize:vertical"></textarea></label>
+<label style="display:block"><span style="display:block;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#5E6F67;margin:0 0 5px">മലയാളം</span><textarea rows="{{ w.rows }}" value="{{ w.ml }}" onInput="{{ w.onMl }}" disabled="{{ f.disabled }}" lang="ml" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:8px 10px;font:400 14px/1.6 'Manjari','Source Sans 3',sans-serif;background:{{ f.bg }};resize:vertical"></textarea></label>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ f.isFile }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+<sc-if value="{{ f.hasValue }}" hint-placeholder-val="{{ false }}"><a href="{{ f.value }}" download="{{ f.fileName }}" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #E3DCC8;background:#FFFDF8;border-radius:6px;padding:10px 12px;font:600 13.5px/1.2 'Source Sans 3',sans-serif">📄 {{ f.fileName }}</a></sc-if>
+<sc-if value="{{ f.noValue }}" hint-placeholder-val="{{ true }}"><span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#9A8B62">No file attached</span></sc-if>
+<sc-if value="{{ f.editable }}" hint-placeholder-val="{{ true }}"><input type="file" accept=".pdf,.doc,.docx,image/*" onChange="{{ f.onFile }}" style="font:400 13px/1.2 'Source Sans 3',sans-serif"></sc-if>
+</div>
+</sc-if>
+</div>
+</sc-for>
+<div style="border-top:1px dashed #EADFBC;padding-top:14px">
+<p style="margin:0 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Proposed live window (optional)</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap">
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Publish from</span><input type="datetime-local" value="{{ dPublishAt }}" onInput="{{ onPublishAt }}" disabled="{{ lockEdit }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 14px/1.2 'Source Sans 3',sans-serif"></label>
+<label style="display:block"><span style="display:block;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:6px">Expire at</span><input type="datetime-local" value="{{ dExpireAt }}" onInput="{{ onExpireAt }}" disabled="{{ lockEdit }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:9px 10px;font:400 14px/1.2 'Source Sans 3',sans-serif"></label>
+</div>
+<p style="margin:8px 0 0;font:400 12.5px/1.5 'Source Sans 3',sans-serif;color:#7A857F">The publisher confirms or changes these when approving. Events and time-limited notices should always have an expiry.</p>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ tVerify }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 14px;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">A reviewer other than the author confirms each point. If any point cannot be confirmed, return the item to its author, it stays in draft and is never published.</p>
+<sc-for list="{{ checks }}" as="c" hint-placeholder-count="3">
+<label style="display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid #EFE7D4;background:{{ c.bg }};margin:0 0 8px;font:500 14.5px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A">
+<input type="checkbox" checked="{{ c.on }}" onChange="{{ c.toggle }}" disabled="{{ c.disabled }}" style="margin-top:3px">{{ c.label }}
+</label>
+</sc-for>
+<dl style="margin:16px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font:400 13.5px/1.4 'Source Sans 3',sans-serif">
+<dt style="color:#5E6F67">Author</dt><dd style="margin:0">{{ sel.authorName }}</dd>
+<dt style="color:#5E6F67">Verified by</dt><dd style="margin:0">{{ sel.verifiedName }}</dd>
+<dt style="color:#5E6F67">Approved by</dt><dd style="margin:0">{{ sel.approvedName }}</dd>
+</dl>
+</sc-if>
+
+<sc-if value="{{ tHistory }}" hint-placeholder-val="{{ false }}">
+<h3 style="margin:0 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Versions</h3>
+<div style="border:1px solid #EFE9DA;margin-bottom:22px">
+<sc-for list="{{ versions }}" as="v" hint-placeholder-count="2">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 12px;border-bottom:1px solid #F3EFE4">
+<span style="font:700 13px/1 'Source Sans 3',sans-serif;color:#043D32;min-width:34px">v{{ v.v }}</span>
+<span style="flex:1;min-width:180px;font:400 13px/1.4 'Source Sans 3',sans-serif;color:#33443C">{{ v.when }} · {{ v.by }}<span style="display:block;color:#7A857F">{{ v.reason }} · “{{ v.title }}”</span></span>
+<sc-if value="{{ v.canRestore }}" hint-placeholder-val="{{ false }}"><button onClick="{{ v.restore }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:7px 10px;font:600 12.5px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">Restore as draft</button></sc-if>
+<sc-if value="{{ v.isCurrent }}" hint-placeholder-val="{{ false }}"><span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#1F5B34">Current</span></sc-if>
+</div>
+</sc-for>
+</div>
+<h3 style="margin:0 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Edit history</h3>
+<ol style="margin:0;padding:0;list-style:none;border-left:2px solid #EADFBC">
+<sc-for list="{{ logRows }}" as="h" hint-placeholder-count="3">
+<li style="position:relative;padding:0 0 12px 16px">
+<span style="position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:#C9A227"></span>
+<p style="margin:0 0 2px;font:500 12px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ h.when }} · {{ h.by }} ({{ h.role }})</p>
+<p style="margin:0;font:500 14px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A">{{ h.action }}</p>
+<p style="margin:2px 0 0;font:400 13.5px/1.45 'Source Sans 3',sans-serif;color:#5E6F67">{{ h.note }}</p>
+</li>
+</sc-for>
+</ol>
+</sc-if>
+
+<sc-if value="{{ tPreview }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 12px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">How this will appear on the website once published.</p>
+<article style="border:1px solid #E3DCC8;background:#FFFDF8;padding:22px">
+<sc-if value="{{ pvHasImg }}" hint-placeholder-val="{{ false }}"><div role="img" aria-label="Image preview" style="width:100%;height:260px;margin-bottom:16px;background-color:#F6F4EE;background-position:center;background-size:cover;background-repeat:no-repeat;background-image:{{ pvBg }}"></div></sc-if>
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.1em;text-transform:uppercase">{{ pvKicker }}</p>
+<h3 style="margin:0 0 10px;font:700 30px/1.12 'Cormorant Garamond',serif;color:#043D32">{{ sel.title }}</h3>
+<p style="margin:0;font:400 16px/1.7 'Source Sans 3',sans-serif;color:#33443C;white-space:pre-wrap">{{ pvBody }}</p>
+</article>
+</sc-if>
+</div>
+
+<div style="border-top:1px solid #EFE9DA;padding:14px 24px 18px;background:#FBF9F3">
+<sc-if value="{{ hasMsg }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0 0 10px;font:600 13.5px/1.45 'Source Sans 3',sans-serif;color:{{ msgColor }}">{{ msg }}</p></sc-if>
+<sc-if value="{{ showSchedule }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:5px">Publish at (for scheduling)</span><input type="datetime-local" value="{{ aPublishAt }}" onInput="{{ onAPublishAt }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:8px 10px;font:400 13.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+<label style="display:block"><span style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:5px">Expire at (optional)</span><input type="datetime-local" value="{{ aExpireAt }}" onInput="{{ onAExpireAt }}" style="border:1px solid #D9E3DC;border-radius:6px;padding:8px 10px;font:400 13.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"></label>
+</div>
+</sc-if>
+<sc-if value="{{ showNote }}" hint-placeholder-val="{{ true }}">
+<textarea rows="2" value="{{ note }}" onInput="{{ onNote }}" placeholder="{{ notePh }}" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:9px 11px;font:400 14px/1.45 'Source Sans 3',sans-serif;resize:vertical;margin-bottom:10px;background:#FFFFFF"></textarea>
+</sc-if>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<sc-for list="{{ actions }}" as="a" hint-placeholder-count="2">
+<button onClick="{{ a.run }}" style="border:1px solid {{ a.border }};background:{{ a.bg }};color:{{ a.color }};border-radius:5px;padding:12px 16px;font:600 13.5px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ a.label }}</button>
+</sc-for>
+<span style="margin-left:auto;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ actionHint }}</span>
+</div>
+</div>
+</aside>
+</sc-if>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const SESSION = 'wmc.cms.session';
+const ST = { 'Draft': ['#5E6F67', '#EEF0EE'], 'In verification': ['#7C5A00', '#FBF1D6'], 'Awaiting approval': ['#0B4F7A', '#E3EEF6'], 'Scheduled': ['#6A3D9A', '#EEE6F6'], 'Published': ['#1F5B34', '#E3F0E6'], 'Expired': ['#8A4B00', '#FDF0DC'], 'Archived': ['#5E6F67', '#E9E6DE'] };
+const ROLE_STYLE = { author: ['#0B4F7A', '#E3EEF6'], reviewer: ['#7C5A00', '#FBF1D6'], publisher: ['#1F5B34', '#E3F0E6'], admin: ['#6A3D9A', '#EEE6F6'], owner: ['#8A1C4E', '#FBE4EF'], system: ['#5E6F67', '#EEF0EE'] };
+const DOES = { owner: 'Oversees the whole website: sees every log, manages the team and administrators.', admin: 'Creates team accounts and assigns roles. Cannot write, verify or publish content.', author: 'Creates and edits drafts, submits them for verification.', reviewer: 'Checks facts and media; verifies or returns to the author.', publisher: 'Approves verified items; publishes now or schedules, sets expiry, archives.' };
+const pad = (n) => String(n).padStart(2, '0');
+const fmt = (iso) => { if (!iso) return ''; const d = new Date(iso); return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) + ', ' + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
+const local = (iso) => { if (!iso) return ''; if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(iso)) return iso; const d = new Date(iso); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + 'T' + pad(d.getHours()) + ':' + pad(d.getMinutes()); };
+
+class Component extends DCLogic {
+  state = { tick: 0, user: '', uid: 'author@wmc.test', pwd: 'WMC-Author-2026', loginErr: '',
+    view: 'queue', type: 'news', fStatus: 'all', q: '', sel: null, tab: 'content', data: {}, pubAt: '', expAt: '', checks: {}, note: '', aPub: '', aExp: '', msg: '', msgOk: false };
+
+  componentDidMount() {
+    try { sessionStorage.removeItem(SESSION); } catch (e) {}
+    this._st = () => this.setState(s => ({ tick: s.tick + 1 }));
+    window.addEventListener('storage', this._st);
+    this._iv = setInterval(() => { if (window.WMCCms && !this._ready) { this._ready = true; this._st(); } }, 150);
+    this._clock = setInterval(this._st, 30000);
+    this._esc = (e) => { if (e.key === 'Escape' && this.state.sel) this.setState({ sel: null }); };
+    window.addEventListener('keydown', this._esc);
+  }
+  componentWillUnmount() { window.removeEventListener('storage', this._st); window.removeEventListener('keydown', this._esc); clearInterval(this._iv); clearInterval(this._clock); }
+
+  open(id) {
+    const C = window.WMCCms, it = C && C.get(id); if (!it) return;
+    const last = it.versions.length ? it.versions[it.versions.length - 1].data : it.data;
+    this.setState({ sel: id, tab: 'content', data: Object.assign({}, last), pubAt: local(it.publishAt), expAt: local(it.expireAt), checks: Object.assign({}, it.checks || {}), note: '', aPub: local(it.publishAt), aExp: local(it.expireAt), msg: '' });
+  }
+  flash(r, okMsg) { this.setState(s => ({ tick: s.tick + 1, msg: r && r.ok ? okMsg : (r && r.err) || 'Something went wrong.', msgOk: !!(r && r.ok) })); }
+
+  renderVals() {
+    const C = window.WMCCms, st = this.state;
+    const U = C ? C.USERS : {}, me = U[st.user], role = me ? me.role : '';
+    const name = (id) => (U[id] || {}).name || id || '-';
+    const TYPES = C ? C.TYPES : {};
+    const items = C ? C.list() : [];
+
+    const needsMe = (it) => {
+      if (!C || !me) return false;
+      if (role === 'author') return it.eff === 'Draft' && (it.author === st.user || it.author === 'website-import');
+      if (role === 'reviewer') return C.can(st.user, 'verify', it);
+      if (role === 'publisher') return C.can(st.user, 'approve', it) || (it.eff === 'Expired');
+      return false;
+    };
+    const queue = items.filter(needsMe);
+    const base = st.view === 'queue' ? queue : items.filter(x => x.type === st.type);
+    const q = st.q.trim().toLowerCase();
+    const titleOf = (it) => (it.data && (it.data[(TYPES[it.type] || {}).titleKey] || '')) || 'Untitled ' + ((TYPES[it.type] || {}).singular || '').toLowerCase();
+    const byOrder = (a, b) => (parseFloat(a.data.order) || 999) - (parseFloat(b.data.order) || 999);
+    const shown0 = base.filter(x => (st.fStatus === 'all' || x.eff === st.fStatus) && (!q || (x.id + ' ' + titleOf(x)).toLowerCase().includes(q)))
+      .sort((a, b) => a.updatedAt < b.updatedAt ? 1 : -1);
+    const shown = st.view === 'type' && st.type === 'sections' ? shown0.slice().sort(byOrder) : shown0;
+
+    const rows = shown.map(it => {
+      const [sc, sb] = ST[it.eff] || ST.Draft;
+      const returned = it.eff === 'Draft' && it.log.length && it.log[it.log.length - 1].action === 'Returned to draft';
+      return { id: it.id, title: titleOf(it), typeLabel: (TYPES[it.type] || {}).singular, v: it.versions.length, status: it.eff, sc, sb,
+        flag: returned ? 'Returned: ' + (it.log[it.log.length - 1].note || '').slice(0, 40) : it.replaces && it.eff !== 'Published' && it.eff !== 'Archived' ? 'Update of ' + it.replaces : it.eff === 'Published' && items.some(x => x.replaces === it.id && ['Draft', 'In verification', 'Awaiting approval', 'Scheduled'].indexOf(x.eff) > -1) ? 'Update in progress' : '',
+        author: name(it.author), updated: fmt(it.updatedAt),
+        window: it.publishAt || it.expireAt ? (it.publishAt ? fmt(it.publishAt) : 'now') + (it.expireAt ? ' → ' + fmt(it.expireAt) : '') : '-',
+        accent: needsMe(it) ? '#E5177E' : 'transparent', open: () => this.open(it.id) };
+    });
+
+    const counts = {}; base.forEach(x => { counts[x.eff] = (counts[x.eff] || 0) + 1; });
+    const tabsS = ['all'].concat(C ? C.STATUSES : []).map(s => { const on = st.fStatus === s; return { label: s === 'all' ? 'All' : s, n: s === 'all' ? base.length : counts[s] || 0, go: () => this.setState({ fStatus: s }), bg: on ? '#043D32' : '#FFFFFF', color: on ? '#FFFFFF' : '#043D32', border: on ? '#043D32' : '#E3DCC8' }; });
+
+    // selected item
+    const it = st.sel && C ? C.get(st.sel) : null;
+    const ty = it ? TYPES[it.type] : null;
+    const canEdit = !!(it && C.can(st.user, 'edit', it));
+    const lock = !canEdit;
+    const setField = (k) => (e) => { const v = e.target.value; this.setState(s => ({ data: Object.assign({}, s.data, { [k]: v }), msg: '' })); };
+    const onFile = (k, isImg) => (e) => {
+      const file = e.target.files && e.target.files[0]; if (!file) return;
+      if (file.size > 1.5 * 1024 * 1024) { this.setState({ msg: 'That file is larger than 1.5 MB. Please compress it and try again.', msgOk: false }); return; }
+      if (isImg && !/^image\//.test(file.type)) { this.setState({ msg: 'Please choose an image file.', msgOk: false }); return; }
+      const r = new FileReader(); r.onload = () => this.setState(s => ({ data: Object.assign({}, s.data, { [k]: r.result, [k + 'Name']: file.name }), msg: '' })); r.readAsDataURL(file);
+    };
+    const orig = it && it.replaces && C.get(it.replaces);
+    const origMap = {}; ((orig && orig.data.texts) || []).forEach(r => { origMap[r.key] = r; });
+    const mq = (st.mapQ || '').trim().toLowerCase();
+    const fields = ty ? ty.fields.filter(f => !(f.only && st.data.section !== f.only) && !(f.not && st.data.section === f.not)).map(f => {
+      const v = st.data[f.k] || '';
+      if (f.t === 'textmap') {
+        const arr = Array.isArray(v) ? v : [];
+        const setRow = (i, lang) => (e) => { const val = e.target.value; this.setState(s => { const next = (s.data[f.k] || []).map((r, j) => j === i ? Object.assign({}, r, { [lang]: val }) : r); return { data: Object.assign({}, s.data, { [f.k]: next }), msg: '' }; }); };
+        const rowsAll = arr.map((r, i) => { const o = origMap[r.key]; const ch = !!o && (o.en !== r.en || o.ml !== r.ml);
+          return { label: r.label + (r.en ? ' · “' + r.en.slice(0, 48) + (r.en.length > 48 ? '…' : '') + '”' : ''), en: r.en, ml: r.ml, rows: Math.min(6, Math.max(2, Math.ceil(((r.en || '').length) / 70))), onEn: setRow(i, 'en'), onMl: setRow(i, 'ml'), changed: ch ? 'Changed from live' : '', border: ch ? '#E5177E' : '#EFE7D4', bg: ch ? '#FFF6FA' : '#FFFFFF', _t: ((r.en || '') + ' ' + (r.ml || '')).toLowerCase() }; });
+        const rows = mq ? rowsAll.filter(r => r._t.includes(mq)) : rowsAll;
+        return { label: f.l, req: f.r ? ' *' : '', isMap: true, rows, mapCount: rows.length + ' of ' + rowsAll.length + ' texts' + (orig ? ' · ' + rowsAll.filter(r => r.changed).length + ' changed' : ''), disabled: lock, bg: lock ? '#F7F6F2' : '#FFFFFF' };
+      }
+      return { label: f.l, req: f.r ? ' *' : '', value: v, onInput: setField(f.k), disabled: lock || !!f.ro, editable: !lock, bg: lock ? '#F7F6F2' : '#FFFFFF',
+        isText: f.t === 'text', isDate: f.t === 'date', isDateTime: f.t === 'datetime', isArea: f.t === 'textarea' || f.t === 'long', rows: f.t === 'long' ? 8 : 3,
+        isSelect: f.t === 'select', options: f.o || [], isImage: f.t === 'image', isFile: f.t === 'file',
+        hasValue: !!v, noValue: !v, bgImage: /^data:image\//.test(v) ? 'url("' + v + '")' : 'none', fileName: st.data[f.k + 'Name'] || 'attachment', onFile: onFile(f.k, f.t === 'image'),
+        clear: () => this.setState(s => ({ data: Object.assign({}, s.data, { [f.k]: '', [f.k + 'Name']: '' }) })) };
+    }) : [];
+
+    const eff = it ? it.eff : '';
+    const stepIdx = { 'Draft': 0, 'In verification': 1, 'Awaiting approval': 2, 'Scheduled': 3, 'Published': 3, 'Expired': 4, 'Archived': 4 }[eff] || 0;
+    const steps = [['Draft', name(it && it.author)], ['Verification', it && it.verifiedBy ? name(it.verifiedBy) : 'Reviewer'], ['Approval', it && it.approvedBy ? name(it.approvedBy) : 'Publisher'], ['Publish', eff === 'Scheduled' ? 'Scheduled ' + fmt(it.publishAt) : eff === 'Published' ? 'Live' : ''], ['Review / archive', eff === 'Expired' ? 'Expired' : eff === 'Archived' ? 'Archived' : '']]
+      .map(([label, who], i) => ({ label, who, bar: i < stepIdx ? '#0B624A' : i === stepIdx ? '#C9A227' : '#E3DCC8', color: i <= stepIdx ? '#043D32' : '#9AA39E' }));
+
+    const tabs = [['content', 'Content'], ['verify', 'Verification'], ['preview', 'Preview'], ['history', 'History and versions']].map(([k, l]) => ({ label: l, go: () => this.setState({ tab: k }), bar: st.tab === k ? '#C9A227' : 'transparent', color: st.tab === k ? '#043D32' : '#5E6F67' }));
+    const canVerify = !!(it && C.can(st.user, 'verify', it));
+    const checks = (C ? C.CHECKS : []).map(c => ({ label: c.l, on: !!st.checks[c.k], disabled: !canVerify, bg: st.checks[c.k] ? '#F2F8F3' : '#FFFFFF', toggle: (e) => { const v = e.target.checked; this.setState(s => ({ checks: Object.assign({}, s.checks, { [c.k]: v }) })); } }));
+
+    const run = (action, okMsg, extra) => () => { const r = C.transition(it.id, action, st.user, st.note, extra); if (r.ok) this.setState({ note: '' }); this.flash(r, okMsg); };
+    const btn = (label, fn, kind) => ({ label, run: fn, bg: kind === 'primary' ? '#0B624A' : kind === 'danger' ? '#FFFFFF' : '#FFFFFF', color: kind === 'primary' ? '#FFFFFF' : kind === 'danger' ? '#A2270F' : '#043D32', border: kind === 'primary' ? '#0B624A' : kind === 'danger' ? '#E3B9AF' : '#D8C79F' });
+    const actions = [];
+    let hint = '';
+    if (it && C) {
+      const saveFn = () => { const r = C.saveDraft(it.id, st.data, st.user, { publishAt: st.pubAt, expireAt: st.expAt }); this.flash(r, 'Draft saved as a new version.'); };
+      if (canEdit) { actions.push(btn('Save draft', saveFn, 'secondary')); }
+      if (C.can(st.user, 'update', it)) actions.push(btn('Edit live content', () => { const r = C.startUpdate(it.id, st.user); if (r.ok) { this.setState(s => ({ tick: s.tick + 1 })); this.open(r.id); this.setState({ msg: 'Editing a copy. The current version stays live until your update is verified and approved.', msgOk: true }); } else this.flash(r); }, 'primary'));
+      if (C.can(st.user, 'submit', it)) actions.push(btn('Save and submit for verification', () => { const r1 = C.saveDraft(it.id, st.data, st.user, { publishAt: st.pubAt, expireAt: st.expAt }); if (!r1.ok) return this.flash(r1); run('submit', 'Submitted. A reviewer will verify it.')(); }, 'primary'));
+      if (C.can(st.user, 'withdraw', it)) actions.push(btn('Withdraw to draft', run('withdraw', 'Withdrawn to draft.'), 'secondary'));
+      if (canVerify) actions.push(btn('Verify and send for approval', run('verify', 'Verified. Sent to the publisher.', { checks: st.checks }), 'primary'));
+      if (C.can(st.user, 'publish', it)) actions.push(btn('Approve and publish now', run('publish', 'Published to the website.', { expireAt: st.aExp }), 'primary'));
+      if (C.can(st.user, 'schedule', it)) actions.push(btn('Approve and schedule', run('schedule', 'Approved and scheduled.', { publishAt: st.aPub, expireAt: st.aExp }), 'secondary'));
+      if (C.can(st.user, 'return', it)) actions.push(btn('Return to author', run('return', 'Returned to the author as a draft.'), 'danger'));
+      if (C.can(st.user, 'unpublish', it)) actions.push(btn('Unpublish for correction', run('unpublish', 'Taken off the website and returned to draft.'), 'danger'));
+      if (C.can(st.user, 'archive', it)) actions.push(btn('Archive', run('archive', 'Archived. Removed from the website; history kept.'), 'secondary'));
+      if (C.can(st.user, 'restoreArchive', it)) actions.push(btn('Restore as draft', run('restoreArchive', 'Restored as a draft.'), 'secondary'));
+      if (role === 'author' && eff === 'Draft' && it.author === st.user && it.versions.length <= 1 && !it.log.some(l => l.action.indexOf('Submitted') === 0)) actions.push(btn('Delete draft', () => { const r = C.remove(it.id, st.user); if (r && r.ok) this.setState(s => ({ sel: null, tick: s.tick + 1 })); else this.flash(r); }, 'danger'));
+      if (!actions.length) hint = role === 'author' ? (eff === 'In verification' ? 'Waiting for a reviewer.' : 'Waiting for the next step by another role.')
+        : role === 'reviewer' && eff === 'In verification' && it.author === st.user ? 'You cannot verify your own work.'
+        : role === 'publisher' && eff === 'Awaiting approval' ? 'You verified or wrote this item, so another publisher must approve it.'
+        : 'No action for your role at this stage.';
+      else hint = role === 'reviewer' ? 'Unconfirmed items stay in draft.' : role === 'publisher' ? 'Only verified items can be approved.' : 'Every save is a new version.';
+    }
+    const pending = it ? items.find(x => x.replaces === it.id && ['Draft', 'In verification', 'Awaiting approval', 'Scheduled'].indexOf(x.eff) > -1) : null;
+    const readOnlyWhy = !it ? '' : canEdit ? (it.replaces ? 'Update of live item ' + it.replaces + ', the live version stays on the website until this is approved.' : '') : eff === 'Draft' ? 'Only the author role can edit drafts. You can review and comment.'
+      : (eff === 'Published' || eff === 'Scheduled') ? (pending ? 'This is live on the website. An update (' + pending.id + ', ' + pending.eff.toLowerCase() + ') is in progress.' : role === 'author' ? 'This is live on the website. Choose “Edit live content” to prepare an update, the live version stays up until the update is approved.' : 'This is live on the website. An author prepares any update, which then goes through verification and approval.')
+      : 'This item is ' + eff.toLowerCase() + '. It can only be edited once it is back in draft.';
+
+    const pvKey = ty ? ty.titleKey : 'title';
+    const pvBody = it && it.type === 'sections' ? (st.data.section === 'hero-banner' ? (st.data.alt || '') : (st.data.texts || []).map(r => r.en).filter(Boolean).join('\n\n')) : it ? [st.data.summary, st.data.body || st.data.description || st.data.purpose || st.data.objective || st.data.bio].filter(Boolean).join('\n\n') : '';
+    const pvImg = st.data.image || st.data.photo || st.data.file || '';
+
+    const versions = it ? it.versions.slice().reverse().map((v, i) => ({ v: v.v, when: fmt(v.at), by: name(v.by), reason: v.reason, title: (v.data[pvKey] || 'Untitled').slice(0, 60), isCurrent: i === 0, canRestore: i > 0 && (role === 'author' || role === 'publisher') && !(role === 'author' && it.author !== st.user && false),
+      restore: () => { const r = C.restoreVersion(it.id, v.v, st.user); if (r.ok) { this.open(it.id); } this.flash(r, 'Version ' + v.v + ' restored as a new draft. It must be verified again.'); } })) : [];
+    const logRows = it ? it.log.slice().reverse().map(h => ({ when: fmt(h.at), by: name(h.by), role: h.role, action: h.action, note: h.note })) : [];
+
+    const typeNav = Object.keys(TYPES).map(k => { const on = st.view === 'type' && st.type === k; return { label: TYPES[k].label, count: items.filter(x => x.type === k).length, go: () => this.setState({ view: 'type', type: k, fStatus: 'Published', q: '' }), bg: on ? '#FFFBEF' : '#FFFFFF', accent: on ? '#C9A227' : 'transparent' }; });
+    const Y = '✓', N = '-', yc = '#1F5B34', nc = '#B7BDB9';
+    const m = (action, a, r, p) => ({ action, a: a ? Y : N, r: r ? Y : N, p: p ? Y : N, aC: a ? yc : nc, rC: r ? yc : nc, pC: p ? yc : nc });
+
+    return {
+      embedded: this.props.embedded ? 'yes' : 'no',
+      authed: !!me, notAuthed: !me,
+      uid: st.uid, pwd: st.pwd, onUid: (e) => this.setState({ uid: e.target.value, loginErr: '' }), onPwd: (e) => this.setState({ pwd: e.target.value, loginErr: '' }),
+      loginErr: st.loginErr, hasLoginErr: !!st.loginErr,
+      doLogin: (e) => { e.preventDefault(); const id = st.uid.trim().toLowerCase(), u = U[id]; if (!u || u.role === 'system' || u.pwd !== st.pwd) { if (C && id) C.logAccess(id, 'Failed sign-in attempt'); return this.setState({ loginErr: 'User ID or password is incorrect.' }); } if (u.active === false) return this.setState({ loginErr: 'This account has been deactivated. Contact the administrator.' }); try { sessionStorage.setItem(SESSION, id); } catch (err) {} C.logAccess(id, 'Signed in to the Content Studio'); this.setState({ user: id, loginErr: '', view: u.role === 'owner' ? 'activity' : u.role === 'admin' ? 'team' : 'queue', sel: null }); },
+      doLogout: () => { if (C && st.user) C.logAccess(st.user, 'Signed out'); try { sessionStorage.removeItem(SESSION); } catch (err) {} this.setState({ user: '', sel: null }); },
+      testUsers: Object.keys(U).filter(id => U[id].builtIn && U[id].role !== 'system').map(id => ({ id, name: U[id].name, role: U[id].role, pwd: U[id].pwd, does: DOES[U[id].role], roleColor: ROLE_STYLE[U[id].role][0], roleBg: ROLE_STYLE[U[id].role][1], bg: st.uid === id ? '#FFFFFF' : 'transparent', pick: () => this.setState({ uid: id, pwd: U[id].pwd, loginErr: '' }) })),
+      me: me ? { name: me.name, role: me.role, roleLabel: C ? C.ROLES[role] : role, roleColor: ROLE_STYLE[role][0], roleBg: ROLE_STYLE[role][1] } : {},
+      ...(() => {
+        const P = {
+          author: [['Create and edit drafts', 'Submit drafts for verification', 'Edit live content (prepare an update)', 'Restore an earlier version as a draft'], ['Verify content', 'Approve or publish', 'Manage the team']],
+          reviewer: [['Verify facts, images and wording', 'Return items to the author with a note', 'Read all content and its history'], ['Write or edit content', 'Approve or publish', 'Manage the team']],
+          publisher: [['Approve and publish now', 'Schedule publication and expiry', 'Return items to the author', 'Unpublish, archive and restore', 'Restore an earlier version as a draft', 'View launch readiness'], ['Write content', 'Verify content', 'Manage the team']],
+          admin: [['Add team members and assign roles', 'Change roles, deactivate and reset passwords', 'See the activity log of every role', 'View launch readiness', 'Load or remove test content'], ['Write, verify or publish content', 'Change the website owner account']],
+          owner: [['See the activity log of every role', 'Add and manage administrators and the team', 'View launch readiness', 'Load or remove test content'], ['Write, verify or publish content']]
+        }[role] || [[], []];
+        return {
+          myCan: P[0], myCant: P[1],
+          canLaunch: ['publisher', 'admin', 'owner'].indexOf(role) > -1, canLogs: role === 'admin' || role === 'owner',
+          canSeedR: (role === 'admin' || role === 'owner') && !!C && !C.hasDemo(), hasDemoR: (role === 'admin' || role === 'owner') && !!C && C.hasDemo(),
+          listReadOnly: st.view === 'type' && role !== 'author',
+          listReadOnlyText: role === 'reviewer' ? 'You can open any item to verify it or return it. Writing and editing is done by authors.' : role === 'publisher' ? 'You can open any item to approve, schedule, unpublish or archive it. Writing and editing is done by authors.' : 'Read-only: administrators manage the team, not content.'
+        };
+      })(),
+
+      goQueue: () => this.setState({ view: 'queue', fStatus: 'all', q: '' }), queueCount: queue.length, queueBg: st.view === 'queue' ? '#FFFBEF' : '#FFFFFF', queueAccent: st.view === 'queue' ? '#C9A227' : 'transparent',
+      typeNav, goRoles: () => this.setState({ view: 'roles' }), rolesBg: st.view === 'roles' ? '#FFFBEF' : '#FFFFFF', rolesAccent: st.view === 'roles' ? '#C9A227' : 'transparent',
+      canSeed: !!C && !C.hasDemo(), hasDemo: !!C && C.hasDemo(),
+      seed: () => { C.seedDemo(); this.setState(s => ({ tick: s.tick + 1 })); }, clearDemo: () => { C.clearDemo(); this.setState(s => ({ tick: s.tick + 1, sel: null })); },
+
+      vRoles: st.view === 'roles', vLaunch: st.view === 'launch' && ['publisher', 'admin', 'owner'].indexOf(role) > -1, vTeam: st.view === 'team', vActivity: st.view === 'activity' && (role === 'admin' || role === 'owner'), vList: ['roles', 'launch', 'team', 'activity'].indexOf(st.view) < 0,
+      goActivity: () => this.setState({ view: 'activity', sel: null }), actBg: st.view === 'activity' ? '#FFFBEF' : '#FFFFFF', actAccent: st.view === 'activity' ? '#C9A227' : 'transparent',
+      ...(() => {
+        if (!(role === 'admin' || role === 'owner') || !C) return { actRows: [], actEmpty: true, actSummary: [] };
+        const A = C.activity();
+        const aq = (st.aq || '').trim().toLowerCase(), ap = st.ap || 'all', ar = st.ar || 'all', ak = st.ak || 'all', ad = st.ad || 'all';
+        const since = { today: new Date(new Date().setHours(0, 0, 0, 0)), '7': new Date(Date.now() - 7 * 864e5), '30': new Date(Date.now() - 30 * 864e5) }[ad];
+        const rows = A.filter(a => (ap === 'all' || a.by === ap) && (ar === 'all' || a.role === ar) && (ak === 'all' || a.kind === ak) && (!since || new Date(a.at) >= since) && (!aq || (a.action + ' ' + a.note + ' ' + a.item).toLowerCase().includes(aq)));
+        const people = [...new Set(A.map(a => a.by))];
+        const q = (v) => { const x = String(v == null ? '' : v); return /[",\n]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x; };
+        return {
+          actRows: rows.slice(0, 300).map(a => { const [rc, rb] = ROLE_STYLE[a.role] || ROLE_STYLE.system; return { when: fmt(a.at), who: name(a.by), roleLabel: (C.ROLES[a.role] || a.role), rc, rb, kind: { content: 'Content', team: 'Team', access: 'Sign-in' }[a.kind] || a.kind, action: a.action, note: a.note, item: a.item }; }),
+          actEmpty: rows.length === 0, actCount: rows.length + ' of ' + A.length + ' entries' + (rows.length > 300 ? ' (first 300 shown)' : ''),
+          actSummary: ['author', 'reviewer', 'publisher', 'admin', 'owner'].map(r => { const [rc, rb] = ROLE_STYLE[r]; return { label: C.ROLES[r], n: A.filter(a => a.role === r).length, rc, rb, go: () => this.setState({ ar: r }) }; }),
+          aq: st.aq || '', ap, ar, ak, ad,
+          onAq: (e) => this.setState({ aq: e.target.value }), onAp: (e) => this.setState({ ap: e.target.value }), onAr: (e) => this.setState({ ar: e.target.value }), onAk: (e) => this.setState({ ak: e.target.value }), onAd: (e) => this.setState({ ad: e.target.value }),
+          apOpts: [{ v: 'all', l: 'Everyone' }].concat(people.map(p => ({ v: p, l: name(p) }))),
+          actReset: () => this.setState({ aq: '', ap: 'all', ar: 'all', ak: 'all', ad: 'all' }),
+          actDownload: () => { const csv = '\uFEFF' + [['Time', 'Person', 'User ID', 'Role', 'Type', 'Action', 'Note', 'Item']].concat(rows.map(a => [a.at, name(a.by), a.by, C.ROLES[a.role] || a.role, a.kind, a.action, a.note, a.item])).map(r => r.map(q).join(',')).join('\r\n'); const b = new Blob([csv], { type: 'text/csv;charset=utf-8' }); const u = URL.createObjectURL(b); const el = document.createElement('a'); el.href = u; el.download = 'wmc-activity-log.csv'; document.body.appendChild(el); el.click(); el.remove(); setTimeout(() => URL.revokeObjectURL(u), 1500); }
+        };
+      })(),
+      ownerOpt: role === 'owner' ? React.createElement('option', { value: 'owner' }, 'Website owner') : null,
+      goTeam: () => this.setState({ view: 'team', sel: null, teamMsg: '' }), teamBg: st.view === 'team' ? '#FFFBEF' : '#FFFFFF', teamAccent: st.view === 'team' ? '#C9A227' : 'transparent',
+      ...(() => {
+        const isAdmin = role === 'admin' || role === 'owner';
+        const genP = () => { const a = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'; let p = 'WMC-'; for (let i = 0; i < 10; i++) p += a[Math.floor(Math.random() * a.length)]; return p; };
+        const people = Object.keys(U).filter(id => U[id].role !== 'system');
+        const act = people.filter(id => U[id].active !== false);
+        const save = (id, patch, note) => { const r = C.saveUser(st.user, id, patch, note); this.setState(s => ({ tick: s.tick + 1, teamMsg: r.ok ? note : r.err, teamOk: !!r.ok })); return r; };
+        return {
+          isAdmin, notAdmin: !isAdmin,
+          roleCards: ['author', 'reviewer', 'publisher', 'admin', 'owner'].map(r => { const n = act.filter(id => U[id].role === r).length; return { label: C ? C.ROLES[r] : r, n, does: DOES[r], color: ROLE_STYLE[r][0], bg: ROLE_STYLE[r][1], warn: n === 0 && r !== 'owner' ? 'No active ' + (C ? C.ROLES[r].toLowerCase() : r) + ', work will get stuck.' : n === 1 && r !== 'admin' ? 'Only one: nobody can cover absences.' : '' }; }),
+          nuName: st.nuName || '', nuId: st.nuId || '', nuRole: st.nuRole || 'author', nuPwd: st.nuPwd || (this._pw || (this._pw = genP())),
+          onNuName: (e) => this.setState({ nuName: e.target.value, teamMsg: '' }), onNuId: (e) => this.setState({ nuId: e.target.value, teamMsg: '' }),
+          onNuRole: (e) => this.setState({ nuRole: e.target.value }), onNuPwd: (e) => this.setState({ nuPwd: e.target.value }),
+          genPwd: () => { this._pw = genP(); this.setState({ nuPwd: this._pw }); },
+          addUser: (e) => { e.preventDefault(); const id = (st.nuId || '').trim().toLowerCase(); if (U[id]) return this.setState({ teamMsg: 'That user ID already exists.', teamOk: false }); const pwd = st.nuPwd || this._pw; const rr = save(id, { name: (st.nuName || '').trim(), role: st.nuRole || 'author', pwd, active: true }, 'Created ' + (st.nuName || id).trim() + ' as ' + C.ROLES[st.nuRole || 'author'] + ' (' + id + ')'); if (rr.ok) { this._pw = genP(); this.setState({ nuName: '', nuId: '', nuRole: 'author', nuPwd: this._pw, teamMsg: 'Account created for ' + id + '. Temporary password: ' + pwd, teamOk: true }); } },
+          hasTeamMsg: !!st.teamMsg, teamMsg: st.teamMsg || '', teamMsgColor: st.teamOk ? '#1F5B34' : '#A2270F',
+          team: people.sort((a, b) => ['owner', 'admin', 'publisher', 'reviewer', 'author'].indexOf(U[a].role) - ['owner', 'admin', 'publisher', 'reviewer', 'author'].indexOf(U[b].role) || U[a].name.localeCompare(U[b].name)).map(id => {
+            const u = U[id], on = u.active !== false, [rc, rb] = ROLE_STYLE[u.role] || ROLE_STYLE.system, editable = isAdmin && id !== st.user && !(u.role === 'owner' && role !== 'owner');
+            return { id, name: u.name, role: u.role, roleLabel: C ? C.ROLES[u.role] : u.role, rc, rb, meta: u.builtIn ? 'Test account' : 'Added ' + (u.createdAt ? fmt(u.createdAt) : '') + (u.createdBy ? ' by ' + name(u.createdBy) : ''),
+              status: on ? 'Active' : 'Deactivated', sc: on ? '#1F5B34' : '#A2270F', op: on ? '1' : '.6', canEdit: editable, readOnly: !editable,
+              setRole: (e) => save(id, { role: e.target.value }, 'Changed ' + u.name + ' to ' + C.ROLES[e.target.value]),
+              toggleLabel: on ? 'Deactivate' : 'Reactivate', tColor: on ? '#A2270F' : '#0B624A', tBorder: on ? '#E3B9AF' : '#BFDFC8',
+              toggle: () => save(id, { active: !on }, (on ? 'Deactivated ' : 'Reactivated ') + u.name),
+              reset: () => { const p = genP(); const rr = C.saveUser(st.user, id, { pwd: p }, 'Reset password for ' + u.name); this.setState(s => ({ tick: s.tick + 1, teamMsg: rr.ok ? 'New temporary password for ' + id + ': ' + p : rr.err, teamOk: !!rr.ok })); } };
+          }),
+          userLog: (C ? C.userLog() : []).slice(0, 20).map(l => ({ when: fmt(l.at), by: name(l.by), action: l.action })), noUserLog: !(C && C.userLog().length)
+        };
+      })(),
+      goLaunch: () => this.setState({ view: 'launch', sel: null }), launchBg: st.view === 'launch' ? '#FFFBEF' : '#FFFFFF', launchAccent: st.view === 'launch' ? '#C9A227' : 'transparent',
+      mapQ: st.mapQ || '', onMapQ: (e) => this.setState({ mapQ: e.target.value }),
+      matrix: [m('Create and edit drafts', 1, 0, 0), m('Submit for verification', 1, 0, 0), m('Verify facts, media and wording', 0, 1, 0), m('Return to author with a note', 0, 1, 1), m('Approve and publish now', 0, 0, 1), m('Schedule publication and expiry', 0, 0, 1), m('Unpublish for correction', 0, 0, 1), m('Archive and restore', 0, 0, 1), m('Edit live content (prepares an update)', 1, 0, 0), m('Restore an earlier version as draft', 1, 0, 1)],
+      listTitle: st.view === 'queue' ? 'My queue' : (TYPES[st.type] || {}).label,
+      listSub: st.view === 'type' && st.type === 'sections' ? 'Every text block on the website, section by section, in English and Malayalam. Open a section and choose “Edit live content” to change it; the change goes live after verification and approval.' : st.view === 'queue' ? (role === 'author' ? 'Your drafts, including updates in progress and items returned for correction. To change something already on the website, open it from Content and choose “Edit live content”.' : role === 'reviewer' ? 'Submitted by authors and waiting for your verification.' : 'Verified and waiting for approval, plus expired items to review.') : 'Draft → Verification → Approval → Publish → Review / archive',
+      canCreate: st.view === 'type' && !!C && C.can(st.user, 'create') && !(TYPES[st.type] || {}).fixed, singular: ((TYPES[st.type] || {}).singular || '').toLowerCase(),
+      createNew: () => { const id = C.create(st.type, st.user); this.setState(s => ({ tick: s.tick + 1 })); this.open(id); },
+      statusTabs: tabsS, q: st.q, onQ: (e) => this.setState({ q: e.target.value }),
+      rows, listEmpty: rows.length === 0,
+      emptyText: st.view === 'queue' ? 'Nothing needs your action right now.' : base.length ? 'Nothing matches this filter.' : 'No ' + ((TYPES[st.type] || {}).label || '').toLowerCase() + ' yet.' + (role === 'author' ? ' Create the first one.' : ' An author creates the first one.'),
+
+      hasSel: !!it, closeSel: () => this.setState({ sel: null }),
+      sel: it ? (() => { const [sc, sb] = ST[eff] || ST.Draft; return { id: it.id, typeLabel: ty.singular, title: st.data[ty.titleKey] || 'Untitled', status: eff, sc, sb, authorName: name(it.author), verifiedName: it.verifiedBy ? name(it.verifiedBy) + ' · ' + fmt(it.verifiedAt) : 'Not yet verified', approvedName: it.approvedBy ? name(it.approvedBy) : 'Not yet approved' }; })() : {},
+      steps, tabs, tContent: st.tab === 'content', tVerify: st.tab === 'verify', tHistory: st.tab === 'history', tPreview: st.tab === 'preview',
+      readOnly: !!readOnlyWhy, readOnlyWhy, fields, lockEdit: lock,
+      dPublishAt: st.pubAt, dExpireAt: st.expAt, onPublishAt: (e) => this.setState({ pubAt: e.target.value }), onExpireAt: (e) => this.setState({ expAt: e.target.value }),
+      checks, versions, logRows,
+      pvKicker: it ? ty.singular + (st.data.region ? ' · ' + st.data.region : '') + (st.data.date ? ' · ' + st.data.date : '') : '', pvBody: pvBody || 'No text yet.', pvBg: /^data:image\//.test(pvImg) ? 'url("' + pvImg + '")' : 'none', pvHasImg: /^data:image\//.test(pvImg),
+      hasMsg: !!st.msg, msg: st.msg, msgColor: st.msgOk ? '#1F5B34' : '#A2270F',
+      showSchedule: !!(it && C.can(st.user, 'schedule', it)), aPublishAt: st.aPub, aExpireAt: st.aExp, onAPublishAt: (e) => this.setState({ aPub: e.target.value }), onAExpireAt: (e) => this.setState({ aExp: e.target.value }),
+      showNote: actions.some(a => a.label !== 'Save draft'), note: st.note, onNote: (e) => this.setState({ note: e.target.value }),
+      notePh: role === 'reviewer' ? 'Verification note, required when returning to the author' : role === 'publisher' ? 'Approval note (optional; required when returning)' : 'Note for the reviewer (optional)',
+      actions, actionHint: hint
+    };
+  }
+}
+</script>
+</body>
+</html>

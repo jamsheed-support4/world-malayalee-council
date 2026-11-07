@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-cms.js"></script>
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-nm-root]{min-width:0}
+[data-nm-root] :where(div,section,article,aside,li,a,dl,dd,dt,ul,ol,main,nav,header,p,h1,h2,h3){min-width:0}
+[data-nm-root] button,[data-nm-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-nm-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-nm-row]{display:grid;grid-template-columns:130px minmax(0,1fr);gap:22px}
+@media (max-width:700px){[data-nm-row]{grid-template-columns:minmax(0,1fr);gap:6px}[data-nm-wrap]{padding:0 18px}[data-nm-h1]{font-size:38px !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-nm-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">വാർത്ത</span>
+<div data-nm-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase"><a href="#media-news" style="color:#E8C76A">News and media</a>{{ crumb }}</p>
+<h1 data-nm-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<nav aria-label="News and media" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);border-bottom:1px solid #EADFBC">
+<div data-nm-wrap style="display:flex;gap:2px;overflow-x:auto">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="2"><a href="{{ t.href }}" style="flex:none;padding:16px 12px 13px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="text-decoration:none;color:#0B624A">{{ t.label }}</a></sc-for>
+</div>
+</nav>
+
+<div data-nm-wrap style="padding-top:32px;padding-bottom:64px">
+
+<sc-if value="{{ isNews }}" hint-placeholder-val="{{ true }}">
+<p style="margin:0 0 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:500 13.5px/1.45 'Source Sans 3',sans-serif;color:#33443C"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#0B624A;border-radius:4px;padding:5px 8px">WMC announcement</span>Official news published by the Council. Reporting by newspapers and channels is listed separately under <a href="#media-press">Press coverage</a>.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;background:#FFFFFF;border:1px solid #EADFBC;padding:12px">
+<select value="{{ fRegion }}" onChange="{{ onRegion }}" aria-label="Region" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All regions</option><sc-for list="{{ regionOpts }}" as="o" hint-placeholder-count="7"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fForum }}" onChange="{{ onForum }}" aria-label="Forum" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All forums</option><sc-for list="{{ forumOpts }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fType }}" onChange="{{ onType }}" aria-label="Type" style="border:1px solid #D9E3DC;border-radius:6px;padding:10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All types</option><sc-for list="{{ typeOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<span style="align-self:center;font:500 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">{{ newsLabel }}</span>
+</div>
+<sc-if value="{{ noNews }}" hint-placeholder-val="{{ false }}"><p style="margin:0;background:#FFFFFF;border:1px dashed #D8C79F;padding:18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">No news matches these filters.</p></sc-if>
+<sc-for list="{{ news }}" as="n" hint-placeholder-count="5">
+<article data-nm-row style="padding:20px 0;border-top:1px solid #EADFBC">
+<div><p style="margin:0 0 6px;font:600 13px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A">{{ n.date }}</p><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#0B624A;border-radius:4px;padding:4px 7px">WMC announcement</span></div>
+<div>
+<p style="margin:0 0 6px;display:flex;gap:6px;flex-wrap:wrap"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ n.region }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;background:#FBF4E1;border-radius:999px;padding:4px 8px">{{ n.type }}</span><sc-if value="{{ n.hasForum }}" hint-placeholder-val="{{ false }}"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#6A3D9A;background:#EEE6F6;border-radius:999px;padding:4px 8px">{{ n.forum }}</span></sc-if><sc-if value="{{ n.sample }}" hint-placeholder-val="{{ false }}"></sc-if></p>
+<a href="{{ n.href }}" onClick="{{ n.open }}" style="display:block;font:600 24px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ n.title }}</a>
+<p style="margin:6px 0 6px;font:400 15px/1.6 'Source Sans 3',sans-serif;color:#33443C">{{ n.summary }}</p>
+<p style="margin:0;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ n.source }}</p>
+</div>
+</article>
+</sc-for>
+</sc-if>
+
+<sc-if value="{{ isArticle }}" hint-placeholder-val="{{ false }}">
+<article style="max-width:760px">
+<p style="margin:0 0 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#0B624A;border-radius:4px;padding:5px 8px">WMC announcement</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ art.region }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;background:#FBF4E1;border-radius:999px;padding:4px 8px">{{ art.type }}</span><sc-if value="{{ art.sample }}" hint-placeholder-val="{{ false }}"></sc-if></p>
+<p style="margin:0 0 18px;font:600 14px/1.4 'Source Sans 3',sans-serif;color:#1F2A2A">{{ art.date }} · Published by the Global Secretariat</p>
+<p style="margin:0 0 18px;font:400 20px/1.65 'Source Serif 4',serif;color:#26332E">{{ art.summary }}</p>
+<div role="img" aria-label="Article photograph" style="width:100%;aspect-ratio:16 / 9;margin:0 0 18px;background-color:#EEF3F0;background-image:{{ art.bg }};background-size:cover;background-position:center;display:grid;place-items:center;border:1px solid #EADFBC"><span style="font:500 13px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ art.imgNote }}</span></div>
+<p style="margin:0 0 22px;font:400 17px/1.75 'Source Serif 4',serif;color:#33443C;white-space:pre-wrap">{{ art.body }}</p>
+<div style="border-top:1px solid #EADFBC;padding-top:14px;display:grid;gap:6px;font:500 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">
+<span>Source: {{ art.source }}</span>
+<span>Media enquiries: <a href="mailto:wmcglobalnrk@worldmalayaleecouncil.org?subject=Media%20enquiry">wmcglobalnrk@worldmalayaleecouncil.org</a></span>
+</div>
+<a href="#media-news" style="display:inline-block;margin-top:18px;font:600 14px/1 'Source Sans 3',sans-serif">← All WMC news</a>
+</article>
+</sc-if>
+
+<sc-if value="{{ isPress }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 30px;display:flex;gap:10px;align-items:flex-start;background:#FFFFFF;border:1px solid #EADFBC;border-left:0;padding:14px 16px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#33443C"><span style="flex:none;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#7C5A00;background:#FBF4E1;border:1px solid #E0C88A;border-radius:999px;padding:5px 9px;letter-spacing:.06em;text-transform:uppercase">Third-party</span><span>Coverage written and published by independent outlets. The Council is not responsible for their content; links open the outlet’s own site in a new tab.</span></p>
+
+<section style="margin-bottom:40px">
+<h2 style="margin:0 0 6px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">Online articles</h2>
+<p style="margin:0 0 18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:70ch">Reports on the 15th Biennial Global Conference, Dallas, and the new Global Council.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px">
+<sc-for list="{{ pressOnline }}" as="o" hint-placeholder-count="4">
+<a href="{{ o.url }}" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #E3DCC8;border-top:3px solid #C9A227;padding:18px;color:#1F2A2A;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease" style-hover="transform:translateY(-2px);box-shadow:0 10px 24px rgba(4,61,50,.1);text-decoration:none;color:#1F2A2A">
+<span style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><strong style="font:700 13px/1.2 'Source Sans 3',sans-serif;color:#043D32;letter-spacing:.02em">{{ o.outlet }}</strong><span style="font:500 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A">{{ o.lang }}</span></span>
+<span style="font:600 20px/1.25 'Cormorant Garamond',serif;color:#043D32;overflow-wrap:anywhere">{{ o.title }}</span>
+<span style="margin-top:auto;display:flex;justify-content:space-between;gap:10px;font:500 12.5px/1.3 'Source Sans 3',sans-serif;color:#5E6F67"><span>{{ o.date }}</span><span style="color:#0B624A;font-weight:600">Read on {{ o.site }} ↗</span></span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="margin-bottom:40px">
+<h2 style="margin:0 0 6px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">On social media</h2>
+<p style="margin:0 0 18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:70ch">Posts, videos and reels about the conference, shared on Facebook and Instagram.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;align-items:start">
+<sc-for list="{{ pressSocial }}" as="s" hint-placeholder-count="5">
+<article style="min-width:0;background:#FFFFFF;border:1px solid #E3DCC8;border-radius:10px;overflow:hidden;display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #F1ECDD">
+<span aria-hidden="true" style="flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:{{ s.bg }};color:#FFFFFF;font:700 13px/1 'Source Sans 3',sans-serif">{{ s.mark }}</span>
+<span style="min-width:0;flex:1"><strong style="display:block;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#043D32">{{ s.label }}</strong><span style="display:block;margin-top:2px;font:500 11.5px/1.2 'Source Sans 3',sans-serif;color:#5E6F67">Dallas 2026 · {{ s.platform }}</span></span>
+</div>
+<sc-if value="{{ s.closed }}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{ s.load }}" style="position:relative;display:grid;place-items:center;width:100%;aspect-ratio:4/5;max-height:420px;border:0;padding:0;cursor:pointer;background:linear-gradient(180deg,rgba(4,61,50,.2),rgba(4,61,50,.72)),{{ s.cover }} center/cover no-repeat,#043D32">
+<span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,61,50,.15),rgba(4,61,50,.7))"></span>
+<span style="position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;color:#FFFFFF;font:600 14px/1.3 'Source Sans 3',sans-serif">
+<span aria-hidden="true" style="width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:{{ s.bg }};box-shadow:0 6px 18px rgba(0,0,0,.3);font:700 22px/1 'Source Sans 3',sans-serif">▶</span>
+<span style="display:block;text-shadow:0 1px 3px rgba(0,0,0,.5)">Show the {{ s.kind }}</span>
+<span style="display:block;font:500 12px/1.3 'Source Sans 3',sans-serif;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.5)">Loads from {{ s.platform }}</span>
+</span>
+</button>
+</sc-if>
+<sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}">
+<iframe src="{{ s.embed }}" title="{{ s.label }} from {{ s.platform }}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen style="display:block;width:100%;height:520px;border:0;background:#FFFFFF"></iframe>
+</sc-if>
+<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer" style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 14px;border-top:1px solid #F1ECDD;font:600 13px/1.2 'Source Sans 3',sans-serif;color:#0B624A">Open on {{ s.platform }}<span aria-hidden="true">↗</span></a>
+</article>
+</sc-for>
+</div>
+<p style="margin:10px 0 0;font:500 12px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Posts load from Facebook or Instagram only when you choose to show them. If a post doesn’t appear, its privacy setting may block embedding; use “Open on …” instead.</p>
+</section>
+
+<section>
+<h2 style="margin:0 0 6px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">In print</h2>
+<p style="margin:0 0 18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:70ch">Newspaper clippings from Kerala dailies. Select a clipping to read it full size.</p>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px">
+<sc-for list="{{ pressTopics }}" as="t" hint-placeholder-count="5"><button type="button" onClick="{{ t.go }}" aria-pressed="{{ t.pressed }}" style="border:1px solid {{ t.border }};background:{{ t.bg }};color:{{ t.fg }};border-radius:999px;padding:8px 13px;font:600 13px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ t.label }}</button></sc-for>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px">
+<sc-for list="{{ pressPrint }}" as="c" hint-placeholder-count="8">
+<button type="button" onClick="{{ c.open }}" style="display:flex;flex-direction:column;text-align:left;padding:0;min-width:0;width:100%;white-space:normal;overflow:hidden;background:#FFFFFF;border:1px solid #E3DCC8;cursor:zoom-in;transition:transform .18s ease,box-shadow .18s ease;font:inherit;color:inherit" style-hover="transform:translateY(-3px);box-shadow:0 12px 28px rgba(4,61,50,.12)">
+<span style="display:block;aspect-ratio:4/5;overflow:hidden;background:#F4F1E8;border-bottom:1px solid #EFE7D4"><img src="{{ c.img }}" alt="{{ c.alt }}" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:top center"></span>
+<span style="display:flex;flex-direction:column;gap:6px;padding:14px 14px 16px">
+<span style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;min-width:0"><strong style="min-width:0;font:700 12.5px/1.2 'Source Sans 3',sans-serif;color:#043D32;overflow-wrap:anywhere">{{ c.outlet }}</strong><span style="font:600 10.5px/1 'Source Sans 3',sans-serif;color:#7C5A00;background:#FBF4E1;border-radius:999px;padding:4px 8px;white-space:nowrap">{{ c.topic }}</span></span>
+<span style="font:600 17px/1.25 'Cormorant Garamond',serif;color:#1F2A2A;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">{{ c.title }}</span>
+<span style="font:500 12px/1.35 'Source Sans 3',sans-serif;color:#5E6F67;overflow-wrap:anywhere">{{ c.meta }}</span>
+</span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="{{ lb.title }}" onClick="{{ lbClose }}" style="position:fixed;inset:0;z-index:200;background:rgba(10,24,20,.86);display:flex;align-items:center;justify-content:center;padding:28px">
+<figure onClick="{{ stop }}" style="margin:0;max-width:min(1000px,100%);max-height:100%;display:flex;flex-direction:column;background:#FFFFFF;box-shadow:0 20px 60px rgba(0,0,0,.4)">
+<div style="flex:1 1 auto;min-height:0;overflow:auto;background:#F4F1E8"><img src="{{ lb.img }}" alt="{{ lb.alt }}" style="display:block;width:100%;height:auto"></div>
+<figcaption style="flex:none;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 18px;border-top:3px solid #C9A227">
+<span style="min-width:0"><strong style="display:block;font:600 20px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ lb.title }}</strong><span style="font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">{{ lb.outlet }} · {{ lb.meta }}</span></span>
+<span style="display:flex;gap:8px"><button type="button" onClick="{{ lbPrev }}" aria-label="Previous clipping" style="border:1px solid #CFD8D2;background:#FFFFFF;border-radius:5px;padding:9px 12px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">←</button><button type="button" onClick="{{ lbNext }}" aria-label="Next clipping" style="border:1px solid #CFD8D2;background:#FFFFFF;border-radius:5px;padding:9px 12px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">→</button><button type="button" onClick="{{ lbClose }}" style="border:0;background:#043D32;color:#FFFFFF;border-radius:5px;padding:9px 14px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">Close</button></span>
+</figcaption>
+</figure>
+</div>
+</sc-if>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const SAMPLE_NEWS = [
+  ['n15', '2026-08', 'Global', 'Event report', '', '15th Biennial Global Conference, Dallas, elects the 2026–28 Global Council (21–24 August)', 'Delegates met at the Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA, on 21–24 August 2026, in the Council’s 30th-anniversary year.', 'p17–25; official poster'],
+  ['n14', '2026-05-14', 'India', 'Announcement', '', 'India Region Biennial Conference elects 2026–28 office bearers', 'Held at Mercy Hotel, Kochi, and inaugurated by Global General Secretary Christopher Varghese, with around 100 members attending. Chairman Adv. K.V. Sabu, President Adv. M.G. Sreejith, Secretary Dr. R.K. Nair, Treasurer Ginnymon Thomas; the region added six provinces between March and May 2026.', 'p155'],
+  ['n13', '2026-02-27', 'Middle East', 'Announcement', '', 'Abu Dhabi Province elects its 2026–28 committee', 'A.M. Shareef Anchal (President), Shibu Ebrahim (Secretary), Ignatius (Treasurer), E.A. Hakkim (Chairman).', 'p193'],
+  ['n12', '2026-01-17', 'Global', 'Announcement', '', 'Leadership meeting finalises Dallas 2026 conference plans', 'The global leadership met to finalise the programme for the 15th Biennial Global Conference.', 'p35'],
+  ['n11', '2025-12', 'America', 'Announcement', '', 'Ontario Province elects its 2026–28 committee', 'Provincial elections were held in December 2025, followed by the first Executive Committee meeting.', 'p111'],
+  ['n10', '2025-11-01', 'Global', 'Event report', 'Arts & Cultural Forum', 'Arts & Cultural Forum “Keralolsavam” inaugurated by K. Jayakumar', 'The former Chief Secretary opened the forum’s Kerala Piravi celebration.', 'p51'],
+  ['n9', '2025-10-02', 'America', 'Project update', '', 'Philadelphia Province sponsors a mass wedding of 25 couples at Gandhi Bhavan', 'Part of WMC’s 30th anniversary; inaugurated by V.D. Satheesan at Gandhi Bhavan, Pathanapuram.', 'p114'],
+  ['n8', '2025-08-09', 'America', 'Event report', '', 'Virtual seminar on the impact of artificial intelligence', 'Keynote by Kurian Anjilimoottil, organised by the America Region.', 'p32'],
+  ['n7', '2025-07-25', 'America', 'Announcement', '', 'Joint press conference asserts WMC’s official status', 'Held with the Global Council, opposing unauthorised use of the WMC name.', 'p32'],
+  ['n6', '2025-06-08', 'Middle East', 'Announcement', '', 'Ras Al Khaimah Province inaugurated', 'The province joined the Middle East Region in June 2025.', 'p213'],
+  ['n5', '2025-01-03', 'Global', 'Programme', 'Youth Forum', 'Global Youth Forum launches its social-media page', 'The page reached more than 95,000 combined reel views.', 'p49'],
+  ['n4', '2024-11-01', 'Middle East', 'Event report', 'Youth Forum', 'Sharjah Youth holds the first WMC Kerala Piravi Day', 'The first commemoration of Kerala Piravi by WMC youth.', 'p49'],
+  ['n3', '2024-10-06', 'Global', 'Programme', 'Youth Forum', 'Youth Forum marks the International Day of Peace', 'Online session with Dr. Sagee Geetha Sethu and Dr. Prasad M.V.', 'p49'],
+  ['n2', '2024-08', 'Global', 'Event report', '', '14th Global Biennial Conference, Trivandrum', 'New Global Council ratified; Karunya Bhavanam keys handed over; Wayanad fund assurance presented.', 'p42–45'],
+  ['n1', '2024-05-26', 'Middle East', 'Announcement', '', 'Middle East Region office bearers take oath in Dubai', 'The oath was administered by Global President John Mathai.', 'p187']
+].map(([id, date, region, type, forum, title, summary, src]) => ({ id, date, region, type, forum, title, summary, body: summary, source: 'WMC records', sample: false }));
+const PRESS_ONLINE = [
+  ['Manorama Online', 'manoramaonline.com', 'Malayalam', '26 August 2026', 'World Malayalee Council: new leadership takes charge', 'https://www.manoramaonline.com/global-malayali/us/2026/08/26/world-malayalee-council-new-leadership-takes-charge.html'],
+  ['Deepika', 'deepika.com', 'Malayalam', 'August 2026', 'World Malayalee Council’s 15th Global Conference off to a spectacular start in Dallas', 'https://www.deepika.com/nri/world-malayalee-council-s-15th-global-conference-off-to-a-spectacular-start-in-dallas-175137'],
+  ['Society Today', 'societytodaynews.com', 'Malayalam', 'September 2026', 'World Malayalee Council concludes its 15th Global Biennial Conference', 'https://societytodaynews.com/world-malayalee-council-concludes-its-15th-global-biennial-conference/'],
+  ['Society Today', 'societytodaynews.com', 'English', 'September 2026', '15th Global Biennial Conference in Dallas', 'https://societytodaynews.com/en/15th-global-biennial-conference-in-dallas/']
+];
+const PRESS_SOCIAL = [
+  ['Facebook', 'Facebook post', 'https://www.facebook.com/share/1APP4rLw8G/'],
+  ['Facebook', 'Facebook post', 'https://www.facebook.com/share/p/1DrPKRjH5q/'],
+  ['Facebook', 'Facebook post', 'https://www.facebook.com/share/p/19J21WSWbM/'],
+  ['Facebook', 'Facebook video', 'https://www.facebook.com/share/v/1Bw6Vo6pur/'],
+  ['Instagram', 'Instagram reel', 'https://www.instagram.com/reel/DcJMGbGz1uY/']
+];
+const PRESS_PRINT = [
+  ['p08', '9 Kerala dailies', '14–15 September 2026 · Malayala Manorama, Madhyamam, Kerala Kaumudi, Deepika, Mangalam, Janmabhumi, Metro Vaartha, Kerala Pranamam, Society Today', 'Advocacy', 'Expatriates should be able to vote from abroad: World Malayalee Council'],
+  ['p06', 'Veekshanam', '4 September 2026 · Page 9', 'Dallas 2026', 'World Malayalee Council Global Conference concludes'],
+  ['p10', 'Mathrubhumi', '3 September 2026 · Kothamangalam–Muvattupuzha · Page 3', 'Dallas 2026', 'World Malayalee Council Global Biennial Conference'],
+  ['p02', 'Society Today', '2 September 2026 · Page 5', 'Dallas 2026', 'World Malayalee Council’s 15th Global Biennial Conference concludes'],
+  ['p03', 'Metro Vaartha', '2 September 2026 · Page 10', 'Dallas 2026', 'World Malayalee Council’s 15th Global Biennial Conference concludes'],
+  ['p05', 'Mathrubhumi', '1 September 2026 · Ernakulam · Page 2', 'Leadership', 'Dr. P.B. Boss is World Malayalee Council Global Vice President'],
+  ['p07', 'Malayala Manorama', '“Sarathi” column · date not shown on clipping', 'Leadership', 'Dr. P.B. Boss, Global Vice President'],
+  ['p11', 'Newspaper clipping', 'Outlet and date not shown on clipping', 'Youth', 'Prabha Nair crowned at the World Malayalee Council Youth Fashion Show'],
+  ['p01', 'Malayala Manorama', '29 August 2026 · Kollam · Page 2', 'Kottarakkara Onam', 'World Malayalee Council holds family get-together'],
+  ['p12', 'Janmabhumi', 'Kottarakkara · date not shown on clipping', 'Kottarakkara Onam', 'World Malayalee Council Onam celebration'],
+  ['p09', 'Metro Vaartha', 'Kottarakkara · date not shown on clipping', 'Kottarakkara Onam', 'Onam celebration and family get-together']
+];
+const PRESS_TOPICS = ['Dallas 2026', 'Leadership', 'Advocacy', 'Youth', 'Kottarakkara Onam'];
+const SAMPLE_PRESS = [
+  ['2026-08-25', 'Outlet name (English daily)', 'English', 'Malayalee diaspora gathers in Texas for global conference'],
+  ['2026-08-23', 'Outlet name (Malayalam daily)', 'Malayalam', 'Headline of the Malayalam report, as published'],
+  ['2026-06-11', 'Outlet name (Gulf news channel)', 'English', 'Headline of the channel’s report, as published']
+];
+const fmt = (d) => { if (/^\d{4}-\d{2}$/.test(d)) { const y = new Date(d + '-15T12:00:00'); return y.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }); } const x = new Date(d + 'T12:00:00'); return isNaN(x) ? 'Need data from WMC' : x.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); };
+
+class Component extends DCLogic {
+  state = { page: 'news', id: '', fRegion: '', fForum: '', fType: '', pTopic: '', lb: -1 };
+  sync() { const h = (location.hash || '').slice(1); let m; if ((m = h.match(/^media-article-(.+)$/))) this.setState({ page: 'article', id: m[1] }); else if (h === 'media-press') this.setState({ page: 'press' }); else if (h === 'media-news') this.setState({ page: 'news' }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); this._k = (e) => { if (this.state.lb < 0) return; if (e.key === 'Escape') this.setState({ lb: -1 }); else if (e.key === 'ArrowRight') this.step(1); else if (e.key === 'ArrowLeft') this.step(-1); }; window.addEventListener('keydown', this._k); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); window.removeEventListener('keydown', this._k); }
+  printList() { return PRESS_PRINT.filter(r => !this.state.pTopic || r[3] === this.state.pTopic); }
+  step(d) { const L = this.printList().length; if (!L) return; this.setState(s => ({ lb: (s.lb + d + L) % L })); }
+  items() {
+    const C = window.WMCCms;
+    const live = C && C.isImported && C.isImported() ? C.published('news').map(n => ({ id: n.id, date: n.date, dateLabel: n.dateLabel || '', region: n.region || 'Global', type: 'Announcement', forum: '', title: n.title, summary: n.summary || '', body: n.body || '', source: n.source || 'Global Secretariat', image: n.image || '', sample: /mockup/i.test(n.source || '') })) : [];
+    const extra = live.length ? SAMPLE_NEWS.filter(n => ['s4', 's5'].includes(n.id)) : SAMPLE_NEWS;
+    return live.concat(extra).sort((a, b) => (a.date < b.date ? 1 : -1));
+  }
+  renderVals() {
+    const st = this.state, all = this.items();
+    const list = all.filter(n => (!st.fRegion || n.region === st.fRegion) && (!st.fForum || n.forum === st.fForum) && (!st.fType || n.type === st.fType));
+    const a = all.find(n => n.id === st.id) || all[0] || {};
+    const pg = st.page;
+    return {
+      isNews: pg === 'news', isArticle: pg === 'article', isPress: pg === 'press',
+      title: pg === 'press' ? 'Press coverage' : pg === 'article' ? (a.title || 'Article') : 'WMC news',
+      crumb: pg === 'press' ? ' · Press coverage' : pg === 'article' ? ' · Article' : '',
+      lede: pg === 'press' ? 'What newspapers and channels have reported about the Council, clearly separate from our own announcements.' : pg === 'article' ? '' : 'Official announcements from the Global Secretariat, regions and forums.',
+      tabs: [['#media-news', 'WMC news', pg !== 'press'], ['#media-press', 'Press coverage', pg === 'press']].map(([href, label, on]) => ({ href, label, bar: on ? '#C9A227' : 'transparent', color: on ? '#043D32' : '#5E6F67' })),
+      regionOpts: ['Global', 'America', 'Europe', 'Middle East', 'India', 'Far East & Australia', 'Africa'],
+      forumOpts: ["Women's Forum", 'Youth Forum', 'International Health & Medical Forum', 'Education Forum', 'Art & Cultural Forum', 'NRK Forum'],
+      typeOpts: ['Announcement', 'Event report', 'Project update', 'Programme', 'Press release'],
+      fRegion: st.fRegion, fForum: st.fForum, fType: st.fType,
+      onRegion: (e) => this.setState({ fRegion: e.target.value }), onForum: (e) => this.setState({ fForum: e.target.value }), onType: (e) => this.setState({ fType: e.target.value }),
+      newsLabel: list.length + ' of ' + all.length + ' items', noNews: list.length === 0,
+      news: list.map(n => ({ date: n.dateLabel || fmt(n.date), region: n.region, type: n.type, forum: n.forum, hasForum: !!n.forum, sample: !!n.sample, title: n.title, summary: n.summary, source: n.source, href: '#media-article-' + n.id })),
+      art: { date: a.dateLabel || fmt(a.date), region: a.region, type: a.type, sample: !!a.sample, summary: a.summary, body: a.body || 'Article text to follow.', source: a.source, bg: /^data:image\//.test(a.image || '') ? 'url("' + a.image + '")' : 'none', imgNote: /^data:image\//.test(a.image || '') ? '' : '' },
+      pressOnline: PRESS_ONLINE.map(([outlet, site, lang, date, title, url]) => ({ outlet, site, lang, date, title, url })),
+      pressSocial: PRESS_SOCIAL.map(([platform, label, url], i) => { const ig = platform === 'Instagram', vid = /video|reel/i.test(label), open = !!(this.state.soc || {})[i];
+        const embed = ig ? url.replace(/\/?(\?.*)?$/, '') + '/embed/captioned/' : 'https://www.facebook.com/plugins/' + (vid ? 'video' : 'post') + '.php?href=' + encodeURIComponent(url) + '&show_text=true&width=500';
+        return { platform, label, url, embed, open, closed: !open, kind: vid ? (ig ? 'reel' : 'video') : 'post', cover: "url('assets/" + (i % 2 ? 'conference-lamp.jpeg' : 'conference-group.jpeg') + "')", load: () => this.setState(s => ({ soc: Object.assign({}, s.soc, { [i]: true }) })), mark: ig ? 'IG' : 'f', bg: ig ? '#C13584' : '#1877F2' }; }),
+      pressTopics: [''].concat(PRESS_TOPICS).map(t => { const on = this.state.pTopic === t; return { label: t || 'All clippings', pressed: on ? 'true' : 'false', go: () => this.setState({ pTopic: t, lb: -1 }), bg: on ? '#043D32' : '#FFFFFF', fg: on ? '#FFFFFF' : '#043D32', border: on ? '#043D32' : '#E3DCC8' }; }),
+      pressPrint: this.printList().map(([f, outlet, meta, topic, title], i) => ({ img: 'assets/press/' + f + '.jpg', alt: outlet + ' clipping: ' + title, outlet, meta, topic, title, open: () => this.setState({ lb: i }) })),
+      lbOpen: this.state.lb >= 0,
+      lb: (() => { const r = this.printList()[this.state.lb]; return r ? { img: 'assets/press/' + r[0] + '.jpg', alt: r[1] + ' clipping: ' + r[4], outlet: r[1], meta: r[2], title: r[4] } : {}; })(),
+      lbClose: () => this.setState({ lb: -1 }), lbPrev: (e) => { e.stopPropagation(); this.step(-1); }, lbNext: (e) => { e.stopPropagation(); this.step(1); }, stop: (e) => e.stopPropagation(),
+      press: SAMPLE_PRESS.map(([d, outlet, lang, headline]) => ({ date: fmt(d), outlet, lang, headline, url: '#media-press' }))
+    };
+  }
+}
+</script>
+</body>
+</html>

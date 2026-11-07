@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-ab-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-ab-two]{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(min(280px,100%),1fr);gap:48px;align-items:start}
+[data-ab-tabs]{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+[data-ab-tabs]::-webkit-scrollbar{display:none}
+@media (max-width:860px){[data-ab-two]{grid-template-columns:minmax(0,1fr);gap:28px}[data-ab-wrap]{padding:0 18px}[data-ab-h1]{font-size:40px !important}}
+@media (max-width:900px){[data-story-sticky]{position:static !important}[data-story-sticky] nav{max-height:none !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-10px;font:700 180px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">നമ്മളെക്കുറിച്ച്</span>
+<div data-ab-wrap style="position:relative;padding-top:52px;padding-bottom:40px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase">About WMC</p>
+<h1 data-ab-h1 style="margin:0 0 12px;font:600 56px/1.02 'Cormorant Garamond',serif;color:#FFFFFF;letter-spacing:-.01em">{{ page.title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:62ch">{{ page.lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<nav aria-label="About pages" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);backdrop-filter:blur(6px);border-bottom:1px solid #EADFBC">
+<div data-ab-wrap>
+<div data-ab-tabs>
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<a href="{{ t.href }}" aria-current="{{ t.current }}" style="flex:none;display:flex;align-items:center;gap:8px;padding:16px 14px 13px;border-bottom:3px solid {{ t.bar }};font:600 14.5px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="color:#0B624A;text-decoration:none"><span style="font:700 12px/1 'Source Sans 3',sans-serif;color:#C9A227">{{ t.n }}</span>{{ t.label }}</a>
+</sc-for>
+</div>
+</div>
+</nav>
+
+<sc-if value="{{ isStory }}" hint-placeholder-val="{{ true }}">
+<div data-ab-wrap style="padding-top:48px;padding-bottom:72px">
+<div data-ab-two>
+<div>
+<p style="margin:0 0 26px;font:400 20px/1.7 'Source Serif 4',serif;color:#26332E;text-wrap:pretty">The World Malayalee Council was born at a gathering, not in an office. On the last day of the first World Malayalee Convention in New Jersey, the people who had organised it decided that the connection they had built should not end when the convention did.</p>
+<ol style="margin:0;padding:0;list-style:none;border-left:2px solid #EADFBC">
+<sc-for list="{{ story }}" as="s" hint-placeholder-count="5">
+<li id="{{ s.anchor }}" data-story-item style="position:relative;padding:0 0 34px 28px;scroll-margin-top:calc(var(--site-head,84px) + 18px)">
+<span aria-hidden="true" style="position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:#FFFDF8;border:3px solid #C9A227"></span>
+<p style="margin:0 0 6px;font:700 13px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em;text-transform:uppercase">{{ s.when }}</p>
+<h2 style="margin:0 0 8px;font:600 28px/1.15 'Cormorant Garamond',serif;color:#043D32">{{ s.title }}</h2>
+<p style="margin:0 0 10px;font:400 17px/1.7 'Source Serif 4',serif;color:#33443C;text-wrap:pretty">{{ s.body }}</p>
+<p style="margin:0;display:flex;gap:8px;align-items:flex-start;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72"><span aria-hidden="true" style="flex:none;width:14px;height:14px;margin-top:2px;border:1.5px solid #C9A227;border-radius:2px"></span><span>Source: <a href="{{ s.href }}">{{ s.source }}</a>{{ s.flag }}</span></p>
+</li>
+</sc-for>
+</ol>
+<a href="#journey" style="display:inline-flex;align-items:center;gap:10px;background:#0B624A;color:#FFFFFF;border-radius:5px;padding:15px 22px;font:600 15px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">See the full timeline, 1995–2026 <span aria-hidden="true">→</span></a>
+<section style="margin:34px 0 0;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:22px 24px">
+<h2 style="margin:0 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Who we are</h2>
+<p style="margin:0 0 10px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">WMC is a charitable, not-for-profit, non-sectarian global organisation and the largest Malayalee network in the world. With the adoption of its bylaws, the founding members handed the organisation to the global Malayalee community as a worldwide networking platform. It brings Malayalees together across continents, supports those returning to Kerala, and offers training, empowerment, service, support and charity to the whole diaspora.</p>
+<h3 style="margin:18px 0 6px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">How the Council is organised</h3>
+<ul style="margin:0 0 6px;padding:0 0 0 18px;font:400 15px/1.7 'Source Serif 4',serif;color:#33443C"><li>The Global Council</li><li>Six Regional Councils: America, Europe, Middle East, Far East and Australia, India and Africa</li><li>Provincial Councils: 46 provinces worldwide</li><li>The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and 20 named units across Kerala</li></ul>
+<h3 style="margin:18px 0 6px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">Forums and partners</h3>
+<p style="margin:0 0 10px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">The Women’s Forum and Youth Forum are WMC’s official bodies. WMC also supports the Health and Medical, Arts and Cultural, Business, NRK, Legal and Tourism forums. Partners include NIMS Hospital for health-related treatment and NICHE University, Kanyakumari, for education.</p>
+<h3 style="margin:18px 0 6px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">Charitable highlights</h3>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));column-gap:22px"><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>25 LED TVs (32-inch) for Punalur Taluk Hospital</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Scholarships worth ₹25 lakh for students, through Chiramel Achen</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>₹25 lakh for rooms giving free food and accommodation to relatives of cancer patients, Kozhikode Cancer Hospital</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Free tickets home to Kerala for 37 Malayalees stranded in the Gulf</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Navakerala village adoption, inspired by Gandhiji’s village self-rule; more than 500 women at Chennilode trained and employed</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>The rebuilt maternity ward at Ranni Government Hospital</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>River-water pollution testing across Kerala</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>A record number of eye donors pledged, in the Limca Book of Records</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Free heart surgeries for hundreds of children through the Chennai Province</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Tailoring schools for women</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>The Clean Kerala campaign and WMC Harithajeevanam for domestic waste</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>WMC’s first mobile hospital in Trivandrum</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>A public library and community hall rebuilt in tsunami-hit Kollam</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Hearing aids, and classroom furniture for schoolchildren in Anchal</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>ALTIUS leadership training for college students across Kerala</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>The Miss Malayalee Worldwide event in Kochi</li><li style="padding:8px 0 8px 18px;border-top:1px solid #F1ECDD;position:relative;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span aria-hidden="true" style="position:absolute;left:0;top:14px;width:7px;height:7px;transform:rotate(45deg);background:#C9A227"></span>Business Achievement Awards for Malayalee entrepreneurs</li></ul>
+<blockquote style="margin:18px 0 0;padding:14px 18px;border-left:3px solid #C9A227;background:#FBF9F3;font:italic 400 16.5px/1.6 'Source Serif 4',serif;color:#043D32">“Service is our organization’s strength; unity is our movement; the progress of Malayalees worldwide is our mission.”</blockquote>
+<p style="margin:10px 0 0;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A">Source: WMC About and Global Biennial Report 2024–2026</p>
+</section>
+</div>
+<aside data-story-aside style="display:flex;flex-direction:column;gap:16px;align-self:stretch">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:22px">
+<p style="margin:0 0 14px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">At a glance</p>
+<dl style="margin:0;display:grid;gap:14px">
+<sc-for list="{{ facts }}" as="f" hint-placeholder-count="5">
+<div style="border-bottom:1px solid #F1ECDD;padding-bottom:12px">
+<dt style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ f.label }}</dt>
+<dd style="margin:4px 0 0;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ f.value }}</dd>
+<dd style="margin:4px 0 0;font:500 11.5px/1.4 'Source Sans 3',sans-serif;color:#8A7A4E">{{ f.source }}</dd>
+</div>
+</sc-for>
+</dl>
+</div>
+<div style="background:#FBF4E1;border:1px dashed #D8C79F;padding:16px 18px">
+<p style="margin:0 0 6px;font:700 13px/1.3 'Source Sans 3',sans-serif;color:#7C5A00">How we source this page</p>
+<p style="margin:0;font:400 13.5px/1.6 'Source Sans 3',sans-serif;color:#4A5751">Every statement cites the approved By-Laws or the Council's archive. Anything not yet confirmed by the General Secretary's office is marked, never assumed.</p>
+</div>
+<div data-story-sticky style="position:sticky;top:calc(var(--site-head,84px) + 18px);display:grid;gap:16px">
+<nav aria-label="Milestones on this page" style="background:#FFFFFF;border:1px solid #EADFBC;padding:18px 20px;max-height:calc(100vh - var(--site-head,84px) - 160px);overflow:auto">
+<p style="margin:0 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">On this page</p>
+<ol style="margin:0;padding:0;list-style:none;display:grid;gap:2px;border-left:2px solid #EFE7D4">
+<sc-for list="{{ story }}" as="s" hint-placeholder-count="6">
+<li><a href="#{{ s.anchor }}" onClick="{{ s.jump }}" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:baseline;margin-left:-2px;padding:7px 0 7px 12px;border-left:2px solid transparent;color:#1F2A2A" style-hover="border-left-color:#C9A227;background:#FBF9F3;text-decoration:none"><span style="font:700 11px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;white-space:nowrap">{{ s.when }}</span><span style="font:500 13.5px/1.35 'Source Sans 3',sans-serif;color:#043D32">{{ s.title }}</span></a></li>
+</sc-for>
+</ol>
+</nav>
+<a href="#journey" style="display:block;background:#043D32;padding:18px 20px;color:#FFFFFF" style-hover="background:#0B624A;text-decoration:none">
+<span style="display:block;font:700 11px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px">Continue</span>
+<span style="display:block;font:600 20px/1.2 'Cormorant Garamond',serif">See all 15 Global Conferences, 1995 to 2026 →</span>
+</a>
+</div>
+</aside>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isObjectives }}" hint-placeholder-val="{{ false }}">
+<div data-ab-wrap style="padding-top:48px;padding-bottom:72px">
+<section style="margin-bottom:56px">
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Our objectives</p>
+<h2 style="margin:0 0 8px;font:600 38px/1.08 'Cormorant Garamond',serif;color:#043D32">Five objectives, set in the By-Laws</h2>
+<p style="margin:0 0 26px;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-III">By-Laws, Article III, Objectives</a></p>
+<ol style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px">
+<sc-for list="{{ objectives }}" as="o" hint-placeholder-count="5">
+<li style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;background:#FFFFFF;border:1px solid #EADFBC;padding:22px 22px 24px">
+<span aria-hidden="true" style="font:600 52px/0.85 'Cormorant Garamond',serif;color:#C9A227">{{ o.n }}</span>
+<span><strong style="display:block;margin:0 0 6px;font:600 20px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ o.title }}</strong><span style="display:block;font:400 15.5px/1.65 'Source Serif 4',serif;color:#33443C">{{ o.text }}</span></span>
+</li>
+</sc-for>
+</ol>
+<blockquote style="margin:22px 0 0;padding:20px 24px;background:#043D32;color:#FAF4E2;border-left:6px solid #C9A227;font:400 19px/1.6 'Source Serif 4',serif">We work through secularism and equal opportunity, with Malayalee organisations, the Government of Kerala and national governments.<footer style="margin-top:8px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#C6D6CD">Source: By-Laws, Article III (closing paragraph)</footer></blockquote>
+</section>
+
+<section style="margin-bottom:56px">
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Values</p>
+<h2 style="margin:0 0 8px;font:600 38px/1.08 'Cormorant Garamond',serif;color:#043D32">What we ask of every member</h2>
+<p style="margin:0 0 26px;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-XII">By-Laws, Article XII, Code of Conduct</a> (“All members shall endeavour to positively be…”)</p>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid #EADFBC;border-left:1px solid #EADFBC">
+<sc-for list="{{ values }}" as="v" hint-placeholder-count="5">
+<li style="padding:26px 22px;border-right:1px solid #EADFBC;border-bottom:1px solid #EADFBC;background:#FFFFFF">
+<span aria-hidden="true" style="display:block;width:44px;height:44px;margin-bottom:14px">{{ v.icon }}</span>
+<strong style="display:block;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ v.title }}</strong>
+<span style="display:block;margin-top:6px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ v.hint }}</span>
+</li>
+</sc-for>
+</ul>
+</section>
+
+<section aria-labelledby="vision-h" style="border:2px dashed #D8C79F;background:repeating-linear-gradient(135deg,#FFFDF8 0 14px,#FBF7EC 14px 28px);padding:34px 28px;text-align:center">
+<span style="display:inline-block;margin-bottom:12px;font:700 11.5px/1 'Source Sans 3',sans-serif;color:#8A4B00;background:#FDF0DC;border:1px solid #E8C79A;border-radius:999px;padding:6px 12px;letter-spacing:.08em;text-transform:uppercase">Need data from WMC</span>
+<h2 id="vision-h" style="margin:0 0 8px;font:600 34px/1.1 'Cormorant Garamond',serif;color:#9A8B62">Vision</h2>
+<p style="margin:0 auto;max-width:56ch;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#8A7A4E">This space is reserved for the Council's vision statement. It will be published only after the Global Council approves the wording.</p>
+<p style="margin:14px 0 0;padding:14px 16px;background:#FFFFFF;border:1px dashed #E8C79A;font:italic 400 17px/1.6 'Source Serif 4',serif;color:#33443C">Interim guiding philosophy, from the Global Biennial Report: “Service is our organization’s strength; unity is our movement; the progress of Malayalees worldwide is our mission.”<span style="display:block;margin-top:6px;font:600 11.5px/1.4 'Source Sans 3',sans-serif;font-style:normal;color:#8A4B00">Pending approval</span></p>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isFounders }}" hint-placeholder-val="{{ false }}">
+<div data-ab-wrap style="padding-top:48px;padding-bottom:72px">
+<div data-ab-two>
+<div>
+<p style="margin:0 0 26px;font:400 19px/1.7 'Source Serif 4',serif;color:#26332E">The Council was founded by the people who planned and ran the first World Malayalee Convention in 1995. This roll records them by the role they held. A name appears only once it is confirmed against the founding records.</p>
+<h2 style="margin:0 0 14px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">Roll of founders and first office bearers</h2>
+<ul style="margin:0 0 40px;padding:0;list-style:none;display:grid;gap:12px">
+<sc-for list="{{ founders }}" as="p" hint-placeholder-count="6">
+<li style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start;background:#FFFFFF;border:1px solid #EADFBC;padding:18px">
+<span aria-hidden="true" style="display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#F6F1E3;border:2px solid #C9A227;font:600 22px/1 'Cormorant Garamond',serif;color:#9A8B62">{{ p.initial }}</span>
+<span style="min-width:0">
+<span style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline"><strong style="font:600 13px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.04em;text-transform:uppercase">{{ p.role }}</strong><span style="font:600 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">{{ p.years }}</span></span>
+<span style="display:block;margin:6px 0 4px;font:600 {{ p.nameSize }}/1.2 'Cormorant Garamond',serif;color:{{ p.nameColor }};font-style:{{ p.nameStyle }}">{{ p.name }}</span>
+<span style="display:block;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ p.note }}</span>
+<span style="display:block;margin-top:8px;font:500 12px/1.45 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ p.source }}</span>
+</span>
+</li>
+</sc-for>
+</ul>
+<h2 style="margin:0 0 14px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">The founding bodies</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+<sc-for list="{{ bodies }}" as="b" hint-placeholder-count="3">
+<div style="background:#043D32;color:#FAF4E2;padding:20px"><strong style="display:block;font:600 22px/1.2 'Cormorant Garamond',serif;color:#FFFFFF">{{ b.title }}</strong><span style="display:block;margin-top:6px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#C6D6CD">{{ b.text }}</span></div>
+</sc-for>
+</div>
+<p style="margin:10px 0 0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-XXIII">By-Laws, Article XXIII, Special article with limited life</a></p>
+</div>
+<aside style="display:grid;gap:16px">
+<div style="background:#FBF4E1;border:1px dashed #D8C79F;padding:18px 20px">
+<p style="margin:0 0 6px;font:700 13px/1.3 'Source Sans 3',sans-serif;color:#7C5A00">Help us complete this roll</p>
+<p style="margin:0 0 12px;font:400 13.5px/1.6 'Source Sans 3',sans-serif;color:#4A5751">If you hold 1995 convention programmes, minutes or photographs, please share them with the Global Secretariat. Every name is checked before it is published.</p>
+<a href="#enquiry-general" style="display:inline-block;background:#FFFFFF;border:1px solid #D8C79F;border-radius:5px;padding:11px 14px;font:600 13.5px/1 'Source Sans 3',sans-serif;color:#043D32" style-hover="background:#FFFDF8;text-decoration:none">Share a record</a>
+</div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:18px 20px">
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Reading this roll</p>
+<ul style="margin:0;padding:0 0 0 18px;font:400 13.5px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li>Roles and years come from the By-Laws.</li><li><em>Need data from WMC</em> means the record exists but the name is not yet confirmed.</li><li>Later office bearers are listed under Governance.</li>
+</ul>
+</div>
+</aside>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isIdentity }}" hint-placeholder-val="{{ false }}">
+<div data-ab-wrap style="padding-top:48px;padding-bottom:72px">
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px;margin-bottom:56px">
+<sc-for list="{{ pillars }}" as="p" hint-placeholder-count="2">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:26px">
+<h2 style="margin:0 0 10px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ p.title }}</h2>
+<p style="margin:0 0 12px;font:400 16.5px/1.65 'Source Serif 4',serif;color:#33443C">{{ p.text }}</p>
+<p style="margin:0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ p.source }}</p>
+</div>
+</sc-for>
+</section>
+
+<section style="margin-bottom:56px">
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Structure</p>
+<h2 style="margin:0 0 8px;font:600 38px/1.08 'Cormorant Garamond',serif;color:#043D32">Three tiers, one Council</h2>
+<p style="margin:0 0 24px;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-X">By-Laws, Article X, Regions, Provinces and Provincial Units</a>; <a href="#art-IV">Article IV, Membership</a></p>
+<ol style="margin:0;padding:0;list-style:none;display:grid;gap:10px">
+<sc-for list="{{ tiers }}" as="t" hint-placeholder-count="3">
+<li style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:20px 22px;margin-left:{{ t.indent }};background:{{ t.bg }};color:{{ t.fg }};border:1px solid {{ t.border }}">
+<span style="display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:2px solid #C9A227;font:700 20px/1 'Cormorant Garamond',serif;color:{{ t.numColor }}">{{ t.n }}</span>
+<span><strong style="display:block;font:600 24px/1.15 'Cormorant Garamond',serif">{{ t.title }}</strong><span style="display:block;margin-top:4px;font:400 15px/1.55 'Source Sans 3',sans-serif;opacity:.9">{{ t.text }}</span></span>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<section data-ab-two style="margin-bottom:56px">
+<div style="background:#043D32;color:#FAF4E2;padding:28px;position:relative;overflow:hidden">
+<span aria-hidden="true" style="position:absolute;right:-10px;bottom:-24px;font:700 120px/0.8 'Manjari',sans-serif;color:#C9A227;opacity:.14">കേരളം</span>
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.16em;text-transform:uppercase">Special status</p>
+<h2 style="margin:0 0 10px;font:600 32px/1.1 'Cormorant Garamond',serif;color:#FFFFFF">The Kerala Council</h2>
+<p style="margin:0 0 12px;font:400 16.5px/1.65 'Source Serif 4',serif;color:#D6E0DA;position:relative">The State of Kerala has a special status within the India Region and is called the Kerala Council. It forms new Provinces within Kerala, and its President, Secretary and Chairperson sit on the Global Executive Council. Its President is also a member of the Global Cabinet.</p>
+<p style="margin:0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#9FB8AC;position:relative">Source: By-Laws, Article X §I (Kerala Council); Article VII §I–II</p>
+</div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:28px">
+<p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">Leadership</p>
+<h2 style="margin:0 0 10px;font:600 32px/1.1 'Cormorant Garamond',serif;color:#043D32">Volunteers, unpaid</h2>
+<p style="margin:0 0 12px;font:400 16.5px/1.65 'Source Serif 4',serif;color:#33443C">No salary is paid to members of the Executive Council or the Cabinet. Their time and effort are free and voluntary; only approved out-of-pocket expenses are reimbursed, against receipts.</p>
+<p style="margin:0 0 12px;font:400 14px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">The By-Laws allow one appointed administrative post, the Chief Administrative Officer, which is not an elected leadership role.</p>
+<p style="margin:0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-VII">By-Laws, Article VII §V</a>; Article VIII §XI</p>
+</div>
+</section>
+
+<section style="background:#FBF9F3;border:1px solid #EADFBC;padding:24px 26px">
+<h2 style="margin:0 0 14px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">How the Council is held together</h2>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 26px">
+<sc-for list="{{ rules }}" as="r" hint-placeholder-count="4">
+<li style="display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#33443C"><span aria-hidden="true" style="width:8px;height:8px;margin-top:7px;background:#C9A227;transform:rotate(45deg)"></span><span>{{ r.text }}<span style="display:block;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#8A7A4E">{{ r.source }}</span></span></li>
+</sc-for>
+</ul>
+</section>
+</div>
+</sc-if>
+
+<div data-ab-wrap style="padding-bottom:56px">
+<div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid #EADFBC;padding-top:20px">
+<sc-if value="{{ hasPrev }}" hint-placeholder-val="{{ false }}"><a href="{{ prev.href }}" style="font:600 15px/1.3 'Source Sans 3',sans-serif">← {{ prev.label }}</a></sc-if>
+<span></span>
+<sc-if value="{{ hasNext }}" hint-placeholder-val="{{ true }}"><a href="{{ next.href }}" style="font:600 15px/1.3 'Source Sans 3',sans-serif">{{ next.label }} →</a></sc-if>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;page&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;story&quot;,&quot;objectives&quot;,&quot;founders&quot;,&quot;identity&quot;],&quot;default&quot;:&quot;story&quot;,&quot;tsType&quot;:&quot;'story'|'objectives'|'founders'|'identity'&quot;}}">
+const PAGES = [
+  { key: 'story', href: '#about-story', label: 'Our story', title: 'Our story', lede: 'Founded in New Jersey in 1995 by the organisers of the first World Malayalee Convention, the Council has grown into six Regional Councils serving Malayalees worldwide.' },
+  { key: 'objectives', href: '#about-objectives', label: 'Objectives and values', title: 'Objectives and values', lede: 'What the Council exists to do, as written in its By-Laws, and what it asks of every member.' },
+  { key: 'founders', href: '#about-founders', label: 'Founders and pioneers', title: 'Founders and pioneers', lede: 'The people and bodies who brought the Council into being in 1995, recorded only as far as the founding records confirm.' },
+  { key: 'identity', href: '#about-identity', label: 'Organisational identity', title: 'Who we are as an organisation', lede: 'Non-sectarian and non-political, organised in three tiers, with a special place for Kerala and a leadership that serves without pay.' }
+];
+const BL = 'By-Laws';
+const SV = 'WMC records';
+const STORY = [
+  { when: '3 July 1995 · New Jersey, USA', title: 'Founded on the final day of the first World Malayalee Convention', body: 'The World Malayalee Council was formed as the first World Malayalee Convention closed. The convention’s own planning and executive committees became the Council’s founding bodies, and their founding term ended at midnight that day.', source: BL + ', Article XXIII (founding bodies) and Article XVII', href: '#art-XXIII', flag: '' },
+  { when: '1995', title: 'By-Laws adopted by the founding Executive Council', body: 'The by-laws approved by the founding Executive Council of the World Malayalee Convention 1995 became the By-Laws of the Council. From 3 July 1995 the right to alter, amend or repeal them passed to the membership.', source: BL + ', Article XVII, Approval of By-Laws', href: '#art-XVII', flag: '' },
+  { when: '1995 – 1997', title: 'The first officers and Executive Council', body: 'The founding committees elected the first officers and Executive Council for a term ending in 1997. Regional members were to elect their first office bearers and present them to the Executive Council by 15 November 1995.', source: BL + ', Article XXIII, The first election', href: '#art-XXIII', flag: '' },
+  { when: '1995', title: 'The first provinces: Germany, then Austria and London', body: 'Germany formed the first Province, followed by Austria and London. Germany’s pioneers included Thomas Kannenkeril, Thomas Arambankudy, Jolly Thadathil, Joseph Mathew and Mercy Thadathil.', source: SV, href: '#founders', flag: '' },
+  { when: '4 August 2016', title: 'A turning point in Trivandrum', body: 'A duly called General Council meeting in Trivandrum elected new officers and declared the official conference in Sri Lanka, beginning a new era of rejuvenation under the late Dr. Ibrahim Haji as Chairman.', source: SV, href: '#journey', flag: '' },
+  { when: 'Since 1995', title: 'Growth into six Regional Councils', body: 'The Council organised its members into six Regional Councils, America, Europe, Africa, the Middle East, India, and the Far East and Australia, each covering a defined territory, with Provinces as the primary unit beneath them.', source: BL + ', Article X §I, Regions', href: '#art-X', flag: '' },
+  { when: '1995 – 2026', title: 'A conference every two years', body: 'Fifteen Biennial Global Conferences, from New Jersey (1995) and Kochi (January 1998) to Trivandrum (2024, Hyatt Regency) and Dallas (21–24 August 2026, Wyndham DFW Airport), where the 2026–28 Global Council was elected in the Council’s 30th-anniversary year.', source: BL + ', Article XIII; ' + SV, href: '#journey', flag: '' },
+  { when: '2022 – 2026', title: 'Name and logo protected', body: 'A stipulated judgement in Texas confirmed WMC’s ownership of its name and logo, and trademarks were registered in the USA, Europe, UK, Russia, Oman, UAE, Singapore, Canada, Australia, India, Africa and the Philippines. The Legal Forum won unauthorised-use cases in Ernakulam and Trivandrum.', source: SV, href: '#journey', flag: '' }
+];
+const FACTS = [
+  { label: 'Founded', value: '3 July 1995', source: 'By-Laws, Articles XVII and XXIII' },
+  { label: 'Place', value: 'New Jersey, United States', source: 'By-Laws, Article XVI (State of New Jersey)' },
+  { label: 'Legal name', value: 'World Malayalee Council, Inc.', source: 'By-Laws, Article II' },
+  { label: 'Regional Councils', value: 'Six', source: 'By-Laws, Article X §I' },
+  { label: 'Global conferences', value: '15 (1995–2026)', source: 'WMC records' },
+  { label: 'Provinces', value: '46', source: '45 provinces plus Al Ain' },
+  { label: 'Countries', value: '30+', source: 'WMC records' }
+];
+const OBJECTIVES = [
+  { title: 'A meeting point for Malayalees worldwide', text: 'To give Malayalees everywhere a place to meet and open new possibilities for their economic, political and social growth, drawing on their inherited culture and values.' },
+  { title: 'A link between experience and Kerala', text: 'To connect the experience, expertise and enterprise of Malayalees in developing and developed countries, for the good of the whole community and of Kerala in particular.' },
+  { title: 'Recognising Malayalee talent', text: 'To find and recognise Malayalee talent, skills and intelligence around the world, and mobilise them for professional development, career advancement and technological progress.' },
+  { title: 'A network across generations', text: 'To build an international network of Malayalees of every age group who communicate constantly and keep sharing and updating their knowledge.' },
+  { title: 'A cultural awakening', text: 'To bring a cultural awakening to the Malayalee diaspora, and an openness to the best of every culture, paving the way for world harmony.' }
+].map((o, i) => Object.assign({ n: i + 1 }, o));
+
+const icon = (d) => React.createElement('svg', { viewBox: '0 0 44 44', width: 44, height: 44, fill: 'none', stroke: '#C9A227', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' }, d.map((p, i) => React.createElement('path', { key: i, d: p })));
+const VALUES = [
+  { title: 'Willing to help others', hint: 'Offer time and skill to those who ask.', icon: icon(['M8 26c4-2 8-2 11 1l5 4c1 1 3 1 4 0', 'M8 26v10h6l10 3 12-7c1.5-1 1-3.5-1-3.5l-9 3', 'M26 12a4 4 0 1 1 8 0c0 4-4 6-4 6s-4-2-4-6z']) },
+  { title: 'Concerned about the poor and the needy', hint: 'Put the welfare of the vulnerable first.', icon: icon(['M22 36S8 28 8 18a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 10-14 18-14 18z', 'M16 21h12', 'M22 15v12']) },
+  { title: 'Straightforward and trustworthy', hint: 'Say what we mean and keep our word.', icon: icon(['M22 6l13 5v10c0 8-6 14-13 17C15 35 9 29 9 21V11z', 'M16 21l4 4 8-9']) },
+  { title: 'Fair and impartial', hint: 'Treat every member and every view alike.', icon: icon(['M22 7v30', 'M12 37h20', 'M10 13h24', 'M10 13l-5 11a5 5 0 0 0 10 0z', 'M34 13l-5 11a5 5 0 0 0 10 0z']) },
+  { title: 'Willing to build friendship and goodwill', hint: 'Build bridges across communities.', icon: icon(['M6 22l8-8 8 6 8-6 8 8', 'M14 14l-6 8 10 10 4-3 4 3 10-10-6-8', 'M18 26l4 3 4-3']) }
+];
+const UV = 'Need data from WMC';
+const FOUNDERS = [
+  { role: 'First Global Chairman', years: '1995', name: 'Dr. T.N. Seshan IAS', note: 'India’s then Chief Election Commissioner, invited as first Global Chairman at the founding convention.', source: 'WMC records' },
+  { role: 'First Global President', years: '1995', name: 'K.P.P. Nambiar', note: 'Industrialist, Bangalore.', source: 'WMC records' },
+  { role: 'First Global Vice President – Administration', years: '1995', name: 'Andrew Pappachen', note: 'New Jersey; founder and author of the founding account. Later Global Chairman, President and Advisory Board Chairman.', source: 'WMC records' },
+  { role: 'First Vice President', years: '1995', name: 'John Abraham', note: 'Former Mayor of Teaneck, New Jersey.', source: 'WMC records' },
+  { role: 'First Vice President', years: '1995', name: 'John Panicker', note: '', source: 'WMC records' },
+  { role: 'Chairman, World Malayalee Convention 1995', years: '1995', name: UV, note: 'Need data from WMC', source: 'Need data from WMC' },
+  { role: 'Chair, Convention Planning Committee', years: '1995', name: UV, note: 'The Planning Committee became the Founding General Council.', source: BL + ', Article XXIII; name pending' },
+  { role: 'First General Secretary', years: '1995 – 1997', name: UV, note: 'Need data from WMC', source: 'Need data from WMC' },
+  { role: 'First Treasurer', years: '1995 – 1997', name: UV, note: 'Need data from WMC', source: 'Need data from WMC' },
+  { role: 'Germany Province pioneers', years: '1995', name: 'Thomas Kannenkeril, Thomas Arambankudy, Jolly Thadathil, Joseph Mathew, Rajan Maymadam, Soman Mullassery, Jose Puthussery, Antony Thevarpadam, George Choorapoykayil, Mercy Thadathil', note: 'Founders of the first WMC Province.', source: 'WMC records' }
+].map(p => Object.assign({}, p, { pending: p.name === UV, initial: p.name === UV ? '?' : p.name.split(' ').map(w => w[0]).slice(0, 2).join(''), nameColor: p.name === UV ? '#9A8B62' : '#043D32', nameStyle: p.name === UV ? 'italic' : 'normal', nameSize: p.name === UV ? '20px' : '26px' }));
+const BODIES = [
+  { title: 'Founding General Council', text: 'The Planning Committee of the World Malayalee Convention 1995.' },
+  { title: 'Founding Executive Council', text: 'The convention’s Executive Committee with the Chairmen and Co-Chairmen of its committees.' },
+  { title: 'Founding Cabinet', text: 'The Executive Committee of the World Malayalee Convention 1995.' }
+];
+const PILLARS = [
+  { title: 'Non-sectarian', text: 'The Council is open to Malayalees of every faith and none. It works through secularism and equal opportunity among Malayalees abroad and the people of Kerala.', source: BL + ', Article III; official description of the Council' },
+  { title: 'Non-political', text: 'The Council supports no party and takes no party-political positions. It co-operates with community organisations, the Government of Kerala and national governments to achieve its objectives.', source: BL + ', Article III; official tagline “Non-Sectarian, Non-Political Community Organization”' }
+];
+const TIERS = [
+  { n: 1, title: 'Global Council', text: 'The General Council of all members, the Global Executive Council (the Board of Trustees) and the Global Cabinet, led by the Chairperson and the President.', indent: '0px', bg: '#043D32', fg: '#FAF4E2', border: '#043D32', numColor: '#E8C76A' },
+  { n: 2, title: 'Six Regional Councils', text: 'America, Europe, Africa, the Middle East, India, and the Far East and Australia. Each oversees and co-ordinates the Provinces in its territory; Coordination Councils may serve areas within a region.', indent: 'clamp(0px,4vw,40px)', bg: '#0B624A', fg: '#FFFFFF', border: '#0B624A', numColor: '#FFFFFF' },
+  { n: 3, title: 'Provincial Councils and Units', text: 'The primary unit of the Council. Membership is held at the Province, which may form Provincial Units for a city or district.', indent: 'clamp(0px,8vw,80px)', bg: '#FFFFFF', fg: '#043D32', border: '#EADFBC', numColor: '#9A6B09' }
+];
+const RULES = [
+  { text: 'Membership is held only at Province level; every listed, dues-paying member belongs to a Province.', source: BL + ', Article IV §II' },
+  { text: 'Each member has one vote at Provincial, Regional and Global General Councils, in person. There is no proxy vote.', source: BL + ', Article IV §VI' },
+  { text: 'Regions, Provinces and Forums may adopt their own rules, but the WMC By-Laws prevail in any dispute.', source: BL + ', Article V §V–VI' },
+  { text: 'Where there is no Province, the Council may appoint Ambassadors to help form one.', source: BL + ', Article XI §I' }
+];
+
+class Component extends DCLogic {
+  state = { key: 'story' };
+  sync() { const m = (location.hash || '').match(/^#about-(story|objectives|founders|identity)$/); const k = m ? m[1] : (this.props.page || 'story'); if (k !== this.state.key) this.setState({ key: k }); }
+  componentDidMount() { this._h = () => { this.sync(); }; window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  renderVals() {
+    const k = this.state.key, i = Math.max(0, PAGES.findIndex(p => p.key === k)), page = PAGES[i];
+    return {
+      page, isStory: k === 'story', isObjectives: k === 'objectives', isFounders: k === 'founders', isIdentity: k === 'identity',
+      tabs: PAGES.map((p, j) => ({ n: '0' + (j + 1), label: p.label, href: p.href, current: p.key === k ? 'page' : 'false', bar: p.key === k ? '#C9A227' : 'transparent', color: p.key === k ? '#043D32' : '#5E6F67' })),
+      story: STORY.map((x, n) => Object.assign({}, x, { anchor: 'story-' + (n + 1), jump: (ev) => { ev.preventDefault(); const el = document.getElementById('story-' + (n + 1)); if (!el) return; const hd = document.querySelector('[data-sitehead]'); const off = hd ? (parseFloat(hd.style.getPropertyValue('--hh')) || hd.offsetHeight || 0) : 0; const rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - off - 18, behavior: rm ? 'instant' : 'smooth' }); } })), facts: FACTS, objectives: OBJECTIVES, values: VALUES, founders: FOUNDERS, bodies: BODIES, pillars: PILLARS, tiers: TIERS, rules: RULES,
+      hasPrev: i > 0, prev: PAGES[i - 1] || {}, hasNext: i < PAGES.length - 1, next: PAGES[i + 1] || {}
+    };
+  }
+}
+</script>
+</body>
+</html>

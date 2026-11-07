@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-fo-root]{min-width:0}
+[data-fo-root] :where(div,section,article,aside,li,a,dl,dd,dt,ul,ol,main,nav,header,p,h1,h2,h3){min-width:0}
+[data-fo-root] button,[data-fo-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-fo-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-fo-two]{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(min(280px,100%),1fr);gap:28px;align-items:start}
+[data-fo-big]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:860px){[data-fo-two],[data-fo-big]{grid-template-columns:minmax(0,1fr)}[data-fo-wrap]{padding:0 18px}[data-fo-h1]{font-size:38px !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-fo-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">ഫോറങ്ങൾ</span>
+<div data-fo-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase"><a href="#forum-index" style="color:#E8C76A">Forums</a>{{ crumb }}</p>
+<h1 data-fo-h1 style="margin:0 0 12px;font:600 54px/1.03 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<div data-fo-wrap style="padding-top:36px;padding-bottom:64px">
+<sc-if value="{{ isIndex }}" hint-placeholder-val="{{ true }}">
+<p style="margin:0 0 26px;display:inline-block;background:#FBF4E1;border:1px solid #E8D39A;padding:10px 14px;font:600 14px/1.5 'Source Sans 3',sans-serif;color:#5A4A1C">Forum membership is open to WMC members of any province. <span style="font-weight:500;color:#8A7A4E">(By-Laws, Art. IV §V)</span></p>
+<div data-fo-big style="margin-bottom:40px">
+<sc-for list="{{ core }}" as="f" hint-placeholder-count="2">
+<a href="{{ f.href }}" style="display:block;background:#043D32;color:#FAF4E2;padding:28px;border-bottom:5px solid #C9A227" style-hover="background:#0B4D3E;text-decoration:none">
+<span style="display:flex;gap:14px;align-items:center;margin-bottom:14px"><span role="img" aria-label="{{ f.president }}" style="width:64px;height:64px;flex:none;border-radius:50%;border:2px solid #C9A227;background-color:#0B624A;background-image:{{ f.bg }};background-size:cover;background-position:center 20%"></span><span><span style="display:block;font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.06em;text-transform:uppercase">Global President · 2026–28</span><span style="display:block;margin-top:3px;font:600 20px/1.2 'Cormorant Garamond',serif;color:#FFFFFF">{{ f.president }}</span></span></span>
+<strong style="display:block;font:600 34px/1.1 'Cormorant Garamond',serif;color:#FFFFFF">{{ f.name }}</strong>
+<span style="display:block;margin:8px 0 14px;font:400 16px/1.6 'Source Serif 4',serif;color:#D6E0DA">{{ f.purpose }}</span>
+<span style="display:flex;gap:6px;flex-wrap:wrap"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#E8C76A;border-radius:999px;padding:5px 9px">Global</span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#E8C76A;border-radius:999px;padding:5px 9px">Regional</span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#E8C76A;border-radius:999px;padding:5px 9px">Provincial</span></span>
+</a>
+</sc-for>
+</div>
+<h2 style="margin:0 0 6px;font:600 32px/1.1 'Cormorant Garamond',serif;color:#043D32">International Forums</h2>
+<p style="margin:0 0 16px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Global caucuses of WMC members around a shared field of work. <span style="color:#8A7A4E;font-size:12.5px">(By-Laws, Art. XI §III)</span></p>
+<ul style="margin:0 0 40px;padding:0;list-style:none;border-top:1px solid #EADFBC">
+<sc-for list="{{ intl }}" as="f" hint-placeholder-count="7">
+<li style="display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr) minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 4px;border-bottom:1px solid #EADFBC;opacity:{{ f.op }}">
+<strong style="font:600 21px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ f.name }}</strong>
+<span style="font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#33443C">{{ f.purpose }}</span>
+<span style="font:500 13.5px/1.35 'Source Sans 3',sans-serif;color:{{ f.pc }};font-style:{{ f.ps }}">{{ f.president }}</span>
+<a href="{{ f.href }}" style="font:600 13.5px/1 'Source Sans 3',sans-serif;white-space:nowrap">{{ f.cta }}</a>
+</li>
+</sc-for>
+</ul>
+<section style="border:1.5px dashed #B7A67A;padding:22px 24px;background:#FBF9F3">
+<p style="margin:0 0 6px;font:700 11px/1 'Source Sans 3',sans-serif;color:#8A4B00;letter-spacing:.1em;text-transform:uppercase">Affiliate organisation</p>
+<h2 style="margin:0 0 8px;font:600 26px/1.15 'Cormorant Garamond',serif;color:#043D32">Indian Worldwide Chamber of Commerce (IWCC)</h2>
+<p style="margin:0 0 8px;font:400 15px/1.6 'Source Sans 3',sans-serif;color:#33443C;max-width:78ch">An independent, non-profit, non-political affiliate of the Council, registered in India. It has its own by-laws, membership and Board of Directors, and is not a WMC forum.</p>
+<p style="margin:0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-XI">By-Laws, Article XI §IV</a></p>
+</section>
+</sc-if>
+
+<sc-if value="{{ isForum }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ hasLevels }}" hint-placeholder-val="{{ true }}">
+<div role="tablist" style="display:inline-flex;gap:4px;background:#F3EEE0;border-radius:999px;padding:4px;margin-bottom:24px">
+<sc-for list="{{ levels }}" as="l" hint-placeholder-count="3"><button role="tab" aria-selected="{{ l.sel }}" onClick="{{ l.go }}" style="border:0;border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer;background:{{ l.bg }};color:{{ l.fg }}">{{ l.label }}</button></sc-for>
+</div>
+</sc-if>
+<div data-fo-two>
+<div>
+<sc-if value="{{ lvGlobal }}" hint-placeholder-val="{{ true }}">
+<h2 style="margin:0 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">About the forum</h2>
+<p style="margin:0 0 12px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">{{ about }}</p>
+<ol style="margin:0 0 6px;padding:0 0 0 20px;font:400 15px/1.7 'Source Serif 4','Manjari',serif;color:#33443C"><sc-for list="{{ objectives }}" as="o" hint-placeholder-count="3"><li>{{ o }}</li></sc-for></ol>
+<sc-if value="{{ motto }}" hint-placeholder-val="{{ false }}"><p style="margin:12px 0 0;padding:12px 16px;border-left:3px solid #C9A227;background:#FFFFFF;font:italic 400 16px/1.55 'Source Serif 4',serif;color:#043D32">{{ motto }}</p></sc-if>
+<p style="margin:6px 0 26px;font:500 12px/1.45 'Source Sans 3',sans-serif;color:#7C6A3A">Source: WMC Forums brief, November 2026</p>
+</sc-if>
+<sc-if value="{{ lvRegional }}" hint-placeholder-val="{{ false }}">
+<h2 style="margin:0 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Regional {{ short }}s</h2>
+<sc-for list="{{ regionalRows }}" as="r" hint-placeholder-count="4">
+<article style="background:#FFFFFF;border:1px solid #EADFBC;border-top:3px solid #C9A227;padding:18px 20px;margin:0 0 14px">
+<h3 style="margin:0 0 8px;font:600 22px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ r.name }}</h3>
+<sc-if value="{{ r.hasLead }}" hint-placeholder-val="{{ true }}"><ul style="margin:0 0 12px;padding:0;list-style:none"><sc-for list="{{ r.lead }}" as="m" hint-placeholder-count="2"><li style="display:grid;grid-template-columns:minmax(0,1fr);gap:1px;padding:8px 0;border-top:1px solid #F1ECDD"><span style="font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.04em">{{ m.post }}</span><strong style="font:600 15px/1.3 'Source Sans 3',sans-serif;color:#043D32">{{ m.name }}</strong><span style="font:400 12.5px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ m.region }}</span></li></sc-for></ul></sc-if>
+<sc-if value="{{ r.hasText }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 12px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">{{ r.text }}</p></sc-if>
+<sc-if value="{{ r.hasItems }}" hint-placeholder-val="{{ false }}"><p style="margin:4px 0 2px;font:600 12px/1.3 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase">{{ r.itemsTitle }}</p><ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ r.items }}" as="it" hint-placeholder-count="3"><li style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0;border-top:1px solid #F1ECDD;font:400 14.5px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A"><span style="min-width:0;flex:1 1 280px">{{ it.text }}</span><span style="font:500 12px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A;white-space:nowrap">{{ it.meta }}</span></li></sc-for></ul></sc-if>
+<sc-if value="{{ r.noData }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Need data from WMC</p></sc-if>
+</article>
+</sc-for>
+</sc-if>
+<sc-if value="{{ lvProvincial }}" hint-placeholder-val="{{ false }}">
+<h2 style="margin:0 0 10px;font:600 26px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Provincial {{ short }}s</h2>
+<p style="margin:0 0 12px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">Each province may have its own {{ short }}, affiliated to the province. You’ll find them on each <a href="#net-directory">province page</a> in the Global Network directory.</p>
+<sc-if value="{{ hasProv }}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{ provRows }}" as="r" hint-placeholder-count="3">
+<article style="background:#FFFFFF;border:1px solid #EADFBC;padding:16px 20px;margin:0 0 12px">
+<h3 style="margin:0 0 6px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ r.name }}</h3>
+<p style="margin:0;font:400 15px/1.6 'Source Serif 4','Manjari',serif;color:#33443C">{{ r.text }}</p>
+</article>
+</sc-for>
+</sc-if>
+</sc-if>
+<sc-for list="{{ sections }}" as="s" hint-placeholder-count="6">
+<section style="margin-bottom:20px"><h2 style="margin:0 0 10px;font:600 24px/1.15 'Cormorant Garamond',serif;color:#043D32">{{ s.title }}</h2><sc-if value="{{ s.empty }}" hint-placeholder-val="{{ true }}"><div style="background:#FFFFFF;border:1px dashed #D8C79F;padding:14px 16px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ s.empty }}</div></sc-if><ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ s.items }}" as="it" hint-placeholder-count="0"><li style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0;border-top:1px solid #F1ECDD;font:400 14px/1.45 'Source Sans 3',sans-serif;color:#1F2A2A"><span style="min-width:0;flex:1 1 260px">{{ it.text }}</span><span style="font:500 12px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A">{{ it.meta }}</span></li></sc-for></ul></section>
+</sc-for>
+</div>
+<aside style="display:grid;gap:14px">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:20px">
+<h2 style="margin:0 0 12px;font:600 24px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ leadTitle }}</h2>
+<sc-if value="{{ hasPhoto }}" hint-placeholder-val="{{ false }}"><span role="img" aria-label="{{ photoName }}" style="display:block;width:96px;height:120px;margin:0 0 12px;border:2px solid #C9A227;background:#EEF3F0 {{ photoBg }} center/cover no-repeat"></span></sc-if>
+<sc-for list="{{ leadGroups }}" as="g" hint-placeholder-count="1">
+<p style="margin:8px 0 2px"><span style="display:inline-block;font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#FBF4E1;border:1px solid #E6D9AE;border-radius:999px;padding:5px 9px">{{ g.term }}</span></p>
+<ul style="margin:0 0 12px;padding:0;list-style:none"><sc-for list="{{ g.rows }}" as="m" hint-placeholder-count="2"><li style="display:grid;grid-template-columns:minmax(0,1fr);gap:1px;padding:8px 0;border-top:1px solid #F1ECDD"><span style="font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.04em">{{ m.post }}</span><strong style="font:600 15px/1.3 'Source Sans 3',sans-serif;color:#043D32">{{ m.name }}</strong><span style="font:400 12.5px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ m.region }}</span></li></sc-for></ul>
+</sc-for>
+<p style="margin:6px 0 0;font:500 12px/1.45 'Source Sans 3',sans-serif;color:#7C6A3A">{{ leadSource }}{{ levelNote }}</p>
+</section>
+
+<section style="background:#043D32;color:#FAF4E2;padding:18px"><h2 style="margin:0 0 8px;font:600 20px/1.15 'Cormorant Garamond',serif;color:#FFFFFF">Contact the forum</h2><p style="margin:0 0 12px;font:400 13.5px/1.5 'Source Sans 3',sans-serif;color:#C6D6CD">Messages go to the forum through the Secretariat helpdesk.</p><a href="{{ contact }}" style="display:inline-block;background:#C9A227;color:#043D32;border-radius:5px;padding:11px 14px;font:700 13.5px/1 'Source Sans 3',sans-serif" style-hover="background:#E8C76A;color:#043D32;text-decoration:none">Contact via official route</a></section>
+<p style="margin:0;font:500 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Forum membership is open to WMC members of any province. Source: <a href="#art-XI">By-Laws, Art. XI §II–III</a>; Art. IV §V</p>
+</aside>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;page&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;index&quot;,&quot;women&quot;,&quot;youth&quot;,&quot;health&quot;,&quot;education&quot;,&quot;arts&quot;,&quot;nrk&quot;],&quot;default&quot;:&quot;index&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+const PH = (s) => s ? "url('assets/opt/leaders/" + (s.indexOf('.') > -1 ? s : s + ".webp") + "')" : 'none';
+const L = (post, name, region) => ({ post, name, region: region || '' });
+const F = [
+  { key: 'women', name: "Women's Forum ('Snehitha')", short: "Women's Forum", core: true,
+    purpose: 'Vision: “Social Betterment through Women Empowerment.” About ₹6 lakh in charity in 2024–26, funded entirely by members’ voluntary contributions.',
+    about: 'The Global Women’s Forum, “Snehitha”, works under the vision “Social Betterment through Women Empowerment”. In the 2024–2026 term it delivered about ₹6 lakh in charity, funded entirely by WMC members’ voluntary contributions with no outside sponsorship. It inspires and guides the regional and province women’s forums.',
+    objectives: ['Women’s empowerment and social good in every region and province.', 'Self-employment and livelihood projects for women.', 'Education, medical and special-school support for families in need.'],
+    motto: '“Service is the greatest leadership.”',
+    president: 'Sindhu Harikrishnan', secretary: 'Salini Binoy', region: 'Middle East – Umm Al Quwain', photo: 'sindhu-harikrishnan-v3.jpg',
+    lead: [{ term: '2026–28', rows: [L('President', 'Sindhu Harikrishnan', 'Umm Al Quwain, Middle East'), L('Secretary', 'Salini Binoy', 'Umm Al Quwain, Middle East')] }, { term: '2024–26', rows: [L('Global President', 'Prof. Dr. Lalitha Mathew', 'Central Kerala, India'), L('Global Secretary', 'Sindhu Harikrishnan', 'Umm Al Quwain, Middle East')] }],
+    acts: [['Mushroom farming for women: a self-employment project in Ernakulam district giving families in financial difficulty their own income. Forum members joined the harvest.', 'Ernakulam'], ['Education support so that students from poor families could continue their studies.', 'Kerala'], ['Sabarmati Special School, Haripad, Alappuzha: ₹2 lakh for therapy equipment for children with disabilities, handed over by Prof. Dr. Lalitha Mathew and Sindhu Harikrishnan before about 1,000 people, with Home Minister Ramesh Chennithala, Christopher Varghese and Rajesh Pillai.', '₹2,00,000'], ['Poonthura Women’s Training: supporting the vocational centre for women of the fishing community in Poonthura, Trivandrum, since it began.', 'Trivandrum'], ['Webinars and culture: International Women’s Day with Usha Uthup and High Court judges; “Jayachandra Vasudevam”, songs of P. Jayachandran; a documentary interview with P. Susheela by Prof. Dr. Lalitha Mathew.', 'Online']],
+    regional: [
+      { name: 'America Region Women’s Forum', lead: [L('President', 'Alice Manchery'), L('Vice President', 'Dr. Jaisy Baiju'), L('Secretary', 'Dr. Susan Chandy'), L('Joint Secretary', 'Alice Stephan'), L('Treasurer', 'Soosamma Alexander'), L('Joint Treasurer', 'Ancy Joseph'), L('Board Members', 'Leelamma Vergis, Rosily James')], text: 'Seminars on parenting and child development (Dr. Suja Koshy), artificial intelligence in healthcare, a cardiology awareness programme (Dr. Jayapal, Hridhyalaya Hospital, Thiruvananthapuram), and a self-grooming and saree-draping workshop (Preethi Susan Alexander, Kozhencherry).' },
+      { name: 'Middle East Women’s Forum', lead: [L('President', 'Bava Samuel'), L('Secretary', 'Salini Binoy'), L('Treasurer', 'Hamna Faisal')], text: 'Charitable projects, career guidance for parents and students, International Women’s Day and UAE National Day events, wellness and awareness programmes, skill development, food festivals, Mazhavillu, Onam and Christmas celebrations, Iftar gatherings and the Kalikkalam family fun day.' },
+      { name: 'Europe Region Women’s Forum', lead: [L('President', 'Blessy Tom Kallarackal'), L('Secretary', 'Ancy Varghese')], itemsTitle: 'Assistance given', items: [['Family caring for a paralysed person: ₹10,000 a month for a year, for physiotherapy, medicines and housing', '₹1,20,000'], ['Marriage of a young woman who lost her father to kidney failure', '₹1,00,000'], ['Single-parent nursing student, to finish her final year', '₹50,000'], ['Two nursing students from a poor family, ₹25,000 each', '₹50,000'], ['A remote school in Palakkad: desks, benches, uniforms, books and supplies', '₹45,000'], ['Christmas gift to an old age home in Kerala', '₹30,000'], ['Snehalaya Old Age Home', '₹17,500']] },
+      { name: 'India Region Women’s Forum', lead: [L('President (2026–28)', 'Prof. Monamma Kokkatt', 'India')] },
+      { name: 'Far East & Australia Region Women’s Forum' }, { name: 'Africa Region Women’s Forum' }
+    ],
+    provincial: [['Bahrain', 'Food supplies for 50 low-income women, about two weeks of household support each (Charity Drive 2024); support for women in need at the Women’s Day Charity Drive 2025; honoured the Sisters Network on International Women’s Day.'], ['Fujairah', 'Supported the Mushroom Cultivation Project for women’s income and empowerment.'], ['Sharjah', 'Eco-friendly candle and soap-making training (13 October 2024) and a wellness and ergonomics session (13 July 2025), led by the forum’s own mentors.']] },
+  { key: 'youth', name: 'Youth Forum', short: 'Youth Forum', core: true,
+    purpose: 'Revived WMC’s youth wing in 2022 through Sharjah Province, growing from province to Middle East Region to global level, aligned with the UN Sustainable Development Goals.',
+    about: 'The Global Youth Forum revived WMC’s youth wing after many years of inactivity. Started in 2022 through Sharjah Province, it grew from province to Middle East Region to global level, with a vision aligned with the UN Sustainable Development Goals.',
+    objectives: ['Grow young leaders, bottom-up from provinces to regions to global.', 'Service and wellbeing aligned with the UN Sustainable Development Goals.', 'Keep young Malayalees connected to their culture and community.'],
+    president: 'Krishnakiran Kishan', secretary: 'Jithin Aravindakshan', region: 'Middle East – Sharjah', photo: 'krishnakiran-kishan-v2.jpg',
+    lead: [{ term: '2026–28', rows: [L('Global Youth Forum President', 'Krishnakiran Kishan', 'Sharjah, Middle East'), L('Global Youth Forum Secretary', 'Jithin Aravindakshan', 'Umm Al Quwain, Middle East')] }],
+    acts: [['Ramadan Desert Kit Distribution: food grains and groceries for desert camp workers across the UAE', 'Mar 2026 & Mar 2025 · Middle East'], ['Go-Green Recycling Drive: recyclables collected and given to government-approved centres', 'Jan 2026 · Global'], ['First Chendamelam (traditional percussion) team in WMC history', 'Onam 2025 · Sharjah'], ['International Yoga Day: yoga and meditation with a certified coach', '21 Jun 2025 · Sharjah'], ['Back-to-school support: educational aid for 22 students in Kerala', 'May 2025 · Sharjah'], ['Dairy Farm Daycation: family trip to Al Rawabi Dairy Farm', '26 Jan 2025 · Middle East'], ['Official Global Youth Forum social media page launched, over 95,000 reel views', '3 Jan 2025 · Global'], ['Kerala Piravi Day: WMC’s first celebration of Kerala Formation Day', '1 Nov 2024 · Sharjah'], ['World Mental Health Day session by Ms. Nimmi, life manifestation coach and emotions healer', '14 Oct 2024 · Middle East'], ['International Day of Peace: Dr. Sagee Geetha Sethu on mindful conflict resolution and Dr. Prasad M.V. on mental wellness', '6 Oct 2024 · Global']],
+    regional: [{ name: 'Middle East Youth Forum', lead: [L('President', 'Unnikrishnan S. P'), L('Secretary', 'Keseya Idiculla')] }, { name: 'Europe Region Youth Forum', lead: [L('President', 'Sanu Padayattil')] }, { name: 'India Region Youth Forum', lead: [L('President (2026–28)', 'Adv. Akhil Kattadi', 'India')] }, { name: 'America Region Youth Forum' }, { name: 'Far East & Australia Region Youth Forum' }, { name: 'Africa Region Youth Forum' }],
+    provincial: [['Sharjah', 'Where the revived Youth Forum began in 2022: Kerala Piravi Day, Yoga Day, back-to-school aid for 22 students and WMC’s first Chendamelam team.']] },
+  { key: 'health', name: 'International Health & Medical Forum', short: 'Forum',
+    purpose: 'Active since July 2022: medical education, public-health awareness, health tourism, helplines and professional networking.',
+    about: 'The International Health and Medical Forum (IHMF), active since July 2022, is WMC’s global platform for medical education, public health awareness, health tourism, helplines and professional networking.',
+    objectives: ['A network of about 100 members and a database of about 150 medical and allied-health experts.', 'Free helplines and expert opinions for patients, nurses, carers and doctors.', 'Reliable health tourism in Kerala and India through one window.'],
+    president: 'Dr. Jimmy Lonappan Moyalan', region: 'Orthopaedic surgeon, UK', photo: 'jimmy-moyalan-v2.jpg',
+    lead: [{ term: '2024–26', rows: [L('President', 'Dr. Jimmy Lonappan Moyalan', 'Orthopaedic surgeon, UK')] }],
+    acts: [['Professional network: doctors, nurses, physiotherapists, pharmacists, psychologists, nutritionists and Ayurveda professionals; working groups on mental health, job guidance for nurses, carers and junior doctors, medical opinions, charity, IT and media, and province coordination.', 'Since 2022'], ['Online seminars: rehabilitation medicine, dental care, diabetes, stress, stroke, infection prevention, robotic surgery, memory, autism and learning disability, preventive radiology, UK and German nursing jobs, Kerala health tourism.', 'Online'], ['Global Biennial Conference, Trivandrum: seminars on organ donation, lifestyle illness, gynaecology, heart, liver and cosmetic surgery; the WMC organ-donation mandate; free health checks with NIMS, SK Hospital and KIMS; a NIMS–WMC MoU.', 'Trivandrum 2024'], ['Province and unit work: unit meetings in Kottayam and Ernakulam; UK North West, Surrey and Sussex, and Northern Ireland provinces; Europe Region meeting at Stone, UK; German Province reception in Cologne.', 'Kerala · Europe'], ['Public awareness: short videos in English and Malayalam, and the book “Be Disaster Ready: A Simple Guide to Preparedness, Survival, and Recovery for Everyone” (about 950 pages), on Amazon.', 'Book · Video']],
+    services: [['WMC Health Tourism One-Window System (wmchealthtourism.org): hospital treatment and surgery, Ayurveda, physiotherapy, wellness and yoga, dental care, specialist opinions, counselling, home care for parents of expatriates, heritage tourism, travel and hotel booking, with telemedicine where suitable.', 'Kerala · India'], ['Seven helplines: expert medical opinion; mental health and counselling; job guidance abroad for nurses and carers; guidance for junior doctors; public and community health; medical support and care; medical experts for media.', 'Via the helpdesk']],
+    plans: ['Onsite Medical Forum activities at the Global Biennial Conference in Texas', 'Free medical camps and organ-donation awareness', 'More health tourism work and closer collaboration with provinces and forums'] },
+  { key: 'education', name: 'Education Forum', short: 'Forum',
+    purpose: 'Academic cooperation, youth leadership and career guidance.',
+    about: 'The Education Forum promotes academic cooperation, youth leadership and career guidance. WMC also partners with NICHE University, Kanyakumari, on educational initiatives.',
+    objectives: ['Academic cooperation across regions.', 'Youth leadership and career guidance.', 'Learning support for children in need.'],
+    president: 'Dr. Shemily P. John', region: 'General Secretary Riya Koshy', photo: '',
+    lead: [{ term: '2024–26', rows: [L('President', 'Dr. Shemily P. John'), L('General Secretary', 'Riya Koshy')] }],
+    acts: [['Support for orphans: educational materials and learning supplies for orphaned children', 'Idukki, Kerala'], ['Global Educational Seminar: Divya S. Iyer and T. P. Sreenivasan addressed over 200 students worldwide on leadership and career paths', 'Online'], ['Linguistic League Club formed with over 30 student members, to build communication and language skills', 'May 2026 · Bahrain'], ['Partnership with NICHE University on educational initiatives', 'Kanyakumari']] },
+  { key: 'arts', name: 'Arts & Cultural Forum', short: 'Forum',
+    purpose: 'Brings together WMC’s arts and cultural activities; about 30 members, one representative from each province.',
+    about: 'The International Arts & Cultural Forum organises and brings together WMC’s arts and cultural activities. It grew to about 30 members, with one representative from each province, so its programmes reach every province directly.',
+    objectives: ['Arts and culture programmes that reach every province.', 'Keep second-generation children connected to their roots.', 'Celebrate Kerala’s festivals together across the world.'],
+    president: 'Sooraj Lal T.S.', region: 'Dubai, Middle East · Secretary Raju Kunnakattu', photo: 'sooraj-lal',
+    lead: [{ term: '2024–26', rows: [L('President', 'Sooraj Lal T.S.', 'Dubai, Middle East'), L('Secretary', 'Raju Kunnakattu', 'Europe')] }],
+    acts: [['“Pratheeksha”: global Christmas, New Year and Republic Day celebrations on Zoom for the last two years, with provinces worldwide', 'Online'], ['Carol and Reels competitions: Heera of New York Province won 1st in the Global Reel Competition; North Texas Province won 3rd in the Global Carol Singing Competition', 'Pratheeksha'], ['“Keralolsavam”: a combined Onam and Kerala Piravi celebration, inaugurated by former Chief Secretary and poet K. Jayakumar', '1 Nov 2025'], ['Digital cultural programmes: online assemblies, regional traditional dance, musical tributes and literary seminars', 'Online']] },
+  { key: 'nrk', name: 'NRK Forum', short: 'Forum',
+    purpose: 'One of WMC’s specialised forums serving the Non-Resident Keralite diaspora.',
+    about: 'The NRK (Non-Resident Keralites) Forum is one of WMC’s specialised forums serving the Malayalee diaspora.',
+    objectives: ['Serve non-resident Keralites and their families.'],
+    president: 'E.A. Hakkim', region: 'Abu Dhabi, Middle East', photo: '',
+    lead: [{ term: '2024–26', rows: [L('President', 'E.A. Hakkim', 'Abu Dhabi, Middle East')] }] },
+  { key: 'legal', name: 'Legal Forum', short: 'Forum',
+    purpose: 'Voluntary, free legal support to Malayalees worldwide; won the WMC trademark cases in Ernakulam and Trivandrum.',
+    about: 'The Global Legal Forum gives voluntary, free legal support to Malayalees worldwide.',
+    objectives: ['Free legal help for WMC members worldwide.', 'Guidance on employment law and residence rights.', 'Protect WMC’s name and legal status.'],
+    president: 'Adv. A.J. Antony', region: 'North Kerala, India', photo: '',
+    lead: [{ term: '2024–26', rows: [L('President', 'Adv. A.J. Antony', 'North Kerala, India')] }],
+    acts: [['Free legal help: answered legal questions from WMC members around the world without charge', 'Global'], ['Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly Padayattil', 'Europe'], ['Protecting WMC’s name: with Adv. A.J. Antony, Adv. M.G. Sreejith and Adv. K.V. Sabu, WMC won the cases on unauthorised use of its trademark, at minimal cost', 'Ernakulam · Trivandrum']],
+    plans: ['Global Legal & Career Help Desks: an online platform with round-the-clock help desks connecting new immigrants and students with legal advisers and career networks'] },
+  { key: 'business', name: 'Business Forum (WMCCI)', short: 'Forum',
+    purpose: 'WMC Chamber of Commerce & Industries: cross-border business and entrepreneurship networks, the Global Business Summit and the Business Achievement Awards.',
+    about: 'The Business Forum is one of WMC’s specialised forums that runs activities for the Malayalee community worldwide. Its chamber, the World Malayalee Council Chamber of Commerce & Industries (WMCCI), was newly registered and used the 14th Global Biennial Conference in Trivandrum (August 2024) to build cross-border business and entrepreneurship networks.',
+    objectives: ['Build cross-border business and entrepreneurship networks among Malayalees.', 'Support investment and development projects for Kerala.', 'Recognise and encourage Malayalee entrepreneurs worldwide.'],
+    president: 'T.N. Krishnakumar', region: 'Dubai Province, Middle East', photo: '', actsTitle: 'Activities',
+    lead: [{ term: '2024–26', rows: [L('International Business Forum President', 'T.N. Krishnakumar', 'Dubai Province, Middle East')] }],
+    acts: [['WMCCI used the 14th Global Biennial Conference to build cross-border business and entrepreneurship networks', 'Aug 2024 · Trivandrum'], ['Global Business Summit (GIBS): Kerala’s development, business and information technology; launched investment projects worth about ₹500 crore for Kerala, with Jolly Thadathil as General Convener', '2008 · Cologne, Germany'], ['Business Achievement Awards: recognising and encouraging Malayalee entrepreneurs worldwide', 'Global']] },
+  { key: 'tourism', name: 'Tourism Forum', short: 'Forum',
+    purpose: 'International Tourism Forum: health and medical tourism for the diaspora, with the WMC Health Tourism One-Window System.',
+    about: 'The Tourism Forum (International Tourism Forum) is one of WMC’s specialised forums for the Malayalee diaspora. It works with the International Health and Medical Forum to make Kerala a global hub for health tourism.',
+    objectives: ['Make Kerala a global hub for health tourism, drawing on the expertise of overseas Malayalees.', 'Link hospitals, Ayurveda centres, resorts and the tourism industry for expatriate Malayalees.', 'Work jointly with the International Health and Medical Forum.'],
+    president: '', region: '', photo: '',
+    actsTitle: 'Activities',
+    lead: [{ term: 'Current', rows: [L('President', 'Need data from WMC')] }],
+    acts: [['Health and Medical Tourism Seminar, held jointly with the International Health and Medical Forum and inaugurated by WMC’s global leadership. Panel: E.M. Najeeb, Prasad Manjaly, T.N. Krishna Kumar, Swathi Laxmi A.P., Dr. Manoj Kaloor, M.A. Rasheed Muhamed, Prasad Kumar, Eng. Najeeb Kassim, Dr. M.K. Lukose Manniyottu, Eng. K. Sreekumar', 'With IHMF'], ['Health tourism at the Trivandrum conference: making Kerala a global hub for health tourism, drawing on the expertise of overseas Malayalees', '2024 · Trivandrum'], ['WMC Health Tourism One-Window System (wmchealthtourism.org): links hospitals, Ayurveda centres, resorts and the tourism industry for expatriate Malayalees', 'Kerala · India']] }
+];
+const REGIONS = ['America', 'Europe', 'Middle East', 'India', 'Far East & Australia', 'Africa'];
+
+class Component extends DCLogic {
+  state = { key: 'index', level: 'global' };
+  sync() { const m = (location.hash || '').match(/^#forum-([a-z]+)$/); const k = m && (m[1] === 'index' || F.some(f => f.key === m[1])) ? m[1] : (this.props.page || 'index'); if (k !== this.state.key) this.setState({ key: k, level: 'global' }); }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  renderVals() {
+    const st = this.state, f = F.find(x => x.key === st.key);
+    const isIndex = !f || f.tbc;
+    const lv = (k, l) => ({ label: l, sel: st.level === k ? 'true' : 'false', go: () => this.setState({ level: k }), bg: st.level === k ? '#043D32' : 'transparent', fg: st.level === k ? '#FFFFFF' : '#043D32' });
+    const e = (t, x) => ({ title: t, empty: x, items: [] });
+    return {
+      isIndex, isForum: !isIndex,
+      title: isIndex ? 'Forums' : f.name, crumb: isIndex ? '' : ' · ' + f.name,
+      lede: isIndex ? 'Where members come together around a shared purpose, women, youth, health, education, culture and returning Keralites.' : f.purpose,
+      core: F.filter(x => x.core).map(x => ({ name: x.name, purpose: x.purpose, president: x.president, bg: PH(x.photo), href: '#forum-' + x.key })),
+      intl: F.filter(x => !x.core).map(x => ({ name: x.name, purpose: x.purpose, president: x.tbc ? 'Need data from WMC' : x.president ? 'President ' + x.president + ' · ' + x.region + ' · 2024–26' : 'Need data from WMC', pc: x.tbc || !x.president ? '#8A4B00' : '#1F2A2A', ps: x.tbc || !x.president ? 'italic' : 'normal', op: x.tbc ? '.75' : '1', href: x.tbc ? '#enquiry-general' : '#forum-' + x.key, cta: x.tbc ? 'Ask about this forum' : 'Open forum →' })),
+      forum: f ? { president: f.president + (f.secretary ? ' · Secretary: ' + f.secretary : ''), region: f.region + (f.core ? ' · 2026–28' : ''), bg: PH(f.photo) } : {},
+      short: f ? f.short : '', hasLevels: !!(f && f.core),
+      levels: [lv('global', 'Global'), lv('regional', 'Regional'), lv('provincial', 'Provincial')],
+      lvGlobal: !(f && f.core) || st.level === 'global', lvRegional: !!(f && f.core) && st.level === 'regional', lvProvincial: !!(f && f.core) && st.level === 'provincial',
+      objectives: f && f.objectives ? f.objectives : [f ? f.purpose : ''], about: f ? (f.about || f.purpose) : '', motto: f && f.motto ? f.motto : '',
+      regionalRows: (f && f.regional ? f.regional : REGIONS.map(r => ({ name: r + ' Region' }))).map(r => ({ name: r.name, lead: r.lead || [], hasLead: !!(r.lead && r.lead.length), text: r.text || '', hasText: !!r.text, itemsTitle: r.itemsTitle || '', items: (r.items || []).map(([t, m]) => ({ text: t, meta: m })), hasItems: !!(r.items && r.items.length), noData: !r.lead && !r.text && !r.items })),
+      provRows: f && f.provincial ? f.provincial.map(([n, t]) => ({ name: n + ' Province', text: t })) : [], hasProv: !!(f && f.provincial),
+      leadGroups: f && f.lead ? f.lead : [], hasPhoto: !!(f && f.photo), photoBg: f ? PH(f.photo) : 'none', photoName: f ? f.president : '',
+      leadSource: f && f.core ? 'Source: Global Council 2026–28 poster; WMC Forums brief, Nov 2026' : 'Source: WMC Forums brief, Nov 2026',
+      regional: REGIONS.map(r => r + ' Region'),
+      leadTitle: f && f.core ? 'Global leadership' : 'Leadership',
+      levelNote: f && f.core ? ' · The Global President and Secretary sit on the Global Executive Council (Art. VII §I)' : '',
+      sections: [f && f.acts ? { title: f.actsTitle || 'Activities 2024–26', empty: '', items: f.acts.map(([t, m]) => ({ text: t, meta: m })) } : e('Activities', 'No activities have been published yet.'), f && f.services ? { title: 'Services and helplines', empty: '', items: f.services.map(([t, m]) => ({ text: t, meta: m })) } : null, f && f.plans ? { title: 'Plans', empty: '', items: f.plans.map(t => ({ text: t, meta: '' })) } : null, e('Events', 'No upcoming forum events.'), e('Media', 'No photo albums or videos published yet.')].filter(Boolean),
+      contact: f ? 'mailto:info@worldmalayaleecouncil.org?subject=' + encodeURIComponent(f.name) : '#'
+    };
+  }
+}
+</script>
+</body>
+</html>

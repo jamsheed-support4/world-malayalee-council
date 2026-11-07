@@ -1,0 +1,3 @@
+# STAGING — must never be indexed. Do not deploy this file to production.
+User-agent: *
+Disallow: /

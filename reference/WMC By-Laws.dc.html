@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/bylaws-data.js"></script>
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09}
+::selection{background:#F3E3B5}
+[data-bl-grid]{display:grid;grid-template-columns:290px minmax(0,1fr);gap:72px;align-items:start}
+[data-bl-chips]{display:none}
+[data-bl-glance]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px}
+@media (max-width:1000px){
+[data-bl-grid]{grid-template-columns:minmax(0,1fr);gap:0}
+[data-bl-toc]{display:none !important}
+[data-bl-chips]{display:flex}
+[data-bl-glance]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){[data-bl-glance]{grid-template-columns:minmax(0,1fr)}}
+[data-embedded="yes"] [data-bl-head],[data-embedded="yes"] [data-bl-foot]{display:none !important}
+@media print{[data-bl-noprint]{display:none !important}[data-bl-grid]{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+
+<div data-bl-root data-embedded="{{ embedded }}" style="width:100%;min-height:100vh;background:#FFFDF8;overflow-x:clip">
+
+<div data-bl-noprint style="position:fixed;left:0;top:0;height:3px;z-index:60;background:#C9A227;width:{{ pct }}%"></div>
+
+<header data-bl-head data-bl-noprint style="position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid #EADFBC">
+<div style="max-width:1320px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+<a href="WMC Landing Page.dc.html" style="display:block;flex:none"><img src="assets/opt/wmc-logo.webp" alt="World Malayalee Council, home" style="display:block;height:auto;width:136px"></a>
+<span aria-hidden="true" style="width:1px;height:30px;background:#EADFBC"></span>
+<span style="font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.16em;text-transform:uppercase">By-Laws</span>
+<div style="margin-left:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+<a href="WMC Landing Page.dc.html" style="font:600 14px/1 'Source Sans 3',sans-serif;color:#1F2A2A">← Back to home</a>
+<a href="assets/WMC-By-Laws.pdf" download="WMC-By-Laws.pdf" style="display:flex;align-items:center;gap:8px;font:600 14px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#0B624A;border-radius:5px;padding:11px 16px" style-hover="background:#043D32;color:#FFFFFF">Download PDF</a>
+</div>
+</div>
+</header>
+
+<section style="position:relative;overflow:hidden;background:#FFFDF8">
+<div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none">
+<span style="position:absolute;right:-2%;top:6%;font:700 230px/0.8 'Manjari',sans-serif;color:#B08A29;opacity:.06;white-space:nowrap">നിയമാവലി</span>
+<svg viewBox="0 0 200 200" style="position:absolute;right:24%;bottom:-70px;width:220px;height:220px;opacity:.05;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="100" cy="100" r="92"></circle><circle cx="100" cy="100" r="66"></circle><circle cx="100" cy="100" r="40"></circle><path d="M100 8v184M8 100h184M35 35l130 130M165 35L35 165"></path></g></svg>
+<svg viewBox="0 0 120 200" style="position:absolute;left:62%;top:18%;width:90px;height:150px;opacity:.08;color:#B08A29"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M60 178v-52"></path><path d="M26 178h68"></path><path d="M18 126h84l-16 -16H34z"></path><path d="M60 96c-14 0-24-9-24-20 0-13 12-22 24-36 12 14 24 23 24 36 0 11-10 20-24 20z"></path></g></svg>
+</div>
+<div style="position:relative;max-width:1320px;margin:0 auto;padding:84px 28px 64px">
+<p style="margin:0 0 22px;font:600 12px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.22em;text-transform:uppercase">Governing document</p>
+<h1 style="margin:0 0 20px;font:600 clamp(44px,6.4vw,84px)/0.98 'Cormorant Garamond',serif;color:#043D32;letter-spacing:-.015em;max-width:15ch;text-wrap:balance">By-Laws of the World Malayalee Council</h1>
+<p style="margin:0 0 34px;font:italic 500 clamp(20px,2vw,26px)/1.45 'Cormorant Garamond',serif;color:#9A6B09;max-width:48ch">Adopted by the founding Executive Council of the World Malayalee Convention, New Jersey, 1995.</p>
+<div style="display:flex;gap:28px;flex-wrap:wrap;font:500 14px/1 'Source Sans 3',sans-serif;color:#4A5751">
+<span style="white-space:nowrap"><strong style="font:700 24px/1 'Cormorant Garamond',serif;color:#043D32">23</strong> articles</span>
+<span style="white-space:nowrap"><strong style="font:700 24px/1 'Cormorant Garamond',serif;color:#043D32">72</strong> sections</span>
+<span style="white-space:nowrap"><strong style="font:700 24px/1 'Cormorant Garamond',serif;color:#043D32">38</strong> min read</span>
+</div>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#FFFDF8"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+<section data-bl-noprint style="position:relative;overflow:hidden;background:#FFFFFF;border-bottom:1px solid #EFE7D4">
+<div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none">
+<svg viewBox="0 0 200 240" style="position:absolute;left:1%;bottom:-20px;width:130px;height:156px;opacity:.07;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M100 236V96"></path><path d="M100 96C74 74 40 70 14 84c26-30 60-34 86-12"></path><path d="M100 96c26-22 60-18 86 12-26-14-60-10-86 6"></path><path d="M100 92C86 58 56 36 22 34c36-14 66 10 78 46"></path><path d="M100 92c14-34 44-56 78-58-36-14-66 10-78 46"></path></g></svg>
+<span style="position:absolute;right:-1%;bottom:-6%;font:700 160px/0.82 'Manjari',sans-serif;color:#B08A29;opacity:.05;white-space:nowrap">നിയമം</span>
+</div>
+<div style="position:relative;max-width:1320px;margin:0 auto;padding:44px 28px 48px">
+<p style="margin:0 0 20px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.18em;text-transform:uppercase">Four provisions to know</p>
+<div data-bl-glance style="background:#EFE7D4;border:1px solid #EFE7D4">
+<a href="#art-IV-s-II" style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;padding:24px 22px" style-hover="background:#FFFDF8">
+<span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em">ARTICLE IV · §II</span>
+<span style="font:600 23px/1.15 'Cormorant Garamond',serif;color:#043D32">Membership is held at the province</span>
+<span style="font:400 14.5px/1.55 'Source Serif 4',serif;color:#4A5751">You join WMC through a Province, which collects dues for the Region and the Global Council.</span>
+</a>
+<a href="#art-IV-s-VI" style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;padding:24px 22px" style-hover="background:#FFFDF8">
+<span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em">ARTICLE IV · §VI</span>
+<span style="font:600 23px/1.15 'Cormorant Garamond',serif;color:#043D32">One member, one vote</span>
+<span style="font:400 14.5px/1.55 'Source Serif 4',serif;color:#4A5751">Every member votes in person at each General Council. There is no proxy vote.</span>
+</a>
+<a href="#art-XIII-s-I" style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;padding:24px 22px" style-hover="background:#FFFDF8">
+<span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em">ARTICLE XIII · §I</span>
+<span style="font:600 23px/1.15 'Cormorant Garamond',serif;color:#043D32">A global conference every even year</span>
+<span style="font:400 14.5px/1.55 'Source Serif 4',serif;color:#4A5751">The Biennial Global Conference is where officers are elected and ratified.</span>
+</a>
+<a href="#art-II-s-III" style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;padding:24px 22px" style-hover="background:#FFFDF8">
+<span style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em">ARTICLE II · §III</span>
+<span style="font:600 23px/1.15 'Cormorant Garamond',serif;color:#043D32">The Executive Council is the Board</span>
+<span style="font:400 14.5px/1.55 'Source Serif 4',serif;color:#4A5751">WMC's Trustees are known as the Executive Council, which serves as the Board of Trustees.</span>
+</a>
+</div>
+</div>
+</section>
+
+<div data-bl-chips data-bl-noprint style="position:sticky;top:var(--bl-head,91px);z-index:40;background:rgba(255,253,248,.96);border-bottom:1px solid #EFE7D4;gap:6px;overflow-x:auto;padding:10px 20px">
+<sc-for list="{{ allArts }}" as="c" hint-placeholder-count="23">
+<a href="#{{ c.id }}" style="flex:none;font:600 14px/1 'Cormorant Garamond',serif;color:#043D32;border:1px solid #E6D9AE;border-radius:999px;padding:8px 12px;background:#FFFFFF">{{ c.num }}</a>
+</sc-for>
+</div>
+
+<div style="position:relative;max-width:1320px;margin:0 auto;padding:56px 28px 96px">
+<div aria-hidden="true" data-bl-noprint style="position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none;user-select:none;overflow:hidden;z-index:0">
+<span style="position:absolute;right:-3%;top:1.5%;font:700 190px/0.82 'Manjari',sans-serif;color:#B08A29;opacity:.055;white-space:nowrap">ഐക്യം</span>
+<svg viewBox="0 0 120 200" style="position:absolute;left:1%;top:5%;width:110px;height:184px;opacity:.08;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M60 178v-52"></path><path d="M26 178h68"></path><path d="M18 126h84l-16 -16H34z"></path><path d="M60 96c-14 0-24-9-24-20 0-13 12-22 24-36 12 14 24 23 24 36 0 11-10 20-24 20z"></path></g></svg>
+<svg viewBox="0 0 200 200" style="position:absolute;right:2%;top:11%;width:260px;height:260px;opacity:.05;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="100" cy="100" r="92"></circle><circle cx="100" cy="100" r="66"></circle><circle cx="100" cy="100" r="40"></circle><path d="M100 8v184M8 100h184M35 35l130 130M165 35L35 165"></path></g></svg>
+<span style="position:absolute;left:-2%;top:16%;font:700 200px/0.82 'Manjari',sans-serif;color:#B08A29;opacity:.05;white-space:nowrap">നീതി</span>
+<svg viewBox="0 0 200 240" style="position:absolute;right:1%;top:23%;width:160px;height:192px;opacity:.08;color:#B08A29"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M100 236V96"></path><path d="M100 96C74 74 40 70 14 84c26-30 60-34 86-12"></path><path d="M100 96c26-22 60-18 86 12-26-14-60-10-86 6"></path><path d="M100 92C86 58 56 36 22 34c36-14 66 10 78 46"></path><path d="M100 92c14-34 44-56 78-58-36-14-66 10-78 46"></path></g></svg>
+<span style="position:absolute;left:-3%;top:29%;font:700 180px/0.82 'Manjari',sans-serif;color:#0F5C43;opacity:.045;white-space:nowrap">സമത്വം</span>
+<svg viewBox="0 0 320 120" style="position:absolute;right:-2%;top:36%;width:420px;height:158px;opacity:.07;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 84c40 18 260 18 300 0"></path><path d="M10 84c-4-10 6-16 24-16h252c18 0 28 6 24 16"></path><path d="M296 68c14-10 20-22 18-34"></path><path d="M60 68V42M100 68V42M140 68V42M180 68V42M220 68V42"></path></g></svg>
+<span style="position:absolute;right:-4%;top:43%;font:700 170px/0.82 'Manjari',sans-serif;color:#B08A29;opacity:.05;white-space:nowrap">കൂട്ടായ്മ</span>
+<svg viewBox="0 0 200 200" style="position:absolute;left:-2%;top:48%;width:240px;height:240px;opacity:.06;color:#B08A29"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="100" cy="100" r="92"></circle><circle cx="100" cy="100" r="66"></circle><circle cx="100" cy="100" r="40"></circle><path d="M100 8v184M8 100h184M35 35l130 130M165 35L35 165"></path></g></svg>
+<svg viewBox="0 0 120 200" style="position:absolute;right:3%;top:55%;width:110px;height:184px;opacity:.09;color:#B08A29"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M60 178v-52"></path><path d="M26 178h68"></path><path d="M18 126h84l-16 -16H34z"></path><path d="M60 96c-14 0-24-9-24-20 0-13 12-22 24-36 12 14 24 23 24 36 0 11-10 20-24 20z"></path></g></svg>
+<span style="position:absolute;left:-2%;top:61%;font:700 190px/0.82 'Manjari',sans-serif;color:#0F5C43;opacity:.045;white-space:nowrap">സേവനം</span>
+<svg viewBox="0 0 200 240" style="position:absolute;left:1%;top:68%;width:150px;height:180px;opacity:.07;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M100 236V96"></path><path d="M100 96C74 74 40 70 14 84c26-30 60-34 86-12"></path><path d="M100 96c26-22 60-18 86 12-26-14-60-10-86 6"></path><path d="M100 92C86 58 56 36 22 34c36-14 66 10 78 46"></path><path d="M100 92c14-34 44-56 78-58-36-14-66 10-78 46"></path></g></svg>
+<span style="position:absolute;right:-6%;top:73%;font:700 150px/0.82 'Manjari',sans-serif;color:#B08A29;opacity:.05;white-space:nowrap">ഉത്തരവാദിത്തം</span>
+<svg viewBox="0 0 200 200" style="position:absolute;right:1%;top:80%;width:250px;height:250px;opacity:.05;color:#0F5C43"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="100" cy="100" r="92"></circle><circle cx="100" cy="100" r="66"></circle><circle cx="100" cy="100" r="40"></circle><path d="M100 8v184M8 100h184M35 35l130 130M165 35L35 165"></path></g></svg>
+<span style="position:absolute;left:-2%;top:86%;font:700 190px/0.82 'Manjari',sans-serif;color:#B08A29;opacity:.05;white-space:nowrap">കേരളം</span>
+<svg viewBox="0 0 320 120" style="position:absolute;left:-2%;top:93%;width:380px;height:143px;opacity:.07;color:#B08A29"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 84c40 18 260 18 300 0"></path><path d="M10 84c-4-10 6-16 24-16h252c18 0 28 6 24 16"></path><path d="M296 68c14-10 20-22 18-34"></path><path d="M60 68V42M100 68V42M140 68V42M180 68V42M220 68V42"></path></g></svg>
+</div>
+<div data-bl-grid style="position:relative;z-index:1">
+
+<aside data-bl-toc data-bl-noprint style="position:sticky;top:calc(var(--bl-head,91px) + 5px);max-height:calc(100vh - var(--bl-head,91px) - 25px);overflow:auto;padding-right:6px">
+<label for="blq" style="display:block;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px">Find in the By-Laws</label>
+<input id="blq" type="search" value="{{ q }}" onInput="{{ onQuery }}" placeholder="e.g. election, dues, quorum" style="width:100%;border:1px solid #E6D9AE;border-radius:6px;padding:12px 13px;font:400 15px/1 'Source Sans 3',sans-serif;color:#1F2A2A;background:#FFFFFF;outline-color:#C9A227">
+<sc-if value="{{ hasQuery }}" hint-placeholder-val="{{ false }}">
+<p style="margin:10px 0 0;font:500 13px/1.4 'Source Sans 3',sans-serif;color:#9A6B09">{{ matchLabel }} · <button onClick="{{ clearQuery }}" style="border:0;background:none;padding:0;font:600 13px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer">Clear</button></p>
+</sc-if>
+<p style="margin:26px 0 10px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Contents</p>
+<nav style="display:flex;flex-direction:column">
+<sc-for list="{{ arts }}" as="a" hint-placeholder-count="23">
+<sc-if value="{{ a.isActive }}" hint-placeholder-val="{{ false }}">
+<a href="#{{ a.id }}" style="display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:baseline;padding:9px 10px;border-left:2px solid #C9A227;background:#FBF4E1">
+<span style="font:700 16px/1 'Cormorant Garamond',serif;color:#9A6B09">{{ a.num }}</span>
+<span style="font:600 14px/1.35 'Source Sans 3',sans-serif;color:#043D32">{{ a.title }}</span>
+</a>
+</sc-if>
+<sc-if value="{{ a.isIdle }}" hint-placeholder-val="{{ true }}">
+<a href="#{{ a.id }}" style="display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:baseline;padding:9px 10px;border-left:2px solid #EFE7D4" style-hover="background:#FFFFFF;border-left-color:#E6D9AE">
+<span style="font:600 16px/1 'Cormorant Garamond',serif;color:#B7A67A">{{ a.num }}</span>
+<span style="font:500 14px/1.35 'Source Sans 3',sans-serif;color:#4A5751">{{ a.title }}</span>
+</a>
+</sc-if>
+</sc-for>
+</nav>
+</aside>
+
+<main style="min-width:0;max-width:760px">
+<sc-if value="{{ noMatch }}" hint-placeholder-val="{{ false }}">
+<div style="border:1px dashed #E6D9AE;border-radius:8px;padding:40px 28px;text-align:center;background:#FFFFFF">
+<p style="margin:0 0 8px;font:600 26px/1.2 'Cormorant Garamond',serif;color:#043D32">Nothing matches “{{ q }}”</p>
+<p style="margin:0;font:400 15px/1.6 'Source Serif 4',serif;color:#4A5751">Try a broader word, for example “member”, “election” or “treasurer”.</p>
+</div>
+</sc-if>
+
+<sc-for list="{{ arts }}" as="a" hint-placeholder-count="3">
+<article id="{{ a.id }}" data-art="{{ a.num }}" style="scroll-margin-top:calc(var(--bl-head,91px) + 5px);padding:0 0 64px;margin:0 0 64px;border-bottom:1px solid #EFE7D4">
+<header style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:end;margin:0 0 30px">
+<span aria-hidden="true" style="font:600 clamp(64px,7vw,92px)/0.8 'Cormorant Garamond',serif;color:#C9A227">{{ a.num }}</span>
+<div style="min-width:0;padding-bottom:6px">
+<p style="margin:0 0 8px;font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.2em;text-transform:uppercase">Article {{ a.n }}</p>
+<h2 style="margin:0;font:600 clamp(28px,3.2vw,38px)/1.1 'Cormorant Garamond',serif;color:#043D32;text-wrap:balance">{{ a.title }}</h2>
+</div>
+</header>
+
+<sc-for list="{{ a.sections }}" as="s" hint-placeholder-count="2">
+<section id="{{ s.id }}" style="scroll-margin-top:calc(var(--bl-head,91px) + 5px);margin:0 0 30px">
+<sc-if value="{{ s.hasHead }}" hint-placeholder-val="{{ true }}">
+<h3 style="margin:0 0 14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap">
+<span style="font:600 12px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.14em;text-transform:uppercase;border:1px solid #E6D9AE;border-radius:999px;padding:5px 10px">Section {{ s.num }}</span>
+<span style="font:600 24px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ s.title }}</span>
+</h3>
+</sc-if>
+<sc-if value="{{ s.isEmpty }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;font:italic 500 18px/1.6 'Cormorant Garamond',serif;color:#8C8163">Left blank in the adopted text.</p>
+</sc-if>
+<sc-for list="{{ s.blocks }}" as="b" hint-placeholder-count="2">
+<sc-if value="{{ b.isClause }}" hint-placeholder-val="{{ false }}">
+<p style="margin:26px 0 12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-bottom:8px;border-bottom:1px dashed #E6D9AE">
+<span style="font:italic 600 17px/1 'Cormorant Garamond',serif;color:#9A6B09">{{ b.mark }}</span>
+<span style="font:italic 600 21px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ b.text }}</span>
+</p>
+</sc-if>
+<sc-if value="{{ b.isP }}" hint-placeholder-val="{{ true }}">
+<p style="margin:0 0 16px;font:400 18.5px/1.78 'Source Serif 4',serif;color:#26332E;text-wrap:pretty;hyphens:auto">{{ b.text }}</p>
+</sc-if>
+<sc-if value="{{ b.isBullet }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:26px minmax(0,1fr);gap:4px;margin:0 0 10px;padding-left:6px">
+<span aria-hidden="true" style="width:7px;height:7px;background:#C9A227;transform:rotate(45deg);margin-top:12px"></span>
+<p style="margin:0;font:400 18px/1.7 'Source Serif 4',serif;color:#26332E;text-wrap:pretty">{{ b.text }}</p>
+</div>
+</sc-if>
+<sc-if value="{{ b.isMark }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px;margin:0 0 12px;padding-left:6px">
+<span style="font:600 19px/1.6 'Cormorant Garamond',serif;color:#9A6B09;font-variant-numeric:tabular-nums">{{ b.mark }}</span>
+<p style="margin:0;font:400 18px/1.7 'Source Serif 4',serif;color:#26332E;text-wrap:pretty">{{ b.text }}</p>
+</div>
+</sc-if>
+</sc-for>
+</section>
+</sc-for>
+<a data-bl-noprint href="#top-of-bylaws" onClick="{{ toTop }}" style="display:inline-flex;align-items:center;gap:8px;font:600 13px/1 'Source Sans 3',sans-serif;color:#7C6A3A">↑ Back to top</a>
+</article>
+</sc-for>
+
+<div style="background:#FFFFFF;border:1px solid #EFE7D4;border-radius:8px;padding:26px 28px;display:grid;gap:10px">
+<p style="margin:0;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">About this text</p>
+<p style="margin:0;font:400 15px/1.65 'Source Serif 4',serif;color:#4A5751">Reproduced word for word from the adopted By-Laws of World Malayalee Council, Inc. Headings and layout were added for easier reading. If this page and the signed document differ, the signed document prevails. The By-Laws are published in English only.</p>
+<a href="assets/WMC-By-Laws.pdf" download="WMC-By-Laws.pdf" style="font:600 14px/1 'Source Sans 3',sans-serif">Download the original PDF →</a>
+</div>
+</main>
+</div>
+</div>
+
+<footer data-bl-foot style="position:relative;overflow:hidden;background:#043D32;color:#D6E0DA">
+<div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none"><span style="position:absolute;right:2%;top:12px;font:700 120px/0.82 'Manjari',sans-serif;color:#C9A227;opacity:.12;white-space:nowrap">ഒരുമ</span></div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+<div style="max-width:1320px;margin:0 auto;padding:30px 28px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;font:400 13px/1.5 'Source Sans 3',sans-serif">
+<span>© 2026 World Malayalee Council. All rights reserved.</span>
+<a href="WMC Landing Page.dc.html" style="margin-left:auto;color:#FAF4E2;font-weight:600">Return to the WMC home page →</a>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { q: '', active: 'I', pct: 0, ready: !!window.WMC_BYLAWS };
+
+  componentDidMount() {
+    if (!this.state.ready) {
+      this._poll = setInterval(() => { if (window.WMC_BYLAWS) { clearInterval(this._poll); this.setState({ ready: true }); } }, 80);
+    }
+    this._onScroll = () => {
+      if (this._raf) return;
+      this._raf = requestAnimationFrame(() => {
+        this._raf = null;
+        const h = document.documentElement;
+        const max = h.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        let active = this.state.active;
+        const nodes = document.querySelectorAll('[data-art]');
+        for (const n of nodes) { if (n.getBoundingClientRect().top < 160) active = n.getAttribute('data-art'); }
+        if (Math.abs(pct - this.state.pct) > 0.3 || active !== this.state.active) this.setState({ pct: +pct.toFixed(1), active });
+      });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    this._measure = () => { const h = this.props.embedded ? document.querySelector('[data-sitehead]') : document.querySelector('[data-bl-head]'); if (h) document.documentElement.style.setProperty('--bl-head', Math.round(h.getBoundingClientRect().height) + 'px'); };
+    this._measure();
+    window.addEventListener('resize', this._measure);
+    this._ro = window.ResizeObserver ? new ResizeObserver(this._measure) : null;
+    const hd = this.props.embedded ? document.querySelector('[data-sitehead]') : document.querySelector('[data-bl-head]'); if (this._ro && hd) this._ro.observe(hd);
+  }
+
+  componentWillUnmount() {
+    clearInterval(this._poll);
+    window.removeEventListener('scroll', this._onScroll);
+    window.removeEventListener('resize', this._measure);
+    if (this._ro) this._ro.disconnect();
+  }
+
+  renderVals() {
+    const all = window.WMC_BYLAWS || [];
+    const q = this.state.q.trim().toLowerCase();
+    const list = q ? all.filter(a => a.search.includes(q)) : all;
+    const arts = list.map(a => Object.assign({}, a, { isActive: a.num === this.state.active, isIdle: a.num !== this.state.active }));
+    return {
+      arts,
+      allArts: all,
+      q: this.state.q,
+      pct: this.state.pct,
+      hasQuery: q.length > 0,
+      noMatch: q.length > 0 && list.length === 0,
+      matchLabel: list.length === 1 ? '1 article matches' : list.length + ' articles match',
+      onQuery: (e) => this.setState({ q: e.target.value }),
+      clearQuery: () => this.setState({ q: '' }),
+      embedded: this.props.embedded ? 'yes' : 'no',
+      toTop: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'instant' : 'smooth' }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

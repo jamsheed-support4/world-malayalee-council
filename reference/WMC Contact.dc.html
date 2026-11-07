@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-store.js"></script>
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-ct-root]{min-width:0}
+[data-ct-root] :where(div,section,article,aside,li,a,p,h1,h2,h3,ul,ol,dl,dd,dt,form,fieldset,label){min-width:0}
+[data-ct-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-ct-two]{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(min(280px,100%),1fr);gap:28px;align-items:start}
+[data-ct-f]{width:100%;border:1px solid #CFD8D2;border-radius:6px;padding:12px 13px;font:400 15.5px/1.3 'Source Sans 3',sans-serif;color:#14231D;background:#FFFFFF;outline-color:#C9A227}
+[data-ct-f][aria-invalid="true"]{border-color:#A2270F;background:#FFF8F6}
+[data-ct-grid2]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+[data-ct-steps]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+[data-faq] summary::-webkit-details-marker{display:none}
+[data-faq][open] [data-faq-plus]{transform:rotate(45deg)}
+@media (max-width:860px){[data-ct-two]{grid-template-columns:minmax(0,1fr)}[data-ct-wrap]{padding:0 18px}[data-ct-h1]{font-size:38px !important}}
+@media (max-width:560px){[data-ct-grid2]{grid-template-columns:minmax(0,1fr)}[data-ct-steps]{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-ct-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<span aria-hidden="true" style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap;pointer-events:none">ബന്ധം</span>
+<div data-ct-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase"><a href="#ct-contact" style="color:#E8C76A">Contact</a>{{ crumb }}</p>
+<h1 data-ct-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+<nav aria-label="Contact pages" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);border-bottom:1px solid #EADFBC">
+<div data-ct-wrap style="display:flex;gap:2px;overflow-x:auto">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4"><a href="{{ t.href }}" aria-current="{{ t.current }}" style="flex:none;padding:16px 12px 13px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="text-decoration:none;color:#0B624A">{{ t.label }}</a></sc-for>
+</div>
+</nav>
+
+<div data-ct-wrap style="padding-top:32px;padding-bottom:64px">
+
+<sc-if value="{{ isContact }}" hint-placeholder-val="{{ true }}">
+<div data-ct-two>
+<div>
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submit }}" novalidate style="display:grid;gap:16px;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:24px">
+<h2 style="margin:0;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Send an enquiry</h2>
+<p style="margin:-6px 0 0;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Fields marked * are required. Your enquiry goes to the office responsible, and you receive a reference number.</p>
+<fieldset style="margin:0;padding:0;border:0">
+<legend style="margin:0 0 8px;font:600 14px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A">Category *</legend>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
+<label style="display:flex;align-items:center;gap:8px;border:1.5px solid {{ c.border }};background:{{ c.bg }};border-radius:6px;padding:10px 13px;font:600 14px/1 'Source Sans 3',sans-serif;color:{{ c.fg }};cursor:pointer"><input type="radio" name="cat" value="{{ c.key }}" checked="{{ c.on }}" onChange="{{ onField }}" style="accent-color:#0B624A">{{ c.label }}</label>
+</sc-for>
+</div>
+<sc-if value="{{ e.cat }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:6px 0 0;font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.cat }}</p></sc-if>
+<p style="margin:8px 0 0;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">{{ catHint }}</p>
+</fieldset>
+<div data-ct-grid2>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Region *
+<select data-ct-f name="region" value="{{ v.region }}" onChange="{{ onField }}" onBlur="{{ onBlur }}" aria-invalid="{{ inv.region }}"><option value="">Select your region</option><sc-for list="{{ regions }}" as="r" hint-placeholder-count="7"><option value="{{ r }}">{{ r }}</option></sc-for></select>
+<sc-if value="{{ e.region }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.region }}</span></sc-if>
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Country or city <span style="font-weight:400;color:#6B7A72">(optional)</span>
+<input data-ct-f name="place" value="{{ v.place }}" onInput="{{ onField }}" autocomplete="address-level2">
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Full name *
+<input data-ct-f name="name" value="{{ v.name }}" onInput="{{ onField }}" onBlur="{{ onBlur }}" aria-invalid="{{ inv.name }}" autocomplete="name">
+<sc-if value="{{ e.name }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.name }}</span></sc-if>
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Email *
+<input data-ct-f type="email" name="email" value="{{ v.email }}" onInput="{{ onField }}" onBlur="{{ onBlur }}" aria-invalid="{{ inv.email }}" autocomplete="email">
+<sc-if value="{{ e.email }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.email }}</span></sc-if>
+</label>
+</div>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Subject *
+<input data-ct-f name="subject" value="{{ v.subject }}" onInput="{{ onField }}" onBlur="{{ onBlur }}" aria-invalid="{{ inv.subject }}" maxlength="120">
+<sc-if value="{{ e.subject }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.subject }}</span></sc-if>
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Message *
+<textarea data-ct-f name="message" rows="6" onInput="{{ onField }}" onBlur="{{ onBlur }}" aria-invalid="{{ inv.message }}" maxlength="2000" style="resize:vertical">{{ v.message }}</textarea>
+<span style="font:400 12.5px/1 'Source Sans 3',sans-serif;color:#6B7A72">{{ msgCount }}</span>
+<sc-if value="{{ e.message }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.message }}</span></sc-if>
+</label>
+<div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Website<input name="website" tabindex="-1" autocomplete="off" value="{{ v.website }}" onInput="{{ onField }}"></label></div>
+<label style="display:flex;gap:10px;align-items:flex-start;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#33443C"><input type="checkbox" name="consent" checked="{{ v.consent }}" onChange="{{ onField }}" style="margin-top:3px;accent-color:#0B624A"><span>I agree that WMC may use these details to reply to my enquiry, as described in the <a href="#lg-privacy">privacy notice</a>. *</span></label>
+<sc-if value="{{ e.consent }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:-8px 0 0;font:600 13px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ e.consent }}</p></sc-if>
+<sc-if value="{{ hasTopErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.4 'Source Sans 3',sans-serif;color:#A2270F">Please correct the highlighted fields.</p></sc-if>
+<div><button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:15px 24px;font:600 15.5px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Send enquiry</button></div>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<section role="status" style="background:#FFFFFF;border:1px solid #BFDFC8;border-top:4px solid #0B624A;padding:26px">
+<p style="margin:0 0 6px;font:700 12px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.14em;text-transform:uppercase">Enquiry received</p>
+<h2 style="margin:0 0 12px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">Thank you, {{ rec.first }}.</h2>
+<p style="margin:0 0 6px;font:500 14px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">Your reference number</p>
+<p style="margin:0 0 16px;font:700 26px/1.2 'Source Sans 3',sans-serif;color:#043D32;letter-spacing:.02em">{{ rec.ref }}</p>
+<dl style="margin:0 0 16px;display:grid;gap:8px;font:400 14.5px/1.45 'Source Sans 3',sans-serif">
+<div style="display:flex;gap:10px;flex-wrap:wrap"><dt style="font-weight:600;min-width:120px">Category</dt><dd style="margin:0">{{ rec.cat }}</dd></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><dt style="font-weight:600;min-width:120px">Sent to</dt><dd style="margin:0">{{ rec.office }}</dd></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><dt style="font-weight:600;min-width:120px">Reply expected by</dt><dd style="margin:0">{{ rec.due }}</dd></div>
+</dl>
+<p style="margin:0 0 18px;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">Keep this reference. You can check progress at any time with the reference and the email address you used.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a href="{{ rec.trackHref }}" style="background:#0B624A;color:#FFFFFF;border-radius:5px;padding:13px 18px;font:600 14.5px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Track this enquiry</a><button type="button" onClick="{{ again }}" style="background:#FFFFFF;color:#043D32;border:1px solid #B08A29;border-radius:5px;padding:12px 18px;font:600 14.5px/1 'Source Sans 3',sans-serif;cursor:pointer">Send another enquiry</button></div>
+</section>
+</sc-if>
+</div>
+<aside style="display:grid;gap:14px">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;padding:20px">
+<h2 style="margin:0 0 4px;font:600 24px/1.1 'Cormorant Garamond',serif;color:#043D32">Official addresses</h2>
+<p style="margin:0 0 12px;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Each address belongs to an office, not a person, so it stays the same when office bearers change.</p>
+<ul style="margin:0;padding:0;list-style:none;display:grid;gap:10px">
+<sc-for list="{{ offices }}" as="o" hint-placeholder-count="6">
+<li style="border-top:1px solid #F1ECDD;padding-top:10px"><strong style="display:block;font:600 14.5px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A">{{ o.office }}</strong><span style="display:block;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ o.for }}</span><a href="{{ o.mailto }}" style="display:block;margin-top:3px;font:600 13.5px/1.4 'Source Sans 3',sans-serif;word-break:break-all">{{ o.email }}</a></li>
+</sc-for>
+</ul>
+<p style="margin:12px 0 0;font:600 11.5px/1.5 'Source Sans 3',sans-serif;color:#33443C">Head Office: 3915 Furneaux Lane, Carrollton, Texas 75007, USA · Kerala Office: T.C 25/3290, VRA C-90, Vanchiyoor, Thiruvananthapuram 695035, Kerala · Phone: <a href="tel:+12146843449">+1 214 684 3449</a></p>
+</section>
+<section style="background:#FBF9F3;border:1px solid #EADFBC;padding:18px 20px">
+<h2 style="margin:0 0 8px;font:600 21px/1.15 'Cormorant Garamond',serif;color:#043D32">Before you write</h2>
+<ul style="margin:0;padding:0 0 0 18px;font:400 14px/1.7 'Source Sans 3',sans-serif;color:#33443C">
+<li><a href="#ct-faq">Read the frequently asked questions</a></li>
+<li><a href="#ct-track">Already wrote to us? Track your enquiry</a></li>
+<li><a href="#gi-membership">Joining WMC? Use the membership route</a></li>
+</ul>
+</section>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{ isTrack }}" hint-placeholder-val="{{ false }}">
+<div data-ct-two>
+<div style="display:grid;gap:18px">
+<form onSubmit="{{ track }}" novalidate style="display:grid;gap:14px;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:24px">
+<h2 style="margin:0;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Track my enquiry</h2>
+<div data-ct-grid2>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Reference number *
+<input data-ct-f name="tref" value="{{ tref }}" onInput="{{ onTrackField }}" placeholder="WMC-ENQ-2026-000123" autocomplete="off" spellcheck="false" style="text-transform:uppercase">
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Email used *
+<input data-ct-f type="email" name="temail" value="{{ temail }}" onInput="{{ onTrackField }}" autocomplete="email">
+</label>
+</div>
+<sc-if value="{{ tErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.5 'Source Sans 3',sans-serif;color:#A2270F">{{ tErr }}</p></sc-if>
+<div><button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:14px 22px;font:600 15px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Check status</button></div>
+</form>
+<sc-if value="{{ found }}" hint-placeholder-val="{{ false }}">
+<section role="status" aria-live="polite" style="background:#FFFFFF;border:1px solid #EADFBC;padding:24px">
+<p style="margin:0 0 4px;font:500 13px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ tr.ref }}</p>
+<h2 style="margin:0 0 18px;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Status: {{ tr.status }}</h2>
+<ol data-ct-steps style="margin:0 0 20px;padding:0;list-style:none">
+<sc-for list="{{ tr.steps }}" as="s" hint-placeholder-count="4">
+<li aria-current="{{ s.current }}" style="position:relative;padding:0 8px 0 0">
+<span aria-hidden="true" style="display:block;height:5px;background:{{ s.bar }};margin-bottom:10px"></span>
+<span style="display:flex;align-items:center;gap:8px"><span aria-hidden="true" style="flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:{{ s.dot }};color:#FFFFFF;border:2px solid {{ s.ring }};font:700 12px/1 'Source Sans 3',sans-serif">{{ s.mark }}</span><strong style="font:600 14.5px/1.2 'Source Sans 3',sans-serif;color:{{ s.fg }}">{{ s.label }}</strong></span>
+<span style="display:block;margin:6px 0 0 32px;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ s.desc }}</span>
+</li>
+</sc-for>
+</ol>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;font:400 14px/1.4 'Source Sans 3',sans-serif">
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Category</dt><dd style="margin:5px 0 0">{{ tr.cat }}</dd></div>
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Office</dt><dd style="margin:5px 0 0">{{ tr.office }}</dd></div>
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Submitted</dt><dd style="margin:5px 0 0">{{ tr.created }}</dd></div>
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">{{ tr.dueLabel }}</dt><dd style="margin:5px 0 0">{{ tr.due }}</dd></div>
+<div><dt style="font:600 11.5px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">Last update</dt><dd style="margin:5px 0 0">{{ tr.updated }}</dd></div>
+</dl>
+<p style="margin:16px 0 0;font:400 13px/1.55 'Source Sans 3',sans-serif;color:#6B7A72">For your privacy, only the status is shown here. Replies arrive by email from the office handling your enquiry.</p>
+</section>
+</sc-if>
+</div>
+<aside style="background:#FBF9F3;border:1px solid #EADFBC;padding:20px">
+<h2 style="margin:0 0 10px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">What each status means</h2>
+<dl style="margin:0;display:grid;gap:10px;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#33443C">
+<sc-for list="{{ legend }}" as="l" hint-placeholder-count="4"><div><dt style="font-weight:700;color:#1F2A2A">{{ l.label }}</dt><dd style="margin:2px 0 0">{{ l.desc }}</dd></div></sc-for>
+</dl>
+<p style="margin:14px 0 0;font:400 13px/1.55 'Source Sans 3',sans-serif;color:#6B7A72">Lost your reference? It is in the confirmation email. You can also <a href="#ct-contact">send a new enquiry</a>.</p>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{ isFaq }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+<label style="flex:1 1 320px;position:relative"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search the questions</span>
+<input data-ct-f type="search" value="{{ fq }}" onInput="{{ onFq }}" placeholder="Search the questions, e.g. membership, dues, conference" style="padding-left:40px">
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:#6B7A72"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+</label>
+<span role="status" style="font:500 13px/1 'Source Sans 3',sans-serif;color:#5E6F67">{{ faqCount }}</span>
+</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px">
+<sc-for list="{{ topicPills }}" as="p" hint-placeholder-count="7"><button type="button" onClick="{{ p.go }}" aria-pressed="{{ p.pressed }}" style="border:1px solid {{ p.border }};background:{{ p.bg }};color:{{ p.fg }};border-radius:999px;padding:8px 13px;font:600 13px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ p.label }}</button></sc-for>
+</div>
+<sc-if value="{{ noFaq }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 18px;background:#FFFFFF;border:1px dashed #D8C79F;padding:18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">No question matches “{{ fq }}”. Try another word, or <a href="#ct-contact">ask us directly</a>.</p></sc-if>
+<sc-for list="{{ faqGroups }}" as="g" hint-placeholder-count="3">
+<section style="margin-bottom:26px">
+<h2 style="margin:0 0 6px;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ g.topic }}</h2>
+<sc-for list="{{ g.items }}" as="q" hint-placeholder-count="3">
+<details data-faq open="{{ q.open }}" style="border-top:1px solid #EADFBC;background:#FFFFFF">
+<summary style="cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 18px;font:600 16.5px/1.4 'Source Sans 3',sans-serif;color:#043D32">{{ q.q }}<span data-faq-plus aria-hidden="true" style="flex:none;color:#9A6B09;font:400 24px/1 'Source Sans 3',sans-serif;transition:transform .15s ease">+</span></summary>
+<div style="padding:0 18px 16px"><p style="margin:0 0 6px;font:400 15.5px/1.65 'Source Serif 4',serif;color:#33443C">{{ q.a }}</p><sc-if value="{{ q.hasSrc }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ q.src }}</p></sc-if></div>
+</details>
+</sc-for>
+</section>
+</sc-for>
+<p style="margin:0;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#33443C">Didn’t find an answer? <a href="#ct-contact">Send us an enquiry</a>.</p>
+</sc-if>
+
+<sc-if value="{{ isNews }}" hint-placeholder-val="{{ false }}">
+<div data-ct-two>
+<div>
+<sc-if value="{{ nForm }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ subscribe }}" novalidate style="display:grid;gap:14px;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:24px">
+<h2 style="margin:0;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Subscribe to the newsletter</h2>
+<p style="margin:-4px 0 0;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">News from the Global Secretariat, forums and regions, about once a month. We confirm every subscription by email before sending anything.</p>
+<div data-ct-grid2>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Email *
+<input data-ct-f type="email" name="nemail" value="{{ nv.nemail }}" onInput="{{ onNField }}" aria-invalid="{{ ninv }}" autocomplete="email">
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">First name <span style="font-weight:400;color:#6B7A72">(optional)</span>
+<input data-ct-f name="nname" value="{{ nv.nname }}" onInput="{{ onNField }}" autocomplete="given-name">
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Language
+<select data-ct-f name="nlang" value="{{ nv.nlang }}" onChange="{{ onNField }}"><option value="en">English</option><option value="ml">മലയാളം (Malayalam)</option><option value="both">Both</option></select>
+</label>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">News from my region
+<select data-ct-f name="nregion" value="{{ nv.nregion }}" onChange="{{ onNField }}"><option value="">Global news only</option><sc-for list="{{ regions }}" as="r" hint-placeholder-count="7"><option value="{{ r }}">{{ r }}</option></sc-for></select>
+</label>
+</div>
+<div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Website<input name="nweb" tabindex="-1" autocomplete="off" value="{{ nv.nweb }}" onInput="{{ onNField }}"></label></div>
+<label style="display:flex;gap:10px;align-items:flex-start;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#33443C"><input type="checkbox" name="nconsent" checked="{{ nv.nconsent }}" onChange="{{ onNField }}" style="margin-top:3px;accent-color:#0B624A"><span>I would like to receive the WMC newsletter. I can unsubscribe at any time using the link in every issue. See the <a href="#lg-privacy">privacy notice</a>. *</span></label>
+<sc-if value="{{ nErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ nErr }}</p></sc-if>
+<div><button type="submit" style="background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:15px 24px;font:600 15.5px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#043D32">Subscribe</button></div>
+</form>
+</sc-if>
+<sc-if value="{{ nPending }}" hint-placeholder-val="{{ false }}">
+<section role="status" style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:26px">
+<p style="margin:0 0 6px;font:700 12px/1 'Source Sans 3',sans-serif;color:#7C5A00;letter-spacing:.14em;text-transform:uppercase">One more step</p>
+<h2 style="margin:0 0 10px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">Check your inbox</h2>
+<p style="margin:0 0 16px;font:400 15.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">We have sent a confirmation link to <strong>{{ nEmail }}</strong>. Your subscription starts only when you open that link. If nothing arrives within a few minutes, check your spam folder.</p>
+<div style="background:#FBF4E1;border:1px dashed #E0C88A;padding:14px 16px;margin-bottom:16px">
+<p style="margin:0 0 10px;font:600 12.5px/1.4 'Source Sans 3',sans-serif;color:#7C5A00">Prototype only, stands in for the link in the confirmation email</p>
+<button type="button" onClick="{{ confirmSub }}" style="background:#043D32;color:#FFFFFF;border:0;border-radius:5px;padding:12px 16px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">Open the confirmation link</button>
+</div>
+<button type="button" onClick="{{ nReset }}" style="background:transparent;border:0;padding:0;color:#0B624A;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer;text-decoration:underline">Use a different email</button>
+</section>
+</sc-if>
+<sc-if value="{{ nDone }}" hint-placeholder-val="{{ false }}">
+<section role="status" style="background:#FFFFFF;border:1px solid #BFDFC8;border-top:4px solid #0B624A;padding:26px">
+<p style="margin:0 0 6px;font:700 12px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.14em;text-transform:uppercase">Subscription confirmed</p>
+<h2 style="margin:0 0 10px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">You’re subscribed{{ nHello }}.</h2>
+<p style="margin:0 0 14px;font:400 15.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">The next issue of the WMC newsletter will arrive at <strong>{{ nEmail }}</strong>. Every issue carries an unsubscribe link.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap"><a href="#news" style="font:600 14.5px/1 'Source Sans 3',sans-serif">Read the latest news →</a><a href="#ct-unsubscribe" style="font:600 14.5px/1 'Source Sans 3',sans-serif;color:#6B7A72">Unsubscribe</a></div>
+</section>
+</sc-if>
+</div>
+<aside style="background:#FBF9F3;border:1px solid #EADFBC;padding:20px">
+<h2 style="margin:0 0 10px;font:600 22px/1.15 'Cormorant Garamond',serif;color:#043D32">What you will receive</h2>
+<ul style="margin:0 0 14px;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C"><li>Council news and decisions</li><li>Upcoming conferences and events</li><li>Project updates with verified outcomes</li><li>News from your region, if you choose one</li></ul>
+<p style="margin:0;font:400 13px/1.55 'Source Sans 3',sans-serif;color:#6B7A72">Your email is used only for the newsletter and is never shared or sold. Already subscribed? <a href="#ct-unsubscribe">Unsubscribe here</a>.</p>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{ isUnsub }}" hint-placeholder-val="{{ false }}">
+<div style="max-width:620px">
+<sc-if value="{{ uForm }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ unsubscribe }}" novalidate style="display:grid;gap:14px;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:24px">
+<h2 style="margin:0;font:600 28px/1.1 'Cormorant Garamond',serif;color:#043D32">Unsubscribe from the newsletter</h2>
+<p style="margin:-4px 0 0;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#33443C">Enter the email address you subscribed with. You will stop receiving the newsletter straight away.</p>
+<label style="display:grid;gap:6px;font:600 14px/1.3 'Source Sans 3',sans-serif">Email *
+<input data-ct-f type="email" name="uemail" value="{{ uEmail }}" onInput="{{ onUField }}" autocomplete="email">
+</label>
+<sc-if value="{{ uErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;font:600 13.5px/1.4 'Source Sans 3',sans-serif;color:#A2270F">{{ uErr }}</p></sc-if>
+<div><button type="submit" style="background:#043D32;color:#FFFFFF;border:0;border-radius:5px;padding:14px 22px;font:600 15px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#0B624A">Unsubscribe</button></div>
+</form>
+</sc-if>
+<sc-if value="{{ uDone }}" hint-placeholder-val="{{ false }}">
+<section role="status" style="background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #0B624A;padding:26px">
+<h2 style="margin:0 0 10px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">You have been unsubscribed</h2>
+<p style="margin:0 0 16px;font:400 15.5px/1.6 'Source Sans 3',sans-serif;color:#33443C"><strong>{{ uEmail }}</strong> will no longer receive the WMC newsletter. Enquiries you have sent are not affected.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap"><a href="#ct-newsletter" style="font:600 14.5px/1 'Source Sans 3',sans-serif">Subscribed by mistake? Subscribe again</a><a href="#top" style="font:600 14.5px/1 'Source Sans 3',sans-serif;color:#6B7A72">Back to the home page</a></div>
+</section>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const CATS = [
+  { key: 'general', label: 'General', office: 'Global Helpdesk', hint: 'Questions about the Council, its work or this website’s content.' },
+  { key: 'membership', label: 'Membership', office: 'your Regional Council secretary', hint: 'To join, the membership route is quicker, it matches you with your province.' },
+  { key: 'media', label: 'Media', office: 'Media and Communications Office', hint: 'Press enquiries, interview requests and permission to use WMC material.' },
+  { key: 'partner', label: 'Partnership', office: 'Office of the General Secretary', hint: 'For governments, institutions, businesses and community organisations.' },
+  { key: 'technical', label: 'Technical', office: 'Website Support', hint: 'Problems using this website, forms or accessibility barriers.' }
+];
+const REGIONS = ['America', 'Europe', 'Middle East', 'India, including Kerala Council', 'Far East & Australia', 'Africa', 'Not sure'];
+const OFFICES = [
+  { office: 'General enquiries', for: 'Information, membership, media, website and general questions', email: 'info@worldmalayaleecouncil.org' },
+  { office: 'Office bearers and forums', for: 'Global Chairman, President, General Secretary, Treasurer, office bearers, and the NRK, Women’s, Youth, Health & Medical and Business forums', email: 'wmcglobalnrk@worldmalayaleecouncil.org' }
+];
+const STEPS = [
+  ['Received', 'We have your enquiry and its reference number.'],
+  ['Assigned', 'It is with the office responsible.'],
+  ['In progress', 'The office is working on it or has replied.'],
+  ['Closed', 'The enquiry is resolved.']
+];
+const STEP_OF = { 'New': 0, 'Acknowledged': 0, 'Assigned': 1, 'In follow-up': 2, 'Closed': 3 };
+const FAQ = [
+  ['About WMC', 'What is the World Malayalee Council?', 'A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress.', 'By-Laws, Article III'],
+  ['About WMC', 'When and where was WMC founded?', 'On 3 July 1995, on the final day of the first World Malayalee Convention in New Jersey, United States.', 'By-Laws, Articles XVII and XXIII'],
+  ['About WMC', 'Is WMC political or religious?', 'No. The Council is non-sectarian and non-political, and does not support any party or religion.', 'By-Laws, Article III'],
+  ['Membership', 'Who can become a member?', 'Malayalees and people with a connection to Kerala who accept the Council’s aims. The five eligibility categories are listed on the membership page.', 'By-Laws, Article IV §III'],
+  ['Membership', 'How do I join?', 'Membership is held through a province. Register your interest and your province will contact you to confirm membership and the biennial dues.', 'By-Laws, Article IV §II'],
+  ['Membership', 'Can I pay dues or donate on this website?', 'No. No payment is taken on this website. Your province or the project team will explain how to pay through official channels.', ''],
+  ['Membership', 'Can I vote in WMC elections?', 'Every listed, dues-paying member has one vote at each General Council, in person. There is no proxy vote.', 'By-Laws, Article IV §VI'],
+  ['Provinces and regions', 'There is no province near me. What can I do?', 'You can start a province with at least 15 eligible members, or become a WMC Ambassador where no province exists yet.', 'By-Laws, Article XI'],
+  ['Provinces and regions', 'How is the Council organised?', 'In three tiers: the Global Council, six Regional Councils, and Provinces with their Units.', 'By-Laws, Article X'],
+  ['Events and conferences', 'How often is the Global Conference held?', 'Every two years, in even years. The 15th Biennial Global Conference was held in Dallas in 2026.', 'By-Laws, Article XIII §I'],
+  ['Events and conferences', 'How do I register for an event?', 'Open the event page and use “Register interest”. The host confirms your place by email.', ''],
+  ['Projects and support', 'How can I support a project?', 'Choose “Support a project” under Get Involved. The project team will reply with how to help.', ''],
+  ['Projects and support', 'How are project outcomes reported?', 'Pledged, paid and delivered amounts are always shown separately, and only with a dated source.', ''],
+  ['Enquiries and this website', 'How long will a reply take?', 'Offices aim to reply within 5 working days. You can track progress with your reference number.', ''],
+  ['Enquiries and this website', 'I lost my enquiry reference. What now?', 'It is in your confirmation email. If you can’t find it, send a new enquiry and mention the date you wrote.', ''],
+  ['Enquiries and this website', 'How do I report an accessibility problem?', 'Send a Technical enquiry describing the page and the problem. We aim to fix barriers quickly.', '']
+].map(([topic, q, a, src], i) => ({ id: i, topic, q, a, src }));
+const TOPICS = [...new Set(FAQ.map(f => f.topic))];
+const fmt = (t) => t ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '-';
+const emailOk = (s) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(s || '').trim());
+const blank = () => ({ cat: '', region: '', place: '', name: '', email: '', subject: '', message: '', website: '', consent: false });
+
+class Component extends DCLogic {
+  state = { page: 'contact', v: blank(), touched: {}, tried: false, rec: null, tref: '', temail: '', tErr: '', found: null, fq: '', ftopic: '', nv: { nemail: '', nname: '', nlang: 'en', nregion: '', nweb: '', nconsent: false }, nStage: 'form', nErr: '', nToken: '', uEmail: '', uErr: '', uDone: false };
+  sync() {
+    const h = (location.hash || '').slice(1), m = { 'ct-contact': 'contact', 'ct-track': 'track', 'ct-faq': 'faq', 'ct-newsletter': 'news', 'ct-unsubscribe': 'unsub' }[h.split('?')[0]];
+    if (!m) return;
+    const q = new URLSearchParams(h.split('?')[1] || '');
+    const up = { page: m };
+    if (m === 'track' && q.get('ref')) { up.tref = q.get('ref'); up.found = null; up.tErr = ''; }
+    if (m === 'news') { try { const e = sessionStorage.getItem('wmc.nl.prefill'); if (e) { sessionStorage.removeItem('wmc.nl.prefill'); up.nv = Object.assign({}, this.state.nv, { nemail: e }); up.nStage = 'form'; } } catch (err) {} }
+    if (m === 'unsub') up.uDone = false;
+    this.setState(up);
+  }
+  componentDidMount() { this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); }
+  errors(v) {
+    const e = {};
+    if (!v.cat) e.cat = 'Choose a category.';
+    if (!v.region) e.region = 'Choose your region.';
+    if (!v.name.trim()) e.name = 'Enter your name.';
+    if (!v.email.trim()) e.email = 'Enter your email address.'; else if (!emailOk(v.email)) e.email = 'Enter an email address like name@example.com.';
+    if (!v.subject.trim()) e.subject = 'Enter a subject.';
+    if (v.message.trim().length < 10) e.message = 'Write at least a sentence so the office can help.';
+    if (!v.consent) e.consent = 'Tick the box so we can reply to you.';
+    return e;
+  }
+  renderVals() {
+    const st = this.state, pg = st.page, v = st.v;
+    const E = this.errors(v), show = (n) => st.tried || st.touched[n], e = {}, inv = {};
+    Object.keys(E).forEach(k => { if (show(k)) { e[k] = E[k]; inv[k] = 'true'; } });
+    const cat = CATS.find(c => c.key === v.cat);
+    const onField = (ev) => { const t = ev.target, n = t.name, val = t.type === 'checkbox' ? t.checked : t.value; this.setState(s => ({ v: Object.assign({}, s.v, { [n]: val }), touched: n === 'cat' || n === 'consent' ? Object.assign({}, s.touched, { [n]: true }) : s.touched })); };
+    const T = { contact: ['Contact and helpdesk', 'Write to the office responsible. Every enquiry gets a reference number you can track.'], track: ['Track my enquiry', 'Check the progress of an enquiry with its reference number.'], faq: ['Frequently asked questions', 'Answers about the Council, membership, provinces, events and this website.'], news: ['Newsletter', 'News from the World Malayalee Council, in your inbox about once a month.'], unsub: ['Unsubscribe', 'Stop receiving the WMC newsletter.'] }[pg];
+    const tabKeys = [['contact', 'Contact and helpdesk'], ['track', 'Track my enquiry'], ['faq', 'FAQ'], ['news', 'Newsletter']];
+
+    const q = st.fq.trim().toLowerCase();
+    const faqs = FAQ.filter(f => (!st.ftopic || f.topic === st.ftopic) && (!q || (f.q + ' ' + f.a + ' ' + f.topic).toLowerCase().includes(q)));
+
+    let tr = {};
+    if (st.found) {
+      const r = st.found, idx = STEP_OF[r.status] != null ? STEP_OF[r.status] : 0, last = (r.history || []).slice(-1)[0];
+      const c = CATS.find(x => x.key === r.topic);
+      tr = { ref: r.ref, status: STEPS[idx][0], cat: (c && c.label) || r.topicLabel || 'General', office: typeof r.owner === 'string' ? r.owner : 'Global Helpdesk', created: fmt(r.createdAt), due: idx === 3 ? fmt(r.closedAt || (last && last.at)) : fmt(r.dueAt), dueLabel: idx === 3 ? 'Closed on' : 'Reply expected by', updated: fmt(last ? last.at : r.createdAt),
+        steps: STEPS.map(([label, desc], i) => ({ label, desc, current: i === idx ? 'step' : 'false', bar: i <= idx ? '#0B624A' : '#E3E7E4', dot: i < idx ? '#0B624A' : i === idx ? '#C9A227' : '#FFFFFF', ring: i <= idx ? (i === idx ? '#C9A227' : '#0B624A') : '#CFD8D2', mark: i < idx ? '✓' : String(i + 1), fg: i <= idx ? '#043D32' : '#8A958F' })) };
+    }
+
+    return {
+      title: T[0], lede: T[1], crumb: pg === 'contact' ? '' : ' · ' + T[0],
+      tabs: tabKeys.map(([k, l]) => { const on = pg === k || (k === 'news' && pg === 'unsub'); return { href: '#ct-' + (k === 'news' ? 'newsletter' : k), label: l, current: on ? 'page' : 'false', bar: on ? '#C9A227' : 'transparent', color: on ? '#043D32' : '#5E6F67' }; }),
+      isContact: pg === 'contact', isTrack: pg === 'track', isFaq: pg === 'faq', isNews: pg === 'news', isUnsub: pg === 'unsub',
+      regions: REGIONS, offices: OFFICES.map(o => Object.assign({}, o, { mailto: 'mailto:' + o.email })),
+      cats: CATS.map(c => { const on = v.cat === c.key; return { key: c.key, label: c.label, on, bg: on ? '#EEF3F0' : '#FFFFFF', border: on ? '#0B624A' : '#CFD8D2', fg: on ? '#043D32' : '#33443C' }; }),
+      catHint: cat ? cat.hint + ' Goes to: ' + cat.office + '.' : 'Choose the category closest to your question.',
+      v, e, inv, onField, onBlur: (ev) => { const n = ev.target.name; this.setState(s => ({ touched: Object.assign({}, s.touched, { [n]: true }) })); },
+      msgCount: v.message.length + ' / 2000',
+      hasTopErr: st.tried && Object.keys(E).length > 0,
+      notSent: !st.rec, sent: !!st.rec, rec: st.rec || {},
+      submit: (ev) => {
+        ev.preventDefault();
+        if (v.website) return;
+        if (Object.keys(E).length) return this.setState({ tried: true });
+        const S = window.WMCStore; if (!S) return;
+        const topic = v.cat;
+        const regionKey = /^India/.test(v.region) ? 'India' : v.region === 'Not sure' ? '' : v.region;
+        const owner = S.officeFor ? S.officeFor(topic, regionKey, v.place, v.place) : undefined;
+        const r = S.addEnquiry({ topic, owner, topicLabel: cat.label, name: v.name.trim(), email: v.email.trim(), country: v.place, city: v.place, message: '[' + v.subject.trim() + '] ' + v.message.trim(), extra: { region: v.region, subject: v.subject.trim(), channel: 'Contact page' } });
+        this.setState({ rec: { ref: r.ref, first: v.name.trim().split(/\s+/)[0], cat: cat.label, office: r.owner, due: fmt(r.dueAt), trackHref: '#ct-track?ref=' + encodeURIComponent(r.ref) }, tref: r.ref, temail: v.email.trim() });
+      },
+      again: () => this.setState({ rec: null, v: blank(), touched: {}, tried: false }),
+
+      tref: st.tref, temail: st.temail, tErr: st.tErr, found: !!st.found, tr,
+      onTrackField: (ev) => this.setState({ [ev.target.name]: ev.target.value, tErr: '' }),
+      track: (ev) => {
+        ev.preventDefault();
+        const ref = st.tref.trim().toUpperCase(), em = st.temail.trim().toLowerCase();
+        if (!ref || !em) return this.setState({ tErr: 'Enter both the reference number and the email address.', found: null });
+        const r = window.WMCStore && window.WMCStore.getEnquiry(ref);
+        if (!r || String(r.email || '').toLowerCase() !== em) return this.setState({ tErr: 'No enquiry matches that reference and email. Check both and try again.', found: null });
+        this.setState({ found: r, tErr: '' });
+      },
+      legend: STEPS.map(([label, desc]) => ({ label, desc })),
+
+      fq: st.fq, onFq: (ev) => this.setState({ fq: ev.target.value }),
+      faqCount: faqs.length + (faqs.length === 1 ? ' question' : ' questions'), noFaq: faqs.length === 0,
+      topicPills: [''].concat(TOPICS).map(t => { const on = st.ftopic === t; return { label: t || 'All topics', pressed: on ? 'true' : 'false', go: () => this.setState({ ftopic: t }), bg: on ? '#043D32' : '#FFFFFF', fg: on ? '#FFFFFF' : '#043D32', border: on ? '#043D32' : '#E3DCC8' }; }),
+      faqGroups: TOPICS.map(t => ({ topic: t, items: faqs.filter(f => f.topic === t).map(f => ({ q: f.q, a: f.a, src: f.src, hasSrc: !!f.src, open: !!q })) })).filter(g => g.items.length),
+
+      nv: st.nv, nErr: st.nErr, ninv: st.nErr && !emailOk(st.nv.nemail) ? 'true' : 'false',
+      nForm: st.nStage === 'form', nPending: st.nStage === 'pending', nDone: st.nStage === 'done',
+      nEmail: st.nv.nemail.trim(), nHello: st.nv.nname.trim() ? ', ' + st.nv.nname.trim() : '',
+      onNField: (ev) => { const t = ev.target, val = t.type === 'checkbox' ? t.checked : t.value; this.setState(s => ({ nv: Object.assign({}, s.nv, { [t.name]: val }), nErr: '' })); },
+      subscribe: (ev) => {
+        ev.preventDefault();
+        if (st.nv.nweb) return;
+        if (!emailOk(st.nv.nemail)) return this.setState({ nErr: 'Enter an email address like name@example.com.' });
+        if (!st.nv.nconsent) return this.setState({ nErr: 'Tick the box to confirm you want the newsletter.' });
+        const tok = window.WMCStore ? window.WMCStore.subscribe(st.nv.nemail.trim().toLowerCase()) : '';
+        this.setState({ nStage: 'pending', nToken: tok });
+      },
+      confirmSub: () => { if (window.WMCStore) window.WMCStore.confirm(st.nToken); this.setState({ nStage: 'done' }); },
+      nReset: () => this.setState({ nStage: 'form' }),
+
+      uEmail: st.uEmail, uErr: st.uErr, uForm: !st.uDone, uDone: st.uDone,
+      onUField: (ev) => this.setState({ uEmail: ev.target.value, uErr: '' }),
+      unsubscribe: (ev) => {
+        ev.preventDefault();
+        if (!emailOk(st.uEmail)) return this.setState({ uErr: 'Enter an email address like name@example.com.' });
+        if (window.WMCStore) window.WMCStore.unsubscribe(st.uEmail.trim().toLowerCase());
+        this.setState({ uDone: true });
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

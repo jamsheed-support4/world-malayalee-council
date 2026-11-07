@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/wmc-finder.js"></script>
+<script src="assets/wmc-units.js"></script>
+<script src="assets/wmc-network.js"></script>
+<script src="assets/wmc-cms.js"></script>
+<script src="assets/seo/pages.js"></script>
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-nw-root]{min-width:0}
+[data-nw-root] :where(div,section,article,aside,li,a,dl,dd,dt,ul,ol,main,nav,header,p,h1,h2,h3){min-width:0}
+[data-nw-root] button,[data-nw-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-nw-wrap]{max-width:1240px;margin:0 auto;padding:0 32px}
+[data-nw-tabs]{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+[data-nw-tabs]::-webkit-scrollbar{display:none}
+[data-nw-row]{display:grid;grid-template-columns:minmax(0,1.5fr) 110px minmax(0,1.4fr) auto;gap:12px;align-items:center}
+[data-nw-two]{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(min(280px,100%),1fr);gap:28px;align-items:start}
+[data-nw-kpis]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:900px){[data-nw-row]{grid-template-columns:minmax(0,1fr) auto}[data-nw-row] [data-nw-hide]{display:none}[data-nw-two]{grid-template-columns:minmax(0,1fr)}[data-nw-kpis]{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){[data-nw-wrap]{padding:0 18px}[data-nw-h1]{font-size:38px !important}}
+[data-nw-pills] a[aria-current="page"]:hover{background:#043D32 !important;color:#FFFFFF !important}
+@media (max-width:900px){[data-rg-two]{grid-template-columns:minmax(0,1fr) !important}[data-rg-info]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:520px){[data-rg-info]{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:900px){[data-pv-info]{grid-template-columns:minmax(0,1fr) !important}[data-pv-info2]{grid-template-columns:minmax(0,1fr) !important}[data-pc-grid]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:560px){[data-pc-grid]{grid-template-columns:minmax(0,1fr) !important}[data-pc-grid]>div:first-child{grid-row:auto !important}}
+@media (max-width:760px){[data-pc-grid]{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:900px){[data-kc-grid]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+</helmet>
+
+<div data-ml-scope data-nw-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;z-index:5;background:#043D32;color:#FAF4E2">
+<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none"><span style="position:absolute;right:-2%;top:-8px;font:700 170px/0.85 'Manjari',sans-serif;color:#C9A227;opacity:.1;white-space:nowrap">ആഗോള ശൃംഖല</span></div>
+<div data-nw-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase">Global network</p>
+<nav aria-label="Global network pages" data-nw-pills style="display:inline-flex;max-width:100%;overflow-x:auto;gap:2px;margin:0 0 20px;padding:4px;background:#FFFFFF;border:1px solid rgba(201,162,39,.45);border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.16)">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<a href="{{ t.href }}" aria-current="{{ t.current }}" style="flex:none;padding:8px 16px;border-radius:999px;background:{{ t.bg }};box-shadow:{{ t.shadow }};font:600 13.5px/1 'Source Sans 3','Manjari',sans-serif;color:{{ t.color }};white-space:nowrap;text-decoration:none" style-hover="background:#F3EBDC;color:#043D32;text-decoration:none">{{ t.label }}</a>
+</sc-for>
+</nav>
+<sc-if value="{{ pRegion }}" hint-placeholder-val="{{ false }}">
+<div role="group" aria-label="Choose a region" style="display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 18px">
+<sc-for list="{{ rgOpts }}" as="s" hint-placeholder-count="4"><button type="button" onClick="{{ s.go }}" aria-pressed="{{ s.on }}" style="border:1.5px solid {{ s.hB }};background:{{ s.hBg }};color:{{ s.hFg }};border-radius:999px;padding:7px 14px;font:600 13px/1 'Source Sans 3','Manjari',sans-serif;cursor:pointer" style-hover="border-color:#C9A227">{{ s.label }}</button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ pProvince }}" hint-placeholder-val="{{ false }}">
+<div onMouseLeave="{{ closeReg }}" style="position:relative;z-index:40;margin:-4px 0 22px">
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<div style="display:flex;gap:8px;flex-wrap:wrap;flex:1 1 auto">
+<sc-for list="{{ provChips }}" as="c" hint-placeholder-count="5">
+<button type="button" onMouseEnter="{{ c.open }}" onFocus="{{ c.open }}" onClick="{{ c.toggle }}" aria-expanded="{{ c.expanded }}" style="display:flex;align-items:center;gap:7px;border:1px solid {{ c.border }};background:{{ c.bg }};color:#FFFFFF;border-radius:999px;padding:8px 14px;font:600 13px/1 'Source Sans 3','Manjari',sans-serif;cursor:pointer">{{ c.label }} <span style="font-weight:500;color:#D6C892">{{ c.count }}</span><svg aria-hidden="true" viewBox="0 0 10 6" style="width:9px;height:6px;transform:{{ c.rot }}"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+</sc-for>
+</div>
+<label style="position:relative;flex:0 1 300px;min-width:220px"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search provinces</span>
+<svg aria-hidden="true" viewBox="0 0 24 24" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:#E8C76A"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+<input type="search" value="{{ pq }}" onInput="{{ onPq }}" onFocus="{{ openSearch }}" placeholder="Search province, country or city" style="width:100%;box-sizing:border-box;background:rgba(255,255,255,.06);border:1px solid rgba(232,199,106,.6);border-radius:999px;padding:10px 14px 10px 38px;font:400 13.5px/1.2 'Source Sans 3','Manjari',sans-serif;color:#FFFFFF;outline-color:#C9A227">
+</label>
+</div>
+<p style="margin:10px 0 0;font:400 13px/1.4 'Source Sans 3',sans-serif;color:#B9CCC2">{{ provHelp }}<sc-if value="{{ provChosen }}" hint-placeholder-val="{{ false }}"> · <button type="button" onClick="{{ backToList }}" style="background:none;border:0;padding:0;cursor:pointer;font:600 13px/1.4 'Source Sans 3',sans-serif;color:#E8C76A;text-decoration:underline">← All provinces</button></sc-if></p>
+<sc-if value="{{ panelOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-label="{{ panelTitle }}" style="position:absolute;left:0;right:0;top:100%;padding-top:12px">
+<div style="background:#FFFFFF;border-top:5px solid #C9A227;border-radius:14px;box-shadow:0 22px 50px rgba(4,30,24,.35);padding:22px 26px 18px;color:#1F2A2A">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+<h2 style="margin:0;font:600 30px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ panelTitle }} <span style="font:600 14px/1 'Source Sans 3',sans-serif;color:#9A6B09">{{ panelSub }}</span></h2>
+<sc-if value="{{ panelHasRegion }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ panelGoRegion }}" style="background:none;border:0;padding:0;cursor:pointer;font:600 14.5px/1 'Source Sans 3',sans-serif;color:#0B624A">Open {{ panelTitle }} region page →</button></sc-if>
+</div>
+<sc-if value="{{ panelIsRegion }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ panelHasKerala }}" hint-placeholder-val="{{ false }}">
+<div style="margin:0 0 12px;border:1.5px solid #C9A227;border-radius:10px;background:#FFFCF3;padding:12px 10px 8px">
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 4px 8px;margin-bottom:4px;border-bottom:1px solid #EADFBC">
+<p style="margin:0;font:600 20px/1.1 'Cormorant Garamond',serif;color:#043D32">Kerala Council</p>
+<p style="margin:0;font:600 11px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.12em;text-transform:uppercase">Special status · 4 provinces</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:2px 16px">
+<sc-for list="{{ panelKerala }}" as="k" hint-placeholder-count="4"><button type="button" onClick="{{ k.go }}" style="display:block;width:100%;min-width:0;box-sizing:border-box;text-align:left;white-space:normal;overflow-wrap:anywhere;background:transparent;border:0;border-radius:6px;padding:9px 12px;cursor:pointer" style-hover="background:#F6EFDD"><span style="display:block;font:600 15px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ k.name }}</span><span style="display:block;font:400 13px/1.3 'Source Sans 3',sans-serif;color:#7A877F">{{ k.country }}</span></button></sc-for>
+</div>
+</div>
+<p style="margin:4px 4px 6px;font:700 11px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">Other India provinces</p>
+</sc-if>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:2px 16px">
+<sc-for list="{{ panelItems }}" as="p" hint-placeholder-count="9"><button type="button" onClick="{{ p.go }}" style="display:block;width:100%;min-width:0;box-sizing:border-box;text-align:left;white-space:normal;overflow-wrap:anywhere;background:transparent;border:0;border-radius:6px;padding:9px 12px;cursor:pointer" style-hover="background:#F6EFDD"><span style="display:block;font:600 15px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ p.name }}</span><span style="display:block;font:400 13px/1.3 'Source Sans 3',sans-serif;color:#7A877F">{{ p.country }}</span></button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ panelIsAll }}" hint-placeholder-val="{{ false }}">
+<div style="max-height:420px;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 18px;padding-right:6px">
+<sc-for list="{{ provCols }}" as="c" hint-placeholder-count="4">
+<div><p style="display:flex;justify-content:space-between;margin:0 0 4px;padding:8px 12px;border-bottom:1px solid #F1ECDD;font:700 11px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase"><span>{{ c.label }}</span><span>{{ c.count }}</span></p>
+<sc-for list="{{ c.items }}" as="p" hint-placeholder-count="8"><button type="button" onClick="{{ p.go }}" style="display:block;width:100%;min-width:0;box-sizing:border-box;text-align:left;white-space:normal;overflow-wrap:anywhere;background:transparent;border:0;border-radius:6px;padding:9px 12px;cursor:pointer" style-hover="background:#F6EFDD"><span style="font:600 14.5px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ p.name }}</span></button></sc-for></div>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ panelIsSearch }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ noHits }}" hint-placeholder-val="{{ false }}"><p style="margin:6px 0 4px;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">No province matches “{{ pq }}”. Try a country or city, or <a href="#net-find">find your community</a>.</p></sc-if>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:2px 16px">
+<sc-for list="{{ hits }}" as="p" hint-placeholder-count="0"><button type="button" onClick="{{ p.go }}" style="display:block;width:100%;min-width:0;box-sizing:border-box;text-align:left;white-space:normal;overflow-wrap:anywhere;background:transparent;border:0;border-radius:6px;padding:9px 12px;cursor:pointer" style-hover="background:#F6EFDD"><span style="display:block;font:600 15px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ p.name }}</span><span style="display:block;font:400 13px/1.3 'Source Sans 3',sans-serif;color:#7A877F">{{ p.country }} · {{ p.region }}</span></button></sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+</div>
+</sc-if>
+<h1 data-nw-h1 style="margin:0 0 12px;font:600 54px/1.03 'Cormorant Garamond',serif;color:#FFFFFF">{{ heroTitle }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ heroLede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+
+
+
+<div data-nw-wrap style="padding-top:34px;padding-bottom:64px">
+
+<sc-if value="{{ pDir }}" hint-placeholder-val="{{ true }}">
+<div data-nw-kpis style="margin-bottom:8px">
+<sc-for list="{{ summary }}" as="k" hint-placeholder-count="4">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-top:3px solid #C9A227;padding:14px 16px"><p style="margin:0;font:600 30px/1 'Cormorant Garamond',serif;color:#9A6B09">{{ k.value }}</p><p style="margin:6px 0 0;font:600 13px/1.3 'Source Sans 3',sans-serif;color:#043D32">{{ k.label }}</p></div>
+</sc-for>
+</div>
+<p style="margin:0 0 22px;font:500 12px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: {{ summarySource }}. The directory below lists {{ listedCount }} provinces from the official 2026 list; the Secretariat is reconciling the two figures.</p>
+
+<div role="tablist" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:18px">
+<button role="tab" aria-selected="{{ isWhere }}" onClick="{{ toWhere }}" style="border:1px solid {{ wB }};background:{{ wBg }};color:{{ wFg }};border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">Where we are</button>
+<button role="tab" aria-selected="{{ isTarget }}" onClick="{{ toTarget }}" style="border:1px solid {{ tB }};background:{{ tBg }};color:{{ tFg }};border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">Expansion target</button>
+</div>
+
+<sc-if value="{{ isWhere }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;background:#FFFFFF;border:1px solid #EADFBC;padding:14px;margin-bottom:12px">
+<input type="search" value="{{ q }}" onInput="{{ onQ }}" placeholder="Search province, country or city" aria-label="Search the directory" style="grid-column:span 2;border:1px solid #D9E3DC;border-radius:6px;padding:11px 12px;font:400 15px/1.2 'Source Sans 3',sans-serif">
+<select value="{{ fRegion }}" onChange="{{ onRegion }}" aria-label="Region" style="border:1px solid #D9E3DC;border-radius:6px;padding:11px 10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All regions</option><sc-for list="{{ regionOpts }}" as="o" hint-placeholder-count="6"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fCountry }}" onChange="{{ onCountry }}" aria-label="Country" style="border:1px solid #D9E3DC;border-radius:6px;padding:11px 10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All countries</option><sc-for list="{{ countryOpts }}" as="o" hint-placeholder-count="8"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+<select value="{{ fStatus }}" onChange="{{ onStatus }}" aria-label="Status" style="border:1px solid #D9E3DC;border-radius:6px;padding:11px 10px;font:400 14.5px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF"><option value="">All statuses</option><sc-for list="{{ statusOpts }}" as="o" hint-placeholder-count="4"><option value="{{ o }}">{{ o }}</option></sc-for></select>
+</div>
+<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px">
+<span style="font:500 13.5px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ resultLabel }}</span>
+<span style="display:inline-flex;gap:4px;background:#F3EEE0;border-radius:999px;padding:3px">
+<button onClick="{{ toList }}" style="border:0;border-radius:999px;padding:8px 14px;font:600 13px/1 'Source Sans 3',sans-serif;cursor:pointer;background:{{ lBg }};color:{{ lFg }}">Directory</button>
+<button onClick="{{ toMap }}" style="border:0;border-radius:999px;padding:8px 14px;font:600 13px/1 'Source Sans 3',sans-serif;cursor:pointer;background:{{ mBg }};color:{{ mFg }}">Map (preview)</button>
+</span>
+</div>
+
+<sc-if value="{{ isList }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}"><div style="background:#FFFFFF;border:1px solid #EADFBC;padding:28px;text-align:center"><p style="margin:0 0 10px;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">No province matches</p><p style="margin:0 0 14px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Try another spelling or clear the filters, or use Find your community to reach the right region.</p><a href="#net-find" style="font:600 14px/1 'Source Sans 3',sans-serif">Find your community →</a></div></sc-if>
+<sc-for list="{{ tree }}" as="r" hint-placeholder-count="3">
+<section style="margin-bottom:22px;background:#FFFFFF;border:1px solid #EADFBC">
+<header style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;padding:14px 18px;background:#043D32;color:#FFFFFF">
+<a href="{{ r.href }}" style="font:600 24px/1.1 'Cormorant Garamond',serif;color:#FFFFFF">{{ r.name }} Regional Council</a>
+<span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#C6D6CD">{{ r.count }}</span>
+</header>
+<p style="margin:0;padding:10px 18px;border-bottom:1px solid #F1ECDD;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67"><strong style="color:#043D32">Territory (By-Laws, Art. X §I):</strong> {{ r.territory }}</p>
+<sc-if value="{{ r.empty }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:14px 18px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">No provinces listed yet in this region. <a href="#net-find">Find your community</a> or <a href="#enquiry-province">tell us about yours</a>.</p></sc-if>
+<sc-for list="{{ r.groups }}" as="g" hint-placeholder-count="2">
+<div>
+<sc-if value="{{ g.isCouncil }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:10px 18px;background:#FBF4E1;border-bottom:1px solid #EADFBC;font:700 13px/1.3 'Source Sans 3',sans-serif;color:#043D32">Kerala Council <span style="margin-left:6px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#8A4B00;background:#FDF0DC;border-radius:999px;padding:4px 7px;text-transform:uppercase;letter-spacing:.06em">Special status</span></p></sc-if>
+<p style="margin:0;padding:9px 18px;border-bottom:1px solid #F1ECDD;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.1em;text-transform:uppercase">{{ g.country }}<span style="margin-left:8px;color:#0B624A;letter-spacing:0;text-transform:none">{{ g.amb }}</span></p>
+<sc-for list="{{ g.rows }}" as="p" hint-placeholder-count="2">
+<div data-nw-row style="padding:8px 16px;border-bottom:1px solid #F3EFE4">
+<span><a href="{{ p.href }}" style="display:block;font:600 15px/1.25 'Source Sans 3',sans-serif;color:#1F2A2A">{{ p.name }}</a><span style="display:block;font:400 12.5px/1.3 'Source Sans 3',sans-serif;color:#7A857F">{{ p.country }} · {{ p.units }}</span></span>
+<span><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:{{ p.sc }};background:{{ p.sb }};border-radius:999px;padding:5px 9px">{{ p.status }}</span></span>
+
+<a href="{{ p.contact }}" style="font:600 13px/1.2 'Source Sans 3',sans-serif;white-space:nowrap">Contact via official route</a>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</section>
+</sc-for>
+<p style="margin:0;font:400 13px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">Coordination Councils, where they exist, appear as grouping labels inside a region, they are not a tier. No addresses or member locations are published; all contact goes through the Secretariat helpdesk.</p>
+</sc-if>
+
+<sc-if value="{{ isMap }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FDF0DC;border:1px solid #E8C79A;padding:12px 14px;margin-bottom:12px;font:600 13.5px/1.5 'Source Sans 3',sans-serif;color:#8A4B00">Preview only, the map goes live after every location and status is verified. The directory is the official record.</div>
+<div style="position:relative;width:100%;aspect-ratio:1600 / 780;background:#FFFDF8;border:1px solid #EADFBC;overflow:hidden">
+<img src="assets/opt/world-map-gold.webp" alt="World map" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover">
+<sc-for list="{{ mapPins }}" as="m" hint-placeholder-count="0">
+<a href="{{ m.href }}" title="{{ m.label }}" style="position:absolute;left:{{ m.x }}%;top:{{ m.y }}%;width:18px;height:18px;transform:translate(-50%,-90%)"><img src="assets/wmc-marker-kasavu-pin.svg" alt="{{ m.label }}" style="display:block;width:18px;height:18px"></a>
+</sc-for>
+<sc-for list="{{ mapRegions }}" as="m" hint-placeholder-count="0">
+<a href="{{ m.href }}" title="{{ m.label }}" style="position:absolute;left:{{ m.x }}%;top:{{ m.y }}%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:2px"><img src="assets/wmc-marker-nilavilakku.svg" alt="" style="width:26px;height:32px"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:rgba(255,255,255,.92);border:1px solid #C9A227;border-radius:999px;padding:3px 7px;white-space:nowrap">{{ m.label }}</span></a>
+</sc-for>
+</div>
+<div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67"><span style="display:flex;align-items:center;gap:6px"><img src="assets/wmc-marker-kasavu-pin.svg" alt="" style="width:14px;height:14px">Province (kasavu pin)</span><span style="display:flex;align-items:center;gap:6px"><img src="assets/wmc-marker-nilavilakku.svg" alt="" style="width:14px;height:18px">Regional Council (nilavilakku)</span></div>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ isTarget }}" hint-placeholder-val="{{ false }}">
+<div data-nw-two>
+<div>
+<blockquote style="margin:0 0 20px;padding:22px 24px;background:#043D32;color:#FAF4E2;border-left:6px solid #C9A227"><p style="margin:0 0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.14em;text-transform:uppercase">The goal after Dallas 2026</p><p style="margin:0;font:600 30px/1.2 'Cormorant Garamond',serif;color:#FFFFFF">Double the number of provinces.</p><footer style="margin-top:10px;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#C6D6CD">General Secretary, Global Council 2026–28 · statement to be linked once published</footer></blockquote>
+<div style="background:#FFFFFF;border:1px solid #EADFBC">
+<div style="display:grid;grid-template-columns:minmax(0,1.3fr) 90px 90px minmax(0,1.6fr);gap:12px;padding:10px 16px;background:#FBF9F3;border-bottom:1px solid #EFE9DA;font:600 11.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.06em;text-transform:uppercase"><span>Region</span><span>Listed now</span><span>Target</span><span>Countries in territory without a province</span></div>
+<sc-for list="{{ targets }}" as="t" hint-placeholder-count="6">
+<div style="display:grid;grid-template-columns:minmax(0,1.3fr) 90px 90px minmax(0,1.6fr);gap:12px;align-items:start;padding:12px 16px;border-bottom:1px solid #F3EFE4;font:400 14px/1.45 'Source Sans 3',sans-serif">
+<strong style="color:#043D32">{{ t.name }}</strong><span>{{ t.now }}</span><span style="font-weight:700;color:#9A6B09">{{ t.target }}</span><span style="color:#5E6F67;font-size:13px">{{ t.open }}</span>
+</div>
+</sc-for>
+</div>
+<p style="margin:10px 0 0;font:500 12px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Baseline: provinces in the official 2026 list; final baseline to be fixed by the Secretariat. Territories: By-Laws, Article X §I.</p>
+</div>
+<aside style="background:#FBF9F3;border:1px solid #EADFBC;padding:22px">
+<h2 style="margin:0 0 10px;font:600 24px/1.15 'Cormorant Garamond',serif;color:#043D32">Start a province</h2>
+<ol style="margin:0;padding:0 0 0 18px;font:400 14.5px/1.7 'Source Sans 3',sans-serif;color:#33443C"><li>Gather at least 15 people eligible for membership in one area.</li><li>Send a request to the Regional President or Secretary.</li><li>The Regional Cabinet checks viability and approves the name and area.</li><li>Only one province may exist in a defined area.</li></ol>
+<p style="margin:10px 0 14px;font:500 12px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Source: <a href="#art-X">By-Laws, Article X §II</a></p>
+<a href="#enquiry-province" style="display:inline-block;background:#0B624A;color:#FFFFFF;border-radius:5px;padding:13px 18px;font:600 14px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Tell us about your community</a>
+</aside>
+</div>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ pRegion }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px">
+<span style="font:500 13px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">Region page template · filled with {{ rg.name }}</span>
+<span style="display:inline-flex;gap:4px;background:#F3EEE0;border-radius:999px;padding:3px;align-items:center"><span style="padding:0 8px;font:600 12px/1 'Source Sans 3',sans-serif;color:#7C6A3A">Preview with</span>
+<sc-for list="{{ sizeOpts }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.go }}" style="border:0;background:{{ s.bg }};color:{{ s.fg }};border-radius:999px;padding:7px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ s.label }}</button></sc-for></span>
+</div>
+<div data-rg-info style="display:grid;grid-template-columns:1.15fr .85fr 1.55fr 1.05fr;gap:12px;margin-bottom:26px">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Approved name</p><p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ rg.title }}</p></div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Parent body</p><p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">Global Council</p></div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Countries covered</p><p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ rg.territory }}</p><p style="margin:6px 0 0;font:400 12px/1.3 'Source Sans 3',sans-serif;color:#7A877F">By-Laws, Art. X §I</p></div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Status</p><span style="display:inline-block;font:700 11.5px/1 'Source Sans 3',sans-serif;color:#1F5B34;background:#E3F0E6;border-radius:999px;padding:5px 10px">Active</span><p style="margin:8px 0 0;font:400 12px/1.4 'Source Sans 3',sans-serif;color:#7A877F">Source: {{ rg.src }}</p></div>
+</div>
+<p style="margin:0 0 30px;padding:4px 0 4px 18px;border-left:3px solid #C9A227;font:400 18px/1.65 'Source Serif 4','Manjari',serif;color:#33443C;max-width:70ch">{{ rg.intro }}</p>
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;border-top:3px solid #C9A227;padding:24px 26px;margin-bottom:34px">
+<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:20px">
+<h2 style="margin:0;display:flex;align-items:center;gap:12px;font:600 30px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">Regional committee <span style="font:700 11.5px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#043D32;border-radius:999px;padding:5px 10px">2026–28</span></h2>
+<p style="margin:0;max-width:300px;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ rg.cnote }}</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px">
+<sc-for list="{{ rcCards }}" as="c" hint-placeholder-count="4">
+<div style="text-align:center">
+<div style="position:relative;overflow:hidden;aspect-ratio:4/5;max-width:150px;margin:0 auto 12px;background:#F6EFDD;border:1px solid #EADFBC;border-radius:6px;display:grid;place-items:center;align-content:center;gap:8px">
+<sc-if value="{{ c.hasPhoto }}" hint-placeholder-val="{{ false }}"><img src="{{ c.photo }}" alt="{{ c.name }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;z-index:1"></sc-if>
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width:34px;height:34px;color:#C9A227"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+<span style="font:700 9.5px/1 'Source Sans 3',sans-serif;color:#C4AE70;letter-spacing:.18em">PHOTO</span>
+</div>
+<p style="margin:0 0 4px;font:700 10.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">{{ c.role }}</p>
+<p style="margin:0;font:{{ c.font }};color:{{ c.color }}">{{ c.name }}</p>
+<sc-if value="{{ c.hasProv }}" hint-placeholder-val="{{ false }}"><p style="margin:3px 0 0;font:500 12px/1.35 'Source Sans 3','Manjari',sans-serif;color:#7C6A3A">{{ c.prov }}</p></sc-if>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{ rgIsIndia }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-top:22px">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:18px 20px">
+<h3 style="margin:0 0 8px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">Other office bearers</h3>
+<ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ indOthers }}" as="m" hint-placeholder-count="4"><li style="display:grid;gap:1px;padding:8px 0;border-top:1px solid #F1ECDD"><span style="font:600 11.5px/1.3 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.04em">{{ m.role }}</span><strong style="font:600 15px/1.3 'Source Sans 3',sans-serif;color:#043D32">{{ m.name }}</strong></li></sc-for></ul>
+</div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:18px 20px">
+<h3 style="margin:0 0 8px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">Executive Committee members</h3>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px"><sc-for list="{{ indEC }}" as="n" hint-placeholder-count="6"><li style="padding:8px 0;border-top:1px solid #F1ECDD;font:600 14.5px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A">{{ n }}</li></sc-for></ul>
+</div>
+</div>
+<article style="margin-top:16px;background:#FBF9F3;border:1px solid #EADFBC;border-left:4px solid #C9A227;padding:18px 20px">
+<p style="margin:0 0 4px;font:700 11.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.12em;text-transform:uppercase">14 May 2026 · Mercy Hotel, Kochi</p>
+<h3 style="margin:0 0 8px;font:600 21px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">India Region Biennial Conference and election of office bearers 2026–28</h3>
+<p style="margin:0;font:400 15px/1.6 'Source Serif 4','Manjari',serif;color:#33443C">Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above.</p>
+</article>
+</sc-if>
+</section>
+<sc-if value="{{ rgIsIndia }}" hint-placeholder-val="{{ false }}">
+<section style="background:#FFFCF3;border:1px solid #EADFBC;border-radius:6px;border-top:3px solid #C9A227;padding:24px 26px;margin:-14px 0 34px">
+<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:20px">
+<h2 style="margin:0;display:flex;align-items:center;gap:12px;font:600 30px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">Kerala Council committee</h2>
+<p style="margin:0;max-width:300px;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">The Kerala Council has special status within the India Region (By-Laws, Art. X §I) and covers the four Kerala provinces.</p>
+</div>
+<div data-kc-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px">
+<sc-for list="{{ kcCards }}" as="k" hint-placeholder-count="3"><div style="text-align:center">
+<div style="position:relative;overflow:hidden;aspect-ratio:4/5;max-width:150px;margin:0 auto 12px;background:#F6EFDD;border:1px solid #EADFBC;border-radius:6px;display:grid;place-items:center;align-content:center;gap:8px">
+<sc-if value="{{ k.hasPhoto }}" hint-placeholder-val="{{ false }}"><img src="{{ k.photo }}" alt="{{ k.name }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;z-index:1"></sc-if>
+<svg aria-hidden="true" viewBox="0 0 24 24" style="width:34px;height:34px;color:#C9A227"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+<span style="font:700 9.5px/1 'Source Sans 3',sans-serif;color:#C4AE70;letter-spacing:.18em">PHOTO</span>
+</div>
+<p style="margin:0 0 4px;font:700 10.5px/1.2 'Source Sans 3',sans-serif;color:#7C6A3A;letter-spacing:.14em;text-transform:uppercase">{{ k.role }}</p>
+<p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ k.name }}</p>
+</div></sc-for>
+</div>
+</section>
+</sc-if>
+<div data-rg-two style="display:grid;grid-template-columns:minmax(0,1.45fr) minmax(min(280px,100%),1fr);gap:28px;align-items:start">
+<div>
+<h2 style="margin:0 0 14px;font:600 28px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">Provinces <span style="font:600 13px/1 'Source Sans 3',sans-serif;color:#9A6B09">{{ regionCount }}</span></h2>
+<sc-if value="{{ rgNoProv }}" hint-placeholder-val="{{ false }}"><div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;border-style:dashed;padding:16px;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#5E6F67;margin-bottom:28px">No provinces listed in this region yet.</div></sc-if>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-bottom:34px">
+<sc-for list="{{ rcProvs }}" as="p" hint-placeholder-count="7">
+<button type="button" onClick="{{ p.go }}" style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;text-align:left;padding:14px;cursor:pointer;display:flex;flex-direction:column;gap:6px" style-hover="border-color:#C9A227;box-shadow:0 6px 16px rgba(4,61,50,.08)">
+<span style="font:600 15px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ p.name }}</span>
+<span style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font:400 12.5px/1.3 'Source Sans 3',sans-serif;color:#7A877F">{{ p.country }}</span><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:{{ p.sf }};background:{{ p.sb }};border-radius:999px;padding:4px 8px">{{ p.status }}</span></span>
+
+</button>
+</sc-for>
+</div>
+<sc-for list="{{ regionSections }}" as="s" hint-placeholder-count="4">
+<section style="margin-bottom:28px">
+<h2 style="margin:0 0 14px;font:600 28px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ s.title }}</h2>
+<sc-if value="{{ s.hasEmpty }}" hint-placeholder-val="{{ true }}"><div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ s.empty }}</div></sc-if>
+<sc-if value="{{ s.hasItems }}" hint-placeholder-val="{{ false }}"><ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ s.items }}" as="it" hint-placeholder-count="4"><li style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #EFE7D4;font:400 14px/1.5 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A"><span style="min-width:0;flex:1 1 auto">{{ it.text }}</span><span style="flex:none;max-width:40%;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#9A6B09;text-align:right">{{ it.meta }}</span></li></sc-for></ul></sc-if>
+</section>
+</sc-for>
+</div>
+<aside style="display:grid;gap:14px">
+<section style="background:#FBF7EC;border:1px solid #EADFBC;border-radius:6px;padding:18px 20px">
+<h2 style="margin:0 0 6px;font:600 22px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Former committees · 2024–26</h2>
+<p style="margin:0 0 12px;font:600 12px/1.4 'Source Sans 3',sans-serif;color:#8A4B00">Previous term 2024–26. Shown for the record; these are not the current office bearers.</p>
+<sc-if value="{{ rgNoPrev }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">Earlier committees will be added from the authenticated archive.</p></sc-if>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 26px">
+<sc-for list="{{ rgPrevGroups }}" as="gp" hint-placeholder-count="2">
+<section style="min-width:0">
+<h3 style="margin:0 0 4px;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ gp.title }}</h3>
+<ul style="margin:0;padding:0;list-style:none">
+<sc-for list="{{ gp.items }}" as="it" hint-placeholder-count="6"><li style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:7px 0;border-top:1px solid #F1ECDD"><span style="font:500 12.5px/1.35 'Source Sans 3','Manjari',sans-serif;color:#7C6A3A;min-width:0;flex:0 1 auto">{{ it.role }}</span><span style="font:600 14px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A;text-align:right;min-width:0;flex:1 1 140px">{{ it.name }}</span></li></sc-for>
+</ul>
+</section>
+</sc-for>
+</div>
+</section>
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:18px 20px"><h2 style="margin:0 0 6px;font:600 22px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Coordination Councils and Ambassadors</h2><p style="margin:0;font:400 13.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ rg.cc }}</p></section>
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:18px 20px"><h2 style="margin:0 0 8px;font:600 22px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Contact</h2><a href="mailto:info@worldmalayaleecouncil.org?subject={{ rg.subj }}" style="font:600 14px/1.4 'Source Sans 3',sans-serif">Contact the {{ rg.title }} via the helpdesk</a></section>
+<p style="margin:0;font:400 11.5px/1.5 'Source Sans 3',sans-serif;color:#7A877F">Content owner (internal): {{ rg.name }} Regional Secretary · reviewed by the Global Secretariat</p>
+</aside>
+</div>
+</sc-if>
+<sc-if value="{{ pProvList }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 18px">
+<h2 style="margin:0;font:600 30px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">Choose a province <span style="font:600 13px/1 'Source Sans 3',sans-serif;color:#9A6B09">{{ provTotal }} provinces in {{ provRegCount }} regions</span></h2>
+<p style="margin:0;font:400 14px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">Select a province to see its committee, units and activities.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;align-items:start">
+<sc-for list="{{ provCols }}" as="c" hint-placeholder-count="4">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-top:3px solid #C9A227;border-radius:4px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:14px 16px 10px;border-bottom:1px solid #F1ECDD">
+<h3 style="margin:0;font:600 22px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ c.label }} <span style="font:600 12px/1 'Source Sans 3',sans-serif;color:#9A6B09">{{ c.count }} provinces</span></h3>
+<button type="button" onClick="{{ c.goRegion }}" style="flex:none;background:none;border:0;padding:0;cursor:pointer;font:600 13px/1 'Source Sans 3',sans-serif;color:#0B624A">Region →</button>
+</div>
+<ul style="margin:0;padding:6px 6px 10px;list-style:none">
+<sc-for list="{{ c.items }}" as="p" hint-placeholder-count="8">
+<li><button type="button" onClick="{{ p.go }}" style="display:flex;width:100%;min-width:0;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;justify-content:space-between;align-items:center;gap:8px;text-align:left;background:transparent;border:0;border-radius:6px;padding:8px 10px;cursor:pointer" style-hover="background:#FBF6E8"><span><span style="display:block;font:600 14.5px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ p.name }}</span><span style="display:block;font:400 12.5px/1.3 'Source Sans 3',sans-serif;color:#7A877F">{{ p.country }}</span></span><sc-if value="{{ p.proposed }}" hint-placeholder-val="{{ false }}"><span style="flex:none;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#8A4B00;background:#FDF0DC;border-radius:999px;padding:4px 8px">Proposed</span></sc-if></button></li>
+</sc-for>
+</ul>
+</section>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ pProvDetail }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px">
+<span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#7C5A00;background:#FBEFD2;border:1px solid #EAD39A;border-radius:999px;padding:6px 12px;letter-spacing:.12em;text-transform:uppercase">{{ pv.badge }}</span>
+<span style="display:inline-flex;gap:4px;background:#F3EEE0;border-radius:999px;padding:3px">
+<sc-for list="{{ stateOpts }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.go }}" style="border:0;background:{{ s.bg }};color:{{ s.fg }};border-radius:999px;padding:7px 13px;font:600 12.5px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ s.label }}</button></sc-for>
+</span>
+</div>
+<sc-if value="{{ stInactive }}" hint-placeholder-val="{{ false }}"><div style="margin-bottom:18px;padding:14px 16px;background:#EEF0EE;border:1px solid #D6DCD8;border-radius:6px;font:500 14px/1.5 'Source Sans 3',sans-serif;color:#33443C">Archive view, this province is inactive. Its record is kept for history; it is not accepting members.</div></sc-if>
+<div data-pv-info style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Approved name</p><p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ pv.title }}</p></div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Country · region</p><p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ pv.cr }}</p></div>
+</div>
+<div data-pv-info2 style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;margin-bottom:26px">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Status</p><span style="display:inline-block;font:700 11.5px/1 'Source Sans 3',sans-serif;color:{{ pst.c }};background:{{ pst.b }};border-radius:999px;padding:5px 10px">{{ pst.label }}</span><p style="margin:8px 0 0;font:400 12px/1.4 'Source Sans 3',sans-serif;color:#7A877F">Source: {{ pst.source }}</p></div>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px"><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">Area covered</p><p style="margin:0;font:600 15px/1.35 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ pv.area }}</p></div>
+</div>
+<p style="margin:0 0 30px;padding:4px 0 4px 18px;border-left:3px solid #C9A227;font:400 18px/1.65 'Source Serif 4','Manjari',serif;color:#33443C;max-width:70ch">{{ pv.intro }}</p>
+<sc-if value="{{ stActive }}" hint-placeholder-val="{{ true }}">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;border-top:3px solid #C9A227;padding:24px 26px;margin-bottom:34px">
+<div style="display:grid;gap:8px;margin-bottom:18px">
+<h2 style="margin:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:600 30px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">Provincial committee <span style="font:700 11.5px/1 'Source Sans 3',sans-serif;color:#FFFFFF;background:#043D32;border-radius:999px;padding:5px 10px">{{ pv.term }}</span></h2>
+<p style="margin:0;max-width:92ch;font:400 13px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">{{ pv.hist }}</p>
+</div>
+<div data-pc-grid style="display:grid;grid-template-columns:minmax(260px,1.15fr) minmax(0,2fr);gap:12px;align-items:stretch">
+<div style="display:flex;gap:14px;align-items:center;background:#FBF7EC;border:1px solid #EADFBC;border-left:3px solid #C9A227;border-radius:6px;padding:14px">
+<div style="position:relative;overflow:hidden;flex:none;width:78px;aspect-ratio:4/5;background:#F6EFDD;border:1px solid #EADFBC;border-radius:6px;display:grid;place-items:center;align-content:center;gap:6px"><sc-if value="{{ pcLead.hasPhoto }}" hint-placeholder-val="{{ false }}"><img src="{{ pcLead.photo }}" alt="{{ pcLead.name }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;z-index:1"></sc-if><svg aria-hidden="true" viewBox="0 0 24 24" style="width:26px;height:26px;color:#C9A227"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg><span style="font:700 9px/1 'Source Sans 3',sans-serif;color:#C4AE70;letter-spacing:.18em">PHOTO</span></div>
+<div><p style="margin:0 0 8px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px">{{ pcLead.role }}</p><p style="margin:0 0 4px;font:600 17px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A">{{ pcLead.name }}</p><p style="margin:0;font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A877F">Leads the provincial committee</p></div>
+</div>
+<div data-pc-rest style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));grid-auto-rows:1fr;gap:12px;align-content:stretch">
+<sc-for list="{{ pcRest }}" as="c" hint-placeholder-count="3">
+<div style="display:flex;gap:12px;align-items:center;background:#FBF7EC;border:1px solid #EADFBC;border-left:3px solid #C9A227;border-radius:6px;padding:12px 14px;min-width:0">
+<div style="position:relative;overflow:hidden;flex:none;width:56px;aspect-ratio:4/5;background:#F6EFDD;border:1px solid #EADFBC;border-radius:6px;display:grid;place-items:center"><sc-if value="{{ c.hasPhoto }}" hint-placeholder-val="{{ false }}"><img src="{{ c.photo }}" alt="{{ c.name }}" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;z-index:1"></sc-if><svg aria-hidden="true" viewBox="0 0 24 24" style="width:20px;height:20px;color:#C9A227"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg></div>
+<div style="min-width:0"><p style="margin:0 0 6px;font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.16em;text-transform:uppercase">{{ c.role }}</p><p style="margin:0;font:600 14.5px/1.3 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A;overflow-wrap:anywhere">{{ c.name }}</p></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+</sc-if>
+<div data-rg-two style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(min(260px,100%),1fr);gap:28px;align-items:start">
+<div>
+
+<sc-for list="{{ provSections }}" as="s" hint-placeholder-count="4">
+<section style="margin-bottom:28px">
+<h2 style="margin:0 0 14px;font:600 28px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ s.title }}</h2>
+<sc-if value="{{ s.hasEmpty }}" hint-placeholder-val="{{ true }}"><div style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:16px;font:400 14px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">{{ s.empty }}</div></sc-if>
+<sc-if value="{{ s.hasItems }}" hint-placeholder-val="{{ false }}"><ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ s.items }}" as="it" hint-placeholder-count="4"><li style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #EFE7D4;font:400 14px/1.5 'Source Sans 3','Manjari',sans-serif;color:#1F2A2A"><span style="min-width:0;flex:1 1 auto">{{ it.text }}</span><span style="flex:none;max-width:40%;font:500 12px/1.4 'Source Sans 3',sans-serif;color:#9A6B09;text-align:right">{{ it.meta }}</span></li></sc-for></ul></sc-if>
+</section>
+</sc-for>
+</div>
+<aside style="display:grid;gap:14px">
+<sc-if value="{{ stActive }}" hint-placeholder-val="{{ true }}">
+<section style="background:#043D32;border-radius:6px;padding:20px;color:#FAF4E2">
+<a href="#gi-membership" style="display:block;text-align:center;background:#C9A227;color:#043D32;border-radius:5px;padding:13px 16px;font:700 14.5px/1.2 'Source Sans 3','Manjari',sans-serif;text-decoration:none" style-hover="background:#E0B93A;color:#043D32;text-decoration:none">Register your interest in this province</a>
+<p style="margin:10px 0 0;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#D6E0DA">WMC membership is held through your province.</p>
+</section>
+</sc-if>
+<sc-if value="{{ stForming }}" hint-placeholder-val="{{ false }}">
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;border-top:3px solid #C9A227;padding:18px 20px">
+<h2 style="margin:0 0 6px;font:600 22px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">This province is being formed</h2>
+<p style="margin:0 0 12px;font:400 13.5px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">No committee is shown until the Regional Cabinet approves the province.</p>
+<a href="#enquiry-province" style="font:600 14px/1.4 'Source Sans 3',sans-serif">Send an enquiry →</a>
+</section>
+</sc-if>
+<section style="background:#FFFFFF;border:1px solid #EADFBC;border-radius:6px;padding:18px 20px"><h2 style="margin:0 0 8px;font:600 22px/1.15 'Cormorant Garamond','Manjari',serif;color:#043D32">Contact</h2><a href="mailto:info@worldmalayaleecouncil.org?subject=Province%20enquiry" style="font:600 14px/1.4 'Source Sans 3',sans-serif">Contact via official route (helpdesk)</a></section>
+<p style="margin:0;font:400 11.5px/1.5 'Source Sans 3',sans-serif;color:#7A877F">Content owner (internal): Provincial Secretary · reviewed by the Regional Secretary</p>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{ pFind }}" hint-placeholder-val="{{ false }}">
+<div role="tablist" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px">
+<button onClick="{{ toCommunity }}" style="border:1px solid {{ cB }};background:{{ cBg }};color:{{ cFg }};border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">Find your community</button>
+<button onClick="{{ toSearch }}" style="border:1px solid {{ sB }};background:{{ sBg }};color:{{ sFg }};border-radius:999px;padding:10px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">Search the whole site</button>
+</div>
+
+<sc-if value="{{ isCommunity }}" hint-placeholder-val="{{ true }}">
+<div style="max-width:760px">
+<label for="nwfind" style="display:block;font:600 15px/1.2 'Source Sans 3',sans-serif;color:#043D32;margin-bottom:8px">Where do you live?</label>
+<div style="position:relative">
+<input id="nwfind" type="search" autocomplete="off" value="{{ fq }}" onInput="{{ onFq }}" placeholder="Country, city or province, e.g. Doha, Kochi, Frankfurt" style="width:100%;border:1px solid #D9E3DC;border-radius:6px;padding:15px 14px;font:400 16px/1.2 'Source Sans 3',sans-serif;background:#FFFFFF">
+<sc-if value="{{ hasSuggest }}" hint-placeholder-val="{{ false }}">
+<ul role="listbox" style="position:absolute;left:0;right:0;top:100%;z-index:10;margin:4px 0 0;padding:6px 0;list-style:none;background:#FFFFFF;border:1px solid #EADFBC;box-shadow:0 12px 30px rgba(4,61,50,.12)">
+<sc-for list="{{ suggest }}" as="s" hint-placeholder-count="5"><li><button onClick="{{ s.pick }}" style="display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:transparent;padding:10px 14px;text-align:left;cursor:pointer;font:500 14.5px/1.3 'Source Sans 3',sans-serif;color:#1F2A2A" style-hover="background:#FFFDF8">{{ s.label }}<span style="font-size:12px;color:#9A8B62">{{ s.kind }}</span></button></li></sc-for>
+</ul>
+</sc-if>
+</div>
+<div aria-live="polite" style="margin-top:18px">
+<sc-if value="{{ fFound }}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{ fItems }}" as="p" hint-placeholder-count="1">
+<div style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:#FFFFFF;border:1px solid #EADFBC;border-left:4px solid #C9A227;padding:16px 18px;margin-bottom:10px">
+<img src="assets/wmc-marker-kasavu-pin.svg" alt="" style="width:22px;height:22px;margin-top:3px">
+<div><strong style="display:block;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">{{ p.name }}</strong><span style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0 10px"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#1F5B34;background:#E3F0E6;border-radius:999px;padding:4px 8px">{{ p.status }}</span><span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:#5E6F67">{{ p.country }} · {{ p.region }} Regional Council</span></span><a href="{{ p.contact }}" style="font:600 14px/1.2 'Source Sans 3',sans-serif">Contact via official route</a></div>
+</div>
+</sc-for>
+</sc-if>
+<sc-if value="{{ fAmb }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FFFFFF;border:1px solid #EADFBC;border-left:4px solid #0B624A;padding:16px 18px"><span style="font:700 11px/1 'Source Sans 3',sans-serif;color:#0B624A;background:#E4F1EA;border-radius:999px;padding:4px 8px">Ambassador</span><strong style="display:block;margin:8px 0 4px;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">WMC Ambassador for {{ fAmbCountry }}</strong><p style="margin:0 0 10px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">There is no province here yet. The Ambassador represents the Council and can help your community form one.</p><a href="#enquiry-province" style="font:600 14px/1.2 'Source Sans 3',sans-serif">Contact the Ambassador via the helpdesk</a></div>
+</sc-if>
+<sc-if value="{{ fNone }}" hint-placeholder-val="{{ false }}">
+<div style="background:#FBF9F3;border:1px solid #EADFBC;padding:20px">
+<strong style="display:block;font:600 24px/1.2 'Cormorant Garamond',serif;color:#043D32">No province in {{ fPlace }} yet, but you are not alone.</strong>
+<p style="margin:6px 0 16px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67">{{ fRegionText }}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px">
+<a href="#enquiry-province" style="display:block;background:#0B624A;color:#FFFFFF;padding:16px;font:600 15px/1.3 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Tell us you’re interested<span style="display:block;margin-top:4px;font:400 13px/1.45 'Source Sans 3',sans-serif;color:#C6D6CD">We’ll connect you with the Regional Council.</span></a>
+<div style="background:#FFFFFF;border:1px solid #EADFBC;padding:16px;font:600 15px/1.3 'Source Sans 3',sans-serif;color:#043D32">Start a province with your community<span style="display:block;margin-top:4px;font:400 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">A new province needs at least 15 eligible members and is approved through the Regional Cabinet (By-Laws, Art. X §II).</span><a href="#enquiry-province" style="display:inline-block;margin-top:8px;font:600 13.5px/1 'Source Sans 3',sans-serif">Ask how to start →</a></div>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSearch }}" hint-placeholder-val="{{ false }}">
+<input type="search" value="{{ sq }}" onInput="{{ onSq }}" placeholder="Search in English or മലയാളം, a title, year, region, province or theme" aria-label="Search the site" style="width:100%;max-width:820px;border:1px solid #D9E3DC;border-radius:6px;padding:15px 14px;font:400 16px/1.2 'Source Sans 3','Manjari',sans-serif;background:#FFFFFF">
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 16px">
+<sc-for list="{{ sTabs }}" as="t" hint-placeholder-count="8"><button onClick="{{ t.go }}" style="border:1px solid {{ t.border }};background:{{ t.bg }};color:{{ t.fg }};border-radius:999px;padding:7px 12px;font:600 12.5px/1 'Source Sans 3',sans-serif;cursor:pointer">{{ t.label }} · {{ t.n }}</button></sc-for>
+</div>
+<sc-if value="{{ sEmpty }}" hint-placeholder-val="{{ false }}"><div style="background:#FFFFFF;border:1px dashed #D8C79F;padding:22px;max-width:820px"><strong style="display:block;font:600 22px/1.2 'Cormorant Garamond',serif;color:#043D32">Nothing found for “{{ sq }}”</strong><p style="margin:6px 0 0;font:400 14.5px/1.6 'Source Sans 3',sans-serif;color:#5E6F67">Try a shorter word, a year such as 2026, a region such as Europe, or switch to “All”. Looking for people near you? Use <a href="#net-find">Find your community</a>.</p></div></sc-if>
+<ul style="margin:0;padding:0;list-style:none;max-width:820px">
+<sc-for list="{{ sResults }}" as="r" hint-placeholder-count="5">
+<li style="border-bottom:1px solid #F1ECDD"><a href="{{ r.href }}" style="display:block;padding:14px 0" style-hover="text-decoration:none;background:#FFFDF8"><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.08em;text-transform:uppercase">{{ r.kind }}</span><strong style="display:block;margin:5px 0 3px;font:600 20px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ r.title }}</strong><span style="display:block;font:400 13.5px/1.5 'Source Sans 3','Manjari',sans-serif;color:#5E6F67">{{ r.meta }}</span></a></li>
+</sc-for>
+</ul>
+</sc-if>
+</sc-if>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;page&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;directory&quot;,&quot;region&quot;,&quot;province&quot;,&quot;find&quot;],&quot;default&quot;:&quot;directory&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+const FORMER2426 = {"America":[["America Region",[["Chairman","Chacko Koyikalethu"],["Vice Chairperson","Santha Pillai"],["Vice Chairman","Tom Kizhakkedam James"],["President","Johnson Thalachelloor"],["Vice President (Admin)","Johny Kunnumpuram"],["Vice President","Chacko Abraham"],["General Secretary","Anish James"],["Joint Secretary","Smithamol G. Thomas"],["Treasurer","Saji B. Pulimoottil"]]],["America Region Women’s Forum",[["President","Alice Manchery"],["Vice President","Dr. Jaisy Baiju"],["Secretary","Dr. Susan Chandy"],["Joint Secretary","Alice Stephan"],["Treasurer","Soosamma Alexander"],["Joint Treasurer","Ancy Joseph"],["Board Members","Leelamma Vergis, Rosily James"]]]],"Europe":[["Europe Region",[["Chairman","Jolly Thadathil"],["Vice Chairman","Sunil Francis"],["President","Jolly M. Padayattil"],["Vice Presidents","Biju Joseph, Raju Kunnakkatt"],["General Secretary","Babu Thottapilly"],["Associate Secretary","Sam David Mathew"],["Treasurer","Shybu Joseph Kattikatt"]]],["Europe Region Forums",[["Youth Forum President","Sanu Padayattil"],["Women’s Forum President","Blessy Tom Kallarackal"],["Women’s Forum Secretary","Ancy Varghese"]]]],"India":[["India Region",[["Chairman","Adv. K.V. Sabu"],["President","Adv. M.G. Sreejith"],["Secretary","R.K. Nair"],["Treasurer","Ginnymon V. Thomas"]]],["Kerala Council",[["Chairman","Prasad Kuzhikala"],["President","Dr. Sankar Iyer"],["Secretary","Adv. Asha Paul"],["Treasurer","Lissy Biju"]]]],"Middle East":[["Middle East Region",[["Chairman","Radhakrishnan Theruvath"],["Vice Chairperson","Shemily Abrahm"],["Vice Chairmen","Anil Thalavadi, Chackochan Varghese"],["President","Shine Chandrasenan"],["Vice Presidents","A.V. Baiju, Dr. Jayachandran, Nijas Pampadiyil"],["General Secretary","Dr. Jero Varghese"],["Joint Secretaries","Baiju K.S., Faizal Kaliyath"],["Treasurer","Manoj Mathew"],["Joint Treasurer","Mathews Varghese"],["NEC","Ganesh Naik"]]],["Middle East Women’s Forum",[["President","Bava Samuel"],["Secretary","Salini Binoy"],["Treasurer","Hamna Faisal"]]]]};
+
+const PAGES = [['directory', 'Directory', 'Our global network', 'Six Regional Councils and their provinces. Search the directory, or find the community nearest to you.'], ['region', 'Regions', 'Europe Regional Council', 'Region page template, shown with Europe.'], ['province', 'Provinces', 'Province pages', 'Province page template, with its three possible states.'], ['find', 'Find and search', 'Find your community', 'Find the province nearest to you, or search everything on the site.']].map(([key, label, title, lede]) => ({ key, label, title, lede, href: '#net-' + key }));
+const ST = { 'Active': ['#1F5B34', '#E3F0E6'], 'Inactive': ['#5E6F67', '#EEF0EE'], 'Under formation': ['#8A4B00', '#FDF0DC'], 'Proposed': ['#0B4F7A', '#E3EEF6'] };
+const TERR_COUNTRIES = { 'Middle East': ['United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Oman', 'Bahrain', 'Israel', 'Lebanon', 'Syria', 'Iraq', 'Iran'], 'India': ['India', 'Sri Lanka', 'Maldives', 'Bangladesh', 'Myanmar', 'Nepal', 'Pakistan', 'Afghanistan', 'Uzbekistan'], 'Far East & Australia': ['Malaysia', 'Singapore', 'Indonesia', 'Australia', 'Philippines', 'New Zealand', 'Papua New Guinea', 'Thailand', 'Vietnam', 'Laos', 'Cambodia', 'China', 'Japan', 'Fiji'], 'America': ['Other countries of North and South America and the Caribbean'], 'Europe': ['Other countries of Europe'], 'Africa': ['All countries of Africa'] };
+const REGION_XY = { 'America': [25.6, 32], 'Europe': [52.9, 25], 'Middle East': [63.3, 41.2], 'India': [70.9, 43.2], 'Africa': [55.5, 56.2], 'Far East & Australia': [86.5, 73.8] };
+const MILESTONES = [['1995', 'New Jersey', 'Founding of the Council at the first World Malayalee Convention'], ['1998', 'Kochi', 'Biennial conference'], ['2000', 'Dallas', 'Biennial conference'], ['2002', 'Dingden, Germany', 'Biennial conference'], ['2004', 'Bahrain', 'Biennial conference'], ['2006', 'Kochi', 'Biennial conference'], ['2008', 'Singapore', 'Biennial conference'], ['2010', 'Doha', 'Biennial conference'], ['2012', 'Dallas', 'Biennial conference'], ['2014', 'Kumarakom', 'Biennial conference'], ['2016', 'Colombo', 'Biennial conference'], ['2018', 'Bonn', 'Biennial conference'], ['2022', 'Bahrain', 'Biennial conference'], ['2024', 'Thiruvananthapuram', 'Biennial conference'], ['2026', 'Dallas', '15th Biennial Global Conference']];
+const ML = { '/': 'ഹോം', '/about': 'ഞങ്ങളെക്കുറിച്ച്', '/governance': 'ഭരണസംവിധാനം', '/global-network': 'ആഗോള ശൃംഖല', '/forums': 'ഫോറങ്ങൾ', '/projects': 'പദ്ധതികൾ', '/news': 'വാർത്ത', '/events': 'പരിപാടികൾ', '/history': 'ചരിത്രം', '/get-involved': 'പങ്കാളികളാകൂ', '/contact': 'ബന്ധപ്പെടുക', '/faq': 'പതിവു ചോദ്യങ്ങൾ' };
+const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+
+class Component extends DCLogic {
+  state = { openReg: '', pq: '', rgn: 'America', prov: 'North Texas', key: 'directory', tab: 'where', view: 'list', q: '', fRegion: '', fCountry: '', fStatus: '', size: 7, pstate: 'Active', ftab: 'community', fq: '', picked: '', sq: '', stab: 'all', coords: null, ready: 0 };
+  sync() { const m = (location.hash || '').match(/^#net-([a-z]+)$/); const k = m && PAGES.some(p => p.key === m[1]) ? m[1] : (this.props.page || 'directory'); if (k !== this.state.key) this.setState({ key: k }); if (k === 'region') { try { const r = sessionStorage.getItem('wmc.rgn'); if (r) { sessionStorage.removeItem('wmc.rgn'); this.setState({ rgn: r }); } } catch (e) {} } if (k === 'find') { try { const q = sessionStorage.getItem('wmc.search.q'); if (q) { sessionStorage.removeItem('wmc.search.q'); this.setState({ ftab: 'search', sq: q, stab: 'all' }); } } catch (e) {} } }
+  componentDidMount() {
+    this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync();
+    this._iv = setInterval(() => { if (window.WMC_NETWORK) { clearInterval(this._iv); this.setState({ ready: 1 }); } }, 100);
+    fetch('assets/province-coords.json').then(r => r.json()).then(c => this.setState({ coords: c })).catch(() => {});
+  }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._h); clearInterval(this._iv); }
+  renderVals() {
+    const st = this.state, N = window.WMC_NETWORK || { regions: [], provinces: [], statuses: [], summary: { items: [], source: '' }, ambassadors: [], contactFor: () => '#' };
+    const k = st.key, page = PAGES.find(p => p.key === k) || PAGES[0];
+    const pill = (on) => ({ bg: on ? '#043D32' : '#FFFFFF', fg: on ? '#FFFFFF' : '#043D32', b: on ? '#043D32' : '#E3DCC8' });
+    const sw = (on) => ({ bg: on ? '#043D32' : 'transparent', fg: on ? '#FFFFFF' : '#043D32' });
+    const P = N.provinces;
+    const q = norm(st.q);
+    const rows = P.filter(p => (!st.fRegion || p.region === st.fRegion) && (!st.fCountry || p.country === st.fCountry) && (!st.fStatus || p.status === st.fStatus) && (!q || norm(p.name + ' ' + p.country + ' ' + p.aliases + ' ' + p.council).includes(q)));
+    const row = (p) => { const [sc, sb] = ST[p.status] || ST.Active; return { name: p.name, country: p.country, status: p.status, sc, sb, formed: p.formed, precision: p.precision, source: p.source, units: p.units.length ? p.units.length + ' Provincial Units' : '', href: '#net-province', contact: N.contactFor(p) }; };
+    const tree = N.regions.map(r => {
+      const rp = rows.filter(p => p.region === r.name); const filtering = !!(q || st.fRegion || st.fCountry || st.fStatus); if (!rp.length && filtering) return null;
+      const groups = [];
+      const byCountry = (list, isCouncil) => { const cs = [...new Set(list.map(p => p.country))]; cs.forEach((c, i) => groups.push({ country: c, isCouncil: isCouncil && i === 0, amb: N.ambassadors.some(a => a.country === c) ? 'Ambassador' : '', rows: list.filter(p => p.country === c).map(row) })); };
+      const kc = rp.filter(p => p.council === 'Kerala Council'), rest = rp.filter(p => p.council !== 'Kerala Council');
+      if (kc.length) byCountry(kc, true);
+      byCountry(rest, false);
+      return { name: r.name, territory: r.territory, empty: rp.length === 0, count: rp.length ? rp.length + (rp.length === 1 ? ' province' : ' provinces') : 'No provinces listed yet', href: r.name === 'Europe' ? '#net-region' : '#net-directory', groups };
+    }).filter(Boolean);
+    const coords = st.coords || {};
+    const mapPins = P.filter(p => coords[p.short]).map(p => ({ x: coords[p.short][0], y: coords[p.short][1], label: p.name, href: '#net-province' }));
+    const mapRegions = Object.keys(REGION_XY).map(n => ({ x: REGION_XY[n][0], y: REGION_XY[n][1], label: n, href: n === 'Europe' ? '#net-region' : '#net-directory' }));
+    const listed = (r) => P.filter(p => p.region === r && p.status === 'Active');
+    const targets = N.regions.map(r => { const n = listed(r.name).length; const have = new Set(listed(r.name).map(p => p.country)); return { name: r.name, now: n, target: n * 2 || 'New', open: (TERR_COUNTRIES[r.name] || []).filter(c => !have.has(c)).join(', ') || '-' }; });
+
+    const RG = { 'America': ['America Regional Council', 'North and South America and the Caribbean', 'The America Regional Council co-ordinates the provinces of the United States and Canada. Its 14th Regional Biennial Conference was held in Orlando, Florida, in April 2024.'], 'Europe': ['Europe Regional Council', 'The continent of Europe', 'The Europe Regional Council co-ordinates the provinces from Ireland and the United Kingdom to Germany, where WMC’s first province was formed in 1995.'], 'Middle East': ['Middle East Regional Council', 'All Gulf countries, Israel, Lebanon, Syria, Iraq and Iran', 'The Middle East Regional Council spans 13 provinces across the UAE, Bahrain, Oman and Saudi Arabia, and initiated the Karunya Bhavanam housing programme.'], 'India': ['India Regional Council, including the Kerala Council', 'India, Sri Lanka, Maldives, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan and Uzbekistan', 'WMC India Region connects Malayalees across India through friendship, cultural preservation, youth empowerment, welfare support, professional networking and community service. It has grown rapidly since 2024: between March and May 2026 it added new provinces in Mumbai, Dadra & Nagar Haveli and Daman & Diu, Bangalore, Delhi, Mysore and Coimbatore, building a stronger nationwide network for Malayalees.'] };
+    const RU = (N.regionUnit && N.regionUnit(st.rgn)) || null;
+    const MP = (f) => 'assets/opt/members/' + f + '.jpg';
+    const PHOTOS = { 'Shibu Ebrahim': 'assets/x/opt/members/shibu-ebrahim-v3.jpg', 'Ignatius': 'assets/x/opt/members/ignatius-ambrose-v3.jpg', 'Ignatius Ambrose': 'assets/x/opt/members/ignatius-ambrose-v3.jpg', 'E.A. Hakkim': 'assets/x/opt/members/ea-hakkim-v3.jpg', 'Joel George Joseph': 'assets/x/opt/members/joel-george-joseph-v3.jpg', 'Mohan KS': 'assets/x/opt/members/mohan-ks-v3.jpg', 'Muralidhar Nair': 'assets/x/opt/members/muralidhar-nair-v3.jpg', 'Sibin Abraham': 'assets/x/opt/members/sibin-abraham-v3.jpg', 'Sibin K Abraham': 'assets/x/opt/members/sibin-abraham-v3.jpg', 'Babu Thangalathil': 'assets/x/opt/members/babu-thangalathil-v3.jpg', 'Babu Thangalathil (Bahrain)': 'assets/x/opt/members/babu-thangalathil-v3.jpg', 'Anish James': MP('anish-james'), 'Nivin Wilfred': MP('nivin-wilfred'), 'Johny Kunnumpuram': MP('johny-kunnumpuram'), 'Jose Kumbiluvelil': MP('jose-kumbiluvelil'), 'Pinto Kannampally': MP('pinto-kannampally'), 'Sam David Mathew': MP('sam-david-mathew'), 'Adv. K.V. Sabu': MP('kv-sabu'), 'Shybu Joseph': MP('shybu-joseph'), 'Libin Karuvallil': MP('libin-karuvallil'), 'JC Menon': MP('jc-menon'), 'Jayakumar Balakrishna': MP('jayakumar-balakrishna'), 'Harikrishnan': MP('harikrishnan'), 'Mercy Thadathil': MP('mercy-thadathil'), 'Thomas Oommen': MP('thomas-oommen'), 'Reshma Puthen': MP('reshma-puthen'), 'Dolamma Panicker': MP('dolamma-panicker'), 'Thulaseedharan Pillai': MP('thulaseedharan-pillai'), 'Ginnymon Thomas': MP('ginnymon-thomas'), 'Jeeja Kishan': MP('jeeja-kishan'), 'Adv. M.G. Sreejith': MP('mg-sreejith'), 'Jolly M Padayattil': MP('jolly-padayattil'), 'Paulson Antony': MP('ka-paulson'), 'Anil Thalavady': MP('anil-placheril'), 'Casius C. Issac': MP('casius-c-issac'), 'Moby K Babu': MP('moby-k-babu'), 'Jinu Jacob': MP('jinu-jacob'), 'K.A. Varghese': MP('k-a-varghese'), 'Ganesh': MP('ganesh'), 'Zareena': MP('zareena'), 'Denson': MP('denson'), 'K.N. Sasikumar': MP('k-n-sasikumar'), 'A.M. Shareef': MP('a-m-shareef'), 'A.M. Shareef Anchal': MP('a-m-shareef'), 'K.V. Shaji': MP('k-v-shaji'), 'KV.Shaji': MP('k-v-shaji'), 'K.V Shaji': MP('k-v-shaji'), 'R.K. Nair': 'assets/x/opt/members/r-k-nair-v2.webp', 'Dr. R.K. Nair': 'assets/x/opt/members/r-k-nair-v2.webp', 'Johnson Baby': MP('johnson-baby'), 'Sankar Iyer': MP('sankar-iyer'), 'Shankar Iyer': MP('sankar-iyer'), 'Ancy Thalachalloor': MP('ancy-thalachalloor'), 'Ancy Thalachelloor': MP('ancy-thalachalloor'), 'Prince Samuel': MP('prince-samuel'), 'Saji B Pulimoottil': MP('saji-b-pulimoottil'), 'Ninan Mathai': MP('ninan-mathai'), 'Benoy Kurien Joseph': MP('benoy-kurien-joseph'), 'Davis Fernandez': MP('davis-fernandez'), 'Jacob Ephrem': MP('jacob-ephrem'), 'John Samson': MP('john-samson'), 'Manu Danny': MP('manu-danny'), 'Prasad Kuzhikkala': MP('prasad-kuzhikkala'), 'Prasad Kuzhikala': MP('prasad-kuzhikkala'), 'Daies Idiculla': MP('daies-idiculla'), 'Benesh Joseph': 'assets/x/opt/members/benesh-joseph-v2.webp', 'Prof. Dr. Benesh Joseph': 'assets/x/opt/members/benesh-joseph-v2.webp', 'Lidheshraj Thomas': MP('lidheshraj-thomas'), 'Babu Thomas Thottapillil': MP('babu-thomas-thottapillil'), 'Dhanesh Krishna': MP('dhanesh-krishna'), 'Pradeep Joseph': MP('pradeep-joseph'), 'Lijo Joseph': MP('lijo-joseph'), 'Swapnalekha': MP('swapnalekha'), 'Kesavan V': MP('kesavan-v'), 'Shine Chandrasenan': 'assets/x/opt/members/shine-chandrasenan.webp', 'Sajeev C Nair': 'assets/x/opt/members/sajeev-c-nair.webp' };
+    const PKEY = (s) => String(s || '').toLowerCase().replace(/\b(dr|adv|prof|shri|smt)\.?\s+/g, '').replace(/[^a-z0-9]+/g, '');
+    const PIDX = Object.fromEntries(Object.entries(PHOTOS).map(([k, v]) => [PKEY(k), v]));
+    const ph = (n) => PHOTOS[n] || PIDX[PKEY(n)] || '';
+    const REG2628 = {
+      'America': [['Region Chairman', 'Johny Kunnumpuram', ''], ['Region President', 'Pinto Kannampally', 'South Jersey Province'], ['Region Secretary', 'Anish James', 'South Jersey Province'], ['Region Treasurer', 'Nivin Wilfred', '']],
+      'Europe': [['Region Chairman', 'Jolly M Padayattil', 'German Province'], ['Region President', 'Mercy Thadathil', 'German Province'], ['Region Secretary', 'Jose Kumbiluvelil', ''], ['Region Treasurer', 'Sam David Mathew', 'Sussex Province, UK']],
+      'India': [['Region Chairperson', 'Adv. K.V. Sabu', 'India'], ['Region President', 'Adv. M.G. Sreejith', ''], ['Region Secretary', 'Dr. R.K. Nair', 'Dadra and Nagar Haveli Province'], ['Region Treasurer', 'Ginnymon Thomas', 'Mumbai Province']],
+      'Middle East': [['Region Chairman', 'Shine Chandrasenan', 'Dubai Province'], ['Region President', 'Daies Idiculla', 'Ajman Province'], ['Region Secretary', 'Johnson Baby', 'Umm Al Quwain Province'], ['Region Treasurer', 'Harikrishnan', 'Umm Al Quwain Province']]
+    };
+    const RC = REG2628[st.rgn] || null;
+    const IND2628 = [['Chairman', 'Adv. K.V. Sabu'], ['President', 'Adv. M.G. Sreejith'], ['Secretary', 'Dr. R.K. Nair'], ['Treasurer', 'Ginnymon Thomas'], ['Vice President (Org)', 'P.R. Vijayalakshmi'], ['Associate Secretaries', 'Adv. Charles T. David and K.V. Shaji'], ['Women’s Forum President', 'Prof. Monamma Kokkatt'], ['Youth Forum President', 'Adv. Akhil Kattadi']];
+    const IND_EC = ['Reji Nisa', 'Anil Joseph', 'Sheena Anilkumar', 'Jose Mallippuram', 'K.S. Joshy', 'George Thomas'];
+    const rg = { name: st.rgn, title: RG[st.rgn][0], territory: RG[st.rgn][1], intro: RG[st.rgn][2], src: RU && RU.src ? 'WMC records' : 'WMC records', cc: st.rgn === 'India' ? 'Kerala Council: four provinces and 20 named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode.' : 'None recorded.', subj: encodeURIComponent(RG[st.rgn][0]), cnote: st.rgn === 'India' ? 'Elected at the India Region Biennial Conference, Mercy Hotel, Kochi, 14 May 2026. Contact them through the helpdesk, personal phone numbers and emails are not published.' : RC ? 'Regional office bearers 2026–28, as supplied by the Global Secretariat. Contact them through the helpdesk, personal phone numbers and emails are not published.' : 'The 2026–28 regional office bearers have not been supplied yet.' };
+    const eu = P.filter(p => p.region === st.rgn);
+    let rp = eu.slice(0, st.size);
+    
+    const regionProvinces = rp.map(p => { const [sc, sb] = ST[p.status] || ST.Active; return { name: p.name, country: p.country, status: p.status, sc, sb, source: p.source }; });
+    const empty = (t, e) => ({ title: t, empty: e });
+    const secOf = (t, acts, e) => acts && acts.length ? { title: t, empty: '', items: acts.map(a => ({ text: a[0], meta: '' })) } : empty(t, e);
+    const fix = (s) => Object.assign({ items: [] }, s, { hasEmpty: !!s.empty, hasItems: !!(s.items && s.items.length) });
+    const PV = st.prov ? P.find(p => p.short === st.prov) : null;
+    const pick = (p) => () => { this.setState({ prov: p.short, pstate: 'Active', openReg: '', pq: '' }); try { window.scrollTo({ top: 0, behavior: (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'instant' : 'smooth' }); } catch (e) {} };
+    const PREG = ['America', 'Europe', 'Middle East', 'India'].filter(r => P.some(p => p.region === r));
+    const PCOLS = PREG.map(r => ({ key: r, label: r, count: P.filter(p => p.region === r).length, items: P.filter(p => p.region === r).map(p => ({ name: p.short, country: p.country, proposed: !!p.named, go: pick(p) })), goRegion: () => { this.setState({ rgn: r, openReg: '' }); location.hash = 'net-region'; } }));
+    const PSEL = PCOLS.find(c => c.key === st.openReg) || null;
+    const KER = ['South Kerala', 'Central Kerala', 'North Central Kerala', 'North Kerala'];
+    const pqn = (st.pq || '').trim().toLowerCase();
+    const HITS = pqn ? P.filter(p => (p.short + ' ' + p.country + ' ' + p.region + ' ' + (p.aliases || '')).toLowerCase().includes(pqn)).slice(0, 24).map(p => ({ name: p.short, country: p.country, region: p.region, go: pick(p) })) : [];
+    const PRES2628 = { 'North Texas': 'Ancy Thalachalloor', 'Dallas': 'Prince Samuel', 'Florida': 'Reshma Puthen', 'New York': 'Dolamma Panicker', 'Houston': 'Saji B Pulimoottil', 'Philadelphia': 'Ninan Mathai', 'Alberta': 'Benoy Kurien Joseph', 'Ontario': 'Davis Fernandez', 'California': 'Jacob Ephrem', 'South Jersey': 'John Samson', 'North Jersey': 'Bobby Thomas', 'Sunnyvale': 'Manu Danny',
+      'German': 'Libin Karuvallil', 'Frankfurt': 'Prof. Dr. Benesh Joseph', 'UK North West': 'Lidheshraj Thomas', 'UK': 'Babu Thomas Thottapillil', 'Ireland': 'Shybu Joseph', 'Baden Württemberg': 'Dhanesh Krishna', 'Belfast': 'Pradeep Joseph', 'Cork Ireland': 'Lijo Joseph', 'Sussex': 'Jeena John',
+      'South Kerala': 'K.N. Sasikumar', 'North Kerala': 'Swapnalekha', 'Central Kerala': 'K.V. Shaji', 'North Central Kerala': 'Kesavan V', 'Delhi': 'Casius C. Issac', 'Bangalore': 'Moby K Babu', 'Mumbai': 'Jinu Jacob', 'Pollachi': 'Nazrudhin', 'Mysuru': 'K.A. Varghese', 'Coimbatore': 'Ganesh', 'Dadra and Nagar Haveli & Daman and Diu': 'Sajeev C Nair',
+      'Abu Dhabi': 'A.M. Shareef', 'Dubai': 'Paulson Antony', 'Sharjah': 'Jeeja Kishan', 'Ajman': 'Thomas Oommen', 'Umm Al Quwain': 'Thulaseedharan Pillai', 'Fujairah': 'Zareena', 'Ras Al Khaimah': 'Anil Thalavady', 'Bahrain': 'Babu Thangalathil', 'Oman': 'Deepu John', 'Riyadh': 'Jayakumar Balakrishna', 'Jeddah': 'Denson', 'Dammam': 'JC Menon' };
+    const pmain = PV ? PV.prev.filter(r => r[0] === 'Main') : [];
+    const pres = PV ? PRES2628[PV.short] || '' : '';
+    const FULL2628 = { 'Abu Dhabi': [['President', 'A.M. Shareef Anchal'], ['Secretary', 'Shibu Ebrahim'], ['Treasurer', 'Ignatius Ambrose'], ['Chairman', 'E.A. Hakkim']], 'Dadra and Nagar Haveli & Daman and Diu': [['President', 'Sajeev C Nair'], ['Secretary', 'Joel George Joseph'], ['Treasurer', 'Mohan KS'], ['Chairman', 'Muralidhar Nair']], 'Cork Ireland': [['President', 'Lijo Joseph'], ['Treasurer', 'Sibin Abraham'], ['Vice Chairman', 'Shyjo Eldhose'], ['Vice President', 'Sinto M.A.'], ['Women\u2019s Forum Representative', 'Sheena Supin'], ['Youth Wing Coordinator', 'Angel Maria Titus']] };
+    const NEW2026 = { 'Mumbai': 1, 'Bangalore': 1, 'Delhi': 1, 'Mysuru': 1, 'Coimbatore': 1, 'Dadra and Nagar Haveli & Daman and Diu': 1 };
+    const isNew = PV && NEW2026[PV.short];
+    const full = PV && FULL2628[PV.short];
+    const pc2628 = full ? full.map(([role, name]) => ({ role, name }))
+      : (isNew && pmain.length) ? (() => { const r = pmain.map(x => ({ role: x[1], name: x[2] })); if (pres) { const pi = r.findIndex(x => /^president$/i.test(String(x.role).trim())); if (pi > -1) r[pi] = { role: r[pi].role, name: pres }; else r.unshift({ role: 'President', name: pres }); } return r; })()
+      : [{ role: 'President', name: pres || 'Need data from WMC' }].concat(['Secretary', 'Treasurer', 'Chairperson'].map(role => ({ role, name: 'Need data from WMC' })));
+    const pforum = (re) => { const x = PV ? PV.prev.filter(r => re.test(r[0]) || re.test(r[1])) : []; return x.length ? x.map(r => r[2] + ' (' + r[1] + ')').join(', ') : 'Need data from WMC'; };
+    const pv = PV ? { badge: PV.name, title: PV.name, cr: PV.country + ' · ' + PV.region + ' Regional Council' + (PV.council ? ' · ' + PV.council : ''), formed: PV.formed, prec: 'precision: unknown', area: PV.aliases ? PV.aliases.split(',').slice(0, 5).map(s => s.trim()).filter(Boolean).join(', ') : 'To be approved by the Regional Cabinet', intro: PV.named ? 'Named in the ' + PV.region + ' Region report; no office-bearer page yet. Awaiting confirmation by the Regional Secretary.' : (pres ? 'Provincial President 2026–28: ' + pres + '. ' : '') + (PV.acts && PV.acts.length ? 'Activities listed below cover the previous term, 2024–26.' : ''), wf: pforum(/Women/i), yf: pforum(/Youth|YF/i), term: '2026–28', hist: full ? 'Source: 2026–28 committee as supplied by the Global Secretariat' + (PV.short === 'Abu Dhabi' ? ' (elected 27 February 2026)' : '') + '.' : isNew ? 'First committee: this province was formed in March–May 2026, so this is its current committee.' : (pmain.length ? 'Previous term 2024–26: ' + pmain.map(r => r[2] + ' (' + r[1] + ')').join(', ') + '. ' : '') + 'Source: 2026–28 presidents as supplied by the Global Secretariat; previous term 2024–26.' }
+      : { badge: 'Province', title: 'Select a province', cr: 'Country · Parent Regional Council', formed: 'Month and year', prec: 'precision: month', area: 'Cities or districts, as approved by the Regional Cabinet', intro: 'A short introduction written and approved by the province, describing who it serves and what it does.', wf: 'Need data from WMC', yf: 'Need data from WMC', term: '2026–28', hist: 'Historical committees are listed in the archive once authenticated.' };
+
+    const fN = norm(st.picked || st.fq);
+    const F = window.WMC_FINDER;
+    const hit = fN.length >= 2 ? P.filter(p => norm(p.short + ',' + p.country + ',' + p.aliases).split(',').some(t => t.trim() && (t.trim().startsWith(fN) || (fN.length > 3 && t.includes(fN))))) : [];
+    const terrRegion = fN.length >= 2 && F ? Object.keys(F.territory).find(r => F.territory[r].split(',').some(t => t && (t.startsWith(fN) || t === fN))) : '';
+    const amb = fN.length >= 2 ? N.ambassadors.find(a => norm(a.country).startsWith(fN)) : null;
+    const suggestPool = [...new Set(P.map(p => p.short + '|Province').concat(P.map(p => p.country + '|Country')).concat(F ? Object.values(F.territory).join(',').split(',').filter(Boolean).map(t => t.replace(/\b\w/g, c => c.toUpperCase()) + '|Place') : []))];
+    const suggest = !st.picked && norm(st.fq).length >= 2 ? suggestPool.filter(s => norm(s.split('|')[0]).startsWith(norm(st.fq))).slice(0, 6).map(s => { const [label, kind] = s.split('|'); return { label, kind, pick: () => this.setState({ fq: label, picked: label }) }; }) : [];
+
+    const S = window.WMC_SEO, C = window.WMCCms;
+    const idx = [];
+    (S ? S.pages : []).forEach(p => idx.push({ kind: 'Page', tab: 'pages', title: p.title.split(' | ')[0].split('-')[0], meta: p.description, alt: ML[p.path] || '', href: '#' + p.hash }));
+    MILESTONES.forEach(([y, place, what]) => idx.push({ kind: 'Milestone', tab: 'milestones', title: y + ' · ' + place, meta: what, alt: '', href: '#journey' }));
+    const pub = (t) => (C && C.isImported && C.isImported() ? C.published(t) : []);
+    pub('events').forEach(e => idx.push({ kind: 'Event', tab: 'events', title: e.title, meta: [e.city, e.region, (e.startAt || '').slice(0, 4)].filter(Boolean).join(' · '), alt: '', href: '#events' }));
+    pub('news').forEach(e => idx.push({ kind: 'News', tab: 'events', title: e.title, meta: [e.region, (e.date || '').slice(0, 4)].filter(Boolean).join(' · '), alt: '', href: '#news' }));
+    pub('projects').forEach(e => idx.push({ kind: 'Project', tab: 'projects', title: e.name, meta: [e.location, e.purpose].filter(Boolean).join(' · '), alt: '', href: '#projects' }));
+    pub('media').forEach(e => idx.push({ kind: 'Media', tab: 'media', title: e.title, meta: e.credit || '', alt: e.altMl || '', href: '#news' }));
+    pub('documents').forEach(e => idx.push({ kind: 'Publication', tab: 'publications', title: e.title, meta: [e.category, (e.issuedOn || '').slice(0, 4)].filter(Boolean).join(' · '), alt: '', href: '#gov-bylaws' }));
+    idx.push({ kind: 'Publication', tab: 'publications', title: 'By-Laws of the World Malayalee Council', meta: 'Governance · By-Laws', alt: 'നിയമാവലി', href: '#bylaws' });
+    P.forEach(p => idx.push({ kind: 'Province', tab: 'provinces', title: p.name, meta: p.country + ' · ' + p.region + (p.council ? ' · ' + p.council : ''), alt: '', href: '#net-province' }));
+    const sN = norm(st.sq), inQ = (r) => !sN || norm(r.title + ' ' + r.meta + ' ' + r.alt + ' ' + r.kind).includes(sN) || (r.alt && r.alt.includes(st.sq.trim()));
+    const matched = idx.filter(inQ);
+    const TABS = [['all', 'All'], ['pages', 'Pages'], ['milestones', 'Milestones'], ['events', 'Events and news'], ['projects', 'Projects'], ['media', 'Media'], ['publications', 'Publications'], ['provinces', 'Provinces']];
+    const sRes = matched.filter(r => st.stab === 'all' || r.tab === st.stab);
+
+    const w = pill(st.tab === 'where'), t = pill(st.tab === 'target'), cm = pill(st.ftab === 'community'), ss = pill(st.ftab === 'search');
+    const PST = { 'Active': ['Active', 'Official WMC province list, 2026'], 'Under formation': ['Under formation', 'Regional Cabinet, pending approval'], 'Inactive': ['Inactive', 'Regional Council records'] }[st.pstate];
+    return {
+      page, tabs: PAGES.map(p => ({ label: p.label, href: p.href, current: p.key === k ? 'page' : 'false', bg: p.key === k ? '#043D32' : 'transparent', color: p.key === k ? '#FFFFFF' : '#1F2A2A', shadow: p.key === k ? 'inset 0 -2px 0 #C9A227' : 'none' })),
+      pDir: k === 'directory', pRegion: k === 'region', pProvince: k === 'province', pFind: k === 'find',
+      summary: N.summary.items.map(([label, value]) => ({ label, value })), summarySource: N.summary.source, listedCount: P.length,
+      isWhere: st.tab === 'where', isTarget: st.tab === 'target', toWhere: () => this.setState({ tab: 'where' }), toTarget: () => this.setState({ tab: 'target' }),
+      wB: w.b, wBg: w.bg, wFg: w.fg, tB: t.b, tBg: t.bg, tFg: t.fg,
+      q: st.q, onQ: (e) => this.setState({ q: e.target.value }),
+      fRegion: st.fRegion, onRegion: (e) => this.setState({ fRegion: e.target.value, fCountry: '' }), regionOpts: N.regions.map(r => r.name),
+      fCountry: st.fCountry, onCountry: (e) => this.setState({ fCountry: e.target.value }), countryOpts: [...new Set(P.filter(p => !st.fRegion || p.region === st.fRegion).map(p => p.country))].sort(),
+      fStatus: st.fStatus, onStatus: (e) => this.setState({ fStatus: e.target.value }), statusOpts: N.statuses,
+      resultLabel: rows.length + ' of ' + P.length + ' provinces', noRows: rows.length === 0, tree,
+      isList: st.view === 'list', isMap: st.view === 'map', toList: () => this.setState({ view: 'list' }), toMap: () => this.setState({ view: 'map' }),
+      lBg: sw(st.view === 'list').bg, lFg: sw(st.view === 'list').fg, mBg: sw(st.view === 'map').bg, mFg: sw(st.view === 'map').fg,
+      mapPins, mapRegions, targets,
+      sizeOpts: [2, 7, 20].map(n => ({ label: n + ' provinces', go: () => this.setState({ size: n }), bg: sw(st.size === n).bg, fg: sw(st.size === n).fg })),
+      regionCount: rp.length + ' provinces', regionProvinces, rgNoProv: !rp.length,
+      rcProvs: rp.map(p => { const c = ST[p.status] || ST['Active']; return { name: p.name, country: p.country, status: p.status, source: p.source, sf: c[0], sb: c[1], go: () => { if (!p.short) return; this.setState({ prov: p.short, pstate: 'Active', openReg: '' }); location.hash = 'net-province'; try { window.scrollTo({ top: 0, behavior: (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'instant' : 'smooth' }); } catch (e) {} } }; }),
+      rg, rgOpts: Object.keys(RG).map(n => ({ label: n, go: () => this.setState({ rgn: n }), bg: sw(st.rgn === n).bg, fg: sw(st.rgn === n).fg, hBg: st.rgn === n ? '#C9A227' : 'transparent', hFg: st.rgn === n ? '#043D32' : '#FFFFFF', hB: st.rgn === n ? '#C9A227' : 'rgba(250,244,226,.5)', on: st.rgn === n ? 'true' : 'false' })),
+      heroTitle: k === 'region' ? rg.title : k === 'province' ? (PV ? PV.name : 'All provinces') : page.title,
+      heroLede: k === 'region' ? rg.territory + '.' : k === 'province' ? (PV ? PV.country + ' · ' + PV.region + ' Regional Council' : P.length + ' provinces across ' + PREG.length + ' Regional Councils. Choose one to see its committee, units and activities.') : page.lede,
+      pProvList: k === 'province' && !PV, pProvDetail: k === 'province' && !!PV, provChosen: !!PV,
+      provTotal: P.length, provRegCount: PREG.length, provCols: PCOLS,
+      provHelp: PV ? 'Viewing ' + PV.name : 'Hover a region to browse its provinces, or search by name',
+      backToList: () => this.setState({ prov: '', openReg: '', pq: '' }),
+      provChips: [{ key: 'all', label: 'All', count: P.length }].concat(PCOLS.map(c => ({ key: c.key, label: c.label, count: c.count }))).map(c => { const on = st.openReg === c.key; return { label: c.label, count: c.count, expanded: on ? 'true' : 'false', bg: on ? 'rgba(255,255,255,.14)' : 'transparent', border: on ? '#C9A227' : 'rgba(250,244,226,.45)', rot: on ? 'rotate(180deg)' : 'none', open: () => this.setState({ openReg: c.key }), toggle: c.key === 'all' ? () => { this.setState({ prov: '', openReg: '', pq: '' }); if (location.hash !== '#net-province') location.hash = 'net-province'; try { window.scrollTo({ top: 0, behavior: (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'instant' : 'smooth' }); } catch (e) {} } : () => this.setState({ openReg: on ? '' : c.key }) }; }),
+      closeReg: () => this.setState({ openReg: '' }),
+      pq: st.pq, onPq: (e) => this.setState({ pq: e.target.value, openReg: e.target.value.trim() ? 'search' : '' }), openSearch: () => { if (st.pq.trim()) this.setState({ openReg: 'search' }); },
+      panelOpen: !!st.openReg, panelIsAll: st.openReg === 'all', panelIsSearch: st.openReg === 'search', panelIsRegion: !!PSEL,
+      panelHasRegion: !!PSEL, panelTitle: st.openReg === 'all' ? 'All provinces' : st.openReg === 'search' ? 'Search results' : PSEL ? PSEL.label : '',
+      panelSub: st.openReg === 'all' ? P.length + ' provinces' : st.openReg === 'search' ? HITS.length + (HITS.length === 1 ? ' province' : ' provinces') : PSEL ? PSEL.count + ' provinces' : '',
+      panelItems: PSEL ? PSEL.items.filter(p => !(PSEL.key === 'India' && KER.includes(p.name))) : [], panelKerala: PSEL && PSEL.key === 'India' ? PSEL.items.filter(p => KER.includes(p.name)) : [], panelHasKerala: !!(PSEL && PSEL.key === 'India'), panelGoRegion: PSEL ? PSEL.goRegion : () => {},
+      hits: HITS, noHits: st.openReg === 'search' && HITS.length === 0,
+      regionCommittee: RC ? RC.map(([role, name, prov]) => ({ role, name: name + (prov ? ' · ' + prov : '') })).concat(st.rgn === 'India' ? IND2628.slice(4).map(([role, name]) => ({ role, name })) : []) : ['Chairperson', 'President', 'Secretary', 'Treasurer', 'Vice Presidents'].map(role => ({ role, name: 'Need data from WMC' })),
+      rcCards: (RC ? RC.map(([role, name, prov]) => ({ role, name, prov, tbc: false })) : ['Chairperson', 'President', 'Secretary', 'Treasurer'].map(role => ({ role, name: 'Need data from WMC', prov: '', tbc: true }))).map(c => ({ role: c.role, name: c.name, prov: c.prov, hasProv: !!c.prov, photo: ph(c.name) || '', hasPhoto: !!ph(c.name), font: c.tbc ? "italic 400 14px/1.4 'Source Serif 4',serif" : "600 15px/1.35 'Source Sans 3','Manjari',sans-serif", color: c.tbc ? '#9A8B62' : '#1F2A2A' })),
+      rgIsIndia: st.rgn === 'India',
+      indOthers: IND2628.slice(4).map(([role, name]) => ({ role, name })), indEC: IND_EC,
+      kcCards: [['Chairperson', 'Prasad Kuzhikkala', ''], ['President', 'Dr. Sankar Iyer', ''], ['Secretary', 'Adv. Asha Paul', 'assets/x/opt/members/asha-paul.webp'], ['Treasurer', 'Need data from WMC', '']].map(([role, name, photo]) => ({ role, name, photo: photo || ph(name), hasPhoto: !!(photo || ph(name)), initials: /Need data/.test(name) ? '' : undefined })),
+      rgNoPrev: !FORMER2426[st.rgn],
+      rgPrevGroups: (FORMER2426[st.rgn] || []).map(([title, rows]) => ({ title, items: rows.map(([role, name]) => ({ role, name })) })),
+      rgPrev: RU ? RU.ob.map(([forum, role, name]) => ({ name, role: (forum && forum !== 'Main' ? forum + ' · ' : '') + role })) : [],
+      regionSections: [secOf('Activities 2024–26', RU ? RU.acts : [], 'No activities published yet.'), empty('Projects', 'No regional projects published yet.'), empty('Albums', 'No photo albums published yet.'), empty('Publications', 'No regional publications yet.')].map(fix),
+      stateOpts: ['Active', 'Under formation', 'Inactive'].map(s => ({ label: s, go: () => this.setState({ pstate: s }), bg: sw(st.pstate === s).bg, fg: sw(st.pstate === s).fg })),
+      stActive: st.pstate === 'Active', stForming: st.pstate === 'Under formation', stInactive: st.pstate === 'Inactive',
+      pst: { label: PST[0], source: PST[1], c: ST[PST[0]][0], b: ST[PST[0]][1] },
+      units: ['Unit A', 'Unit B'].map(n => ({ name: 'Provincial Unit, ' + n, members: ['President', 'Secretary', 'Treasurer', 'Member', 'Member'], rest: ['Secretary', 'Treasurer', 'Member', 'Member'] })),
+      ...(() => { const pc = pc2628; const li = Math.max(0, pc.findIndex(c => /^president$/i.test(String(c.role).trim()))); if (pc[li]) pc[li] = Object.assign({}, pc[li], { photo: ph(pc[li].name), hasPhoto: !!ph(pc[li].name) }); return { pcLead: pc[li] || { role: 'President', name: 'Need data from WMC' }, pcRest: pc.filter((c, i) => i !== li).map(c => { const ph = c.photo || PHOTOS[c.name] || ''; return Object.assign({}, c, { photo: ph, hasPhoto: !!ph }); }) }; })(),
+      provCommittee: pc2628, pv, provSel: st.prov, provOpts: P.map(p => p.short), pickProv: (e) => this.setState({ prov: e.target.value, pstate: 'Active' }),
+      provSections: (PV && PV.acts.length ? [secOf('Activities 2024–26', PV.acts, '')].concat((st.pstate === 'Inactive' ? [empty('Historical committees', 'Archived committee records will appear here once authenticated.'), empty('Past activities', 'No activities were recorded for this province.')] : [empty('Activities', 'No activities have been published yet. A committee photograph alone is not a record of activity, events, meetings and projects will appear here once reported.'), empty('Projects', 'No projects published yet.'), empty('Albums', 'No photo albums published yet.'), empty('Publications', 'No publications yet.')]).slice(1)) : (st.pstate === 'Inactive' ? [empty('Historical committees', 'Archived committee records will appear here once authenticated.'), empty('Past activities', 'No activities were recorded for this province.')] : [empty('Activities', 'No activities have been published yet. A committee photograph alone is not a record of activity, events, meetings and projects will appear here once reported.'), empty('Projects', 'No projects published yet.'), empty('Albums', 'No photo albums published yet.'), empty('Publications', 'No publications yet.')])).map(fix),
+      toCommunity: () => this.setState({ ftab: 'community' }), toSearch: () => this.setState({ ftab: 'search' }), isCommunity: st.ftab === 'community', isSearch: st.ftab === 'search',
+      cB: cm.b, cBg: cm.bg, cFg: cm.fg, sB: ss.b, sBg: ss.bg, sFg: ss.fg,
+      fq: st.fq, onFq: (e) => this.setState({ fq: e.target.value, picked: '' }), suggest, hasSuggest: suggest.length > 0,
+      fFound: hit.length > 0, fItems: hit.slice(0, 5).map(p => ({ name: p.name, status: p.status, country: p.country, region: p.region, contact: N.contactFor(p) })),
+      fAmb: !hit.length && !!amb, fAmbCountry: amb ? amb.country : '',
+      fNone: fN.length >= 2 && !hit.length && !amb, fPlace: st.picked || st.fq,
+      fRegionText: terrRegion ? 'This area is covered by the ' + terrRegion + ' Regional Council, which can help you connect with Malayalees nearby.' : 'Tell us where you are and the Secretariat will connect you with the right Regional Council.',
+      sq: st.sq, onSq: (e) => this.setState({ sq: e.target.value }),
+      sTabs: TABS.map(([v, l]) => { const on = st.stab === v; return { label: l, n: v === 'all' ? matched.length : matched.filter(r => r.tab === v).length, go: () => this.setState({ stab: v }), bg: on ? '#043D32' : '#FFFFFF', fg: on ? '#FFFFFF' : '#043D32', border: on ? '#043D32' : '#E3DCC8' }; }),
+      sResults: sRes.slice(0, 40).map(r => ({ kind: r.kind, title: r.title, meta: r.meta + (r.alt ? ' · ' + r.alt : ''), href: r.href })), sEmpty: !!sN && sRes.length === 0
+    };
+  }
+}
+</script>
+</body>
+</html>

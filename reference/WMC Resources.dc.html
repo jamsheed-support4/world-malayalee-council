@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;500;600;700&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8;color:#1F2A2A;font-family:'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B624A;text-decoration:none}
+a:hover{color:#9A6B09;text-decoration:underline}
+[data-rs-root]{min-width:0}
+[data-rs-root] :where(div,section,article,aside,li,a,p,h1,h2,h3,ul,ol){min-width:0}
+[data-rs-root] button,[data-rs-root] span[style*="border-radius:999px"]{white-space:nowrap;flex:none}
+[data-rs-wrap]{max-width:1200px;margin:0 auto;padding:0 32px}
+@media (max-width:760px){[data-rs-wrap]{padding:0 18px}[data-rs-h1]{font-size:38px !important}}
+[data-subalbum="true"]{margin-left:clamp(14px,3vw,40px) !important;border-left:4px solid #C9A227 !important;margin-top:-6px}
+[data-gcard]{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease}
+@keyframes gspin{to{transform:rotate(360deg)}}
+[data-gcap]{display:-webkit-box !important;-webkit-line-clamp:2;-webkit-box-orient:vertical;white-space:normal !important}
+[data-gcard]:hover{border-color:#B08A29;transform:scale(1.02);box-shadow:0 12px 28px rgba(4,61,50,.22);z-index:1}
+[data-gcard]:hover [data-gov],[data-gcard]:focus-visible [data-gov]{opacity:0}
+@media (prefers-reduced-motion:reduce){[data-gcard],[data-gov]{transition:none}}
+</style>
+<script src="assets/wmc-ml.js"></script>
+<script src="assets/wmc-ml-dict.js"></script>
+<script src="assets/wmc-articles.js"></script>
+</helmet>
+
+<div data-ml-scope data-rs-root style="background:#FFFDF8;min-height:60vh;width:100%;max-width:100%;overflow-x:clip">
+<section style="position:relative;overflow:hidden;background:#043D32;color:#FAF4E2">
+<div data-rs-wrap style="position:relative;padding-top:50px;padding-bottom:38px">
+<p style="margin:0 0 12px;font:600 12px/1 'Source Sans 3',sans-serif;color:#E8C76A;letter-spacing:.2em;text-transform:uppercase">Resources</p>
+<h1 data-rs-h1 style="margin:0 0 12px;font:600 54px/1.05 'Cormorant Garamond',serif;color:#FFFFFF">{{ title }}</h1>
+<p style="margin:0;font:400 18px/1.6 'Source Serif 4',serif;color:#D6E0DA;max-width:64ch">{{ lede }}</p>
+</div>
+<div style="display:flex;flex-direction:column"><span style="height:7px;background:#C9A227"></span><span style="height:3px;background:#043D32"></span><span style="height:1.5px;background:#C9A227"></span></div>
+</section>
+<nav aria-label="Resources" style="position:sticky;top:var(--site-head,0px);z-index:20;background:rgba(255,253,248,.96);border-bottom:1px solid #EADFBC">
+<div data-rs-wrap style="display:flex;gap:2px;overflow-x:auto">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4"><a href="{{ t.href }}" style="flex:none;padding:16px 12px 13px;border-bottom:3px solid {{ t.bar }};font:600 14px/1 'Source Sans 3',sans-serif;color:{{ t.color }};white-space:nowrap" style-hover="text-decoration:none;color:#0B624A">{{ t.label }}</a></sc-for>
+</div>
+</nav>
+
+<div data-rs-wrap style="padding-top:32px;padding-bottom:64px">
+<sc-if value="{{ isGallery }}" hint-placeholder-val="{{ true }}">
+<h2 style="margin:6px 0 18px;text-align:center;font:600 clamp(30px,3.4vw,42px)/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">Photo gallery</h2>
+<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 22px">
+<label style="display:flex;align-items:center;gap:8px;font:600 13px/1 'Source Sans 3',sans-serif;color:#043D32">Album
+<select value="{{ gAlb }}" onChange="{{ onGAlb }}" aria-label="Filter by album" style="appearance:none;-webkit-appearance:none;-moz-appearance:none;border:1px solid #D8C79F;border-radius:999px;padding:9px 38px 9px 16px;font:600 14px/1.2 'Source Sans 3',sans-serif;color:#043D32;background-color:#FFFFFF;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%239A6B09' stroke-width='1.8'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 15px center;background-size:11px 8px;box-shadow:0 1px 4px rgba(4,61,50,.06);cursor:pointer;outline-color:#C9A227;max-width:min(78vw,420px);text-overflow:ellipsis" style-hover="border-color:#C9A227;box-shadow:0 2px 8px rgba(4,61,50,.10)">
+<option value="">All albums ({{ gAll }} photos)</option>
+<sc-for list="{{ gOpts }}" as="o" hint-placeholder-count="8"><option value="{{ o.id }}">{{ o.label }}</option></sc-for>
+</select></label>
+<span style="font:500 13px/1 'Source Sans 3',sans-serif;color:#6B7A72">{{ gCount }}</span>
+</div>
+<div data-ggroups style="display:flex;flex-wrap:wrap;column-gap:16px;align-items:flex-start">
+<sc-for list="{{ gGroups }}" as="grp" hint-placeholder-count="2">
+<section style="flex:0 0 {{ grp.w }};max-width:100%;min-width:0;padding-top:{{ grp.pad }}">
+<div style="display:flex;align-items:center;gap:12px;margin:0 0 14px">
+<span style="flex:none;font:600 11.5px/1.3 'Source Sans 3','Manjari',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7C6A3A">{{ grp.label }}</span>
+<span aria-hidden="true" style="flex:1;height:1px;background:#E6D9AE"></span>
+<span style="flex:none;font:500 11.5px/1 'Source Sans 3',sans-serif;color:#9AA49F">{{ grp.count }}</span>
+</div>
+<div data-gmas style="display:flex;gap:16px;align-items:flex-start">
+<sc-for list="{{ grp.cols }}" as="col" hint-placeholder-count="4">
+<div style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:16px">
+<sc-for list="{{ col.items }}" as="p" hint-placeholder-count="3">
+<button type="button" data-gcard onClick="{{ p.open }}" aria-label="Enlarge photo: {{ p.caption }}" style="display:block;width:100%;position:relative;margin:0;padding:7px;border:1px solid #D8C79F;border-radius:0;overflow:hidden;background:#FFFFFF;cursor:zoom-in;box-shadow:0 1px 2px rgba(4,61,50,.08)">
+<span style="display:block;position:relative;outline:1px solid #C9A227;outline-offset:-4px;background:#EEF3F0">
+<img src="{{ p.src }}" alt="{{ p.caption }}" onLoad="{{ p.onLoad }}" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;min-height:120px;object-fit:cover;border-radius:0">
+</span>
+<span aria-hidden="true" style="position:absolute;left:7px;right:7px;bottom:7px;height:5px;background:linear-gradient(to bottom,#C9A227 0,#C9A227 3px,#FFFFFF 3px,#FFFFFF 4px,#C9A227 4px)"></span>
+<span data-gov style="position:absolute;left:7px;right:7px;top:7px;padding:12px 14px 34px;white-space:normal;box-sizing:border-box;display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;background:linear-gradient(to bottom,rgba(4,30,24,.78),rgba(4,30,24,.35) 70%,rgba(4,30,24,0));color:#FFFFFF;transition:opacity .25s ease">
+<span style="display:flex;align-items:center;gap:9px;min-width:0;max-width:100%">
+<span style="flex:none;width:28px;height:28px;border-radius:50%;background:#FFFFFF url('assets/wmc-logo-icon.png') center/72% no-repeat;border:1.5px solid #E8C76A"></span>
+<span style="display:flex;flex-direction:column;gap:2px;min-width:0">
+<span style="font:700 12.5px/1.15 'Source Sans 3',sans-serif;color:#FFFFFF;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ p.region }}</span>
+<span style="font:500 11.5px/1.15 'Source Sans 3',sans-serif;color:#F3E2A8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ p.province }}</span>
+</span>
+</span>
+<span data-gcap style="align-self:stretch;max-width:100%;white-space:normal;overflow-wrap:anywhere;font:600 13px/1.35 'Source Sans 3',sans-serif;color:#FFFFFF;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{{ p.caption }}</span>
+</span>
+</button>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</section>
+</sc-for>
+</div>
+<sc-if value="{{ gHasMore }}" hint-placeholder-val="{{ false }}">
+<div data-gsentinel aria-hidden="true" style="display:flex;justify-content:center;align-items:center;gap:10px;padding:18px 0 6px;font:500 13px/1 'Source Sans 3',sans-serif;color:#6B7A72"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #E6D9AE;border-top-color:#B08A29;animation:gspin .8s linear infinite"></span>Loading more photos…</div>
+</sc-if>
+<sc-if value="{{ gAtEnd }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display:flex;flex-direction:column;align-items:center;gap:10px;margin:30px 0 6px;text-align:center">
+<div aria-hidden="true" style="display:flex;align-items:center;gap:12px;width:min(320px,70%)"><span style="flex:1;height:1px;background:#D8C79F"></span><span style="width:8px;height:8px;transform:rotate(45deg);background:#C9A227"></span><span style="flex:1;height:1px;background:#D8C79F"></span></div>
+<p style="margin:0;font:600 20px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">You’ve seen {{ gTotal }}</p>
+<p style="margin:0;font:400 13px/1.4 'Source Sans 3',sans-serif;color:#6B7A72">{{ gEndNote }}</p>
+</div>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Enlarged photo" onClick="{{ lbClose }}" style="position:fixed;inset:0;z-index:200;background:rgba(6,20,15,.92);display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)">
+<figure onClick="{{ lbStop }}" style="margin:0;max-width:min(1400px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px">
+<img src="{{ lb.src }}" alt="{{ lb.caption }}" style="display:block;max-width:100%;max-height:calc(100vh - 150px);object-fit:contain;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.45);background:#FFFFFF">
+<figcaption style="text-align:center;color:#FAF4E2;max-width:900px">
+<p style="margin:0 0 4px;font:600 16px/1.45 'Source Sans 3',sans-serif">{{ lb.caption }}</p>
+<p style="margin:0;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#C9D6CF">{{ lb.album }} · {{ lb.credit }} · {{ lb.count }}</p>
+</figcaption>
+</figure>
+<button type="button" onClick="{{ lbPrev }}" aria-label="Previous photo" style="position:absolute;left:clamp(6px,2vw,24px);top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(201,162,39,.6);background:rgba(4,61,50,.7);color:#FFFFFF;font:400 24px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#0B624A">‹</button>
+<button type="button" onClick="{{ lbNext }}" aria-label="Next photo" style="position:absolute;right:clamp(6px,2vw,24px);top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(201,162,39,.6);background:rgba(4,61,50,.7);color:#FFFFFF;font:400 24px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#0B624A">›</button>
+<button type="button" onClick="{{ lbClose }}" aria-label="Close" style="position:absolute;right:clamp(10px,2vw,28px);top:clamp(10px,2vw,28px);width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,162,39,.6);background:rgba(4,61,50,.7);color:#FFFFFF;font:400 22px/1 'Source Sans 3',sans-serif;cursor:pointer" style-hover="background:#0B624A">✕</button>
+</div>
+</sc-if>
+<sc-if value="{{ isVideo }}" hint-placeholder-val="{{ false }}">
+<section style="margin-bottom:40px">
+<h2 style="margin:0 0 6px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">On YouTube</h2>
+<p style="margin:0 0 18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:70ch">Videos from WMC’s YouTube channel. The player loads only when you press play.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:18px">
+<sc-for list="{{ ytList }}" as="y" hint-placeholder-count="2">
+<article style="background:#FFFFFF;border:1px solid #EADFBC;display:flex;flex-direction:column">
+<sc-if value="{{ y.playing }}" hint-placeholder-val="{{ false }}"><div style="aspect-ratio:16 / 9;background:#000"><iframe src="{{ y.embed }}" title="{{ y.label }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="display:block;width:100%;height:100%;border:0"></iframe></div></sc-if>
+<sc-if value="{{ y.poster }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ y.play }}" aria-label="{{ y.playLabel }}" style="position:relative;display:block;width:100%;aspect-ratio:16 / 9;padding:0;border:0;background:#043D32;cursor:pointer;overflow:hidden" style-hover="filter:brightness(1.06)"><img src="{{ y.thumb }}" alt="" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"><span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:46px;border-radius:12px;background:rgba(220,0,0,.92);display:grid;place-items:center"><span style="width:0;height:0;border-left:18px solid #FFFFFF;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px"></span></span></button></sc-if>
+<div style="padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+<strong style="font:600 18px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ y.label }}</strong>
+<a href="{{ y.url }}" target="_blank" rel="noopener noreferrer" style="font:600 13px/1 'Source Sans 3',sans-serif">Watch on YouTube ↗</a>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+<section>
+<h2 style="margin:0 0 6px;font:600 30px/1.1 'Cormorant Garamond',serif;color:#043D32">Video library</h2>
+<p style="margin:0 0 18px;font:400 14.5px/1.55 'Source Sans 3',sans-serif;color:#5E6F67;max-width:70ch">Talks and conference sessions hosted by WMC. More videos are being added.</p>
+<ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px">
+<sc-for list="{{ videos }}" as="v" hint-placeholder-count="3"><li style="background:#FFFFFF;border:1px solid #EADFBC">
+<sc-if value="{{ v.showEmbed }}" hint-placeholder-val="{{ false }}"><div style="aspect-ratio:16 / 9;background:#1F2A2A;display:grid;place-items:center;color:#FFFFFF;font:500 13px/1.4 'Source Sans 3',sans-serif;text-align:center;padding:12px">Video player loads here after you choose to play<br><span style="font-size:12px;color:#B7BDB9">(embeds load only on request)</span></div></sc-if>
+<sc-if value="{{ v.showPoster }}" hint-placeholder-val="{{ true }}"><button onClick="{{ v.play }}" style="display:grid;place-items:center;width:100%;aspect-ratio:16 / 9;border:0;background:#043D32;color:#FFFFFF;cursor:pointer;font:600 14px/1 'Source Sans 3',sans-serif"><span style="display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#C9A227;color:#043D32;font-size:22px">▶</span></button></sc-if>
+<div style="padding:14px 16px">
+<p style="margin:0 0 6px;display:flex;gap:6px;flex-wrap:wrap"><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:#043D32;background:#EEF3F0;border-radius:999px;padding:4px 8px">{{ v.date }}</span><span style="font:600 11px/1 'Source Sans 3',sans-serif;color:{{ v.cc }};background:{{ v.cb }};border-radius:999px;padding:4px 8px">{{ v.captions }}</span></p>
+<strong style="display:block;font:600 20px/1.25 'Cormorant Garamond',serif;color:#043D32">{{ v.title }}</strong>
+<p style="margin:4px 0 6px;font:500 13px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">Speaker: {{ v.speaker }}</p>
+<p style="margin:0 0 10px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#33443C">{{ v.summary }}</p>
+<p style="margin:0;font:500 12.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">If the player doesn’t load: <a href="{{ v.link }}">watch on the official channel ↗</a></p>
+</div>
+</li></sc-for>
+</ul>
+</section>
+</sc-if>
+
+<sc-if value="{{ isPubs }}" hint-placeholder-val="{{ false }}">
+<section style="display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;background:#FFFFFF;border:1px solid #EADFBC;border-top:5px solid #C9A227;padding:22px;margin-bottom:28px">
+<a href="WMC-Souvenir-2026.pdf" target="_blank" rel="noopener" title="Open the 2026 Souvenir" style="display:block;align-self:start;border:1px solid #EADFBC;box-shadow:0 10px 24px rgba(4,61,50,.16);background:#FFFFFF" style-hover="box-shadow:0 14px 30px rgba(4,61,50,.24)"><img src="assets/x/souvenir-2026-cover.webp" alt="Cover of the 2026 Souvenir: 15th Biennial Global Conference, 21–24 August 2026, Wyndham DFW Airport, Dallas, Texas" loading="lazy" style="display:block;width:100%;height:auto"></a>
+<div>
+<p style="margin:0 0 6px;font:700 11px/1 'Source Sans 3',sans-serif;color:#1F5B34;letter-spacing:.1em;text-transform:uppercase">Latest publication</p>
+<h2 style="margin:0 0 12px;font:600 32px/1.1 'Cormorant Garamond',serif;color:#043D32">15th Biennial Global Conference Souvenir, Dallas 2026</h2>
+<dl style="margin:0 0 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font:400 14.5px/1.4 'Source Sans 3',sans-serif"><dt style="color:#5E6F67">Edition</dt><dd style="margin:0">15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony</dd><dt style="color:#5E6F67">Date</dt><dd style="margin:0">August 2026</dd><dt style="color:#5E6F67">File</dt><dd style="margin:0">PDF · about 61 MB · WMC-Souvenir-2026.pdf</dd></dl>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px"><a href="WMC-Souvenir-2026.pdf" download="WMC-Souvenir-2026.pdf" style="display:inline-block;background:#0B624A;color:#FFFFFF;border-radius:5px;padding:13px 18px;font:600 14px/1 'Source Sans 3',sans-serif" style-hover="background:#043D32;color:#FFFFFF;text-decoration:none">Download PDF</a><a href="WMC-Souvenir-2026.pdf" target="_blank" rel="noopener" style="display:inline-block;border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:12px 18px;font:600 14px/1 'Source Sans 3',sans-serif;color:#043D32" style-hover="background:#FBF9F3;text-decoration:none">Open in new tab ↗</a><button onClick="{{ toggleViewer }}" style="border:1px solid #D8C79F;background:#FFFFFF;border-radius:5px;padding:12px 18px;font:600 14px/1 'Source Sans 3',sans-serif;color:#043D32;cursor:pointer">{{ viewerLabel }}</button></div>
+<details style="margin:16px 0 0;border-top:1px solid #EFE7D4;padding-top:12px">
+<summary style="cursor:pointer;font:600 14px/1.4 'Source Sans 3',sans-serif;color:#0B624A">What’s inside the souvenir</summary>
+<p style="margin:10px 0 8px;font:400 14px/1.55 'Source Sans 3',sans-serif;color:#33443C">Published for WMC’s 30th anniversary and the 15th Biennial Global Conference, 21–24 August 2026, Wyndham DFW Airport, Dallas, Texas · 228 pages.</p>
+<ul style="margin:0 0 10px;padding-left:18px;font:400 14px/1.7 'Source Sans 3',sans-serif;color:#33443C"><li>Messages from the global leadership</li><li>WMC history and the Global Biennial Report 2024–26</li><li>Office bearers of the global, regional and province bodies</li><li>Forum reports</li><li>Regional and province activity reports</li><li>The Trivandrum 2024 conference review</li><li>Articles, stories and poems in English and Malayalam</li></ul>
+<p style="margin:0 0 8px;font:400 13.5px/1.55 'Source Sans 3',sans-serif;color:#33443C"><strong style="font-weight:600">Editorial board:</strong> Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar R Nair (Global Treasurer) and Johnson Thalachelloor (General Convener)</p>
+<blockquote style="margin:0;padding:10px 14px;border-left:3px solid #C9A227;background:#FBF9F3;font:italic 400 15px/1.6 'Source Serif 4',serif;color:#043D32">“Within these pages are stories of service, leadership, friendship, and hope. They capture moments that have shaped our organization, celebrate achievements that inspire us, and preserve memories that future generations will cherish.”<span style="display:block;margin-top:4px;font:600 12px/1.4 'Source Sans 3',sans-serif;font-style:normal;color:#7C6A3A">From the editor’s desk</span></blockquote>
+</details>
+<p style="margin:0;font:400 12.5px/1.5 'Source Sans 3',sans-serif;color:#6B7A72">The PDF is large, so it never loads automatically. The viewer opens only when you ask for it.</p>
+</div>
+</section>
+<sc-if value="{{ viewerOpen }}" hint-placeholder-val="{{ false }}"><div style="margin:-12px 0 28px;border:1px solid #EADFBC;background:#F6F4EE"><iframe src="WMC-Souvenir-2026.pdf#view=FitH" title="2026 Souvenir PDF" loading="lazy" style="display:block;width:100%;height:78vh;min-height:520px;border:0"></iframe><p style="margin:0;padding:10px 14px;border-top:1px solid #EADFBC;font:500 13px/1.5 'Source Sans 3',sans-serif;color:#5E6F67">If the viewer stays blank, your browser doesn’t show PDFs inline. <a href="WMC-Souvenir-2026.pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a>.</p></div></sc-if>
+<section id="biennial-report" style="margin:6px 0 30px;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:24px 26px">
+<p style="margin:0 0 4px;font:700 11.5px/1 'Source Sans 3',sans-serif;color:#9A6B09;letter-spacing:.14em;text-transform:uppercase">Report · 2026</p>
+<h2 style="margin:0 0 4px;font:600 30px/1.1 'Cormorant Garamond','Manjari',serif;color:#043D32">WMC Global Biennial Report 2024–2026</h2>
+<p style="margin:0 0 16px;font:500 13.5px/1.4 'Source Sans 3',sans-serif;color:#5E6F67">Presented by Christopher Varghese, Global General Secretary</p>
+<p style="margin:0 0 10px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">The World Malayalee Council has served as a global canopy uniting and empowering the Malayalee diaspora since its founding in New Jersey in 1995. Working through regional councils and specialised forums, the council turns global empathy into local action. Now in its 31st year, WMC presents the milestones, humanitarian outreach, professional networks and cultural work of its global divisions during the 2024–2026 term.</p>
+<sc-for list="{{ brSections }}" as="s" hint-placeholder-count="4">
+<details style="border-top:1px solid #EADFBC;padding:12px 0" open="{{ s.open }}">
+<summary style="cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;font:600 21px/1.25 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ s.title }}<span aria-hidden="true" style="color:#9A6B09;font:400 22px/1 'Source Sans 3',sans-serif">+</span></summary>
+<div style="padding-top:8px">
+<sc-if value="{{ s.hasIntro }}" hint-placeholder-val="{{ false }}"><p style="margin:0 0 10px;font:400 15.5px/1.65 'Source Serif 4','Manjari',serif;color:#33443C">{{ s.intro }}</p></sc-if>
+<ul style="margin:0;padding:0;list-style:none"><sc-for list="{{ s.rows }}" as="x" hint-placeholder-count="3"><li style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:8px 0;border-top:1px solid #F1ECDD;font:400 14.5px/1.5 'Source Sans 3',sans-serif;color:#1F2A2A"><span style="min-width:0;flex:1 1 300px">{{ x.a }}</span><span style="font:600 12.5px/1.4 'Source Sans 3',sans-serif;color:#7C6A3A">{{ x.b }}</span></li></sc-for></ul>
+</div>
+</details>
+</sc-for>
+<blockquote style="margin:16px 0 0;padding:14px 18px;border-left:3px solid #C9A227;background:#FBF9F3;font:italic 400 16.5px/1.6 'Source Serif 4',serif;color:#043D32">“Service is our organization’s strength; unity is our movement; the progress of Malayalees worldwide is our mission.”</blockquote>
+</section>
+<sc-for list="{{ pubGroups }}" as="g" hint-placeholder-count="3">
+<section style="margin-bottom:24px"><h2 style="margin:0 0 10px;font:600 26px/1.1 'Cormorant Garamond',serif;color:#043D32">{{ g.title }}</h2>
+<ul style="margin:0;padding:0;list-style:none;border-top:1px solid #EADFBC"><sc-for list="{{ g.items }}" as="i" hint-placeholder-count="2"><li style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding:12px 4px;border-bottom:1px solid #EADFBC"><span><strong style="display:block;font:600 16px/1.3 'Source Sans 3',sans-serif">{{ i.title }}</strong><span style="font:400 12.5px/1.4 'Source Sans 3',sans-serif;color:#7A857F">{{ i.meta }}</span></span><span style="font:500 13px/1.3 'Source Sans 3',sans-serif;color:{{ i.c }}">{{ i.action }}</span></li></sc-for></ul>
+</section>
+</sc-for>
+</sc-if>
+
+<sc-if value="{{ isArticles }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ notReading }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;gap:12px;align-items:flex-start;margin:0 0 18px;background:#FBF4E1;border:1px solid #E8D39A;border-left:4px solid #C9A227;padding:13px 16px">
+<span aria-hidden="true" style="flex:none;width:8px;height:8px;margin-top:6px;transform:rotate(45deg);background:#C9A227"></span>
+<p style="margin:0;font:600 14px/1.55 'Source Sans 3',sans-serif;color:#5A4A1C">{{ artCount }} articles, messages, stories and poems from the 2026 Souvenir. The views in these pieces are the authors’ own and are not the policy of the World Malayalee Council.</p>
+</div>
+<div role="group" aria-label="Filter by language" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px">
+<sc-for list="{{ artFilters }}" as="f" hint-placeholder-count="3"><button type="button" onClick="{{ f.go }}" style="border:1px solid #043D32;background:{{ f.bg }};color:{{ f.fg }};border-radius:999px;padding:8px 14px;font:600 13px/1 'Source Sans 3','Manjari',sans-serif;cursor:pointer">{{ f.label }}</button></sc-for>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px">
+<sc-for list="{{ articles }}" as="a" hint-placeholder-count="6">
+<button type="button" onClick="{{ a.open }}" lang="{{ a.lang }}" style="text-align:left;white-space:normal;overflow-wrap:anywhere;overflow:hidden;display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #EADFBC;border-top:3px solid #C9A227;padding:18px 18px 16px;min-width:0;cursor:pointer;font:inherit" style-hover="box-shadow:0 10px 26px rgba(4,61,50,.10);border-color:#D8C79F">
+<span style="display:flex;justify-content:space-between;gap:10px;align-items:center;width:100%"><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6A3D9A;background:#EEE6F6;padding:5px 8px">{{ a.kind }}</span><span style="font:600 12px/1.3 'Source Sans 3','Manjari',sans-serif;color:#7C6A3A">{{ a.langLabel }}</span></span>
+<strong style="display:block;font:600 22px/1.25 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ a.title }}</strong>
+<span style="display:block;font:600 13px/1.4 'Source Sans 3','Manjari',sans-serif;color:#33443C">{{ a.author }}</span>
+<span style="display:block;font:400 14px/1.6 'Source Serif 4','Manjari',serif;color:#5E6F67">{{ a.summary }}</span>
+<span style="margin-top:auto;padding-top:10px;border-top:1px solid #F1ECDD;display:flex;justify-content:space-between;gap:10px;width:100%;font:500 12.5px/1.4 'Source Sans 3',sans-serif"><span style="color:#0B624A;font-weight:600">Read →</span><span style="color:#8A958F">{{ a.mins }}</span></span>
+</button>
+</sc-for>
+</div>
+<a href="#enquiry-general" style="display:inline-block;margin-top:20px;font:600 14px/1 'Source Sans 3',sans-serif">Propose an article →</a>
+</sc-if>
+<sc-if value="{{ reading }}" hint-placeholder-val="{{ false }}">
+<article lang="{{ ra.lang }}" style="max-width:760px;margin:0 auto;background:#FFFFFF;border:1px solid #EADFBC;border-top:4px solid #C9A227;padding:clamp(22px,4vw,44px)">
+<button type="button" onClick="{{ closeArt }}" style="background:transparent;border:0;padding:0;margin-bottom:18px;font:600 14px/1 'Source Sans 3',sans-serif;color:#0B624A;cursor:pointer">← All articles</button>
+<p style="margin:0 0 10px;display:flex;gap:8px;flex-wrap:wrap"><span style="font:700 10.5px/1 'Source Sans 3',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6A3D9A;background:#EEE6F6;padding:5px 8px">{{ ra.kind }}</span><span style="font:600 12px/1.5 'Source Sans 3','Manjari',sans-serif;color:#7C6A3A">{{ ra.langLabel }} · {{ ra.mins }} · 2026 Souvenir</span></p>
+<h2 style="margin:0 0 10px;font:600 clamp(30px,4vw,42px)/1.12 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ ra.title }}</h2>
+<p style="margin:0 0 22px;padding-bottom:18px;border-bottom:1px solid #EFE7D4;font:600 15px/1.5 'Source Sans 3','Manjari',sans-serif;color:#33443C">{{ ra.author }}</p>
+<sc-for list="{{ ra.paras }}" as="p" hint-placeholder-count="6">
+<sc-if value="{{ p.isP }}" hint-placeholder-val="{{ true }}"><p style="margin:0 0 16px;font:400 17.5px/1.75 'Source Serif 4','Manjari',serif;color:#1F2A2A">{{ p.t }}</p></sc-if>
+<sc-if value="{{ p.isH }}" hint-placeholder-val="{{ false }}"><h3 style="margin:26px 0 10px;font:600 24px/1.2 'Cormorant Garamond','Manjari',serif;color:#043D32">{{ p.t }}</h3></sc-if>
+<sc-if value="{{ p.isQ }}" hint-placeholder-val="{{ false }}"><blockquote style="margin:6px 0 20px;padding:12px 18px;border-left:3px solid #C9A227;background:#FBF9F3;font:italic 400 18px/1.6 'Source Serif 4','Manjari',serif;color:#043D32">{{ p.t }}</blockquote></sc-if>
+</sc-for>
+<p style="margin:26px 0 0;padding-top:16px;border-top:1px solid #EFE7D4;font:500 13px/1.55 'Source Sans 3',sans-serif;color:#6B7A72">Published in the 15th Biennial Global Conference Souvenir, Dallas 2026. The views are the author’s own and are not WMC policy.</p>
+<button type="button" onClick="{{ closeArt }}" style="margin-top:16px;background:#0B624A;color:#FFFFFF;border:0;border-radius:5px;padding:12px 18px;font:600 14px/1 'Source Sans 3',sans-serif;cursor:pointer">← Back to all articles</button>
+</article>
+</sc-if>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const JPH = ['1995-liberty', '1998-kochi-nets', '2000-reunion-tower', '2002-dingden-windmill', '2004-bab-al-bahrain', '2006-mattancherry', '2008-merlion', '2010-doha-mia', '2012-hunt-hill-bridge', '2014-vembanad-houseboat'];
+const RIGHTS = [['Cleared', '#1F5B34', '#E3F0E6'], ['Credit only', '#0B4F7A', '#E3EEF6'], ['Restricted', '#A2270F', '#FBE7E3']];
+const TVM24 = [["p045_Biennial_01","Chief Minister Pinarayi Vijayan delivers the inaugural address","045"],["p044_Biennial_01","Chief Minister Pinarayi Vijayan lights the lamp at the inauguration","044"],["p044_Biennial_04","Chief Minister Pinarayi Vijayan addresses the conference","044"],["p044_Biennial_02","New office bearers take the oath at the valedictory function","044"],["p044_Biennial_03","Address from the stage","044"],["p044_Biennial_05","Address from the stage","044"],["p044_Biennial_06","Address from the stage","044"],["p045_Biennial_02","Reading at the inaugural session","045"],["p045_Biennial_03","Award presentation at the cultural forum session","045"],["p045_Biennial_04","Address from the stage","045"],["p045_Biennial_05","Kerala dance performance at the cultural evening","045"],["p045_Biennial_06","International Arts & Cultural Forum award presentation","045"],["p045_Biennial_07","Song at the cultural evening","045"],["p045_Biennial_08","Live music at the cultural evening","045"],["p045_Biennial_09","Classical dancer at the cultural evening","045"],["p046_Biennial_01","Lamp lighting at the valedictory function","046"],["p046_Biennial_02","Dr. P. Mohammed Ali receives the World Malayalee Humanitarian Golden Lantern Award","046"],["p046_Biennial_03","Golden Lantern Award announcement, in memory of Dr. P.A. Ibrahim Haji","046"],["p046_Biennial_04","Prabha Varma receives the Loka Malayali Sahitya Puraskaram 2024","046"],["p046_Biennial_05","Loka Malayali Sahitya Puraskaram 2024 announcement","046"],["p046_Biennial_06","Award presented by the Chief Minister","046"],["p046_Biennial_07","Film award presented by the Chief Minister","046"],["p046_Biennial_08","Award presented by the Chief Minister","046"],["p046_Biennial_09","Award presentation on the main stage","046"],["p046_Biennial_10","Bharatanatyam at the cultural evening","046"],["p046_Biennial_11","Live portrait painting on stage","046"],["p046_Biennial_12","Women’s Forum “Snehitha” session","046"],["p047_Biennial_01","Office bearers at the valedictory function","047"],["p047_Biennial_03","Address from the stage","047"],["p047_Biennial_04","Guests at the International Arts & Cultural Forum session","047"],["p047_Biennial_05","Address from the stage","047"],["p047_Biennial_06","Address from the stage","047"],["p047_Biennial_07","Award presentation on the main stage","047"],["p047_Biennial_08","Artists and guests at the cultural programme","047"],["p047_Biennial_02","Address at the valedictory function","047"]];
+const GX = {"wishes":[["assets/x/gallery/2026/wish-01.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-02.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-03.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-04.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-05.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-06.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-07-v2.webp","Message from Gopala Pillai, Global Chairman, World Malayalee Council","WMC · Credit only"],["assets/x/gallery/2026/wish-08.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-09.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-10.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"],["assets/x/gallery/2026/wish-11.webp","Message of greetings to the 15th Biennial Global Conference","WMC · Credit only"]],"america":[["assets/x/gallery/regions/america-region.webp","America Region","WMC · Credit only"],["assets/x/gallery/regions/north-texas.webp","North Texas Province","WMC · Credit only"],["assets/x/gallery/regions/florida-1.webp","Florida Province","WMC · Credit only"],["assets/x/gallery/regions/florida-2.webp","Florida Province","WMC · Credit only"],["assets/x/gallery/regions/houston.webp","Houston Province · Christmas celebration","WMC · Credit only"],["assets/x/gallery/regions/new-york.webp","New York Province","WMC · Credit only"],["assets/x/gallery/regions/philadelphia.webp","Philadelphia Province","WMC · Credit only"],["assets/x/gallery/regions/philadelphia-wedding-p114.webp","Philadelphia Province mass wedding of 25 couples · Gandhi Bhavan, Pathanapuram, 2 October 2025","WMC · Credit only"],["assets/x/gallery/regions/philadelphia-wedding-p115.webp","Philadelphia Province mass wedding · inaugurated by V.D. Satheesan, with WMC global and regional leaders","WMC · Credit only"],["assets/x/gallery/regions/alberta-1.webp","Alberta Province","WMC · Credit only"],["assets/x/gallery/regions/alberta-2.webp","Alberta Province","WMC · Credit only"]],"europe":[["assets/x/gallery/regions/europe-region-1.webp","Europe Region","WMC · Credit only"],["assets/x/gallery/regions/europe-region-2.webp","Europe Region","WMC · Credit only"],["assets/x/gallery/regions/europe-region-3.webp","Europe Region","WMC · Credit only"],["assets/x/gallery/regions/german.webp","German Province","WMC · Credit only"],["assets/x/gallery/regions/baden-wurttemberg.webp","Baden Württemberg Province","WMC · Credit only"],["assets/x/gallery/regions/belfast-1.webp","Belfast Province","WMC · Credit only"],["assets/x/gallery/regions/belfast-2.webp","Belfast Province","WMC · Credit only"]],"me":[["assets/x/gallery/regions/me-region-1.webp","Middle East Region","WMC · Credit only"],["assets/x/gallery/regions/me-region-2.webp","Middle East Region","WMC · Credit only"],["assets/x/gallery/regions/me-region-3.webp","Middle East Region","WMC · Credit only"],["assets/x/gallery/regions/me-region-4.webp","Middle East Region","WMC · Credit only"],["assets/x/gallery/regions/me-women.webp","Middle East Women’s Forum · women empowerment","WMC · Credit only"],["assets/x/gallery/regions/ajman.webp","Ajman Province · Karunya Bhavanam keys handed over","WMC · Credit only"],["assets/x/gallery/regions/dubai-1.webp","Dubai Province","WMC · Credit only"],["assets/x/gallery/regions/dubai-2.webp","Dubai Province · Karunya Bhavanam keys handed over","WMC · Credit only"],["assets/x/gallery/regions/dubai-3.webp","Dubai Province","WMC · Credit only"],["assets/x/gallery/regions/dubai-4.webp","Dubai Province","WMC · Credit only"],["assets/x/gallery/regions/sharjah-1.webp","Sharjah Province","WMC · Credit only"],["assets/x/gallery/regions/sharjah-2.webp","Sharjah Province","WMC · Credit only"],["assets/x/gallery/regions/bahrain-1.webp","Bahrain Province","WMC · Credit only"],["assets/x/gallery/regions/bahrain-2.webp","Bahrain Province","WMC · Credit only"],["assets/x/gallery/regions/bahrain-3.webp","Bahrain Province","WMC · Credit only"],["assets/x/gallery/regions/bahrain-4.webp","Bahrain Province","WMC · Credit only"],["assets/x/gallery/regions/bahrain-5.webp","Bahrain Province","WMC · Credit only"],["assets/x/gallery/regions/rak-1.webp","Ras Al Khaimah Province","WMC · Credit only"],["assets/x/gallery/regions/rak-2.webp","Ras Al Khaimah Province · official committee","WMC · Credit only"],["assets/x/gallery/regions/riyadh-1.webp","Riyadh Province","WMC · Credit only"],["assets/x/gallery/regions/riyadh-2.webp","Riyadh Province","WMC · Credit only"],["assets/x/gallery/regions/jeddah-1.webp","Jeddah Province","WMC · Credit only"],["assets/x/gallery/regions/jeddah-2.webp","Jeddah Province","WMC · Credit only"]],"youth":[["assets/x/gallery/regions/global-youth.webp","Global Youth Forum activities, 2024–26","WMC · Credit only"]]};
+const TVMX = TVM24.map(([f, c, pg]) => ['assets/gallery/2024/' + f + '.jpg', c, 'WMC · Credit only']);
+const ALBUMS = [
+  { id: 'wishes2026', event: '15th Biennial Global Conference 2026 · Messages and greetings', region: 'Global', year: '2026', total: GX.wishes.length, list: GX.wishes, place: 'Dallas, Texas · 21–24 August 2026' },
+  { id: 'dallas2026', event: '15th Biennial Global Conference 2026', region: 'Global', year: '2026', list: [['assets/x/gallery/dallas-2026/01.webp', '15th Biennial Global Conference 2026 · Welcome with Maveli and chenda melam', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/02.webp', '15th Biennial Global Conference 2026 · Song performance', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/03.webp', '15th Biennial Global Conference 2026 · Cultural presentation on stage', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/04.webp', '15th Biennial Global Conference 2026 · Classical dance performance', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/05.webp', '15th Biennial Global Conference 2026 · Mrs Manu Danny, Sunnyvale City Council Member, addresses the conference', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/06.webp', '15th Biennial Global Conference 2026 · Cultural tableau', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/07.webp', '15th Biennial Global Conference 2026 · Tribute to P.A. Ibrahim Haji', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/08.webp', '15th Biennial Global Conference 2026 · Release on stage with WMC leaders', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/09.webp', '15th Biennial Global Conference 2026 · WMC leaders on stage', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/10.webp', '15th Biennial Global Conference 2026 · Address at the podium', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/11.webp', '15th Biennial Global Conference 2026 · Address at the podium', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/12.webp', '15th Biennial Global Conference 2026 · WMC Global Business Excellence Award · Moby K Babu', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/13.webp', '15th Biennial Global Conference 2026 · WMC Global Business Excellence Award presented to Moby K Babu', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/14.webp', '15th Biennial Global Conference 2026 · Guest of Honour Divyaa Unni, 23 August 2026', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/15.webp', '15th Biennial Global Conference 2026 · Address to the delegates', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/16.webp', '15th Biennial Global Conference 2026 · Group dance performance', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/17.webp', '15th Biennial Global Conference 2026 · Group dance performance', 'WMC · Credit only'], ['assets/x/gallery/dallas-2026/18.webp', '15th Biennial Global Conference 2026 · Thiruvathira', 'WMC · Credit only']], place: 'Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA · 21–24 August 2026' },
+  { id: 'tvm2024', event: '14th Biennial Global Conference 2024', region: 'India', year: '2024', total: TVMX.length, list: TVMX, place: 'Hyatt Regency, Thiruvananthapuram · 2–5 August 2024' },
+  { id: 'gc2016', event: 'General Council meeting 2016, Trivandrum', region: 'Global', year: '2016', list: [['assets/x/gallery/2016/general-council-trivandrum.webp', 'General Council meeting, Trivandrum, 4 August 2016 · Minister K. Raju lights the lamp to inaugurate', 'WMC · Credit only']], place: 'Thiruvananthapuram · 4 August 2016' },
+  { id: 'bonn2018', event: 'Global Conference 2018, Bonn', region: 'Global', year: '2018', list: [['assets/x/gallery/2018/bonn-conference.webp', 'Global Conference 2018 · panel at Dr. George Sudharshan Nagar, Bonn, Germany', 'WMC · Credit only']], place: 'Bonn, Germany · 17–19 August 2018' },
+  { id: 'journey', event: 'Conference cities, 1995–2014', region: 'Global', year: '1995–2014', total: 10, real: true },
+  { id: 'r-america', event: 'America Region', region: 'America', year: '2024–26', group: 'region', list: GX.america.filter(p => /^America Region/.test(p[1])) },
+  { id: 'r-europe', event: 'Europe Region', region: 'Europe', year: '2024–26', group: 'region', list: GX.europe.filter(p => /^Europe Region/.test(p[1])) },
+  { id: 'r-me', event: 'Middle East Region', region: 'Middle East', year: '2024–26', group: 'region', list: GX.me.filter(p => /^Middle East/.test(p[1])) },
+  { id: 'p-north-texas', event: 'North Texas Province', region: 'America', year: '2024–26', group: 'prov', list: GX.america.filter(p => /^North\sTexas\sProvince/.test(p[1])) },
+  { id: 'p-florida', event: 'Florida Province', region: 'America', year: '2024–26', group: 'prov', list: GX.america.filter(p => /^Florida\sProvince/.test(p[1])) },
+  { id: 'p-houston', event: 'Houston Province', region: 'America', year: '2024–26', group: 'prov', list: GX.america.filter(p => /^Houston\sProvince/.test(p[1])) },
+  { id: 'p-new-york', event: 'New York Province', region: 'America', year: '2024–26', group: 'prov', list: GX.america.filter(p => /^New\sYork\sProvince/.test(p[1])) },
+  { id: 'p-philadelphia', event: 'Philadelphia Province', region: 'America', year: '2024–26', group: 'prov', list: GX.america.filter(p => /^Philadelphia Province$/.test(p[1])) },
+  { id: 'p-philadelphia-wedding', event: 'Mass wedding of 25 couples', region: 'America', year: '2025', group: 'prov', sub: 'Philadelphia Province', place: 'Gandhi Bhavan, Pathanapuram · 2 October 2025', list: GX.america.filter(p => /mass wedding/.test(p[1])) },
+  { id: 'p-alberta', event: 'Alberta Province', region: 'America', year: '2024–26', group: 'prov', list: GX.america.filter(p => /^Alberta\sProvince/.test(p[1])) },
+  { id: 'p-german', event: 'German Province', region: 'Europe', year: '2024–26', group: 'prov', list: GX.europe.filter(p => /^German\sProvince/.test(p[1])) },
+  { id: 'p-baden', event: 'Baden Württemberg Province', region: 'Europe', year: '2024–26', group: 'prov', list: GX.europe.filter(p => /^Baden\sWürttemberg\sProvince/.test(p[1])) },
+  { id: 'p-belfast', event: 'Belfast Province', region: 'Europe', year: '2024–26', group: 'prov', list: GX.europe.filter(p => /^Belfast\sProvince/.test(p[1])) },
+  { id: 'p-ajman', event: 'Ajman Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Ajman\sProvince/.test(p[1])) },
+  { id: 'p-dubai', event: 'Dubai Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Dubai\sProvince/.test(p[1])) },
+  { id: 'p-sharjah', event: 'Sharjah Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Sharjah\sProvince/.test(p[1])) },
+  { id: 'p-bahrain', event: 'Bahrain Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Bahrain\sProvince/.test(p[1])) },
+  { id: 'p-rak', event: 'Ras Al Khaimah Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Ras\sAl\sKhaimah\sProvince/.test(p[1])) },
+  { id: 'p-rak-onam-2026', event: 'RAK Onam 2026 celebration', region: 'Middle East', year: '2026', group: 'prov', sub: 'Ras Al Khaimah Province', place: 'Ras Al Khaimah, UAE · Onam 2026', list: [['assets/x/gallery/2024/office-bearers-2024-26.webp', '14th Biennial Global Conference 2024 · Global Office Bearers 2024–26 group photo', 'WMC · Credit only'], ['assets/x/gallery/2024/val-1.webp', '14th Biennial Global Conference 2024 · Valedictory function · address from the stage', 'WMC · Credit only'], ['assets/x/gallery/2024/val-2.webp', '14th Biennial Global Conference 2024 · Valedictory function · cultural programme artists on stage', 'WMC · Credit only'], ['assets/x/gallery/2024/val-3.webp', '14th Biennial Global Conference 2024 · Valedictory function · award presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/val-5.webp', '14th Biennial Global Conference 2024 · Valedictory function · address', 'WMC · Credit only'], ['assets/x/gallery/2024/val-6.webp', '14th Biennial Global Conference 2024 · Valedictory function', 'WMC · Credit only'], ['assets/x/gallery/2024/val-7.webp', '14th Biennial Global Conference 2024 · Valedictory function · address', 'WMC · Credit only'], ['assets/x/gallery/2024/award-1.webp', '14th Biennial Global Conference 2024 · Award and memento presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/award-2.webp', '14th Biennial Global Conference 2024 · Award and memento presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/award-3.webp', '14th Biennial Global Conference 2024 · Award and memento presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/award-4.webp', '14th Biennial Global Conference 2024 · Award and memento presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/award-5.webp', '14th Biennial Global Conference 2024 · Award and memento presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/award-6.webp', '14th Biennial Global Conference 2024 · Award and memento presentation', 'WMC · Credit only'], ['assets/x/gallery/2024/award-7.webp', '14th Biennial Global Conference 2024 · Award presentation, International Arts & Cultural Forum', 'WMC · Credit only'], ['assets/x/gallery/rak-onam-2026/01.webp', 'RAK Onam 2026 · Memento presented on stage', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/02.webp', 'RAK Onam 2026 · Lighting the nilavilakku', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/03.webp', 'RAK Onam 2026 · Guests on stage with Maveli', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/04.webp', 'RAK Onam 2026 · Felicitation on stage', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/05.webp', 'RAK Onam 2026 · Lighting the nilavilakku to open the celebration', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/06.webp', 'RAK Onam 2026 · Dignitaries on stage', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/07.webp', 'RAK Onam 2026 · Guests on stage before the RAK Onam 2026 backdrop', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/08.webp', 'RAK Onam 2026 · Inauguration with the nilavilakku', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/09.webp', 'RAK Onam 2026 · Thiruvathira dance', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/10.webp', 'RAK Onam 2026 · Chenda melam and Maveli welcome the guests', 'Ras Al Khaimah Province · Credit only'], ['assets/x/gallery/rak-onam-2026/11.webp', 'RAK Onam 2026 · Guests in the front row', 'Ras Al Khaimah Province · Credit only']] },
+  { id: 'p-riyadh', event: 'Riyadh Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Riyadh\sProvince/.test(p[1])) },
+  { id: 'p-jeddah', event: 'Jeddah Province', region: 'Middle East', year: '2024–26', group: 'prov', list: GX.me.filter(p => /^Jeddah\sProvince/.test(p[1])) },
+  { id: 'youth', event: 'Global Youth Forum', region: 'Global', year: '2024–26', group: 'forum', list: GX.youth },
+];
+const PER = 12;
+ALBUMS.forEach(a => { if (a.list) a.total = a.list.length; });
+const HEADS = { region: ['Regions', 'Photographs from the Regional Councils.'], prov: ['Provinces', 'Photographs from individual provinces, grouped by province.'], forum: ['Forums', 'Photographs from the global forums.'] };
+
+const YT = ['iy4F9bdkZrA', 'C1Wpb12E5Rw'];
+const BIENNIAL = [{"title":"Global Executive Committee 2024–2026","intro":"","hasIntro":false,"open":true,"rows":[{"a":"Chairman: Gopala Pillai","b":"America – North Texas"},{"a":"President: John Mathai","b":"Middle East – Sharjah"},{"a":"General Secretary: Christopher Varghese","b":"Middle East – Umm Al Quwain"},{"a":"Treasurer: Sasikumar R Nair","b":"India – South Kerala"},{"a":"Vice Chairperson: Mercy Thadathil","b":"Europe – Germany"},{"a":"Vice Chairperson: Joseph Gregory Medayil","b":"Europe – Germany"},{"a":"Vice Chairperson: George K John","b":"America – New York"},{"a":"Vice President Admin: Pinto Kannampally","b":"America – South Jersey"},{"a":"Vice President Org: Thomas Arambankudy","b":"Europe – Germany"},{"a":"Vice President Org: Rajesh Pillai","b":"Middle East – Umm Al Quwain"},{"a":"Associate Secretary: Sindhu Harikrishnan","b":"Middle East – Umm Al Quwain"},{"a":"Associate Treasurer: Babu Thangalathil","b":"Middle East – Bahrain"},{"a":"Chief NEC: Philip Thomas","b":"America – Dallas"},{"a":"Global Advisory Board Chairman: James John","b":"Middle East – Bahrain"}]},{"title":"America Region","intro":"Chairman Chacko Koyikalethu; President Johnson Thalachelloor.","hasIntro":true,"open":false,"rows":[{"a":"Attended the 14th Global Biennial Conference in Trivandrum (2024) and resolved to host the next conference in the United States","b":""},{"a":"Sunnyvale Province inaugurated virtually; a press conference on 25 July 2025 affirmed WMC’s official status against unauthorised groups","b":""},{"a":"North Texas Province won 3rd place in the Global Carol Singing Competition; Heera of New York Province won 1st in the Global Reel Competition","b":""},{"a":"Virtual seminar on artificial intelligence, keynote by Kurian Anjilimoottil","b":"9 Aug 2025"},{"a":"America Region Women’s Forum (Alice Manchery, Dr. Susan Chandy): medical, education and marriage aid across Kerala","b":"₹4.8 lakh"}]},{"title":"India Region","intro":"The Global Executive Council restructured the region. A committee of Adv. K.V. Sabu, Adv. M.G. Sreejith and Christopher Varghese travelled across India to set up and revive provinces in Delhi, Mumbai, Dadra and Nagar Haveli and Daman and Diu, Bangalore, Mysore, Pollachi, Coimbatore and Pune. The Biennial Conference at Mercy Hotel, Kochi, was inaugurated by Christopher Varghese, with Dr. P.B. Boss, Raju Partekse from Sri Lanka and Adv. K.P. Sebastian.","hasIntro":true,"open":false,"rows":[{"a":"Chairman","b":"Adv. K.V. Sabu"},{"a":"President","b":"Adv. M.G. Sreejith"},{"a":"Secretary","b":"Dr. R.K. Nair (Dadra and Nagar Haveli and Daman and Diu)"},{"a":"Treasurer","b":"Ginnymon Thomas (Mumbai Province)"},{"a":"Vice President (Org)","b":"P.R. Vijayalakshmi"},{"a":"Associate Secretaries","b":"Adv. Charles T. David and K.V. Shaji"},{"a":"Women’s Forum President","b":"Prof. Monamma Kokkatt"},{"a":"Youth Forum President","b":"Adv. Akhil Kattadi"},{"a":"Six Executive Committee members elected from the floor; plans began for new provinces in Sri Lanka, Nepal, Bhutan and Myanmar","b":""}]},{"title":"Kerala Council","intro":"Under Chairman Prasad Kuzhikala, the Kerala Council is the hub of WMC’s ground work in India.","hasIntro":true,"open":false,"rows":[{"a":"Relief and charity: first responder in disasters such as the tsunami; housing reconstruction, marriages for underprivileged youth, and livelihood support such as sewing machines, goats and cows","b":""},{"a":"Healthcare: upgraded Ranni Taluk, Thiruvalla Government and Punalur Government hospitals; with the India Region, heart surgeries for children from poor families","b":""},{"a":"Leadership: national, regional and global summits at Shankhumukham (Trivandrum), Kumarakom and Wayanad","b":""}]},{"title":"Middle East Region","intro":"Chairman Radhakrishnan Theruvath; President Shine Chandrasenan; General Secretary Dr. Jero Varghese; Treasurer Manoj Mathew. Twelve provinces: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah, Oman, Bahrain, Riyadh, Dammam and Jeddah.","hasIntro":true,"open":false,"rows":[{"a":"Karunya Bhavanam: six complete houses for homeless families in Kerala; keys handed over by CM Pinarayi Vijayan at the Trivandrum conference","b":""},{"a":"Mazhavillu cultural festival: Painting, Payasamalsaram, Group Song, Cinematic Dance, TikTok, Malayalee Manka and Purushakesari","b":""},{"a":"Region-wide Onam, Christmas and New Year, and the Women’s Forum Kalikkalam family day","b":""}]},{"title":"Europe Region","intro":"Chairman Jolly Thadathil; President Jolly M. Padayattil. Germany was the home of WMC’s very first province.","hasIntro":true,"open":false,"rows":[{"a":"Nine provinces, with four new ones formed: Belfast, Cork, Sussex and Baden-Württemberg","b":""},{"a":"Kala-Samskarika Vedi: a monthly virtual cultural forum that takes up NRI issues and nurtures young talent","b":""},{"a":"At the Europe Regional Conference in Stone, UK: Social Media Award to S. Sreekumar (Asianet/Anand TV) and Social Commitment Award to Roy Joseph Manvettam","b":""}]},{"title":"Specialised forums","intro":"","hasIntro":false,"open":false,"rows":[{"a":"Global Women’s Forum (“Snehitha”): over ₹6 lakh from members’ contributions; mushroom farming in Ernakulam; therapy equipment for Sabarmati Special School, Haripad (cheque presented before 1,000+ people with Shri Ramesh Chennithala); Women’s Day webinars with Usha Uthup and High Court judges; the tribute show “Jayachandra Vasudevam” for P. Jayachandran; a documentary interview with P. Susheela","b":"Prof. Dr. Lalitha Mathew · Sindhu Harikrishnan"},{"a":"Youth Forum: Peace Day sessions, 95,000+ social media views, Ramadan kits, Al Rawabi trip; Sharjah’s first Chendamelam team and aid for 22 students","b":"Krishnakiran Kishan · Jithin Aravindakshan"},{"a":"Education Forum: supplies for orphans in Idukki; a global seminar with Divya S. Iyer and T.P. Sreenivasan for 200+ students on leadership and career paths; the Linguistic League Club, Bahrain (May 2026, 30+ student members)","b":"Dr. Shemily P. John · Riya Koshy"},{"a":"Health & Medical Forum: one-window health tourism, NIMS agreement, free medical camps, helplines, “Be Disaster Ready” (~950 pages)","b":"Dr. Jimmy Lonappan Moyalan"},{"a":"Arts & Cultural Forum: online assemblies, traditional dance, musical tributes and literary seminars","b":"Sooraj Lal T.S. · Raju Kunnakattu"},{"a":"Legal Forum: free legal help worldwide; employment and residence guidance in Europe; won the trademark cases in Ernakulam and Trivandrum","b":"Adv. A.J. Antony"}]},{"title":"Conference planning and roadmap","intro":"A leadership meeting on 17 January 2026, led by Conference Chairman Gopala Pillai and General Convener Johnson Thalachelloor, set the responsibilities for the 15th Global Biennial Conference in the USA.","hasIntro":true,"open":false,"rows":[{"a":"Full delegation support from all regions for the 15th Global Biennial Conference","b":""},{"a":"Global Legal and Career Help Desks, round the clock, for new immigrants and students","b":""},{"a":"A Kerala Knowledge and Development Network of NRI doctors, lawyers, chartered accountants, scientists, entrepreneurs and retired IAS/IPS officers","b":""},{"a":"WMC units in all 941 grama panchayats, municipalities and corporations in Kerala","b":""},{"a":"A disaster response volunteer network in every Kerala district","b":""}]}];
+class Component extends DCLogic {
+  state = { page: 'gallery', gBy: 'event', pages: {}, playing: {}, viewer: false };
+  sync() { const m = (location.hash || '').match(/^#res-(gallery|video|publications|articles)$/); if (m) this.setState({ page: m[1] }); }
+  colsFor() { const w = Math.min(window.innerWidth, 1200); return w < 560 ? 1 : w < 860 ? 2 : w < 1100 ? 3 : 4; }
+  checkLoad() {
+    if (this._gbusy) return; const el = document.querySelector('[data-gsentinel]'); if (!el) return;
+    if (el.getBoundingClientRect().top < window.innerHeight + 700) { this._gbusy = true; this.setState(s => ({ gmore: (s.gmore || 24) + 24 }), () => setTimeout(() => { this._gbusy = false; this.checkLoad(); }, 200)); }
+  }
+  watchSentinel() {
+    if (this._gwired) return; this._gwired = true;
+    let t = 0; this._gscroll = () => { if (t) return; t = requestAnimationFrame(() => { t = 0; this.checkLoad(); }); };
+    this._gresize = () => { const c = this.colsFor(); if (c !== this.state.gcols) this.setState({ gcols: c }); this._gscroll(); };
+    window.addEventListener('scroll', this._gscroll, { passive: true }); window.addEventListener('resize', this._gresize);
+    this._gresize();
+  }
+  componentDidUpdate() { this.watchSentinel(); }
+  componentDidMount() {
+    if (!window.WMC_ARTICLES) { let n = 0; this._artWait = setInterval(() => { if (window.WMC_ARTICLES || ++n > 100) { clearInterval(this._artWait); this.forceUpdate(); } }, 150); }
+    setTimeout(() => this.watchSentinel(), 300);
+    this._kd = (e) => { if (this._lbKey) this._lbKey(e); }; window.addEventListener('keydown', this._kd); this._h = () => this.sync(); window.addEventListener('hashchange', this._h); this.sync(); }
+  componentWillUnmount() {
+    clearInterval(this._artWait);
+    window.removeEventListener("scroll", this._gscroll); window.removeEventListener("resize", this._gresize);
+    window.removeEventListener('keydown', this._kd); window.removeEventListener('hashchange', this._h); }
+  renderVals() {
+    const st = this.state, pg = st.page;
+    const T = { gallery: ['Photo gallery', 'Albums by event, region and year, every photo with its caption, credit and rights.'], video: ['Video library', 'Talks, conferences and programmes, with captions or transcripts where available.'], publications: ['Publications and reports', 'Souvenirs, biennial reports and approved documents.'], articles: ['Articles and perspectives', 'Contributed writing from members and friends of the Council.'] }[pg];
+    const albums = ALBUMS.map(a => {
+      const p = st.pages[a.id] || 0, pages = Math.ceil(a.total / PER), from = p * PER, to = Math.min(a.total, from + PER);
+      const photos = []; for (let i = from; i < to; i++) { if (a.list) { const [src, c, cr] = a.list[i]; const idx = i; photos.push({ caption: c, credit: cr.replace(' · Credit only', ''), rights: 'Credit only', rc: RIGHTS[1][1], rb: RIGHTS[1][2], bg: "url('" + src + "')", ratio: a.id === 'wishes2026' ? '3 / 4' : '4 / 3', pos: a.id === 'wishes2026' ? 'center bottom' : 'center', placeholder: '', cursor: 'zoom-in', open: () => this.setState({ lb: { album: a.id, i: idx } }) }); continue; } const r = RIGHTS[i % 3]; const img = a.real ? JPH[i] : null; const idx = i; photos.push({ ratio: '4 / 3', pos: 'center', caption: a.real ? 'Conference city ' + (i + 1) + ', landmark' : 'Need data from WMC', credit: a.real ? 'WMC archive' : 'Photographer name', rights: r[0], rc: r[1], rb: r[2], bg: img ? "url('assets/opt/journey/" + img + ".webp')" : 'none', placeholder: img ? '' : 'Photo ' + (i + 1), cursor: img ? 'zoom-in' : 'default', open: img ? () => this.setState({ lb: { album: a.id, i: idx } }) : () => {} }); }
+      const title = st.gBy === 'region' ? a.region + ' · ' + a.event : st.gBy === 'year' ? a.year + ' · ' + a.event : a.event;
+      const prevA = ALBUMS[ALBUMS.indexOf(a) - 1]; const head = a.group && (!prevA || prevA.group !== a.group) ? HEADS[a.group] : null;
+      return { hasHead: !!head, head: head ? head[0] : '', headNote: head ? head[1] : '', isSub: !!a.sub, subOf: a.sub || '', secStyle: a.sub ? 'margin-left:clamp(14px,3vw,40px);border-left:4px solid #C9A227' : '', title, meta: (a.place || (a.region + ' · ' + a.year)) + ' · ' + a.total + ' photos', badge: a.list || a.real ? '' : '', hasBadge: !(a.list || a.real), photos, pageLabel: 'Page ' + (p + 1) + ' of ' + pages + ' · photos ' + (from + 1) + '–' + to, noPrev: p === 0, noNext: p >= pages - 1, prev: () => this.setState(s => ({ pages: Object.assign({}, s.pages, { [a.id]: Math.max(0, p - 1) }) })), next: () => this.setState(s => ({ pages: Object.assign({}, s.pages, { [a.id]: Math.min(pages - 1, p + 1) }) })) };
+    });
+    const VID = [['v1', '15th Biennial Global Conference, opening session', 'August 2026', 'Global President', 'Opening address and welcome to delegates from the six regions.', 'Captions available'], ['v2', 'Youth Forum: ALTIUS information session', 'July 2026', 'Youth Forum President', 'How the ALTIUS programme works and how to apply.', 'Transcript available'], ['v3', 'Women’s Forum annual meeting, Europe', 'July 2026', 'Need data from WMC', 'Highlights from the meeting in Frankfurt.', 'No captions yet']];
+    const LB = st.lb ? ALBUMS.find(x => x.id === st.lb.album) : null;
+    const lbItem = (al, i) => al.list ? { src: al.list[i][0], caption: al.list[i][1], credit: '© ' + al.list[i][2] } : { src: 'assets/opt/journey/' + JPH[i] + '.webp', caption: 'Conference city ' + (i + 1) + ', landmark', credit: '© WMC archive' };
+    const lbN = LB ? (LB.list ? LB.list.length : JPH.length) : 0;
+    const go = (d) => this.setState(s => { const i = (s.lb.i + d + lbN) % lbN; const pages = Object.assign({}, s.pages, { [s.lb.album]: Math.floor(i / PER) }); return { lb: { album: s.lb.album, i }, pages }; });
+    const lb = LB ? Object.assign(lbItem(LB, st.lb.i), { count: (st.lb.i + 1) + ' / ' + lbN, album: LB.event }) : {};
+    this._lbKey = LB ? (e) => { if (e.key === 'Escape') this.setState({ lb: null }); else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); } : null;
+    const short = (al) => ({ wishes2026: 'Dallas 2026 · Greetings', dallas2026: 'Dallas 2026', tvm2024: 'Trivandrum 2024', journey: 'Conference cities' })[al.id] || al.event;
+    const gList = (al) => al.list ? al.list.length : JPH.length;
+    const SH = st.galb ? ALBUMS.filter(x => x.id === st.galb) : ALBUMS;
+    const flat = [];
+    SH.forEach(al => { const prov = /^p-/.test(al.id) ? (al.sub || al.event) : short(al); for (let i = 0; i < gList(al); i++) { const it = lbItem(al, i); const cap = String(it.caption || '').replace(/^[^·]*(?:Conference|Province|Region|Forum)[^·]*·\s*/, '') || al.event; flat.push({ gk: al.id, gl: (/^p-/.test(al.id) && al.sub ? al.sub : al.event), src: it.src, caption: cap, region: al.region === 'Global' ? 'Global Council' : al.region + ' Region', province: prov, open: () => this.setState({ lb: { album: al.id, i } }) }); } });
+    const gShown = st.gmore || 24;
+    const nc = st.gcols || 4, gCols = Array.from({ length: nc }, () => ({ items: [] }));
+    flat.slice(0, gShown).forEach((p, i) => gCols[i % nc].items.push(p));
+    const AR = this._ar || (this._ar = {});
+    const onLoadFor = (src) => (ev) => { const im = ev.currentTarget; if (!im.naturalWidth || AR[src]) return; AR[src] = im.naturalHeight / im.naturalWidth; clearTimeout(this._arT); this._arT = setTimeout(() => this.forceUpdate(), 120); };
+    const gGroups = []; flat.slice(0, gShown).forEach(p => { let g = gGroups[gGroups.length - 1]; if (!g || g.key !== p.gk) { g = { key: p.gk, label: p.gl, all: [] }; gGroups.push(g); } p.onLoad = onLoadFor(p.src); g.all.push(p); });
+    gGroups.forEach(g => { const k = Math.max(1, Math.min(nc, g.all.length)); const cols = Array.from({ length: k }, () => ({ items: [], h: 0 }));
+      g.all.forEach(p => { let m = 0; for (let c = 1; c < k; c++) if (cols[c].h < cols[m].h - 0.001) m = c; cols[m].items.push(p); cols[m].h += Math.max(AR[p.src] || 0.75, 120 / 300) + 0.06; });
+      g.cols = cols.map(c => ({ items: c.items })); });
+    let rowUsed = 0;
+    gGroups.forEach((g, i) => { const tot = flat.filter(p => p.gk === g.key).length; g.count = tot + (tot === 1 ? ' photo' : ' photos'); g.k = Math.max(1, Math.min(nc, g.all.length)); g.w = g.k >= nc ? '100%' : 'calc((100% + 16px) * ' + g.k + ' / ' + nc + ' - 16px)';
+      const newRow = rowUsed === 0 || rowUsed + g.k > nc; if (newRow) rowUsed = 0; rowUsed = g.k >= nc ? 0 : rowUsed + g.k;
+      g.pad = i === 0 ? '0' : newRow ? '34px' : '0'; if (!newRow) { const prev = gGroups[i - 1]; if (prev) prev.pad = prev.pad; } });
+    // groups sharing a row should share the same top padding
+    for (let i = 1; i < gGroups.length; i++) if (gGroups[i].pad === '0' && i > 0) { let j = i; while (j > 0 && gGroups[j].pad === '0') j--; gGroups[i].pad = gGroups[j].pad; }
+    return { brSections: BIENNIAL.map(x => Object.assign({}, x, { open: x.open ? 'open' : undefined })),
+      gCols, gGroups, gAtEnd: flat.length > 0 && flat.length <= gShown, gTotal: flat.length === 1 ? 'the photo' : 'all ' + flat.length + ' photos', gEndNote: st.galb ? 'That’s the end of this album.' : 'That’s the end of the gallery.',
+      gItems: flat.slice(0, gShown), gHasMore: flat.length > gShown, gMore: () => this.setState(s => ({ gmore: (s.gmore || 24) + 24 })),
+      gAlb: st.galb || '', onGAlb: (e) => this.setState({ galb: e.target.value, gmore: 24 }), gAll: ALBUMS.reduce((n, x) => n + gList(x), 0),
+      gOpts: ALBUMS.map(x => ({ id: x.id, label: (/^p-/.test(x.id) && x.sub ? x.sub + ' · ' : '') + x.event + ' (' + gList(x) + ')' })),
+      gCount: 'Showing ' + Math.min(gShown, flat.length) + ' of ' + flat.length,
+      lbOpen: !!LB, lb, lbClose: () => this.setState({ lb: null }), lbPrev: (e) => { e.stopPropagation(); go(-1); }, lbNext: (e) => { e.stopPropagation(); go(1); }, lbStop: (e) => e.stopPropagation(),
+      title: T[0], lede: T[1],
+      tabs: [['#res-gallery', 'Photo gallery', 'gallery'], ['#res-video', 'Video library', 'video'], ['#res-publications', 'Publications and reports', 'publications'], ['#res-articles', 'Articles and perspectives', 'articles']].map(([href, label, k]) => ({ href, label, bar: pg === k ? '#C9A227' : 'transparent', color: pg === k ? '#043D32' : '#5E6F67' })),
+      isGallery: pg === 'gallery', isVideo: pg === 'video', isPubs: pg === 'publications', isArticles: pg === 'articles',
+      gBy: st.gBy, onGBy: (e) => this.setState({ gBy: e.target.value }), albums,
+      ytList: YT.map((id, i) => { const on = (st.ytOn || []).indexOf(id) > -1; return { id, label: 'WMC video ' + (i + 1), playLabel: 'Play WMC video ' + (i + 1), url: 'https://youtu.be/' + id, thumb: 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg', embed: 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0', playing: on, poster: !on, play: () => this.setState(s => ({ ytOn: (s.ytOn || []).concat(id) })) }; }),
+      videos: VID.map(([id, title, date, speaker, summary, cap]) => ({ title, date, speaker, summary, captions: cap, cc: /No/.test(cap) ? '#8A4B00' : '#1F5B34', cb: /No/.test(cap) ? '#FDF0DC' : '#E3F0E6', showEmbed: !!st.playing[id], showPoster: !st.playing[id], play: () => this.setState(s => ({ playing: Object.assign({}, s.playing, { [id]: true }) })), link: 'https://www.youtube.com/' })),
+      souvenirHref: '#res-publications', viewerOpen: st.viewer, viewerLabel: st.viewer ? 'Close viewer' : 'Open viewer', toggleViewer: () => this.setState(s => ({ viewer: !s.viewer })),
+      pubGroups: [
+        { title: 'Earlier souvenirs', items: [['Anniversary publication, 2025', 'Commemorative · 2025', 'Need data from WMC', '#9A8B62'], ['WMC Global Conference 2024, Trivandrum', 'No souvenir is recorded for 2024. Mrs. Bhava Rachel (Ajman Province) won the Best Cover Page Design Award at the conference.', 'For the record', '#0B624A']].map(([t, m, a, c]) => ({ title: t, meta: m, action: a, c })) },
+        { title: 'Biennial reports', items: [['Global Biennial Report 2024–26', 'Presented by Christopher Varghese']].map(([t, m]) => ({ title: t, meta: m, action: 'Read above', c: '#0B624A' })) },
+        { title: 'Approved documents', items: [{ title: 'By-Laws of the World Malayalee Council', meta: 'Governance', action: 'Read and download on the By-Laws page', c: '#0B624A' }] },
+        { title: 'Other publications', items: [['World Malayalee Journal', 'Monthly, started in Germany under the Europe Region, before the internet and WhatsApp linked Malayalees worldwide: news, culture and experiences from every corner of the world. Chief Editor for many years: Jolly Thadathil, who calls it one of the proudest achievements of his life.', 'Copies: Need data from WMC', '#9A8B62'], ['Be Disaster Ready: A Simple Guide to Preparedness, Survival, and Recovery for Everyone', 'By Dr. Jimmy Lonappan Moyalan, orthopaedic surgeon (UK) and President, International Health & Medical Forum · about 950 pages · a public-information guide for everyone', 'Available worldwide on Amazon: e-book, colour print and hardback', '#0B624A']].map(([t, m, a, c]) => ({ title: t, meta: m, action: a, c })) }
+      ],
+      artFilter: st.alang || 'all', artFilters: [['all', 'All'], ['en', 'English'], ['ml', 'Malayalam']].map(([k, l]) => ({ label: l, go: () => this.setState({ alang: k, art: null }), bg: (st.alang || 'all') === k ? '#043D32' : '#FFFFFF', fg: (st.alang || 'all') === k ? '#FFFFFF' : '#043D32' })),
+      articles: (window.WMC_ARTICLES || []).filter(a => !st.alang || st.alang === 'all' || a.lang === st.alang).map(a => ({ id: a.id, title: a.title, author: a.author, kind: a.kind, langLabel: a.lang === 'ml' ? 'മലയാളം' : 'English', lang: a.lang, summary: (a.paras.find(p => p[0] === 'p') || ['', ''])[1].slice(0, 190).replace(/\s+\S*$/, '') + '…', mins: Math.max(1, Math.round(a.words / 200)) + ' min read', open: () => { this.setState({ art: a.id }); window.scrollTo({ top: 0, behavior: 'instant' }); } })),
+      artCount: (window.WMC_ARTICLES || []).length, notReading: !st.art, reading: !!st.art, closeArt: () => this.setState({ art: null }),
+      ra: (() => { const a = (window.WMC_ARTICLES || []).find(x => x.id === st.art); if (!a) return { paras: [] }; return { title: a.title, author: a.author, kind: a.kind, lang: a.lang, langLabel: a.lang === 'ml' ? 'മലയാളം' : 'English', mins: Math.max(1, Math.round(a.words / 200)) + ' min read', paras: a.paras.map(([k, t]) => ({ t, isP: k === 'p', isQ: k === 'q', isH: k === 'h' })) }; })(),
+    };
+  }
+}
+</script>
+</body>
+</html>
