@@ -10,7 +10,16 @@ Last updated: 7 November 2026. File paths are relative to `reference/` unless th
 
 Decision 6: use what the current site shows. The other figures are listed here so they can be checked.
 
-**Counts rule (CLAUDE.md, added 7 November 2026):** no count is hard-coded anywhere on the site. Every count (projects, provinces, regions, countries, conferences, photos and any other) is computed from the data. The figures below are what the data produces, except for countries; see the note there.
+**Counts rule (CLAUDE.md):** no count of records we hold is hard-coded. Projects, provinces, regions, conferences, photos and any other such count are computed from the data.
+
+**Stats rule (CLAUDE.md):** organisation figures that WMC publishes but that we can't count from our records live in `src/content/stats.json`, each with a `source`:
+
+| Key | Value | Source |
+|---|---|---|
+| `countries` | "30+" | WMC 15th Biennial Global Conference Souvenir 2026, "over 30 countries" (p28; the page number stays in our records and is never shown on the site) |
+| `members` | `null` (shown as "Need data from WMC") | `null` |
+
+Components read these through the data layer, never by importing the file. Both figures are open questions for WMC (questions 26 and 27).
 
 ### Provinces: **46** (used)
 | Figure | Where it comes from |
@@ -45,9 +54,9 @@ Check: the home-page map in `WMC Landing Page.dc.html` already had its own pins 
 | 45+ | History page and KB §5.1: "delegates from 45+ countries" at Trivandrum 2024. This counts delegates, not member countries, so it is a different fact and stays. |
 | 53 | `worldmalayaleecouncilglobal.com`, an unverified site (`assets/seo/migration.js`). Not used. |
 
-Action: the new SEO descriptions don't state a country figure (see the counts rule). The article texts keep "more than 50" and "more than fifty" because they are the authors' words.
+Action: "30+" is a stated figure, not a computed count. It comes from `src/content/stats.json` (decided 7 November 2026). The new SEO descriptions can use it through the data layer. The article texts keep "more than 50" and "more than fifty" because they are the authors' words.
 
-**Conflict with the counts rule, needs your call.** "30+" can't be computed from the data. The province data covers **10 countries**: United States, Canada, Germany, United Kingdom, Ireland, United Arab Emirates, Bahrain, Saudi Arabia, Oman, India. "30+" comes from the Souvenir ("over 30 countries", p28) and presumably includes countries with members but no province. The options are: show the computed figure (for example "Provinces in 10 countries"), add a list of countries with members as data and count that, or drop the country figure.
+For reference: the province data covers 10 countries (United States, Canada, Germany, United Kingdom, Ireland, United Arab Emirates, Bahrain, Saudi Arabia, Oman, India). That is a different fact, "countries with a province", and is not shown as the country figure.
 
 ### Projects: **all 28, in 8 themes** (decided 7 November 2026)
 | Figure | Where it comes from |
@@ -68,7 +77,7 @@ karunya (Karunya Bhavanam), north-texas-house (Sponsored houses), wayanad (Wayan
 |---|---|---|
 | Regional Councils | 6 | All sources agree. |
 | Units in Kerala | 20 (KB §5.1: 20 named) | Souvenir says "over 15". |
-| Members | "Need data from WMC" | Only partial counts: Ajman 92, Riyadh 52, RAK about 120 families (KB §5.1). |
+| Members | "Need data from WMC" (`stats.json`, `members: null`) | Only partial counts: Ajman 92, Riyadh 52, RAK about 120 families (KB §5.1). |
 | Global conferences | 15 | All sources agree (handover sheet 7). |
 
 ---
@@ -118,7 +127,7 @@ The script applies these while copying content out of `reference/`. `reference/`
 5. **Remove editorial guesses.** The India territory text in `assets/wmc-network.js` adds `["Mali" as printed in the By-Laws; probably Maldives.]`. Keep "Mali" as printed and drop the bracketed guess.
 6. **Remove demo values.** For example, the no-results search default `'karunya 1994'` in `WMC Legal.dc.html`, and the example.com demo users in `assets/wmc-store.js`.
 7. **Normalise names** to the "Use" column in [name-conflicts.md](name-conflicts.md). Names waiting for WMC keep the spelling the current site shows until WMC answers. Article text is never changed.
-8. **Remove hard-coded counts** from the copied text, such as the menu label "Eight themes, 19 projects" and the stat values "46", "6" and "30+". The page computes them from the data instead (counts rule).
+8. **Remove hard-coded counts** from the copied text, such as the menu label "Eight themes, 19 projects" and the stat values "46" and "6". The page computes them from the data instead (counts rule). "30+" countries and the members figure come from `src/content/stats.json` (stats rule).
 9. **Replace em-dashes (—).** Only punctuation changes; the words stay. En-dashes in ranges (2026–28, 21–24 August) are not em-dashes and stay. Every em-dash in site text:
 
 | Where | Text around it | Replace with |

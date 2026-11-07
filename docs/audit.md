@@ -28,6 +28,17 @@ Audit date: 7 November 2026. Below the decisions, the report is kept as original
 14. **Unsubscribe** goes through the same form adapter.
 15. **Editor:** `.vscode/settings.json` opens `reference/` read-only, so no formatter or save action can change it.
 
+## Decisions, third round (7 November 2026)
+
+16. **Final name rule** (CLAUDE.md, applied in [name-conflicts.md](name-conflicts.md)):
+    1. Explicitly WMC-confirmed facts in the knowledge base win over everything.
+    2. 2026–28 roles: official poster, exactly as printed > 2026–28 lists in the mockup > handover > Souvenir.
+    3. 2024–26 and older roles: handover > Souvenir.
+    4. "Never shorten" only decides between sources at the same level, never against a higher one.
+
+    As a result: Prof. Lalitha Mathew, Gregory Medayil and Sasikumar Nair follow the poster, and Dr. T.N. Seshan IAS stands.
+17. **Stats rule:** "30+" countries is a stated figure, not a computed count. Organisation figures WMC publishes live in `src/content/stats.json` with a `source`, and are read through the data layer. The counts rule applies only to counts of records we hold.
+
 ---
 
 ## (a) Hash routes and new paths

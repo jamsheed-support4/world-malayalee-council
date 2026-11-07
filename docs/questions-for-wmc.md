@@ -60,3 +60,8 @@ For each pair, please say "Same person" or "Different people". If they are the s
     - Dadra and Nagar Haveli & Daman and Diu (India)
     - Pune (India)
 25. Pollachi and Coimbatore are both shown as provinces. Are they two separate provinces?
+
+## F. Figures
+
+26. The website says WMC is in **30+ countries**. Is 30+ countries still correct?
+27. Is there a current **total membership figure** we can show? If not, the website will say the figure is still needed.
