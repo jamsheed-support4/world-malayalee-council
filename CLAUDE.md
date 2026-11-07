@@ -53,15 +53,17 @@ reference/                original mockup export (read-only)
 - Never use labels like "to be confirmed", "pending", "sample", "TBC", "lorem ipsum".
 - No em-dashes (—) anywhere in site text.
 - No Souvenir page citations ("Souvenir p.", "verified against...").
-- Names exactly as printed in WMC sources; never translate names.
-- Name spelling, when sources disagree, in this order (details and every resolved case in `docs/name-conflicts.md`):
-  1. Facts the knowledge base explicitly marks as confirmed by WMC ("WMC confirmed", "Confirmed by WMC") win over everything.
-  2. 2026–28 roles: official poster, exactly as printed > 2026–28 lists in the mockup > `handover.json` > Souvenir.
-  3. 2024–26 and older roles: `handover.json` > Souvenir.
-  4. "Never shorten" only decides between sources at the same level: there, use the fuller form. It never overrides a higher-ranked source.
-  - Open questions are in `docs/questions-for-wmc.md`; until WMC answers, use the spelling the current site shows.
-- Never hard-code a count of records we hold. Every such count (projects, provinces, regions, conferences, photos, and any other) is computed from the data.
-- Organisation figures that WMC publishes but that we can't count from our records (for example countries "30+", total members) live in `src/content/stats.json`, each with a `source` field (`null` value and `null` source when unknown, rendered with `<NeedData />`). Components read them through the data layer (`src/lib/data/`), never by importing the file. The `source` field is for our records and is never shown with a Souvenir page number.
+- Content, names and figures follow the reference site exactly as it displays them.
+- If the same person is spelled differently in two places on the reference site, use the spelling from the 2026–28 leadership section. The cases are listed in `docs/content-inventory.md`.
+- Never translate names.
+- Only these changes to the reference content are allowed:
+  - remove em-dashes;
+  - remove Souvenir page citations;
+  - replace "TBC", "verification in progress" (English and Malayalam) and "Not on the official 2026–28 poster" with `<NeedData />`;
+  - leave out the staff tools (Enquiry Desk, Content Studio, Launch Readiness) and all test logins;
+  - compute the projects count from the data (28); the reference's hard-coded "19" label is not used.
+- Every other figure (provinces, regions, countries, conferences, years, units, members) is shown exactly as the reference site displays it. These figures live in `src/content/stats.json`, each with the value as displayed and a `source` field (`null` value renders `<NeedData />`). Components read them through the data layer (`src/lib/data/`), never by importing the file. The `source` field is never shown with a Souvenir page number.
+- `docs/name-conflicts.md` and `docs/questions-for-wmc.md` are parked and not used for the build.
 - No personal phone numbers or personal emails on the site. Only designation emails and the helpdesk.
 - Membership form is "registration of interest", not membership approval. No payment fields.
 - Leadership groupings follow the official 2026–28 poster only.

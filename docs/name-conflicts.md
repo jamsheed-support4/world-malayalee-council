@@ -1,3 +1,5 @@
+> **Parked. Not used for the build.** Names follow the reference site exactly as it displays them; see [content-inventory.md](content-inventory.md), section 2.
+
 # Name conflicts
 
 Every person or province name that is spelled more than one way across the WMC sources, where each spelling appears, and the spelling the site will use.

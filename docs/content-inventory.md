@@ -1,134 +1,162 @@
 # Content inventory
 
-What content the site has, where each piece comes from, which figures conflict between sources, and the clean-up rules `scripts/extract-content` must apply.
+What content the site has, where each piece comes from in the reference site, and the only changes the build makes to it.
 
-Last updated: 7 November 2026. File paths are relative to `reference/` unless they start with `src/` or `docs/`.
+Last updated: 7 November 2026 (reference-site approach). File paths are relative to `reference/` unless they start with `src/` or `docs/`.
+
+**Approach:** the reference website is the source of truth. Content, names and figures follow the reference site exactly as it displays them. The only changes allowed are listed in section 4.
 
 ---
 
-## 1. Figures the site shows, and where the other numbers come from
+## 1. Figures
 
-Decision 6: use what the current site shows. The other figures are listed here so they can be checked.
+Every figure is shown exactly as the reference site displays it, except the projects count, which is computed from the data.
 
-**Counts rule (CLAUDE.md):** no count of records we hold is hard-coded. Projects, provinces, regions, conferences, photos and any other such count are computed from the data.
+### Figures in `src/content/stats.json`
+These are the values the reference displays in the home page's numbers band and the About page's "at a glance" box. The `source` is the source label the reference shows next to the figure (About page), or `null` where it shows none.
 
-**Stats rule (CLAUDE.md):** organisation figures that WMC publishes but that we can't count from our records live in `src/content/stats.json`, each with a `source`:
-
-| Key | Value | Source |
-|---|---|---|
-| `countries` | "30+" | WMC 15th Biennial Global Conference Souvenir 2026, "over 30 countries" (p28; the page number stays in our records and is never shown on the site) |
-| `members` | `null` (shown as "Need data from WMC") | `null` |
-
-Components read these through the data layer, never by importing the file. Both figures are open questions for WMC (questions 26 and 27).
-
-### Provinces: **46** (used)
-| Figure | Where it comes from |
-|---|---|
-| **46** (used) | Home stat, About stat ("45 provinces plus Al Ain"), `assets/wmc-network.js` summary, `assets/wmc-finder.js` (46 records), KB §5.1. These 46 are WMC's official list of 41 plus five more: Sussex (Souvenir p33, p60, "newly inaugurated"), Al Ain (added in the mockup; `assets/seo/migration.js` says it is not on the official list), Coimbatore and Dadra and Nagar Haveli & Daman and Diu (Souvenir office-bearer pages p165, p167), and Pune (India Region report, Souvenir p33). |
-| 45 | `assets/wmc-units.js` has 45 province records (the 46 without Al Ain). The Souvenir says "45 provinces" on p17 and p21 (handover sheet 2, row 23). The handover recommended showing "45+". |
-| 43 | `assets/province-coords.json` (used by the Global Network map) has pins for 43 provinces: WMC's official list of 41 plus Coimbatore and Dadra and Nagar Haveli & Daman and Diu. Sussex, Pune and Al Ain were missing. They now take public coordinates; see "Map pins" below. |
-| 41 | WMC's official province list, `assets/provinces.pdf` (same as `uploads/List of Provinces.pdf`): America 12, Europe 8, Middle East 12, India 9. |
-| 42 | Handover sheet 2, row 23: "42 have pages/reports" in the Souvenir. |
-| "more than fifty" | Souvenir p28 ("more than fifty Provincial Councils"); this is the text of article art-1 in `assets/wmc-articles.js`. |
-
-Open item: handover sheet 2, row 18 asks WMC to "confirm Pollachi vs Coimbatore". Both are in the 46. This is question 25 in [questions-for-wmc.md](questions-for-wmc.md).
-
-#### Map pins for Sussex, Pune and Al Ain
-Public coordinates, taken from each place's Wikipedia article (title coordinates, fetched 7 November 2026):
-
-| Province | Source | Latitude, longitude | Map position (left %, top %) |
+| Key | Value as displayed | Source as displayed | Where the reference shows it |
 |---|---|---|---|
-| Al Ain | https://en.wikipedia.org/wiki/Al_Ain (24°12′27″N 55°44′41″E) | 24.20750, 55.74472 | 64.86, 41.71 |
-| Pune | https://en.wikipedia.org/wiki/Pune (18°31′16″N 73°51′19″E) | 18.52111, 73.85528 | 69.90, 45.43 |
-| Sussex | https://en.wikipedia.org/wiki/Sussex (51°N 0°E; Sussex is a county, and the article gives only whole degrees) | 51, 0 | 49.96, 24.37 |
+| `yearsOfService` | 31 | none | Home ("Years of service") |
+| `founded` | 3 July 1995 | By-Laws, Articles XVII and XXIII | About |
+| `regionalCouncils` | 6 | By-Laws, Article X §I | Home; About shows it as "Six" |
+| `provinces` | 46 | 45 provinces plus Al Ain | Home, About, Global Network summary |
+| `countries` | 30+ | WMC records | Home, About, Global Network summary |
+| `unitsInKerala` | 15+ | none | Home ("Units in Kerala") |
+| `members` | `null` → "Need data from WMC" | none | Home, Global Network summary. The Malayalam home page shows "സ്ഥിരീകരണം നടക്കുന്നു" ("verification in progress") here, which becomes `<NeedData />` (section 4). |
+| `globalConferences` | 15 | WMC records | Home; About shows it as "15 (1995–2026)" |
 
-How latitude and longitude became map positions: `province-coords.json` stores positions as percentages of the map image (`assets/world-map-gold.png`, 3200 × 1560), not as latitude and longitude. For each new pin, the map position was fitted from the nearest existing pins: Gulf pins for Al Ain, south and west India pins for Pune, and Ireland, Belfast and Frankfurt pins for Sussex. The fit reproduces the existing pins to within 0.03 points in the Gulf and India and 0.23 points in Europe.
+Components read these through the data layer, never by importing the file. Different wording on different pages ("6" / "Six") belongs in the message files, not in `stats.json`.
 
-Check: the home-page map in `WMC Landing Page.dc.html` already had its own pins for these three (Al Ain 64.86/41.72, Pune 69.92/45.44, Sussex 49.93/24.41). The new positions match them to within 0.05 points.
+Not displayed, so not used: `GLANCE_EN` in `WMC Landing Page.dc.html` lists "Provinces worldwide 47", but no template on the reference renders that list.
 
-### Countries: **30+** (used)
-| Figure | Where it comes from |
-|---|---|
-| **30+** (used) | Home stat and the "Our global presence" text ("over 30 countries"), About stat, `assets/wmc-network.js` summary, KB §5.1. Souvenir p28: "over 30 countries" (handover sheet 2, row 22, which recommends keeping 30+). |
-| 50+ | `WMC Landing Page.dc.html` meta description, `og:description` and `twitter:description` (lines 266, 275, 285); `assets/seo/pages.js` descriptions for `/` and `/global-network`. The figure comes from the founder's article, Souvenir p41 ("more than 50 countries"), which is article art-2 in `assets/wmc-articles.js`. |
-| 45+ | History page and KB §5.1: "delegates from 45+ countries" at Trivandrum 2024. This counts delegates, not member countries, so it is a different fact and stays. |
-| 53 | `worldmalayaleecouncilglobal.com`, an unverified site (`assets/seo/migration.js`). Not used. |
+### Projects: computed, 28
+The Impact page lists 28 project records (`P` in `WMC Impact.dc.html`) across 8 themes and shows "All projects 28", counted from the data. The home mega-menu label "Eight themes, 19 projects" is hard-coded and isn't used; wherever the site shows a project count, it is computed from the project data.
 
-Action: "30+" is a stated figure, not a computed count. It comes from `src/content/stats.json` (decided 7 November 2026). The new SEO descriptions can use it through the data layer. The article texts keep "more than 50" and "more than fifty" because they are the authors' words.
-
-For reference: the province data covers 10 countries (United States, Canada, Germany, United Kingdom, Ireland, United Arab Emirates, Bahrain, Saudi Arabia, Oman, India). That is a different fact, "countries with a province", and is not shown as the country figure.
-
-### Projects: **all 28, in 8 themes** (decided 7 November 2026)
-| Figure | Where it comes from |
-|---|---|
-| **28** (used) | `WMC Impact.dc.html` `P` array: 28 project records across the 8 themes. The Impact page displays "All projects 28" (counted from the data). Handover sheet 15 also has 28 rows, but it groups them differently (for example, hospital work is split into two rows). |
-| 19 | Only a fixed label: the home mega-menu "Eight themes, 19 projects" (`WMC Landing Page.dc.html` line 380) and KB §2.2 and §4.7. No list of 19 projects exists in any file. **The label is removed.** Where the menu shows a count, it is computed from the project data. |
-| 13 | `assets/impact-p1.json`: an early subset of the Impact records. |
-| 6 | Projects with a full detail page in the mockup (`DETAIL`: karunya, altius, mangalyam, poonthura, ihmf, sharjah). |
-| 5 | Home page "Impact and flagship projects" list (`PROJECTS` in `WMC Landing Page.dc.html`). |
-
-<details><summary>The 28 records in the Impact page</summary>
+<details><summary>The 28 project records</summary>
 
 karunya (Karunya Bhavanam), north-texas-house (Sponsored houses), wayanad (Wayanad Rehabilitation Fund), tsunami (Tsunami rebuild, Alappad), mangalyam (Mangalyam mass wedding), marriage-aid, heart (Paediatric heart surgeries), hospitals (Government hospital upgrades), cancer-rooms (Kozhikode Cancer Hospital rooms), medical-aid, ihmf (International Health & Medical Forum), mobile-hospital, poonthura, mushroom, livelihood (Sewing machines and livelihood distributions), womens-aid (Global Women's Forum aid), navakerala, scholarships, school-support, altius, ramadan (Desert Ramadan grocery kits), stranded (Stranded NRIs flown home), welfare-other, heritage (Malayalee Arts and Cultural Heritage), go-green, harithajeevanam, diaspora (Diaspora support abroad), sharjah (Sharjah Province programme).
 </details>
 
-### Other figures (no conflict to resolve; recorded for completeness)
-| Figure | Site shows | Other sources |
-|---|---|---|
-| Regional Councils | 6 | All sources agree. |
-| Units in Kerala | 20 (KB §5.1: 20 named) | Souvenir says "over 15". |
-| Members | "Need data from WMC" (`stats.json`, `members: null`) | Only partial counts: Ajman 92, Riyadh 52, RAK about 120 families (KB §5.1). |
-| Global conferences | 15 | All sources agree (handover sheet 7). |
+### Other figures in text
+- **SEO descriptions** (`<meta name="description">`, Open Graph, Twitter, and `assets/seo/pages.js`) say "more than 50 countries". They are kept as the reference has them, apart from removing em-dashes.
+- **Article texts** keep their own figures ("more than 50", "more than fifty"), because they are the authors' words.
+- **History:** "delegates from 45+ countries" at Trivandrum 2024 is kept as displayed.
+
+### Map pins
+Pin positions are taken from the reference as it displays them:
+- **Home page map:** the pins written into `WMC Landing Page.dc.html` (`data-cdot`, positions as left/top percentages). This includes Sussex (49.93, 24.41), Pune (69.92, 45.44) and Al Ain (64.86, 41.72).
+- **Global Network map:** `assets/province-coords.json` (43 provinces). The reference has no pins for Sussex, Pune and Al Ain on this map, and that stays as it is.
+
+The Wikipedia coordinates worked out earlier are no longer used.
 
 ---
 
-## 2. Content types and their sources
+## 2. Name spellings
+
+Names are used exactly as the reference site displays them. When the reference shows **the same person** spelled differently in two places, the spelling from the **2026–28 leadership section** is used everywhere.
+
+What counts as the "2026–28 leadership section": the Global Council 2026–28 (home page and Governance), and the 2026–28 committees on the Global Network page (regional committees, the Kerala Council, province presidents and province committees).
+
+What counts as "the same person": the reference itself treats the two spellings as one person. It either uses one photo for both (its photo lookups map both spellings to one file), or shows the same post in the same body in both terms. Where the reference doesn't show that, each place keeps the spelling it displays.
+
+### A. Same person, spelled the 2026–28 way everywhere
+| Use (2026–28 leadership section) | Other spellings the reference displays (replaced) | Evidence it's one person |
+|---|---|---|
+| Johnson Thalachelloor | Johnson Thalachellor (America Region 2024–26 committee) | America Region President 2024–26 is shown both ways (Impact and Global Network use the 2026–28 spelling) |
+| Dr. Jimmy Lonappan Moyalan | Dr Jimmy Lonappan Moyalan (activity text) | Same International Health & Medical Forum role shown both ways |
+| Dr. Jero Varghese | Dr Jero Varghese (Middle East 2024–26 committee) | Middle East Region Secretary 2024–26 shown both ways |
+| Prof. Lalitha Mathew | Prof. Dr. Lalitha Mathew (Forums, Governance past leadership, home page, Resources) | Same photo |
+| Prof. Sam Mannikarottu | Sam Luke Mannikarottu (Impact, mass wedding project) | New York Province President shown both ways |
+| Sasikumar Nair | Sasikumar R Nair (Governance past leadership, home page, Resources) | Same photo |
+| Jithin Aravindakshan | Jithin Aravindhakshan (activity text) | The activity text names him as elected to the global committee |
+| Jolly M Padayattil | Jolly M. Padayattil; Jolly Padayattil (Events, Forums, Impact, home page) | Europe Region President 2024–26 shown both ways |
+| Johny Kunnumpuram | Johnny Kunnumpuram (America Region 2024–26 committee) | America Region Vice President (Admin) 2024–26 shown both ways |
+| Adv. K.V. Sabu | Adv KV Sabu (India Region 2024–26) | Same post in both terms |
+| Adv. M.G. Sreejith | Adv MG Sreejith (India Region 2024–26) | Same post in both terms |
+| Dr. R.K. Nair | R.K Nair; Dr. R. K. Nair (India Region 2024–26) | Same photo, same post |
+| Ginnymon Thomas | Ginnymon V Thomas; Ginnymon V. Thomas (India Region 2024–26) | Same post in both terms |
+| Adv. Charles T. David | Adv. Charles T David (India Region report text) | Same post (Associate Secretary 2026–28) |
+| K.V. Shaji | K.V Shaji; KV Shaji; KV.Shaji (Central Kerala 2024–26) | Same photo |
+| Prasad Kuzhikkala | Prasad Kuzhikala (Kerala Council 2024–26, Resources) | Same photo |
+| Dr. Sankar Iyer | Dr. Shankar Iyer; Shankar Iyer (India Region news text, activity text) | Same photo |
+| Adv. Asha Paul | Adv Asha Paul (Kerala Council 2024–26) | Same post in both terms |
+| Ancy Thalachalloor | Ancy Thalachelloor (Governance Dallas committee, North Texas 2024–26) | Same photo |
+| Prof. Dr. Benesh Joseph | Benesh Joseph | Same photo |
+| Sibin Abraham | Sibin K Abraham (Cork Ireland 2024–26) | Same photo |
+| Benoy Kurien Joseph | Benoy Joseph (Alberta 2024–26) | Same post (Alberta President) |
+| Jacob Ephrem | Jacob-Ephrem (California 2024–26) | Same post (California President) |
+| Jinu Jacob | Jinu M Jacob (Mumbai 2024–26) | Same post (Mumbai President) |
+| Casius C. Issac | Casius (Delhi 2024–26) | Same post (Delhi President) |
+| Denson | Denson Chacko (Jeddah 2024–26) | Same post (Jeddah President) |
+| Swapnalekha | Swapna Lekha KT (North Kerala 2024–26) | Same post (North Kerala President) |
+| Kesavan V | V Kesavan (North Central Kerala 2024–26) | Same post |
+| K.A. Varghese | K. A. Varghese (Mysuru 2024–26) | Same post |
+| K.N. Sasikumar | Sasikumar N (South Kerala 2024–26) | Same post |
+
+Running text (news items, activity lines) keeps its own titles: for example, "Asha Paul" in an attendee list stays without "Adv.". Only the spelling of the name itself is aligned.
+
+### B. Kept exactly as displayed in each place
+The reference doesn't show these as one person, or none of the spellings is in a 2026–28 leadership section:
+- **Two spellings inside the 2026–28 sections themselves:** A.M. Shareef (province president card) and A.M. Shareef Anchal (committee list). Both are 2026–28 and share a photo, so the rule can't choose; each place keeps what it shows.
+- **Different posts, not shown as one person:** Gregory Medayil (Global Council 2026–28) / Joseph Gregory Medayil (Governance past leadership 2024–26, Resources); Smitha Sony / Smithamol G. Thomas; Saji B Pulimoottil (Houston 2026–28) / Saji B. Pulimoottil and Saji Pulimmottil (America Region 2024–26); Lidheshraj Thomas / Lidheeshraj Thomas; Babu Thomas Thottapillil / Babu Thottapilly; Shybu Joseph / Shybu Joseph Kattikatt / Shybu Joseph Kattikkattu; Jayakumar Balakrishna / Jayakumar Balakrishnan; Reshma Puthen / Reshma Puthan; Jose Kumbiluvelil / Jose Kumpiluvelil; Anil Thalavady / Anil Thalavadi; Babu Thangalathil / Babu Thanglathil.
+- **Running text that names no post:** Shalini Binoy (activity text; the Global Council shows Salini Binoy); Dr. P.B. Boss and Dr. P.B. Bose (attendee lists and news text; the Global Council shows Dr. P. B. Boss).
+- **No 2026–28 entry:** Raju Kunnakkatt / Kunnakkattu / Kunnakattu; Jose Puthusery / Puthussery; George Joseph Choorapoykayil / George Choorapoykayil; Dileep Ravuthar Thamarakkulam / Dileep Ravuthar; Alice Manchery / Mancherry; Chinu / Chinnu Padayattil; Gopala Pillai / Gopal Pillai; Sooraj Lal T.S. / Sooraj Lal.
+- **Authored articles** (`wmc-articles.js`) are never changed, so for example "N.K. Seshan" and "E.C.G. Sudarsan" stay in article text, while About and Governance show "Dr. T.N. Seshan IAS" and "E.C.G. Sudarshan" as the reference does.
+
+Background research on all of these (sources outside the reference site) is in [name-conflicts.md](name-conflicts.md), which is parked.
+
+---
+
+## 3. Content types and where they come from
 
 `src/content/` will be built from these. Each type gets a Zod schema in `src/lib/schemas/`.
 
 | Content type | Records | Source in `reference/` |
 |---|---|---|
-| Person + Role (Global Council 2026–28) | 17 per KB §5.2 (16 per handover sheet 3, see [name-conflicts.md](name-conflicts.md)) | `WMC Landing Page.dc.html` (`PRINCIPAL`, `EXECUTIVE`, `FORUM_HEADS`), `WMC Governance.dc.html`, KB §5.2. `HONORARY` is **not** ported as a Global Council group (audit item 4). |
-| Roles: past global terms | 17 (2024–26) plus past Chairs and Presidents | `WMC Governance.dc.html`; handover sheets 4 and 5 |
-| Roles: regional committees 2026–28 and 2024–26 | 4 regions + Kerala Council | `WMC Global Network.dc.html`; KB §5.3; `assets/wmc-units.js` (`ob`) |
-| Roles: province presidents 2026–28, past committees | 46 provinces | `WMC Global Network.dc.html` (`PRES2628` and committees); `assets/wmc-units.js`; handover sheets 11 and 12 |
-| Dallas 2026 committee | 22 roles | `WMC Governance.dc.html`; handover sheet 9 |
+| Person + Role (Global Council 2026–28) | 17 (as displayed: 4 principal, 9 executive, 4 forum office bearers) | `WMC Landing Page.dc.html` (`PRINCIPAL`, `EXECUTIVE`, `FORUM_HEADS`), `WMC Governance.dc.html`. `HONORARY` is not rendered on the reference, so it isn't used. |
+| Roles: past global terms | 2024–26 Council plus past Chairs and Presidents | `WMC Governance.dc.html` |
+| Roles: regional committees 2026–28 and 2024–26 | 4 regions + Kerala Council | `WMC Global Network.dc.html` (`REG2628`, `IND2628`, `kcCards`, `FORMER2426`); `assets/wmc-units.js` (`ob`) |
+| Roles: province presidents 2026–28, committees, previous term | 46 provinces | `WMC Global Network.dc.html` (`PRES2628`, `FULL2628`); `assets/wmc-units.js` |
+| Dallas 2026 committee | 22 roles | `WMC Governance.dc.html` |
 | Region | 6 | `assets/wmc-network.js` (`REG`) |
-| Province | 46 | `assets/wmc-finder.js` + `assets/wmc-units.js` (activities, status) + `assets/province-coords.json` (map pins) |
-| Forum | 9 forums + IWCC affiliate | `WMC Forums.dc.html` (`F`); handover sheet 10; `assets/_forums.txt` |
+| Province | 46 | `assets/wmc-finder.js` + `assets/wmc-units.js` (activities, status) |
+| Map pins | home map pins; 43 Global Network pins | `WMC Landing Page.dc.html` (`data-cdot`); `assets/province-coords.json` |
+| Forum | 9 forums + IWCC affiliate | `WMC Forums.dc.html` (`F`) |
 | Project + Theme | 28 records, 8 themes | `WMC Impact.dc.html` (`P`, `THEMES`, `DETAIL`) |
-| News item | 15 | `WMC News.dc.html` (`SAMPLE_NEWS`). The variable is called "sample" but the items are real, sourced news; the word "sample" must not appear on the site. |
+| News item | 15 | `WMC News.dc.html` (`SAMPLE_NEWS`). The variable is called "sample" but the items are real; the word "sample" doesn't appear on the site. |
 | Press coverage | online, social, print lists | `WMC News.dc.html` (`PRESS_ONLINE`, `PRESS_SOCIAL`, `PRESS_PRINT`) |
 | Milestone | 15 dated + undated list | `WMC History.dc.html` (`M`, `UNDATED`) |
-| Conference | 15 | `WMC History.dc.html` (`CONF`); handover sheet 7 |
+| Conference | 15 | `WMC History.dc.html` (`CONF`) |
 | Anniversary archive | | `WMC History.dc.html` (`ANNIV`) |
 | Event | 1 (Dallas 2026, past) | `WMC Events.dc.html` (`SAMPLES`) |
-| Gallery album / photo | 143+ photos | `WMC Resources.dc.html` (`ALBUMS`, `GX`), `assets/gallery/*` |
+| Gallery album / photo | as displayed | `WMC Resources.dc.html` (`ALBUMS`, `GX`), `assets/gallery/*` |
 | Video | 2 YouTube | `WMC Resources.dc.html` (`YT`) |
 | Publication | Souvenir 2026 + others | `WMC Resources.dc.html`; Souvenir PDF hosted on R2 |
 | Article | 23 (8 English, 15 Malayalam) | `assets/wmc-articles.js` |
 | By-Laws | 23 articles | `assets/bylaws-data.js`; PDF `assets/WMC-By-Laws.pdf` |
 | FAQ | 16 Q&A in 6 groups | `WMC Contact.dc.html` |
-| Legal page text | 4 policies | `WMC Legal.dc.html` (drafts; final text is "Need data from WMC") |
+| Legal page text | 4 policies | `WMC Legal.dc.html` (as displayed) |
+| Stats | 8 figures | `src/content/stats.json` (section 1) |
 | Form reference data | countries, dial codes, states | `assets/wmc-geo.js`, `assets/wmc-geo-states.js` |
 | Enquiry topics and office routing | 7 topics, 13 offices | `assets/wmc-store.js` (`TOPICS`, `OWNERS`, `officeFor`). Only the data is ported, not the browser-storage logic. |
-| UI strings (Malayalam) | about 1,050 | `assets/wmc-ml-dict.js`, `assets/wmc-ml-nav.js` → `src/messages/ml.json` (needs native review) |
+| UI strings (Malayalam) | about 1,050 | `assets/wmc-ml-dict.js`, `assets/wmc-ml-nav.js` → `src/messages/ml.json` |
 
 ---
 
-## 3. Clean-up rules for `scripts/extract-content`
+## 4. The only changes the build makes (`scripts/extract-content`)
 
-The script applies these while copying content out of `reference/`. `reference/` itself is never edited. Each rule should log what it changed, so the result can be reviewed.
+The script copies content out of `reference/` and makes only these changes. `reference/` itself is never edited. Each change is logged so the result can be reviewed.
 
-1. **Remove Souvenir page citations.** Drop these fields entirely: `src` on Impact projects (all 28 hold values like `"PDF p.35, p.189"`), `src` on the 6 project detail pages, and the page column on news items (`'p193'` etc.). In free text, remove patterns such as `Souvenir p.`, `PDF p.`, `(p32)`, `p42–45` and "verified against…". The content itself stays.
-2. **Replace "TBC" with `null`**, which renders as `<NeedData />`. Known case: the Events page uses `'TBC'` as the month label when a date is missing (`WMC Events.dc.html`). The same goes for the handover's "Pending confirmation" term years (handover sheet 5) and any "to be confirmed", "pending" or "sample" placeholder: `null`.
-3. **Delete "verification in progress" strings.** Known cases are in `WMC Landing Page.dc.html`'s Malayalam dictionary: "Amount raised and homes delivered: verification in progress", "Cohort numbers: …", "Villages adopted: …", "Households covered: …", "Surgeries and year: …", and the old impact intro "…shown as verification in progress until confirmed". Delete both the English and the Malayalam entries.
-4. **Delete the label "Not on the official 2026–28 poster"** (Chief NEC card, `WMC Governance.dc.html`). Only the label is deleted. Whether the Chief NEC card (James John) belongs on that page under "groupings follow the official poster only" is a separate question for WMC.
-5. **Remove editorial guesses.** The India territory text in `assets/wmc-network.js` adds `["Mali" as printed in the By-Laws; probably Maldives.]`. Keep "Mali" as printed and drop the bracketed guess.
-6. **Remove demo values.** For example, the no-results search default `'karunya 1994'` in `WMC Legal.dc.html`, and the example.com demo users in `assets/wmc-store.js`.
-7. **Normalise names** to the "Use" column in [name-conflicts.md](name-conflicts.md). Names waiting for WMC keep the spelling the current site shows until WMC answers. Article text is never changed.
-8. **Remove hard-coded counts** from the copied text, such as the menu label "Eight themes, 19 projects" and the stat values "46" and "6". The page computes them from the data instead (counts rule). "30+" countries and the members figure come from `src/content/stats.json` (stats rule).
-9. **Replace em-dashes (—).** Only punctuation changes; the words stay. En-dashes in ranges (2026–28, 21–24 August) are not em-dashes and stay. Every em-dash in site text:
+1. **Remove Souvenir page citations.** Drop `src` on the Impact projects (all 28 hold values like `"PDF p.35, p.189"`) and on the 6 project detail pages, and the page column on news items (`'p193'` etc.). In text, remove patterns such as `Souvenir p.`, `PDF p.`, `(p32)` and "verified against…". The content itself stays.
+2. **Replace with `<NeedData />`:**
+   - "TBC": the Events page's month label when a date is missing (`WMC Events.dc.html`);
+   - "verification in progress", in English and Malayalam ("സ്ഥിരീകരണം നടക്കുന്നു"): for example the Malayalam members figure on the home page, and the project-figure lines in the home page's Malayalam strings;
+   - "Not on the official 2026–28 poster": the note on the Chief NEC card (`WMC Governance.dc.html`). The card itself stays as the reference shows it.
+3. **Leave out the staff tools and test logins:** Enquiry Desk, Content Studio, Launch Readiness, the Member login placeholder, staff links in the top bar and footer, the test accounts, and the demo users in `assets/wmc-store.js`.
+4. **Compute the projects count** from the data (28). The hard-coded "19" isn't used.
+5. **Align spellings of the same person** to the 2026–28 leadership section (section 2A).
+6. **Replace em-dashes (—).** Only punctuation changes; the words stay. En-dashes in ranges (2026–28, 21–24 August) are not em-dashes and stay. Every em-dash in the reference's text:
 
 | Where | Text around it | Replace with |
 |---|---|---|
@@ -144,16 +172,18 @@ The script applies these while copying content out of `reference/`. `reference/`
 | `WMC Landing Page.dc.html` (Malayalam UI, `projectsSub`) | "…യുവനേതൃത്വം വരെ — WMC-യുടെ പ്രധാന പദ്ധതികൾ" | `: ` |
 | `WMC Landing Page.dc.html` (Malayalam UI) | "…ലോകമെമ്പാടും നയിക്കുന്നു — ദിശ നിശ്ചയ…" | `, ` |
 | `WMC Get Involved.dc.html` (Malayalam UI, `provinceHelp`) | "…പ്രവിശ്യ തിരഞ്ഞെടുക്കുക — അടുത്തുള്ളതോ…" | `, ` |
-| `assets/seo/pages.js` (all SEO titles) | "World Malayalee Council — One community…" etc. | The titles are rewritten for the new site with ` \| ` or `: ` as separators |
+| `assets/seo/pages.js` and the page `<title>` | "World Malayalee Council — One community, beyond borders" and the other titles | ` \| ` or `: ` as the separator; the words stay |
 
-The Malayalam replacements should be checked during the native-language review already planned for the Malayalam strings (KB §8.2). As a final check, the build should fail if any `—` remains in `src/content/` or `src/messages/`.
+The build should fail if any `—` remains in `src/content/` or `src/messages/`.
+
+Everything else (editorial notes, demo search text, figures in text, wording) stays exactly as the reference displays it.
 
 ---
 
-## 4. Forms (decision 3)
+## 5. Forms
 
-- Every form shows a reference `WMC-ENQ-2026-XXXXXX` made in the browser: six random characters, not a sequence. The mockup used digits only; keep digits unless told otherwise. The reference is included in the payload sent through `src/lib/forms/submit.ts`.
+Phase 1 has no backend, so forms work as decided earlier:
+- Every form shows a reference `WMC-ENQ-2026-XXXXXX` made in the browser: six random digits, not a sequence. The reference is included in the payload sent through `src/lib/forms/submit.ts`.
 - The membership form says it is a registration of interest, not membership approval. No payment fields.
-- Newsletter sign-up goes through the same adapter, with a required consent checkbox. No double opt-in in Phase 1.
-- Unsubscribe also goes through the same adapter (approved 7 November 2026).
+- Newsletter sign-up and unsubscribe go through the same adapter, with a consent checkbox on sign-up. No double opt-in in Phase 1.
 - Track my enquiry is hidden in Phase 1 (see [route-map.md](route-map.md)).

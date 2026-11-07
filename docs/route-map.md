@@ -9,7 +9,7 @@ Last updated: 7 November 2026. Source: [audit.md](audit.md) part (a), plus the d
 - **Canonical** paths are the English URLs. Every canonical path also exists in Malayalam under `/ml` (for example `/ml/governance/leadership`). `/` is English and `/ml` is Malayalam.
 - **Path redirects** (old site and path variants) go in `public/_redirects` as 301s. Cloudflare Pages reads this file in a static export. Each one is also added with the `/ml` prefix wherever the target has a Malayalam version.
 - **Hash redirects** can't be done on the server, because browsers never send the hash. They go in `src/lib/legacy-hash-map.ts`. The home page (`/` and `/ml`) reads `location.hash` on load and calls `location.replace()` with the mapped path, keeping the language of the page it is on.
-- `[slug]` values are listed in the tables near the end. If a name in [name-conflicts.md](name-conflicts.md) changes after WMC replies, the slug changes too and the old slug gets a 301.
+- `[slug]` values are listed in the tables near the end.
 
 ---
 
@@ -317,7 +317,7 @@ Kerala Council provinces live under `india`, the same as the other India provinc
 | middle-east | Abu Dhabi `abu-dhabi` · Al Ain `al-ain` · Dubai `dubai` · Sharjah `sharjah` · Ajman `ajman` · Umm Al Quwain `umm-al-quwain` · Fujairah `fujairah` · Ras Al Khaimah `ras-al-khaimah` · Bahrain `bahrain` · Oman `oman` · Riyadh `riyadh` · Jeddah `jeddah` · Dammam `dammam` |
 | india | South Kerala `south-kerala` · Central Kerala `central-kerala` · North Central Kerala `north-central-kerala` · North Kerala `north-kerala` · Delhi `delhi` · Bangalore `bangalore` · Mumbai `mumbai` · Mysuru `mysuru` · Coimbatore `coimbatore` · Dadra and Nagar Haveli & Daman and Diu `dadra-and-nagar-haveli-and-daman-and-diu` · Pollachi `pollachi` · Pune `pune` |
 
-Five province names are waiting for WMC (question 23 in [questions-for-wmc.md](questions-for-wmc.md): Alberta, UK North West, Cork Ireland, Mysuru, North Central Kerala). The slugs above use the current spellings. If WMC picks the other spelling, change the slug and add a 301 from the old one.
+Province names and slugs follow the names the reference site displays. If a name ever changes, change the slug and add a 301 from the old one.
 
 ### C. Forums
 | Forum | Slug | Old hash key |

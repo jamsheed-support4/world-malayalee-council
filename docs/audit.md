@@ -39,6 +39,19 @@ Audit date: 7 November 2026. Below the decisions, the report is kept as original
     As a result: Prof. Lalitha Mathew, Gregory Medayil and Sasikumar Nair follow the poster, and Dr. T.N. Seshan IAS stands.
 17. **Stats rule:** "30+" countries is a stated figure, not a computed count. Organisation figures WMC publishes live in `src/content/stats.json` with a `source`, and are read through the data layer. The counts rule applies only to counts of records we hold.
 
+## Change of approach (7 November 2026)
+
+This replaces decisions 5, 6, 10, 11, 12, 13 and 16, and the content parts of decision 7.
+
+18. **The reference website is the source of truth.** It is rebuilt as it is. Content, names and figures follow the reference site exactly as it displays them.
+19. **Same person spelled differently** in two places on the reference: use the spelling from the 2026–28 leadership section. The cases are listed in [content-inventory.md](content-inventory.md), section 2.
+20. **Only these changes are allowed:** remove em-dashes; remove Souvenir page citations; replace "TBC", "verification in progress" and "Not on the official 2026–28 poster" with `<NeedData />`; leave out the staff tools and test logins; compute the projects count from the data (28).
+21. **Figures:** `src/content/stats.json` holds the figures exactly as the reference displays them (years 31, Regional Councils 6, provinces 46, countries 30+, Units in Kerala 15+, members "Need data from WMC", conferences 15).
+22. **Map pins** come from the reference as displayed. The Wikipedia coordinates are no longer used.
+23. [name-conflicts.md](name-conflicts.md) and [questions-for-wmc.md](questions-for-wmc.md) are parked: kept for reference, not used for the build.
+
+Unchanged: the route map and redirects (decisions 1 and 2), the Phase 1 form handling (decision 3, including Track my enquiry hidden and unsubscribe through the adapter), and the editor setting (decision 15).
+
 ---
 
 ## (a) Hash routes and new paths
