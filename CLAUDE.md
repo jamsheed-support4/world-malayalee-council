@@ -2,7 +2,7 @@
 
 Production rebuild of the World Malayalee Council (WMC) website.
 The original Claude Design mockup lives in `reference/` (read-only). It is the source of truth for design, content and behaviour.
-Full background: `reference/WMC_Project_Knowledge_Base.md`. Read it before starting any new section.
+Full background: `reference/WMC Project Knowledge Base.md`. Read it before starting any new section.
 
 ## Scope (Phase 1 = frontend only)
 - Rebuild all PUBLIC pages from the mockup in Next.js. Keep the design; improve responsiveness, speed, accessibility and SEO.
