@@ -50,6 +50,9 @@ This replaces decisions 5, 6, 10, 11, 12, 13 and 16, and the content parts of de
 22. **Map pins** come from the reference as displayed. The Wikipedia coordinates are no longer used.
 23. [name-conflicts.md](name-conflicts.md) and [questions-for-wmc.md](questions-for-wmc.md) are parked: kept for reference, not used for the build.
 
+24. **Approved readings:** Joseph Gregory Medayil and both A.M. Shareef spellings stay as displayed; Units in Kerala 15+; 46 provinces; no Global Network map pins for Sussex, Pune and Al Ain.
+25. **Prototype leftovers are removed** (added to the allowed changes in CLAUDE.md): the "probably Maldives" note goes from the territory text, the no-results page shows the visitor's own search term instead of "karunya 1994", and the SEO descriptions say "30+ countries" to match the pages.
+
 Unchanged: the route map and redirects (decisions 1 and 2), the Phase 1 form handling (decision 3, including Track my enquiry hidden and unsubscribe through the adapter), and the editor setting (decision 15).
 
 ---

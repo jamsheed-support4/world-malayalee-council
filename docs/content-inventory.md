@@ -39,7 +39,7 @@ karunya (Karunya Bhavanam), north-texas-house (Sponsored houses), wayanad (Wayan
 </details>
 
 ### Other figures in text
-- **SEO descriptions** (`<meta name="description">`, Open Graph, Twitter, and `assets/seo/pages.js`) say "more than 50 countries". They are kept as the reference has them, apart from removing em-dashes.
+- **SEO descriptions** (`<meta name="description">`, Open Graph, Twitter, and `assets/seo/pages.js` for `/` and `/global-network`) say "more than 50 countries". They are changed to "30+ countries" so they match what the pages show (section 4, change 7).
 - **Article texts** keep their own figures ("more than 50", "more than fifty"), because they are the authors' words.
 - **History:** "delegates from 45+ countries" at Trivandrum 2024 is kept as displayed.
 
@@ -176,7 +176,12 @@ The script copies content out of `reference/` and makes only these changes. `ref
 
 The build should fail if any `—` remains in `src/content/` or `src/messages/`.
 
-Everything else (editorial notes, demo search text, figures in text, wording) stays exactly as the reference displays it.
+7. **Remove designer notes, guesses and demo text left over from the prototype; SEO text must match what the page shows.** Known cases:
+   - **Region territory (India):** `assets/wmc-network.js` adds `[“Mali” as printed in the By-Laws; probably Maldives.]` after the territory list. The bracketed note is removed and only the confirmed territory is shown, as the By-Laws print it: "India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan."
+   - **No-results page:** the reference fills in the demo term "karunya 1994" (`WMC Legal.dc.html`). The site shows the visitor's actual search term from `/search?q=`.
+   - **SEO descriptions:** "more than 50 countries" becomes "30+ countries" in the home and Global Network descriptions (meta description, Open Graph, Twitter), matching the figure the pages show.
+
+Everything else (wording, figures in page text) stays exactly as the reference displays it.
 
 ---
 

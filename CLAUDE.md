@@ -61,7 +61,8 @@ reference/                original mockup export (read-only)
   - remove Souvenir page citations;
   - replace "TBC", "verification in progress" (English and Malayalam) and "Not on the official 2026–28 poster" with `<NeedData />`;
   - leave out the staff tools (Enquiry Desk, Content Studio, Launch Readiness) and all test logins;
-  - compute the projects count from the data (28); the reference's hard-coded "19" label is not used.
+  - compute the projects count from the data (28); the reference's hard-coded "19" label is not used;
+  - remove designer notes, guesses and demo text left over from the prototype. SEO text must match what the page shows.
 - Every other figure (provinces, regions, countries, conferences, years, units, members) is shown exactly as the reference site displays it. These figures live in `src/content/stats.json`, each with the value as displayed and a `source` field (`null` value renders `<NeedData />`). Components read them through the data layer (`src/lib/data/`), never by importing the file. The `source` field is never shown with a Souvenir page number.
 - `docs/name-conflicts.md` and `docs/questions-for-wmc.md` are parked and not used for the build.
 - No personal phone numbers or personal emails on the site. Only designation emails and the helpdesk.
