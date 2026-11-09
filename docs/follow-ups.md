@@ -22,54 +22,54 @@ Added 9 November 2026. Status: **Photo removed until WMC confirms; restore if th
 
 ---
 
-## 2. Route map and inventory: news is 25 items, not 15
+## 2. Event pages: build all 15
 
-Added 9 November 2026 (batch 2). Status: **docs to update before the News pages are built.**
+Added 9 November 2026 (batch 2). Status: **do when building the Events pages.**
 
-- The News page is embedded in the home page. The home page loads its own `NEWS` list (25 items, `WMC Landing Page.dc.html`) into the CMS store, and the News page then shows those items and hides its own `SAMPLE_NEWS` (15). Project decision, 9 November 2026: `src/content/news.json` holds the 25 items the page shows.
-- `docs/route-map.md` table F and `docs/content-inventory.md` §3 ("News item: 15") were written from `SAMPLE_NEWS`. Table F needs the 25 paths from `news.json` (`/news/<year>/<slug>`).
-- Old hashes `#media-article-n1` … `n15`: each news item's `legacyId` names the old id with the same story (n15, n14, n13, n11, n9, n8, n7, n6, n2, n1). n12, n10, n5, n4 and n3 have no displayed item, so they go to `/news`.
-- On the News page every item shows type "Announcement" and no forum (that is how the CMS copy is shown), so the type and forum filters match nothing else. Decide at page build whether to keep the filters.
+- Every event in `src/content/events.json` gets its own page at `/events/<slug>` (15 pages, route-map table I), in English and Malayalam. Old hashes `#ev-page-<id>` go to the same slug.
 
-## 3. Route map and inventory: events and project detail pages
+## 3. News page filters: show only filters with more than one option
 
-Added 9 November 2026 (batch 2). Status: **docs to update.**
+Added 9 November 2026 (batch 2). Status: **do when building the News page.**
 
-- **Events:** the Events page lists 15 events and links each one to its own page (`#ev-page-<id>`). `docs/route-map.md` says only `dallas-2026` has an event page, and inventory §3 says "Event: 1". `src/content/events.json` has all 15; route-map `/events/[slug]` and the `#ev-page-<id>` row need the 15 slugs.
-- **Project detail pages:** the reference has 7 (`DETAIL` in `WMC Impact.dc.html`), not 6. Route-map table E leaves out `womens-aid` (Global Women's Forum aid). It was given the slug `global-womens-forum-aid`; add it to table E and the hash map.
+- On the reference every displayed news item has type "Announcement" and no forum, so the type and forum filters have only one real option today. Show a filter only when the data gives it more than one option (count from the data, not a fixed list). Today that leaves the region filter.
 
-## 4. Events: upcoming and past are decided at build time
+## 4. Upcoming and past events: daily automatic rebuild
 
-Added 9 November 2026 (batch 2). Status: **open.**
+Added 9 November 2026 (batch 2). Status: **plan; decide the details when building the Events page.**
 
 - The reference splits events by comparing the end date with today. In a static export, "today" is the build date (`getUpcomingEvents` / `getPastEvents` in `src/lib/data/events.ts`). On 9 November 2026 all 15 events are past and none are upcoming.
-- The site needs a rebuild when an event ends (or a scheduled rebuild).
+- Plan a daily automatic rebuild (for example a scheduled Cloudflare Pages deploy hook) so an event moves to "Past" the day after it ends. Decide the schedule and mechanism when the Events page is built.
 
-## 5. People named in batch 2 text that were not linked
+## 5. "Kurian A": not linked
 
-Added 9 November 2026 (batch 2). Status: **question for WMC / review.**
+Added 9 November 2026 (batch 2). Status: **question for WMC.**
 
-Batch 2 links a name in text to a person only on an exact spelling match (see "person link" in `docs/extraction-log.md`). These close spellings were not linked:
-- "Dr. P.B. Boss" (Kochi 2026 event, India Region news item, press clippings p05 and p07) and the Global Council's "Dr. P. B. Boss". Inventory §2B keeps them as displayed; linking them is a separate question.
-- "Kurian Anjilimoottil" (AI seminar keynote: event and news item) and the person "Kurian A" in the organisation data. Possibly the same person.
+- The AI seminar (event `ai-seminar-2025` and its news item) names "Kurian Anjilimoottil" as keynote speaker. The organisation data has a person "Kurian A". They may be the same person, but the spelling isn't an exact match, so the records are not linked.
+- Question for WMC: "Is Kurian A the same person as Kurian Anjilimoottil?" If yes, add the alias in `TEXT_ALIASES` in `scripts/extract/records.ts` and run `pnpm extract`.
 
-## 6. Prototype placeholder text on History, Events and Impact pages
-
-Added 9 November 2026 (batch 2). Status: **decide at page build.**
-
-These are template text in the reference, not content, so they were not extracted: History "Photograph being collected" (shown even where a photo exists), "Report being collected", "Report and photographs being collected", "To be added from the authenticated archive", "Album being collected…", "To be added once a copy is received"; Impact "Content owner (internal): Global Projects Office · verified by the editorial team"; Impact "Projects marked Need data from WMC are being checked by the editorial team"; Impact "No project matches. Statuses are being verified during migration."; Events "New events appear here once approved". Several read as status notes ("being collected", "verified during migration") and may count as designer notes.
-
-## 7. Small differences inside batch 2 data
+## 6. Small differences inside batch 2 data
 
 Added 9 November 2026 (batch 2). Status: **review.**
 
 - **Conference image alt text:** the History page uses "<city> <year>" as alt text; the home journey uses a description of the landmark ("Statue of Liberty seen from Liberty State Park, Jersey City"). `conferences.json` stores the landmark description.
-- **Karunya timeline:** the reference shows "· precision: unknown" for two rows; these are stored with `precision: null`. The row "Dubai Province: Sneha Veedu" has date "Date {needData}"; "Remaining houses, total cost and completion" has `when: null`.
+- **Karunya timeline:** the reference shows "· precision: unknown" for two rows; these are stored with `precision: null`. The Dubai "Sneha Veedu" timeline entry and contribution row show "Date {needData}" and also store `date: null`; Wayanad shows "Amount {needData}." and stores `amount: null`; "Remaining houses, total cost and completion" has `when: null`.
 - **Event reports:** every event's report text is the same as its summary, so the event page never shows a separate report or its source. Both are stored as null.
 - **Anniversary archives** (`ANNIV` in `WMC History.dc.html`) are not extracted yet. Their text includes "To be transcribed from the original", "publisher and copy: need data from WMC" and "Need data from WMC from the founding records", which need handling when that batch is done.
 
 ---
 
+## 7. Prototype placeholder text: hide when building pages
+
+Added 9 November 2026 (batch 2). Status: **decided: hide.**
+
+These are template text in the reference, not content, and were not extracted. Leave them out when building the pages: History "Report being collected", "Report and photographs being collected", "Photograph being collected" (shown even where a photo exists); Impact "Content owner (internal): Global Projects Office · verified by the editorial team".
+
+Similar status notes to check at the same time: History "To be added from the authenticated archive", "Album being collected…", "To be added once a copy is received"; Impact "Projects marked Need data from WMC are being checked by the editorial team" and "No project matches. Statuses are being verified during migration."; Events "New events appear here once approved".
+
+---
+
 ## Done
 
-None yet.
+- **Route map and inventory updated to the batch 2 data** (9 November 2026): 25 news items with the old n1 … n15 hash mapping (route-map table F, inventory §3); 15 event pages (route-map table I); 7 project detail pages including `global-womens-forum-aid` (route-map table E).
+- **Dr. P.B. Boss linked** (9 November 2026): "Dr. P.B. Boss" in text differs from "Dr. P. B. Boss" only in spacing, so the Kochi 2026 event, the India Region news item and press clippings p05 and p07 now link to `p-b-boss`. The text keeps its own spelling (`TEXT_ALIASES` in `scripts/extract/records.ts`).

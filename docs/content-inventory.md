@@ -2,7 +2,7 @@
 
 What content the site has, where each piece comes from in the reference site, and the only changes the build makes to it.
 
-Last updated: 9 November 2026 (reference-site approach; Saji B Pulimoottil moved to §2A). File paths are relative to `reference/` unless they start with `src/` or `docs/`.
+Last updated: 9 November 2026 (batch 2 counts: 25 news items, 15 events, 7 project detail pages; Dr. P.B. Boss linked). File paths are relative to `reference/` unless they start with `src/` or `docs/`.
 
 **Approach:** the reference website is the source of truth. Content, names and figures follow the reference site exactly as it displays them. The only changes allowed are listed in section 4.
 
@@ -101,7 +101,7 @@ Running text (news items, activity lines) keeps its own titles: for example, "As
 The reference doesn't show these as one person, or none of the spellings is in a 2026–28 leadership section:
 - **Two spellings inside the 2026–28 sections themselves:** A.M. Shareef (province president card) and A.M. Shareef Anchal (committee list). Both are 2026–28 and share a photo, so the rule can't choose; each place keeps what it shows.
 - **Different posts, not shown as one person:** Gregory Medayil (Global Council 2026–28) / Joseph Gregory Medayil (Governance past leadership 2024–26, Resources); Smitha Sony / Smithamol G. Thomas; Lidheshraj Thomas / Lidheeshraj Thomas; Babu Thomas Thottapillil / Babu Thottapilly; Shybu Joseph / Shybu Joseph Kattikatt / Shybu Joseph Kattikkattu; Jayakumar Balakrishna / Jayakumar Balakrishnan; Reshma Puthen / Reshma Puthan; Jose Kumbiluvelil / Jose Kumpiluvelil; Anil Thalavady / Anil Thalavadi; Babu Thangalathil / Babu Thanglathil.
-- **Running text that names no post:** Shalini Binoy (activity text; the Global Council shows Salini Binoy); Dr. P.B. Boss and Dr. P.B. Bose (attendee lists and news text; the Global Council shows Dr. P. B. Boss).
+- **Running text that names no post:** Shalini Binoy (activity text; the Global Council shows Salini Binoy); Dr. P.B. Boss and Dr. P.B. Bose (attendee lists and news text; the Global Council shows Dr. P. B. Boss). "Dr. P.B. Boss" differs only in spacing, so it is linked to the person Dr. P. B. Boss (project decision, 9 November 2026) while the text keeps its own spelling; "Dr. P.B. Bose" is not linked.
 - **No 2026–28 entry:** Raju Kunnakkatt / Kunnakkattu / Kunnakattu; Jose Puthusery / Puthussery; George Joseph Choorapoykayil / George Choorapoykayil; Dileep Ravuthar Thamarakkulam / Dileep Ravuthar; Alice Manchery / Mancherry; Chinu / Chinnu Padayattil; Gopala Pillai / Gopal Pillai; Sooraj Lal T.S. / Sooraj Lal.
 - **Authored articles** (`wmc-articles.js`) are never changed, so for example "N.K. Seshan" and "E.C.G. Sudarsan" stay in article text, while About and Governance show "Dr. T.N. Seshan IAS" and "E.C.G. Sudarshan" as the reference does.
 
@@ -124,13 +124,13 @@ Background research on all of these (sources outside the reference site) is in [
 | Province | 46 | `assets/wmc-finder.js` + `assets/wmc-units.js` (activities, status) |
 | Map pins | home map pins; 43 Global Network pins | `WMC Landing Page.dc.html` (`data-cdot`); `assets/province-coords.json` |
 | Forum | 9 forums + IWCC affiliate | `WMC Forums.dc.html` (`F`) |
-| Project + Theme | 28 records, 8 themes | `WMC Impact.dc.html` (`P`, `THEMES`, `DETAIL`) |
-| News item | 15 | `WMC News.dc.html` (`SAMPLE_NEWS`). The variable is called "sample" but the items are real; the word "sample" doesn't appear on the site. |
-| Press coverage | online, social, print lists | `WMC News.dc.html` (`PRESS_ONLINE`, `PRESS_SOCIAL`, `PRESS_PRINT`) |
-| Milestone | 15 dated + undated list | `WMC History.dc.html` (`M`, `UNDATED`) |
-| Conference | 15 | `WMC History.dc.html` (`CONF`) |
+| Project + Theme | 28 records, 8 themes, 7 with a detail page | `WMC Impact.dc.html` (`P`, `THEMES`, `DETAIL`). The 7th detail page is `womens-aid` (Global Women's Forum aid), slug `global-womens-forum-aid`. |
+| News item | 25 | `WMC Landing Page.dc.html` (`NEWS`). The News page is embedded in the home page, which loads this list into the CMS store; the News page then shows these 25 and hides its own `SAMPLE_NEWS` (15). Old ids n1 … n15 map to these items as in route-map table F. |
+| Press coverage | 4 online, 5 social, 11 print clippings, 5 topics | `WMC News.dc.html` (`PRESS_ONLINE`, `PRESS_SOCIAL`, `PRESS_PRINT`, `PRESS_TOPICS`). `SAMPLE_PRESS` is demo text and isn't used. |
+| Milestone | 15 dated + 5 undated, 5 categories | `WMC History.dc.html` (`M`, `UNDATED`, `CATS`, `MPH`) |
+| Conference | 15 | `WMC History.dc.html` (`CONF`, `IMG`, `IMG2`); landmark alt text and journey card text from the home page journey section |
 | Anniversary archive | | `WMC History.dc.html` (`ANNIV`) |
-| Event | 1 (Dallas 2026, past) | `WMC Events.dc.html` (`SAMPLES`) |
+| Event | 15, each with its own page | `WMC Events.dc.html` (`SAMPLES`) |
 | Gallery album / photo | as displayed | `WMC Resources.dc.html` (`ALBUMS`, `GX`), `assets/gallery/*` |
 | Video | 2 YouTube | `WMC Resources.dc.html` (`YT`) |
 | Publication | Souvenir 2026 + others | `WMC Resources.dc.html`; Souvenir PDF hosted on R2 |
@@ -153,6 +153,7 @@ The script copies content out of `reference/` and makes only these changes. `ref
 2. **Replace with `<NeedData />`:**
    - "TBC": the Events page's month label when a date is missing (`WMC Events.dc.html`);
    - "verification in progress", in English and Malayalam ("സ്ഥിരീകരണം നടക്കുന്നു"): for example the Malayalam members figure on the home page, and the project-figure lines in the home page's Malayalam strings;
+   - "need data from WMC" inside a longer sentence: stored as a `{needData}` token in the text (for example "Amount {needData}."). Where it stands for a missing field value (a project amount, a date), that field is also stored as `null` in its own property;
    - "Not on the official 2026–28 poster": the note on the Chief NEC card (`WMC Governance.dc.html`). The card itself stays as the reference shows it.
 3. **Leave out the staff tools and test logins:** Enquiry Desk, Content Studio, Launch Readiness, the Member login placeholder, staff links in the top bar and footer, the test accounts, and the demo users in `assets/wmc-store.js`.
 4. **Compute the projects count** from the data (28). The hard-coded "19" isn't used.

@@ -84,6 +84,24 @@ export type LinkReport = {
  * Finds people named in text. Only exact matches link: the full name as displayed, or the
  * name without titles when it has two words or more and belongs to one person only.
  */
+/** Text spelling → person name, for spellings that differ only in spacing. */
+const TEXT_ALIASES: Record<string, string> = { "Dr. P.B. Boss": "Dr. P. B. Boss" };
+
+/**
+ * "Amount {needData}" / "Date {needData}" in display text is a missing field value:
+ * the field is also stored as null in its own property (the token stays in the text).
+ */
+function missing<F extends "amount" | "date">(
+  field: F,
+  texts: Array<LT | null | undefined>,
+  where: string,
+): { [K in F]?: null } {
+  const label = field === "amount" ? "Amount" : "Date";
+  if (!texts.some((t) => t?.en.includes(`${label} {needData}`))) return {};
+  note("missing field → null in its own property", where, `${label} {needData}`, `${field}: null`);
+  return { [field]: null } as { [K in F]?: null };
+}
+
 function makeLinker(people: Person[], report: LinkReport) {
   const byKey = new Map<string, Set<string>>();
   const add = (key: string, id: string) => {
@@ -95,6 +113,14 @@ function makeLinker(people: Person[], report: LinkReport) {
       .toLowerCase()
       .replace(/\b(dr|adv|prof|shri|smt|mr|mrs|hon)\.?\s+/g, "")
       .replace(/[^a-z]+/g, "");
+  // Spellings in text that differ only in spacing from a person's name (project decision, 9 Nov 2026).
+  // The text keeps its own spelling; only the link is added.
+  for (const [alias, name] of Object.entries(TEXT_ALIASES)) {
+    const p = people.find((x) => x.name === name);
+    if (!p) throw new Error(`Alias ${alias}: no person ${name}`);
+    add(alias, p.id);
+    add(nameCore(alias), p.id);
+  }
   const looseKeys: Array<[string, string, string]> = [];
   for (const p of people) {
     // One-word names ("Denson", "Kumar") would match inside other names, so they never link.
@@ -193,11 +219,9 @@ function extractProjects(link: ReturnType<typeof makeLinker>, personByName: Map<
     // A row that is a person's name is a name field: the 2026–28 spelling applies.
     const aligned = alignName(r.a, where);
     const personId = personByName.get(aligned) ?? null;
-    return {
-      text: lt(personId ? aligned : r.a, where),
-      meta: r.b ? lt(r.b, `${where} meta`) : null,
-      personId,
-    };
+    const text = lt(personId ? aligned : r.a, where);
+    const meta = r.b ? lt(r.b, `${where} meta`) : null;
+    return { text, meta, personId, ...missing("date", [text, meta], where) };
   };
 
   const funding = (label: string, where: string): FundingLine | null => {
@@ -236,10 +260,12 @@ function extractProjects(link: ReturnType<typeof makeLinker>, personByName: Map<
             const precision = DatePrecisionSchema.safeParse(t.precision);
             if (!precision.success)
               note("unknown value → <NeedData />", `${w} precision`, t.precision, "null");
+            const when = ltOrNull(t.when, w);
             return {
               text: lt(t.what, w),
-              when: ltOrNull(t.when, w),
+              when,
               precision: precision.success ? (precision.data as DatePrecision) : null,
+              ...missing("date", [when], w),
             };
           })
         : [];
@@ -292,6 +318,7 @@ function extractProjects(link: ReturnType<typeof makeLinker>, personByName: Map<
       pledged: D?.outcomes ? funding("Pledged", where) : null,
       paid: D?.outcomes ? funding("Paid", where) : null,
       delivered: D?.outcomes ? funding("Delivered", where) : null,
+      ...missing("amount", [summary], where),
       detail,
       people,
     };

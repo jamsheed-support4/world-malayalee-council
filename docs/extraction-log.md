@@ -49,7 +49,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Milestone categories | 5 |  | 5 (+ All) |
 | Global conferences | 15 |  | 15 |
 | Conferences with landmark image | 15 |  | 15 |
-| Person links in batch 2 records | 53 |  |  |
+| Person links in batch 2 records | 57 |  |  |
 
 Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 
@@ -215,6 +215,14 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | project karunya · Contributions by provinces meta | Date need data from WMC | Date {needData} |
 | project wayanad | Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount need data from WMC. | Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount {needData}. |
 
+## missing field → null in its own property (3)
+
+| Where | Before | After |
+|---|---|---|
+| project karunya timeline 4 | Date {needData} | date: null |
+| project karunya · Contributions by provinces | Date {needData} | date: null |
+| project wayanad | Amount {needData} | amount: null |
+
 ## outcome without evidence → not stored (2)
 
 | Where | Before | After |
@@ -276,6 +284,7 @@ People named in batch 2 records, linked to existing person records. Exact matche
 | event kochi-2026 | Adv. M.G. Sreejith | m-g-sreejith |
 | event kochi-2026 | Ginnymon Thomas | ginnymon-thomas |
 | event kochi-2026 | Adv. K.V. Sabu | k-v-sabu |
+| event kochi-2026 | Dr. P.B. Boss | p-b-boss |
 | event kochi-2026 | Dr. R.K. Nair | r-k-nair |
 | event belfast-inauguration-2025 | Jolly M Padayattil | jolly-m-padayattil |
 | event belfast-inauguration-2025 | Raju Kunnakattu | raju-kunnakattu |
@@ -285,6 +294,7 @@ People named in batch 2 records, linked to existing person records. Exact matche
 | news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Adv. M.G. Sreejith | m-g-sreejith |
 | news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Ginnymon Thomas | ginnymon-thomas |
 | news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Adv. K.V. Sabu | k-v-sabu |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Dr. P.B. Boss | p-b-boss |
 | news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Dr. R.K. Nair | r-k-nair |
 | news 2026/six-new-provinces-across-india | Christopher Varghese | christopher-varghese |
 | news 2026/six-new-provinces-across-india | Adv. M.G. Sreejith | m-g-sreejith |
@@ -300,15 +310,13 @@ People named in batch 2 records, linked to existing person records. Exact matche
 | news 2025/belfast-province-formed | Joby George | joby-george |
 | news 2025/belfast-province-formed | Anil Paul | anil-paul |
 | news 2024/middle-east-region-2024-26-office-bearers-take-oath | John Mathai | john-mathai |
+| press print p05 | Dr. P.B. Boss | p-b-boss |
+| press print p07 | Dr. P.B. Boss | p-b-boss |
 | milestone journal | Jolly Thadathil | jolly-thadathil |
 
 ## Not linked (batch 2)
 
 | Where | Name | Why |
 |---|---|---|
-| event kochi-2026 | Dr. P. B. Boss | close spelling only, not exact |
 | event ai-seminar-2025 | Kurian A | close spelling only, not exact |
-| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Dr. P. B. Boss | close spelling only, not exact |
 | news 2025/virtual-seminar-on-artificial-intelligence | Kurian A | close spelling only, not exact |
-| press print p05 | Dr. P. B. Boss | close spelling only, not exact |
-| press print p07 | Dr. P. B. Boss | close spelling only, not exact |

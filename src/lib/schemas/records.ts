@@ -40,9 +40,21 @@ export type Theme = z.infer<typeof Theme>;
 export const FundingLine = z.object({ what: LocalizedText, evidence: LocalizedText }).strict();
 export type FundingLine = z.infer<typeof FundingLine>;
 
+/**
+ * A field the display text shows as unknown ("Amount {needData}", "Date {needData}").
+ * Present and null only on those records, so an admin form can show it as an empty field.
+ */
+const MissingDate = PartialDate.nullable().optional();
+const MissingAmount = LocalizedText.nullable().optional();
+
 /** A row in a project section. `personId` is set when the row is a person's name. */
 export const DetailRow = z
-  .object({ text: LocalizedText, meta: LocalizedText.nullable(), personId: Slug.nullable() })
+  .object({
+    text: LocalizedText,
+    meta: LocalizedText.nullable(),
+    personId: Slug.nullable(),
+    date: MissingDate,
+  })
   .strict();
 export type DetailRow = z.infer<typeof DetailRow>;
 
@@ -52,6 +64,7 @@ export const TimelineEntry = z
     /** null: date unknown, rendered with <NeedData />. */
     when: LocalizedText.nullable(),
     precision: DatePrecision.nullable(),
+    date: MissingDate,
   })
   .strict();
 
@@ -98,6 +111,7 @@ export const Project = z
     pledged: FundingLine.nullable(),
     paid: FundingLine.nullable(),
     delivered: FundingLine.nullable(),
+    amount: MissingAmount,
     detail: ProjectDetail.nullable(),
     people: People,
   })
@@ -329,6 +343,19 @@ export const Records = z
       if (actual !== expected) fail(`Expected ${expected} ${key}, found ${actual}`);
     }
 
+    // Display text that shows a field as unknown must have that field stored as null.
+    const shows = (field: "Amount" | "Date", texts: Array<{ en: string } | null>) =>
+      texts.some((t) => t?.en.includes(`${field} {needData}`));
+    for (const p of data.projects) {
+      if (shows("Amount", [p.summary]) && p.amount !== null)
+        fail(`Project ${p.id}: amount shown as unknown but not stored as null`);
+      for (const r of p.detail?.sections.flatMap((s) => s.rows) ?? [])
+        if (shows("Date", [r.text, r.meta]) && r.date !== null)
+          fail(`Project ${p.id}: row date shown as unknown but not stored as null`);
+      for (const t of p.detail?.timeline ?? [])
+        if (shows("Date", [t.when]) && t.date !== null)
+          fail(`Project ${p.id}: timeline date shown as unknown but not stored as null`);
+    }
     for (const p of data.projects) {
       for (const t of p.themes) if (!themes.has(t)) fail(`Project ${p.id}: unknown theme ${t}`);
       if (p.detail && !themes.has(p.detail.primaryTheme))

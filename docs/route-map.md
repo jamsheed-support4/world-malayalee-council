@@ -2,7 +2,7 @@
 
 Each page has exactly one canonical URL. Everything else that pointed at a page redirects to that URL: old mockup hashes, old-site URLs from `reference/assets/seo/_redirects`, and paths from `reference/assets/seo/pages.js`.
 
-Last updated: 7 November 2026. Source: [audit.md](audit.md) part (a), plus the decisions recorded there.
+Last updated: 9 November 2026 (batch 2: news, events and project detail pages follow the extracted data). Source: [audit.md](audit.md) part (a), plus the decisions recorded there.
 
 ## How to read this
 
@@ -40,10 +40,10 @@ Last updated: 7 November 2026. Source: [audit.md](audit.md) part (a), plus the d
 | `/forums/[forum]` | Forum page | 9 forums, see table C |
 | `/impact` | Our impact: all projects | |
 | `/impact/themes/[theme]` | Projects by theme | 8 themes, see table D |
-| `/impact/[slug]` | Project detail | The 6 projects that have a detail page in the mockup, see table E |
+| `/impact/[slug]` | Project detail | The 7 projects that have a detail page in the mockup, see table E |
 | `/news` | WMC news | |
 | `/news/press-coverage` | Press coverage | |
-| `/news/[year]/[slug]` | News article | 15 items, see table F |
+| `/news/[year]/[slug]` | News article | 25 items, see table F |
 | `/history` | Milestones since 1995 | |
 | `/history/milestones/[id]` | Milestone detail | 15 milestones, see table G |
 | `/history/conferences` | Global conferences | |
@@ -51,7 +51,7 @@ Last updated: 7 November 2026. Source: [audit.md](audit.md) part (a), plus the d
 | `/history/anniversary-archives` | Anniversary archives | |
 | `/events` | Upcoming events | |
 | `/events/past` | Past events | |
-| `/events/[slug]` | Event page | Only `dallas-2026` exists |
+| `/events/[slug]` | Event page | 15 events, see table I |
 | `/resources/photos` | Photo gallery | |
 | `/resources/videos` | Video library | |
 | `/resources/publications` | Publications and reports | |
@@ -160,7 +160,7 @@ Match only Roman numerals here (`^art-[IVXL]+(-s-[IVXL]+)?$`). Article ids such 
 | `#media-news` | `/news` |
 |---|---|
 | `#media-press` | `/news/press-coverage` |
-| `#media-article-<id>` | `/news/<year>/<slug>` (table F). Unknown ids go to `/news`. |
+| `#media-article-<id>` | `/news/<year>/<slug>` for the old ids in table F (n1 … n15). n12, n10, n5, n4, n3 and unknown ids go to `/news`. |
 
 ### History
 | `#hist-milestones` | `/history` |
@@ -174,7 +174,7 @@ Match only Roman numerals here (`^art-[IVXL]+(-s-[IVXL]+)?$`). Article ids such 
 | `#ev-upcoming` | `/events` |
 |---|---|
 | `#ev-past` | `/events/past` |
-| `#ev-page-<id>` | `/events/<id>` (only `dallas-2026`). Unknown ids go to `/events`. |
+| `#ev-page-<id>` | `/events/<id>` (the 15 ids in table I). Unknown ids go to `/events`. |
 
 ### Resources
 | `#res-gallery` | `/resources/photos` |
@@ -336,7 +336,7 @@ Province names and slugs follow the names the reference site displays. If a name
 `welfare` · `housing` · `education` · `women` · `health` · `culture` · `environment` · `networks` (same keys as the mockup's `THEMES`).
 
 ### E. Project detail pages
-The mockup has detail pages (`DETAIL`) for 6 projects. The others are cards only.
+The mockup has detail pages (`DETAIL`) for 7 projects. The others are cards only.
 
 | Mockup id | Slug |
 |---|---|
@@ -346,25 +346,40 @@ The mockup has detail pages (`DETAIL`) for 6 projects. The others are cards only
 | `poonthura` | `poonthura-womens-training-centre` |
 | `ihmf` | `international-health-and-medical-forum` |
 | `sharjah` | `sharjah-province-programme` |
+| `womens-aid` | `global-womens-forum-aid` |
 
-### F. News articles (`SAMPLE_NEWS` in `WMC News.dc.html`)
-| Id | Path |
-|---|---|
-| n15 | `/news/2026/15th-biennial-global-conference-dallas-elects-2026-28-global-council` |
-| n14 | `/news/2026/india-region-biennial-conference-elects-2026-28-office-bearers` |
-| n13 | `/news/2026/abu-dhabi-province-elects-its-2026-28-committee` |
-| n12 | `/news/2026/leadership-meeting-finalises-dallas-2026-conference-plans` |
-| n11 | `/news/2025/ontario-province-elects-its-2026-28-committee` |
-| n10 | `/news/2025/arts-and-cultural-forum-keralolsavam-inaugurated` |
-| n9 | `/news/2025/philadelphia-province-sponsors-mass-wedding-of-25-couples` |
-| n8 | `/news/2025/virtual-seminar-on-the-impact-of-artificial-intelligence` |
-| n7 | `/news/2025/joint-press-conference-asserts-wmcs-official-status` |
-| n6 | `/news/2025/ras-al-khaimah-province-inaugurated` |
-| n5 | `/news/2025/global-youth-forum-launches-its-social-media-page` |
-| n4 | `/news/2024/sharjah-youth-holds-first-wmc-kerala-piravi-day` |
-| n3 | `/news/2024/youth-forum-marks-international-day-of-peace` |
-| n2 | `/news/2024/14th-global-biennial-conference-trivandrum` |
-| n1 | `/news/2024/middle-east-region-office-bearers-take-oath-in-dubai` |
+### F. News articles (25, `NEWS` in `WMC Landing Page.dc.html`)
+The News page shows the home page's `NEWS` list (the home page loads it into the CMS store) and hides its own `SAMPLE_NEWS`. Slugs come from the headlines; the source is `src/content/news.json`.
+
+The "Old id" column maps the old hashes `#media-article-n<k>`, which pointed at `SAMPLE_NEWS` items, to the displayed item with the same story. **n12, n10, n5, n4 and n3** have no displayed item and go to `/news`.
+
+| Old id | Date as displayed | Path |
+|---|---|---|
+| `n15` | 21–24 August 2026 | `/news/2026/15th-biennial-global-conference-dallas-2026-28-global-council-elected` |
+|  | 15–17 May 2026 | `/news/2026/america-region-biennial-conference-somerset-new-jersey` |
+| `n14` | 14 May 2026 | `/news/2026/india-region-biennial-conference-elects-2026-28-office-bearers` |
+|  | 13 May 2026 | `/news/2026/ajman-province-honours-cbse-grade-12-achievers` |
+|  | 26 April 2026 | `/news/2026/baden-wurttemberg-youth-forum-trip-to-amsterdam` |
+|  | March–May 2026 | `/news/2026/six-new-provinces-across-india` |
+| `n13` | 27 February 2026 | `/news/2026/abu-dhabi-province-elects-its-2026-28-committee` |
+|  | 3 January 2026 | `/news/2026/north-texas-kicks-off-dallas-2026-registrations` |
+| `n11` | December 2025 | `/news/2025/ontario-province-elects-its-2026-28-committee` |
+|  | 21 November 2025 | `/news/2025/belfast-province-officially-inaugurated` |
+|  | 1 November 2025 | `/news/2025/cork-recognised-as-an-official-province` |
+| `n9` | 2 October 2025 | `/news/2025/mangalyam-25-couples-wed-at-gandhi-bhavan` |
+| `n8` | 9 August 2025 | `/news/2025/virtual-seminar-on-artificial-intelligence` |
+| `n7` | 25 July 2025 | `/news/2025/press-conference-affirms-wmcs-official-status` |
+| `n6` | 8 June 2025 | `/news/2025/ras-al-khaimah-province-inaugurated` |
+|  | 25 May 2025 | `/news/2025/sharjahs-snehavandhanam-2025-province-day` |
+|  | 17 May 2025 | `/news/2025/sunnyvale-province-inaugurated` |
+|  | 2–4 May 2025 | `/news/2025/europe-region-conference-stoke-on-trent` |
+|  | 16 February 2025 | `/news/2025/womens-forum-kalikkalam-2025-family-fun-day` |
+|  | February 2025 | `/news/2025/belfast-province-formed` |
+|  | 19 January 2025 | `/news/2025/ajmans-karunya-bhavanam-home-handed-over` |
+| `n2` | 2–5 August 2024 | `/news/2024/14th-biennial-global-conference-trivandrum` |
+| `n1` | 26 May 2024 | `/news/2024/middle-east-region-2024-26-office-bearers-take-oath` |
+|  | 5–7 April 2024 | `/news/2024/america-region-biennial-conference-orlando` |
+|  | 1 March 2024 | `/news/2024/jeddah-chapter-launched` |
 
 ### G. Milestones (`M` in `WMC History.dc.html`)
 `founding` · `first-province` · `journal` · `dingden` · `gibs` · `altius` · `split` · `gc2016` · `ihmf` · `youth` · `trademark` · `tvm2024` · `anniv30` · `india2026` · `dallas` (the mockup ids, used as they are).
@@ -383,3 +398,8 @@ English titles become slugs. Malayalam titles can't be slugged without translite
 | art-7 | `blurring-my-edges-for-a-clarity-of-self` |
 | art-8 | `importance-of-estate-planning-using-a-will-and-trust` |
 | art-9 … art-23 (Malayalam) | `article-9` … `article-23` |
+
+### I. Events (15, `SAMPLES` in `WMC Events.dc.html`)
+The mockup's own ids, used as they are. Every event has its own page.
+
+`dallas-2026` · `somerset-2026` · `kochi-2026` · `bw-amsterdam-2026` · `belfast-inauguration-2025` · `mangalyam-2025` · `ai-seminar-2025` · `rak-inauguration-2025` · `sharjah-snehavandhanam-2025` · `sunnyvale-inauguration-2025` · `stoke-2025` · `kalikkalam-2025` · `trivandrum-2024` · `me-oath-2024` · `orlando-2024`

@@ -79,7 +79,8 @@
                 "en": "Dubai Province: built and handed over a “Sneha Veedu” (home of love)"
               },
               "meta": { "en": "Date {needData}" },
-              "personId": null
+              "personId": null,
+              "date": null
             }
           ]
         }
@@ -125,7 +126,8 @@
         {
           "text": { "en": "Dubai Province: “Sneha Veedu” at Nenmara, Palakkad" },
           "when": { "en": "Date {needData}" },
-          "precision": null
+          "precision": null,
+          "date": null
         },
         {
           "text": { "en": "Remaining houses, total cost and completion" },
@@ -169,6 +171,7 @@
     "pledged": null,
     "paid": null,
     "delivered": null,
+    "amount": null,
     "detail": null,
     "people": []
   },

@@ -123,7 +123,7 @@
       "topic": "leadership",
       "headline": { "en": "Dr. P.B. Boss is World Malayalee Council Global Vice President" },
       "image": "assets/press/p05.jpg",
-      "people": []
+      "people": ["p-b-boss"]
     },
     {
       "id": "p07",
@@ -132,7 +132,7 @@
       "topic": "leadership",
       "headline": { "en": "Dr. P.B. Boss, Global Vice President" },
       "image": "assets/press/p07.jpg",
-      "people": []
+      "people": ["p-b-boss"]
     },
     {
       "id": "p11",
