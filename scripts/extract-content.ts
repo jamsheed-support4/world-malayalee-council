@@ -177,6 +177,16 @@ const sightings: Sighting[] = [];
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
 const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
 
+/**
+ * Photos set by project decision, overriding the reference's lookup. null: no photo (initials).
+ * Anil Thalavady: the reference maps him to anil-placheril.jpg, which is probably Anil Placheril,
+ * the 2024–26 Ras Al Khaimah president. Removed until WMC confirms (docs/follow-ups.md item 1).
+ */
+const PHOTO_OVERRIDES: Record<string, string | null> = {
+  "Anil Thalavady": null,
+  "Anil Placheril": "assets/opt/members/anil-placheril.jpg",
+};
+
 /** Returns the person id and the name the list shows when it differs from the person's name. */
 function person(
   raw: string | null | undefined,
@@ -198,8 +208,20 @@ function person(
     let id = slugify(nameCore(name));
     for (let n = 2; [...people.values()].some((x) => x.id === id); n++)
       id = `${slugify(nameCore(name))}-${n}`;
-    const found = photoFor([name, known, shownName], photo);
-    p = { id, name, photo: found?.path ?? null };
+    const override = Object.hasOwn(PHOTO_OVERRIDES, name) ? PHOTO_OVERRIDES[name] : undefined;
+    const found =
+      override === undefined
+        ? photoFor([name, known, shownName], photo)
+        : override && { path: override, via: "project decision (docs/follow-ups.md item 1)" };
+    if (override !== undefined) {
+      note(
+        "photo: project decision",
+        `person ${name}`,
+        photoFor([name, known, shownName], photo)?.path ?? "none",
+        override ?? "none (initials)",
+      );
+    }
+    p = { id, name, photo: found ? found.path : null };
     if (found) photoVia.set(id, found.via);
     people.set(name, p);
   } else if (!p.photo && photo) {

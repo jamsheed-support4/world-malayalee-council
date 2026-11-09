@@ -17,9 +17,9 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 - Photo slots checked: 135
 - New photo where the reference showed initials: 1
 - Same slot, different photo file: 0
-- Photo the reference showed but the person now lacks: 0
+- Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 15
-- Photos matched by another spelling or the loose lookup: 3
+- Photos matched by another spelling or the loose lookup: 4
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -35,7 +35,9 @@ None. Where the reference shows a photo, it is the same picture (at most a diffe
 
 ## 3. Photo the reference showed but the person now lacks
 
-None.
+| Person | Reference showed | Where |
+|---|---|---|
+| Anil Thalavady | `assets/opt/members/anil-placheril.jpg` | Global Network: Provincial committee (province-ras-al-khaimah-2026-28) |
 
 ## 4. Names merged into one person
 
@@ -68,6 +70,7 @@ Check these first: the photo was found under a different name than the person's 
 |---|---|---|
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
+| Anil Placheril | `assets/opt/members/anil-placheril.jpg` | project decision (docs/follow-ups.md item 1) |
 | Sooraj Lal T.S. | `assets/opt/leaders/sooraj-lal.webp` | photo given in the list |
 
 ## 6. Same name with posts in more than one region
@@ -85,7 +88,6 @@ but with one photo per person they now follow the person everywhere.
 | Person | Photo | Matched by |
 |---|---|---|
 | Paulson Antony | `assets/opt/members/ka-paulson.jpg` | Global Network photos, name "Paulson Antony" |
-| Anil Thalavady | `assets/opt/members/anil-placheril.jpg` | Global Network photos, name "Anil Thalavady" |
 
 ## 8. Every photo and how it was matched
 
@@ -161,7 +163,7 @@ but with one photo per person they now follow the person everywhere.
 | Thomas Oommen | `assets/opt/members/thomas-oommen.jpg` | Global Network photos, name "Thomas Oommen" |
 | Thulaseedharan Pillai | `assets/opt/members/thulaseedharan-pillai.jpg` | Global Network photos, name "Thulaseedharan Pillai" |
 | Zareena | `assets/opt/members/zareena.jpg` | Global Network photos, name "Zareena" |
-| Anil Thalavady | `assets/opt/members/anil-placheril.jpg` | Global Network photos, name "Anil Thalavady" |
+| Anil Placheril | `assets/opt/members/anil-placheril.jpg` | project decision (docs/follow-ups.md item 1) |
 | Jayakumar Balakrishna | `assets/opt/members/jayakumar-balakrishna.jpg` | Global Network photos, name "Jayakumar Balakrishna" |
 | Denson | `assets/opt/members/denson.jpg` | Global Network photos, name "Denson" |
 | JC Menon | `assets/opt/members/jc-menon.jpg` | Global Network photos, name "JC Menon" |

@@ -133,6 +133,13 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | province-coords.json | North Central | North Central Kerala |
 | province-coords.json | Mysore | Mysuru |
 
+## photo: project decision (2)
+
+| Where | Before | After |
+|---|---|---|
+| person Anil Thalavady | assets/opt/members/anil-placheril.jpg | none (initials) |
+| person Anil Placheril | none | assets/opt/members/anil-placheril.jpg |
+
 ## province page: 2026–28 president replaces 2024–26 name (3)
 
 | Where | Before | After |

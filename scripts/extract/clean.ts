@@ -54,6 +54,7 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // Project decision, 9 November 2026: the America Region Treasurer 2024–26
   // and the Houston Province President 2026–28 are one person (same photo in the reference).
   "Saji B. Pulimoottil": "Saji B Pulimoottil",
+  "Saji Pulimmottil": "Saji B Pulimoottil",
 };
 
 const TITLE = /^(?:(?:Prof|Dr|Adv|Mr|Mrs|Shri|Smt)\.?\s+)+/;
