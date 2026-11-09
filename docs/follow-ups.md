@@ -126,6 +126,19 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
   - Projects and support: How can I support a project? · How are project outcomes reported?
   - Enquiries and this website: How long will a reply take? · I lost my enquiry reference. What now? · How do I report an accessibility problem?
   - Translate the two tracking answers from the reworded text (item 11), not the reference wording.
+- **Site shell labels** (`Shell` namespace in `src/messages/ml.json`, added 9 November 2026): these show in English on Malayalam pages until WMC supplies Malayalam: Skip to content, Main (menu name for screen readers), Open menu, Close menu, Show menu, Unsubscribe, WMC on social media, WMC on Facebook / Instagram / YouTube / LinkedIn. "Language" (ഭാഷ) and "Newsletter" (വാർത്താക്കുറിപ്പ്) were taken from longer reference strings; confirm them.
+
+## 15. Site shell (header and footer)
+
+Added 9 November 2026 (branch `ui/shell`). Status: **check with WMC / review when building pages.**
+
+- **Office phone** `+1 214 684 3449` is shown in the footer (`src/content/site.json`). Confirm with WMC that it is an office line, not a personal number (audit.md item 7).
+- **Social links (must be done before launch):** WMC's Facebook, Instagram, YouTube and LinkedIn URLs are unknown; the official URLs are being requested from WMC. The footer shows the four icons unlinked with `<NeedData />`. Add the URLs to `src/content/site.json` and the icons become links.
+- **Top-level menu items are buttons:** in the reference, hovering "About" opens the panel and clicking it goes to the first page. With Radix Navigation Menu the top-level item opens the panel on hover, click or keyboard; the first page is the first link in the panel.
+- **Malayalam menu on its own row:** the Malayalam labels don't fit in the logo row, and the reference overflows sideways at 1440px (its Join button is cut off). The Malayalam header uses the reference's 901–1179px layout (menu on a second row) at every desktop width.
+- **Utility bar on phones (480px and below):** the reference hides FAQ and Contact there and keeps only the Member login icon. Member login is left out, so Contact stays visible.
+- **`404.html`** (`src/app/not-found.tsx`) is English only and has no header or footer. It is replaced by the `#lg-404` page later.
+- **Logo images** are copied from `reference/assets/` into `public/images/`. Move them into the `scripts/optimize-images` pipeline when it exists.
 
 ---
 

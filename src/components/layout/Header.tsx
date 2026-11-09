@@ -1,0 +1,92 @@
+import Image from "next/image";
+import { useLocale, useTranslations } from "next-intl";
+import { Button } from "@/components/ui";
+import { Link } from "@/i18n/navigation";
+import { JOIN_LINK, SEARCH_LINK } from "@/lib/navigation";
+import { HeaderBehaviour } from "./HeaderBehaviour";
+import { MegaMenu, type MenuArgs } from "./MegaMenu";
+import { MobileNav } from "./MobileNav";
+
+function SearchIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className="size-[19px]">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
+      <path d="M15.5 15.5L21 21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/** Logo, wordmark and tagline. Shrinks to the compact logo once the page is scrolled. */
+function Brand() {
+  const t = useTranslations();
+  const name = t("Metadata.siteName");
+  const tagline = t("Home.footerTagline");
+
+  return (
+    <Link
+      href="/"
+      aria-label={t("Shell.homeLink", { name, tagline })}
+      className="block flex-none no-underline max-sm:min-w-0 max-sm:flex-auto"
+    >
+      <span className="flex items-center gap-[clamp(10px,1.1vw,18px)] group-data-compact/head:gap-[clamp(8px,0.8vw,12px)] max-sm:gap-2">
+        <Image
+          src="/images/wmc-logo-icon.png"
+          alt=""
+          width={273}
+          height={229}
+          priority
+          className="block h-auto w-[clamp(64px,6.4vw,104px)] flex-none group-data-compact/head:w-[clamp(48px,4.4vw,70px)] group-data-expand/head:origin-[30%_50%] group-data-expand/head:animate-logo-in max-compact:w-[46px] max-sm:w-[38px] motion-reduce:animate-none"
+        />
+        <span className="flex min-w-0 flex-col items-start gap-[clamp(5px,0.5vw,8px)] group-data-compact/head:gap-0">
+          {/* The wordmark is the logo: it stays in English on Malayalam pages. */}
+          <span
+            lang="en"
+            className="font-wordmark text-[clamp(19px,1.85vw,30px)] leading-[0.92] font-bold tracking-[0.01em] whitespace-nowrap text-wordmark uppercase group-data-compact/head:text-[clamp(18px,1.6vw,26px)] max-compact:text-base max-sm:text-[13px] max-sm:leading-[1.05] max-xs:text-xs"
+          >
+            {t("Shell.wordmarkTop")}
+            <br />
+            {t("Shell.wordmarkBottom")}
+          </span>
+          <span className="rounded-full bg-tag px-2.5 py-1 text-[clamp(9px,0.72vw,11.5px)] leading-none font-semibold whitespace-nowrap text-white group-data-compact/head:hidden max-tag:hidden">
+            {tagline}
+          </span>
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+/** Main header: brand, mega-menu (or hamburger at 900px and below), Join WMC and search. */
+export function Header({ args }: { args: MenuArgs }) {
+  const t = useTranslations();
+  const navLabel = t("Shell.mainNav");
+  const locale = useLocale();
+
+  return (
+    <HeaderBehaviour
+      slimLabel={t("Metadata.siteName")}
+      showMenuLabel={t("Shell.showMenu")}
+      wrapNav={locale === "ml"}
+    >
+      <Brand />
+      <MegaMenu args={args} label={navLabel} />
+      <div className="ml-[clamp(16px,1.6vw,28px)] flex flex-none flex-nowrap items-center gap-[clamp(12px,1.2vw,20px)] max-desktop:ml-auto navwrap:ml-auto max-nav:gap-2 max-sm:gap-1.5">
+        <Button
+          href={JOIN_LINK.href}
+          size="header"
+          className="flex-none max-compact:px-3 max-compact:py-[9px] max-compact:text-[13.5px] max-sm:px-[11px] max-sm:py-2 max-sm:text-[12.5px] max-sm:whitespace-nowrap max-xs:px-[9px] max-xs:py-[7px] max-xs:text-xs"
+        >
+          {t(JOIN_LINK.label)}
+        </Button>
+        <Link
+          href={SEARCH_LINK.href}
+          aria-label={t(SEARCH_LINK.label)}
+          className="grid size-8 flex-none place-items-center text-forest hover:text-action max-compact:size-[34px] max-xs:hidden"
+        >
+          <SearchIcon />
+        </Link>
+        <MobileNav args={args} label={navLabel} />
+      </div>
+    </HeaderBehaviour>
+  );
+}

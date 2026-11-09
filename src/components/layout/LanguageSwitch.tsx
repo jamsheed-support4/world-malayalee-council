@@ -1,0 +1,54 @@
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
+import { routing, type Locale } from "@/i18n/routing";
+import { cx } from "@/lib/cx";
+
+const LABEL_KEY: Record<Locale, "english" | "malayalam"> = { en: "english", ml: "malayalam" };
+
+const STYLES = {
+  // Utility bar: small square pills, the active one pale gold.
+  bar: {
+    group: "flex items-center gap-0.5 rounded-md border border-pale-gold/28 p-px",
+    item: "rounded px-[9px] py-1 text-xs leading-none font-semibold",
+    on: "bg-pale-gold text-utility",
+    off: "text-mint hover:bg-pale-gold/14",
+  },
+  // Footer: round pill, the active one gold.
+  footer: {
+    group: "flex gap-0.5 rounded-full border border-foot-text/28 p-[3px]",
+    item: "rounded-full px-4 py-2 text-[13px] leading-none font-semibold",
+    on: "bg-foot-gold text-foot-ink",
+    off: "text-foot-text hover:bg-pale-gold/14",
+  },
+} as const;
+
+/** English / മലയാളം switch. Links to the same page in the other language (/x and /ml/x). */
+export function LanguageSwitch({ variant }: { variant: keyof typeof STYLES }) {
+  const t = useTranslations("Shell");
+  const locale = useLocale();
+  const pathname = usePathname();
+  const s = STYLES[variant];
+
+  return (
+    <div role="group" aria-label={t("language")} className={s.group}>
+      {routing.locales.map((l) => {
+        const active = l === locale;
+        return (
+          <Link
+            key={l}
+            href={pathname}
+            locale={l}
+            lang={l}
+            hrefLang={l}
+            aria-current={active ? "true" : undefined}
+            className={cx(s.item, active ? s.on : s.off, l === "ml" && "font-ml font-bold")}
+          >
+            {t(LABEL_KEY[l])}
+          </Link>
+        );
+      })}
+    </div>
+  );
+}

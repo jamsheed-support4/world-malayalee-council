@@ -2,7 +2,7 @@
 // fails on any em-dash in src/content/ or src/messages/ (content-inventory §4.6).
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { findBannedText, SiteContent, Stats } from "../src/lib/schemas/index.ts";
+import { findBannedText, SiteContact, SiteContent, Stats } from "../src/lib/schemas/index.ts";
 
 const SRC = join(import.meta.dirname, "..", "src");
 const read = (dir: string, file: string): unknown =>
@@ -50,6 +50,11 @@ if (!site.success) {
 const stats = Stats.safeParse(read("content", "stats.json"));
 if (!stats.success)
   for (const i of stats.error.issues) problems.push(`stats ${i.path.join(".")}: ${i.message}`);
+
+const siteContact = SiteContact.safeParse(read("content", "site.json"));
+if (!siteContact.success)
+  for (const i of siteContact.error.issues)
+    problems.push(`site ${i.path.join(".")}: ${i.message}`);
 
 for (const dir of ["content", "messages"]) {
   for (const file of readdirSync(join(SRC, dir)).filter((f) => f.endsWith(".json"))) {

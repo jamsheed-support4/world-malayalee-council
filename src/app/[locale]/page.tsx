@@ -27,8 +27,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const t = await getTranslations("Metadata");
 
   return (
-    <main id="top">
+    <div id="top">
       <h1 className="sr-only">{t("siteName")}</h1>
-    </main>
+    </div>
   );
 }

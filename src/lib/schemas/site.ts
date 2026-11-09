@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { SafeText } from "./common.ts";
 import { Organisation } from "./organisation.ts";
 import { personIdsIn, Records } from "./records.ts";
 import { Resources } from "./resources.ts";
@@ -15,3 +16,28 @@ export const SiteContent = z
     }
   });
 export type SiteContent = z.infer<typeof SiteContent>;
+
+/** Designation email: only role addresses at the WMC domain, never personal ones. */
+const DesignationEmail = z
+  .string()
+  .regex(/^[a-z0-9.]+@worldmalayaleecouncil\.org$/, "Not a WMC designation email");
+
+/** Contact routes shown in the utility bar and footer. Unknown social URLs are null. */
+export const SiteContact = z
+  .object({
+    phone: z
+      .object({ display: SafeText, tel: z.string().regex(/^\+\d{6,15}$/, "Invalid phone") })
+      .strict(),
+    emails: z.object({ helpdesk: DesignationEmail, globalNrk: DesignationEmail }).strict(),
+    social: z
+      .object({
+        facebook: z.url().nullable(),
+        instagram: z.url().nullable(),
+        youtube: z.url().nullable(),
+        linkedin: z.url().nullable(),
+      })
+      .strict(),
+  })
+  .strict();
+export type SiteContact = z.infer<typeof SiteContact>;
+export type SocialNetwork = keyof SiteContact["social"];

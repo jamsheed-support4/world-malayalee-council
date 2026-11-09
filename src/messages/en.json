@@ -4,7 +4,38 @@
     "homeTitle": "World Malayalee Council | One community, beyond borders",
     "homeDescription": "The World Malayalee Council connects Malayalees in 30+ countries through culture, service and support for Kerala. Non-sectarian and non-political since 1995."
   },
-  "NotFound": { "kicker": "Page not found", "title": "We can’t find that page" },
+  "NotFound": {
+    "kicker": "Page not found",
+    "title": "We can’t find that page"
+  },
+  "Shell": {
+    "skipToContent": "Skip to content",
+    "homeLink": "{name}, {tagline}, home",
+    "wordmarkTop": "World Malayalee",
+    "wordmarkBottom": "Council",
+    "malayalamName": "വേൾഡ് മലയാളി കൗൺസിൽ",
+    "mainNav": "Main",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "showMenu": "Show menu",
+    "language": "Language",
+    "english": "English",
+    "malayalam": "മലയാളം",
+    "leadership": "Leadership",
+    "advisoryBoard": "Advisory Board",
+    "regions": "Regions",
+    "provinces": "Provinces",
+    "newsletter": "Newsletter",
+    "unsubscribe": "Unsubscribe",
+    "projectsSummary": "Eight themes, {count} projects",
+    "farEastAndAustralia": "Far East and Australia",
+    "socialMedia": "WMC on social media",
+    "facebook": "WMC on Facebook",
+    "instagram": "WMC on Instagram",
+    "youtube": "WMC on YouTube",
+    "linkedin": "WMC on LinkedIn",
+    "logoAlt": "World Malayalee Council"
+  },
   "Common": {
     "forumPresidents": "Forum presidents",
     "indiaIncludingKeralaCouncil": "India, including Kerala Council",
@@ -1399,5 +1430,7 @@
       "noneTextNoRegion": "We will still register your interest and let you know when a province forms, or you can start one."
     }
   },
-  "Legal": { "version": "Version" }
+  "Legal": {
+    "version": "Version"
+  }
 }
