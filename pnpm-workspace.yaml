@@ -1,0 +1,5 @@
+# Dependency install scripts are off unless listed here.
+# These two ship prebuilt binaries, so their scripts are not needed.
+allowBuilds:
+  "@parcel/watcher": false
+  "@swc/core": false

@@ -1,0 +1,9 @@
+# Never format these: reference/ is the read-only mockup; docs/ and CLAUDE.md are maintained by hand.
+reference/
+docs/
+CLAUDE.md
+.next/
+out/
+pnpm-lock.yaml
+public/google64cc1132b4b76213.html
+.vscode/

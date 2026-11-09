@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* WMC design tokens. Only these colours and breakpoints exist; add new ones here, never inline. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Greens */
+  --color-forest: #043d32; /* primary dark: headings, footer, dark bands */
+  --color-utility: #0f3b2e; /* utility bar, dark panels */
+  --color-action: #0b624a; /* buttons and links; hover goes to forest */
+  --color-leaf: #0f5c43; /* secondary green */
+  --color-moss: #1f5b34; /* secondary green, "Active" status */
+
+  /* Kasavu gold */
+  --color-kasavu: #c9a227; /* rules, borders, dots, timeline rail */
+  --color-gold-text: #9a6b09; /* eyebrows, dates, meta */
+  --color-gold-light: #e8c76a; /* hover and accents on dark green */
+  --color-gold-border: #eadfbc; /* card borders, dividers */
+
+  /* Backgrounds */
+  --color-cream: #fffdf8;
+  --color-cream-soft: #fbf9f3;
+  --color-cream-warm: #fbf6e8;
+  --color-mint: #eef3f0;
+
+  /* Text */
+  --color-ink: #1f2a2a;
+  --color-muted: #5e6f67;
+
+  /* Brand and status */
+  --color-pink: #e5177e; /* logo pink */
+  --color-need-data: #c62828; /* "Need data from WMC" marker only */
+
+  /* Breakpoints (mobile first). Below "tablet" is the phone layout. */
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 40.0625rem; /* 641px: leaves the phone layout (640 and below) */
+  --breakpoint-nav: 56.3125rem; /* 901px: full menu instead of the hamburger (900 and below) */
+  --breakpoint-desktop: 73.8125rem; /* 1181px: menu sits in the logo row (above 1180) */
+}
+
+/* Font stacks. Manjari is the fallback in each, so Malayalam text always uses it. */
+@theme inline {
+  --font-display: var(--font-cormorant), var(--font-manjari), Georgia, serif;
+  --font-sans: var(--font-source-sans), var(--font-manjari), system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), var(--font-manjari), Georgia, serif;
+  --font-ml: var(--font-manjari), var(--font-source-sans), sans-serif;
+  --font-wordmark: var(--font-oswald), var(--font-source-sans), sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  /* Stops iOS zooming into form fields on phones. */
+  @media (width < 40.0625rem) {
+    input,
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+}

@@ -2,3 +2,6 @@ reference/WMC-Souvenir-2026.pdf
 node_modules/
 .next/
 out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
