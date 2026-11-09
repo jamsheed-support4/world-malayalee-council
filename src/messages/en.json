@@ -4,9 +4,35 @@
     "homeTitle": "World Malayalee Council | One community, beyond borders",
     "homeDescription": "The World Malayalee Council connects Malayalees in 30+ countries through culture, service and support for Kerala. Non-sectarian and non-political since 1995."
   },
-  "NotFound": {
-    "kicker": "Page not found",
-    "title": "We can’t find that page"
+  "NotFound": { "kicker": "Page not found", "title": "We can’t find that page" },
+  "HomePage": {
+    "heroEyebrow": "Our heritage. Our people. Our future.",
+    "councilTabs": "Global Council groups",
+    "swipeHint": "Swipe the map to explore ↔",
+    "mapAlt": "World map showing the six WMC Regional Councils, the provinces and the countries with a WMC presence, with the headquarters in Carrollton, Texas, USA and New Jersey, USA, where WMC was founded in 1995",
+    "finderPlaceholder": "Country, city or province, e.g. Dubai, Kochi, Texas",
+    "finderHelp": "Results come from the official WMC province list. Contact is routed through the Global Secretariat by designation.",
+    "finderMeta": "{country} · {region}",
+    "finderContact": "Contact this province",
+    "finderSubject": "Province enquiry: {province}",
+    "finderTerritoryTitle": "No approved province for “{query}” yet",
+    "finderTerritoryText": "This place falls within the {region}. Send an enquiry and the Secretariat will connect you with the region.",
+    "finderUnknownTitle": "We couldn’t match “{query}”",
+    "finderUnknownText": "Try a country or a nearby city. If there is no province where you live, tell us and the Secretariat will reply.",
+    "finderEnquiry": "Submit an enquiry",
+    "journeyPrev": "Previous conferences",
+    "journeyNext": "Next conferences",
+    "nlErrEmail": "Please enter a valid email address.",
+    "nlErrConsent": "Please tick the consent box to subscribe.",
+    "nlErrSpam": "Submission blocked by spam protection.",
+    "nlErrService": "The newsletter service is unavailable. Please email {email}.",
+    "nlSending": "Subscribing…",
+    "nlDoneTitle": "Subscription confirmed",
+    "nlDoneText": "{email} will receive the Global Secretariat newsletter. Every issue carries an unsubscribe link.",
+    "loading": "Loading",
+    "hqLabel": "Headquarters · Carrollton, Texas, USA",
+    "hqLegend": "Headquarters, Carrollton, Texas, USA",
+    "hqPill": "Headquarters: Carrollton, Texas, United States"
   },
   "Shell": {
     "skipToContent": "Skip to content",
@@ -1430,7 +1456,5 @@
       "noneTextNoRegion": "We will still register your interest and let you know when a province forms, or you can start one."
     }
   },
-  "Legal": {
-    "version": "Version"
-  }
+  "Legal": { "version": "Version" }
 }

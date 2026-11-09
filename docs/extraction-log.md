@@ -379,6 +379,22 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | wmc-store.js | seedDemo: 12 demo enquiries with example people |  |
 | wmc-store.js | browser-storage enquiry and newsletter logic |  |
 
+## citation removed (5)
+
+| Where | Before | After |
+|---|---|---|
+| home PROJECTS karunya | Middle East Region · Ongoing · PDF p.35 | Middle East Region · Ongoing |
+| home PROJECTS wayanad | Global · Fund assurance · PDF p.47 | Global · Fund assurance |
+| home PROJECTS poonthura | Europe Region · Ongoing · PDF p.73 | Europe Region · Ongoing |
+| home PROJECTS scholarships | Global · Completed · PDF p.30 | Global · Completed |
+| home PROJECTS heart | India Region · Ongoing · PDF p.31, p.35 | India Region · Ongoing |
+
+## project decision (1)
+
+| Where | Before | After |
+|---|---|---|
+| home map headquarters | Headquarters at New Jersey (31.2%, 31.26%) | Headquarters at Carrollton, Texas (24.8%, 35.9%); New Jersey shown as "Founded 1995" |
+
 ## message not used: placeholder, demo text or designer note ("pending") (18)
 
 | Where | Before | After |

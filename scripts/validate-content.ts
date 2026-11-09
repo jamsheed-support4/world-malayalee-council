@@ -2,7 +2,14 @@
 // fails on any em-dash in src/content/ or src/messages/ (content-inventory §4.6).
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { findBannedText, SiteContact, SiteContent, Stats } from "../src/lib/schemas/index.ts";
+import {
+  findBannedText,
+  HomeContent,
+  ImageManifest,
+  SiteContact,
+  SiteContent,
+  Stats,
+} from "../src/lib/schemas/index.ts";
 
 const SRC = join(import.meta.dirname, "..", "src");
 const read = (dir: string, file: string): unknown =>
@@ -55,6 +62,28 @@ const siteContact = SiteContact.safeParse(read("content", "site.json"));
 if (!siteContact.success)
   for (const i of siteContact.error.issues)
     problems.push(`site ${i.path.join(".")}: ${i.message}`);
+
+const home = HomeContent.safeParse(read("content", "home.json"));
+if (!home.success)
+  for (const i of home.error.issues) problems.push(`home ${i.path.join(".")}: ${i.message}`);
+
+// Every image path used in content must have generated variants (run `pnpm images`).
+const manifest = ImageManifest.safeParse(read("content", "images.json"));
+if (!manifest.success) {
+  for (const i of manifest.error.issues) problems.push(`images ${i.path.join(".")}: ${i.message}`);
+} else {
+  const used = new Set<string>();
+  const walk = (v: unknown): void => {
+    if (typeof v === "string") {
+      if (/^assets\/\S+\.(png|jpe?g|webp)$/i.test(v)) used.add(v);
+    } else if (Array.isArray(v)) v.forEach(walk);
+    else if (v && typeof v === "object") Object.values(v).forEach(walk);
+  };
+  for (const file of readdirSync(join(SRC, "content")))
+    if (file.endsWith(".json") && file !== "images.json") walk(content(file));
+  for (const path of used)
+    if (!manifest.data[path]) problems.push(`images: no variants for ${path} (run pnpm images)`);
+}
 
 for (const dir of ["content", "messages"]) {
   for (const file of readdirSync(join(SRC, dir)).filter((f) => f.endsWith(".json"))) {

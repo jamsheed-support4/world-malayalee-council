@@ -1,10 +1,9 @@
-import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import type { ReactNode } from "react";
-import { KasavuDivider, NeedData } from "@/components/ui";
+import { Img, KasavuDivider, NeedData } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { FOOTER_COUNCIL, FOOTER_POLICIES, FOOTER_REGIONS } from "@/lib/navigation";
-import type { Region, SiteContact, SocialNetwork } from "@/lib/schemas/index.ts";
+import type { ImageInfo, Region, SiteContact, SocialNetwork } from "@/lib/schemas/index.ts";
 import { LanguageSwitch } from "./LanguageSwitch";
 
 const SOCIAL_ICONS: Record<SocialNetwork, ReactNode> = {
@@ -77,7 +76,15 @@ function Social({ social }: { social: SiteContact["social"] }) {
 }
 
 /** Site footer: kasavu edge, four columns, language pill, policies and social links. */
-export function Footer({ contact, regions }: { contact: SiteContact; regions: Region[] }) {
+export function Footer({
+  contact,
+  regions,
+  logo,
+}: {
+  contact: SiteContact;
+  regions: Region[];
+  logo: ImageInfo;
+}) {
   const t = useTranslations();
   const locale = useLocale();
   const regionName = new Map(regions.map((r) => [r.slug, r.name]));
@@ -92,11 +99,10 @@ export function Footer({ contact, regions }: { contact: SiteContact; regions: Re
               href="/"
               className="inline-block rounded-xl border-3 border-logo-frame bg-white px-3.5 py-2.5 ring-2 ring-logo-ring"
             >
-              <Image
-                src="/images/wmc-logo.webp"
+              <Img
+                image={logo}
                 alt={t("Shell.logoAlt")}
-                width={520}
-                height={252}
+                sizes="180px"
                 className="block h-auto w-[180px]"
               />
             </Link>

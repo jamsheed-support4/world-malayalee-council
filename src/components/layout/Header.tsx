@@ -1,8 +1,8 @@
-import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
-import { Button } from "@/components/ui";
+import { Button, Img } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { JOIN_LINK, SEARCH_LINK } from "@/lib/navigation";
+import type { ImageInfo } from "@/lib/schemas/index.ts";
 import { HeaderBehaviour } from "./HeaderBehaviour";
 import { MegaMenu, type MenuArgs } from "./MegaMenu";
 import { MobileNav } from "./MobileNav";
@@ -17,7 +17,7 @@ function SearchIcon() {
 }
 
 /** Logo, wordmark and tagline. Shrinks to the compact logo once the page is scrolled. */
-function Brand() {
+function Brand({ logo }: { logo: ImageInfo }) {
   const t = useTranslations();
   const name = t("Metadata.siteName");
   const tagline = t("Home.footerTagline");
@@ -29,12 +29,12 @@ function Brand() {
       className="block flex-none no-underline max-sm:min-w-0 max-sm:flex-auto"
     >
       <span className="flex items-center gap-[clamp(10px,1.1vw,18px)] group-data-compact/head:gap-[clamp(8px,0.8vw,12px)] max-sm:gap-2">
-        <Image
-          src="/images/wmc-logo-icon.png"
+        <Img
+          image={logo}
           alt=""
-          width={273}
-          height={229}
+          sizes="104px"
           priority
+          pictureClassName="contents"
           className="block h-auto w-[clamp(64px,6.4vw,104px)] flex-none group-data-compact/head:w-[clamp(48px,4.4vw,70px)] group-data-expand/head:origin-[30%_50%] group-data-expand/head:animate-logo-in max-compact:w-[46px] max-sm:w-[38px] motion-reduce:animate-none"
         />
         <span className="flex min-w-0 flex-col items-start gap-[clamp(5px,0.5vw,8px)] group-data-compact/head:gap-0">
@@ -57,7 +57,7 @@ function Brand() {
 }
 
 /** Main header: brand, mega-menu (or hamburger at 900px and below), Join WMC and search. */
-export function Header({ args }: { args: MenuArgs }) {
+export function Header({ args, logo }: { args: MenuArgs; logo: ImageInfo }) {
   const t = useTranslations();
   const navLabel = t("Shell.mainNav");
   const locale = useLocale();
@@ -68,7 +68,7 @@ export function Header({ args }: { args: MenuArgs }) {
       showMenuLabel={t("Shell.showMenu")}
       wrapNav={locale === "ml"}
     >
-      <Brand />
+      <Brand logo={logo} />
       <MegaMenu args={args} label={navLabel} />
       <div className="ml-[clamp(16px,1.6vw,28px)] flex flex-none flex-nowrap items-center gap-[clamp(12px,1.2vw,20px)] max-desktop:ml-auto navwrap:ml-auto max-nav:gap-2 max-sm:gap-1.5">
         <Button

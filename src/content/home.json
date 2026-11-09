@@ -1,0 +1,137 @@
+{
+  "hero": {
+    "image": {
+      "src": "assets/hero-kerala.jpg",
+      "alt": {
+        "en": "A panorama of Kerala: misty tea hills and a waterfall, backwaters with a houseboat and snake boat, temples, church and mosque, caparisoned elephants, Kathakali and Theyyam, a family at an Onam sadya, pookalam, nilavilakku lamps, and Chinese fishing nets at sunset."
+      }
+    },
+    "mobile": "assets/hero-kerala-mobile.jpg"
+  },
+  "map": {
+    "image": "assets/opt/world-map-gold.webp",
+    "hq": { "x": 24.8, "y": 35.9 },
+    "founded": { "x": 31.2, "y": 31.26 },
+    "regionMarkers": [
+      {
+        "point": { "x": 52.88, "y": 24.98 },
+        "label": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+        "regionSlug": "europe"
+      },
+      {
+        "point": { "x": 63.3, "y": 41.2 },
+        "label": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+        "regionSlug": "middle-east"
+      },
+      {
+        "point": { "x": 55.48, "y": 56.2 },
+        "label": { "en": "Africa", "ml": "ആഫ്രിക്ക" },
+        "regionSlug": "africa"
+      },
+      {
+        "point": { "x": 86.45, "y": 73.81 },
+        "label": { "en": "Far East & Australia", "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ" },
+        "regionSlug": "far-east-australia"
+      },
+      {
+        "point": { "x": 70.9, "y": 43.16 },
+        "label": { "en": "India · Kerala Council", "ml": "ഇന്ത്യ · കേരള കൗൺസിൽ" },
+        "regionSlug": "india"
+      }
+    ],
+    "countries": [
+      {
+        "point": { "x": 25.16, "y": 31.72 },
+        "label": { "en": "United States", "ml": "യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്" }
+      },
+      { "point": { "x": 25.5, "y": 21.26 }, "label": { "en": "Canada", "ml": "കാനഡ" } },
+      { "point": { "x": 22.77, "y": 42.12 }, "label": { "en": "Mexico", "ml": "മെക്സിക്കോ" } },
+      { "point": { "x": 28.14, "y": 51.97 }, "label": { "en": "Panama", "ml": "പനാമ" } },
+      {
+        "point": { "x": 33.28, "y": 50.74 },
+        "label": { "en": "Trinidad and Tobago", "ml": "ട്രിനിഡാഡ് ആൻഡ് ടൊബാഗോ" }
+      },
+      { "point": { "x": 29.13, "y": 45.71 }, "label": { "en": "Jamaica", "ml": "ജമൈക്ക" } },
+      {
+        "point": { "x": 27.08, "y": 51.06 },
+        "label": { "en": "Costa Rica", "ml": "കോസ്റ്റാറിക്ക" }
+      },
+      { "point": { "x": 36.08, "y": 64.01 }, "label": { "en": "Brazil", "ml": "ബ്രസീൽ" } },
+      { "point": { "x": 33.43, "y": 79.7 }, "label": { "en": "Argentina", "ml": "അർജന്റീന" } },
+      { "point": { "x": 31.58, "y": 79.38 }, "label": { "en": "Chile", "ml": "ചിലി" } },
+      { "point": { "x": 29.73, "y": 54.51 }, "label": { "en": "Colombia", "ml": "കൊളംബിയ" } },
+      { "point": { "x": 29.25, "y": 63.49 }, "label": { "en": "Peru", "ml": "പെറു" } },
+      {
+        "point": { "x": 49.53, "y": 22.48 },
+        "label": { "en": "United Kingdom", "ml": "യുണൈറ്റഡ് കിങ്ഡം" }
+      },
+      { "point": { "x": 48.12, "y": 22.86 }, "label": { "en": "Ireland", "ml": "അയർലൻഡ്" } },
+      { "point": { "x": 52.48, "y": 24.23 }, "label": { "en": "Germany", "ml": "ജർമ്മനി" } },
+      { "point": { "x": 50.56, "y": 27.13 }, "label": { "en": "France", "ml": "ഫ്രാൻസ്" } },
+      { "point": { "x": 51.26, "y": 23.6 }, "label": { "en": "Netherlands", "ml": "നെതർലൻഡ്സ്" } },
+      { "point": { "x": 51.08, "y": 24.6 }, "label": { "en": "Belgium", "ml": "ബെൽജിയം" } },
+      {
+        "point": { "x": 52.01, "y": 27.01 },
+        "label": { "en": "Switzerland", "ml": "സ്വിറ്റ്സർലൻഡ്" }
+      },
+      { "point": { "x": 53.12, "y": 29.58 }, "label": { "en": "Italy", "ml": "ഇറ്റലി" } },
+      { "point": { "x": 49.07, "y": 31.13 }, "label": { "en": "Spain", "ml": "സ്പെയിൻ" } },
+      { "point": { "x": 53.37, "y": 18.85 }, "label": { "en": "Sweden", "ml": "സ്വീഡൻ" } },
+      { "point": { "x": 52, "y": 18.26 }, "label": { "en": "Norway", "ml": "നോർവേ" } },
+      { "point": { "x": 52.31, "y": 21.26 }, "label": { "en": "Denmark", "ml": "ഡെൻമാർക്ക്" } },
+      { "point": { "x": 55.7, "y": 17.09 }, "label": { "en": "Finland", "ml": "ഫിൻലൻഡ്" } },
+      { "point": { "x": 53.53, "y": 26.5 }, "label": { "en": "Austria", "ml": "ഓസ്ട്രിയ" } },
+      { "point": { "x": 54.6, "y": 23.73 }, "label": { "en": "Poland", "ml": "പോളണ്ട്" } },
+      {
+        "point": { "x": 64.4, "y": 41.85 },
+        "label": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" }
+      },
+      { "point": { "x": 62, "y": 41.85 }, "label": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" } },
+      { "point": { "x": 63.61, "y": 41 }, "label": { "en": "Qatar", "ml": "ഖത്തർ" } },
+      { "point": { "x": 62.49, "y": 38.38 }, "label": { "en": "Kuwait", "ml": "കുവൈത്ത്" } },
+      { "point": { "x": 65.3, "y": 43.82 }, "label": { "en": "Oman", "ml": "ഒമാൻ" } },
+      { "point": { "x": 63.43, "y": 40.48 }, "label": { "en": "Bahrain", "ml": "ബഹ്റൈൻ" } },
+      { "point": { "x": 59.28, "y": 35.44 }, "label": { "en": "Lebanon", "ml": "ലെബനൻ" } },
+      { "point": { "x": 59.14, "y": 37.01 }, "label": { "en": "Israel", "ml": "ഇസ്രായേൽ" } },
+      { "point": { "x": 78.45, "y": 56.66 }, "label": { "en": "Singapore", "ml": "സിംഗപ്പൂർ" } },
+      { "point": { "x": 77.94, "y": 54.9 }, "label": { "en": "Malaysia", "ml": "മലേഷ്യ" } },
+      { "point": { "x": 80.97, "y": 58.81 }, "label": { "en": "Indonesia", "ml": "ഇന്തോനേഷ്യ" } },
+      { "point": { "x": 77.35, "y": 47.41 }, "label": { "en": "Thailand", "ml": "തായ്‌ലൻഡ്" } },
+      {
+        "point": { "x": 83.22, "y": 49.69 },
+        "label": { "en": "Philippines", "ml": "ഫിലിപ്പീൻസ്" }
+      },
+      { "point": { "x": 78.71, "y": 47.08 }, "label": { "en": "Vietnam", "ml": "വിയറ്റ്നാം" } },
+      { "point": { "x": 80.58, "y": 42.97 }, "label": { "en": "Hong Kong", "ml": "ഹോങ്കോങ്" } },
+      { "point": { "x": 85.41, "y": 33.67 }, "label": { "en": "Japan", "ml": "ജപ്പാൻ" } },
+      { "point": { "x": 76.83, "y": 34.65 }, "label": { "en": "China", "ml": "ചൈന" } },
+      { "point": { "x": 72.06, "y": 52.36 }, "label": { "en": "Sri Lanka", "ml": "ശ്രീലങ്ക" } },
+      { "point": { "x": 85.65, "y": 73.81 }, "label": { "en": "Australia", "ml": "ഓസ്ട്രേലിയ" } },
+      { "point": { "x": 93.3, "y": 84.27 }, "label": { "en": "New Zealand", "ml": "ന്യൂസിലൻഡ്" } },
+      { "point": { "x": 98.07, "y": 69.1 }, "label": { "en": "Fiji", "ml": "ഫിജി" } },
+      { "point": { "x": 71.11, "y": 42.84 }, "label": { "en": "India", "ml": "ഇന്ത്യ" } },
+      {
+        "point": { "x": 56.58, "y": 76.43 },
+        "label": { "en": "South Africa", "ml": "ദക്ഷിണാഫ്രിക്ക" }
+      },
+      { "point": { "x": 60.39, "y": 57.37 }, "label": { "en": "Kenya", "ml": "കെനിയ" } },
+      { "point": { "x": 59.55, "y": 61.67 }, "label": { "en": "Tanzania", "ml": "ടാൻസാനിയ" } },
+      { "point": { "x": 58.85, "y": 56.59 }, "label": { "en": "Uganda", "ml": "ഉഗാണ്ട" } },
+      { "point": { "x": 52.38, "y": 51.58 }, "label": { "en": "Nigeria", "ml": "നൈജീരിയ" } },
+      { "point": { "x": 49.73, "y": 52.36 }, "label": { "en": "Ghana", "ml": "ഘാന" } },
+      { "point": { "x": 57.94, "y": 40.02 }, "label": { "en": "Egypt", "ml": "ഈജിപ്ത്" } },
+      { "point": { "x": 65.49, "y": 70.73 }, "label": { "en": "Mauritius", "ml": "മൗറീഷ്യസ്" } },
+      { "point": { "x": 48.44, "y": 36.61 }, "label": { "en": "Morocco", "ml": "മൊറോക്കോ" } }
+    ]
+  },
+  "flagship": {
+    "projectId": "mangalyam",
+    "image": {
+      "src": "assets/opt/project-mangalyam.png",
+      "alt": {
+        "en": "Twenty-five newly married couples with WMC leaders and guests at Gandhi Bhavan, Pathanapuram, 2 October 2025"
+      }
+    }
+  },
+  "projectIds": ["karunya", "wayanad", "poonthura", "scholarships", "heart"]
+}

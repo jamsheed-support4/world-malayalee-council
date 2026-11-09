@@ -9,3 +9,5 @@ export * from "./organisation.ts";
 export * from "./records.ts";
 export * from "./resources.ts";
 export * from "./site.ts";
+export * from "./images.ts";
+export * from "./home.ts";
