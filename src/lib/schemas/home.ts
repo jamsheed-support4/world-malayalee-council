@@ -14,8 +14,10 @@ export const HomeContent = z
     map: z
       .object({
         image: AssetPath,
-        /** Headquarters marker. */
+        /** Headquarters marker: the current head office, Carrollton, Texas. */
         hq: MapPoint,
+        /** Where WMC was founded in 1995 (New Jersey): a smaller marker. */
+        founded: MapPoint,
         /** Regional Council markers, in reference order. */
         regionMarkers: z.array(MapLabel.extend({ regionSlug: Slug })),
         /** Gold dots for countries inside a WMC regional territory. */

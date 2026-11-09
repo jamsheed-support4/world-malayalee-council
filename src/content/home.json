@@ -10,7 +10,8 @@
   },
   "map": {
     "image": "assets/opt/world-map-gold.webp",
-    "hq": { "x": 31.2, "y": 31.26 },
+    "hq": { "x": 24.8, "y": 35.9 },
+    "founded": { "x": 31.2, "y": 31.26 },
     "regionMarkers": [
       {
         "point": { "x": 52.88, "y": 24.98 },

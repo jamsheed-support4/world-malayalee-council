@@ -389,6 +389,12 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | home PROJECTS scholarships | Global · Completed · PDF p.30 | Global · Completed |
 | home PROJECTS heart | India Region · Ongoing · PDF p.31, p.35 | India Region · Ongoing |
 
+## project decision (1)
+
+| Where | Before | After |
+|---|---|---|
+| home map headquarters | Headquarters at New Jersey (31.2%, 31.26%) | Headquarters at Carrollton, Texas (24.8%, 35.9%); New Jersey shown as "Founded 1995" |
+
 ## message not used: placeholder, demo text or designer note ("pending") (18)
 
 | Where | Before | After |

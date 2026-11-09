@@ -230,7 +230,17 @@ export async function WorldMapSection({
                   <span className="absolute top-1/2 left-1/2 size-11 animate-hub-pulse rounded-full border border-pink/55 motion-reduce:-translate-1/2 motion-reduce:animate-none" />
                   <span className="relative block size-5 rounded-full border-3 border-white bg-pink shadow-[0_0_0_8px_rgb(229_23_126/0.18),0_0_22px_rgb(229_23_126/0.7)]" />
                   <span className="absolute top-[30px] left-1/2 -translate-x-1/2 rounded-full bg-pink px-2.5 py-[5px] text-xs leading-none font-semibold whitespace-nowrap text-white">
-                    {t("headquartersNewJerseyUsa")}
+                    {tp("hqLabel")}
+                  </span>
+                </span>
+                {/* Founded 1995, New Jersey: a smaller point */}
+                <span
+                  style={at(map.founded)}
+                  className="absolute top-(--y) left-(--x) z-[2] -translate-1/2"
+                >
+                  <span className="block size-3 rounded-full border-[2.5px] border-pink bg-white shadow-[0_0_0_4px_rgb(229_23_126/0.14)]" />
+                  <span className="absolute top-1/2 left-[18px] -translate-y-1/2 rounded-full border border-pink/60 bg-white px-2 py-1 text-[11px] leading-none font-semibold whitespace-nowrap text-pink">
+                    {tc("Nav.founded1995NewJersey")}
                   </span>
                 </span>
                 {/* Regional Council markers */}
@@ -264,7 +274,11 @@ export async function WorldMapSection({
             </li>
             <li className={legend}>
               <span className="size-[13px] rounded-full bg-pink" />
-              {t("headquartersNewJerseyUsa2")}
+              {tp("hqLegend")}
+            </li>
+            <li className={legend}>
+              <span className="size-[11px] rounded-full border-2 border-pink bg-white" />
+              {t("foundedNewJerseyUsa")}
             </li>
             <li className={legend}>
               <span className="size-2.5 rounded-full border-[1.5px] border-white bg-action shadow-[0_0_0_1.5px_var(--color-action)]" />
@@ -301,7 +315,7 @@ export async function WorldMapSection({
         <div className="mb-11 flex justify-center max-tablet:mb-7">
           <p className="m-0 inline-flex items-center gap-2.5 rounded-full bg-pink px-[26px] py-4 text-base leading-none font-semibold text-white max-tablet:rounded-xl max-tablet:px-4 max-tablet:py-[11px] max-tablet:text-left max-tablet:text-[13.5px] max-tablet:leading-[1.35]">
             <span aria-hidden="true" className="size-[9px] flex-none rounded-full bg-white" />
-            {t("headquartersNewJerseyUnitedStates")}
+            {tp("hqPill")}
           </p>
         </div>
 

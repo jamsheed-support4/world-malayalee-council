@@ -42,7 +42,11 @@ export function extractHome(projects: Project[]): HomeContent {
   for (const m of html.matchAll(dot))
     countries.push({ point: { x: num(g(m, 1)), y: num(g(m, 2)) }, label: label(g(m, 3)) });
 
-  // Headquarters: the pink hub with the always-visible label.
+  // The reference's pink hub sits on New Jersey, where WMC was founded. Project decision
+  // (9 November 2026): the Headquarters marker goes on the current head office, Carrollton,
+  // Texas (knowledge base: "Founded in New Jersey; head office now Carrollton"), just north of
+  // the Dallas province pin; New Jersey stays as a smaller "Founded 1995" point.
+  const CARROLLTON = { x: 24.8, y: 35.9 };
   const hq =
     /left:([\d.]+)%;top:([\d.]+)%;transform:translate\(-50%,-50%\);z-index:3">\s*<span[^>]*hubPulse/.exec(
       html,
@@ -88,6 +92,13 @@ export function extractHome(projects: Project[]): HomeContent {
   );
   if (!heroMobile || !heroImg) throw new Error("Home hero: picture not found");
 
+  note(
+    "project decision",
+    "home map headquarters",
+    `Headquarters at New Jersey (${g(hq, 1)}%, ${g(hq, 2)}%)`,
+    `Headquarters at Carrollton, Texas (${CARROLLTON.x}%, ${CARROLLTON.y}%); New Jersey shown as "Founded 1995"`,
+  );
+
   return {
     hero: {
       image: { src: g(heroImg, 1), alt: { en: g(heroImg, 2) } },
@@ -95,7 +106,8 @@ export function extractHome(projects: Project[]): HomeContent {
     },
     map: {
       image: "assets/opt/world-map-gold.webp",
-      hq: { x: num(g(hq, 1)), y: num(g(hq, 2)) },
+      hq: CARROLLTON,
+      founded: { x: num(g(hq, 1)), y: num(g(hq, 2)) },
       regionMarkers,
       countries,
     },

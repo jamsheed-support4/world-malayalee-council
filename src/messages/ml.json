@@ -9,7 +9,7 @@
     "heroEyebrow": "നമ്മുടെ പൈതൃകം. നമ്മുടെ ജനത. നമ്മുടെ ഭാവി.",
     "councilTabs": "Global Council groups",
     "swipeHint": "Swipe the map to explore ↔",
-    "mapAlt": "World map showing the six WMC Regional Councils and the countries with a WMC presence, linked to the headquarters in New Jersey, USA",
+    "mapAlt": "World map showing the six WMC Regional Councils, the provinces and the countries with a WMC presence, with the headquarters in Carrollton, Texas, USA and New Jersey, USA, where WMC was founded in 1995",
     "finderPlaceholder": "Country, city or province, e.g. Dubai, Kochi, Texas",
     "finderHelp": "Results come from the official WMC province list. Contact is routed through the Global Secretariat by designation.",
     "finderMeta": "{country} · {region}",
@@ -29,7 +29,10 @@
     "nlSending": "Subscribing…",
     "nlDoneTitle": "Subscription confirmed",
     "nlDoneText": "{email} will receive the Global Secretariat newsletter. Every issue carries an unsubscribe link.",
-    "loading": "Loading"
+    "loading": "Loading",
+    "hqLabel": "ആസ്ഥാനം · കാരൾട്ടൺ, ടെക്സസ്, യു.എസ്.എ",
+    "hqLegend": "ആസ്ഥാനം, കാരൾട്ടൺ, ടെക്സസ്, യു.എസ്.എ",
+    "hqPill": "ആസ്ഥാനം: കാരൾട്ടൺ, ടെക്സസ്, യു.എസ്.എ"
   },
   "Shell": {
     "skipToContent": "Skip to content",
