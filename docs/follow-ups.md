@@ -133,7 +133,7 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
 Added 9 November 2026 (branch `ui/shell`). Status: **check with WMC / review when building pages.**
 
 - **Office phone** `+1 214 684 3449` is shown in the footer (`src/content/site.json`). Confirm with WMC that it is an office line, not a personal number (audit.md item 7).
-- **Social links:** WMC's Facebook, Instagram, YouTube and LinkedIn URLs are unknown. The footer shows the four icons unlinked with `<NeedData />`. Add the URLs to `src/content/site.json` and the icons become links.
+- **Social links (must be done before launch):** WMC's Facebook, Instagram, YouTube and LinkedIn URLs are unknown; the official URLs are being requested from WMC. The footer shows the four icons unlinked with `<NeedData />`. Add the URLs to `src/content/site.json` and the icons become links.
 - **Top-level menu items are buttons:** in the reference, hovering "About" opens the panel and clicking it goes to the first page. With Radix Navigation Menu the top-level item opens the panel on hover, click or keyboard; the first page is the first link in the panel.
 - **Malayalam menu on its own row:** the Malayalam labels don't fit in the logo row, and the reference overflows sideways at 1440px (its Join button is cut off). The Malayalam header uses the reference's 901–1179px layout (menu on a second row) at every desktop width.
 - **Utility bar on phones (480px and below):** the reference hides FAQ and Contact there and keeps only the Member login icon. Member login is left out, so Contact stays visible.
