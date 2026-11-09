@@ -1,0 +1,306 @@
+{
+  "categories": [
+    { "slug": "conferences", "name": { "en": "Conferences" } },
+    { "slug": "growth", "name": { "en": "Institutional growth", "ml": "സ്ഥാപന വളർച്ച" } },
+    { "slug": "projects", "name": { "en": "Projects" } },
+    { "slug": "partnerships", "name": { "en": "Partnerships" } },
+    { "slug": "recognition", "name": { "en": "Recognition" } }
+  ],
+  "milestones": [
+    {
+      "id": "founding",
+      "date": { "en": "3 July 1995" },
+      "precision": "day",
+      "category": "conferences",
+      "title": {
+        "en": "Council founded at the first World Malayalee Convention",
+        "ml": "ആദ്യ ലോക മലയാളി കൺവെൻഷനിൽ കൗൺസിൽ സ്ഥാപിതം"
+      },
+      "text": {
+        "en": "WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members."
+      },
+      "source": { "en": "By-Laws, Articles XVII and XXIII; WMC records" },
+      "photo": {
+        "src": "assets/opt/journey/1995-liberty.webp",
+        "alt": { "en": "New Jersey, where the Council was founded in 1995" }
+      },
+      "people": []
+    },
+    {
+      "id": "first-province",
+      "date": { "en": "1995" },
+      "precision": "year",
+      "category": "growth",
+      "title": {
+        "en": "First province formed in Germany, then Austria and London",
+        "ml": "ആദ്യ പ്രവിശ്യ ജർമ്മനിയിൽ, തുടർന്ന് ഓസ്ട്രിയയും ലണ്ടനും"
+      },
+      "text": {
+        "en": "Germany formed WMC’s first Province, followed by Austria and London.",
+        "ml": "WMC-യുടെ ആദ്യ പ്രവിശ്യ ജർമ്മനി രൂപീകരിച്ചു; തുടർന്ന് ഓസ്ട്രിയയും ലണ്ടനും."
+      },
+      "source": { "en": "WMC records" },
+      "photo": {
+        "src": "assets/opt/journey/2002-dingden-windmill.webp",
+        "alt": { "en": "Germany, home of the first WMC province" }
+      },
+      "people": []
+    },
+    {
+      "id": "journal",
+      "date": { "en": "1995 onward" },
+      "precision": "approximate",
+      "category": "growth",
+      "title": {
+        "en": "“World Malayalee Journal” monthly started from Germany",
+        "ml": "“വേൾഡ് മലയാളി ജേണൽ” മാസിക ജർമ്മനിയിൽ നിന്ന് ആരംഭിച്ചു"
+      },
+      "text": { "en": "Chief Editor Jolly Thadathil.", "ml": "ചീഫ് എഡിറ്റർ ജോളി തടത്തിൽ." },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": ["jolly-thadathil"]
+    },
+    {
+      "id": "dingden",
+      "date": { "en": "2002" },
+      "precision": "year",
+      "category": "conferences",
+      "title": {
+        "en": "Global Conference at Dingden, Germany",
+        "ml": "ജർമ്മനിയിലെ ഡിങ്ഡനിൽ ആഗോള സമ്മേളനം"
+      },
+      "text": {
+        "en": "Delegates came from Japan to America.",
+        "ml": "ജപ്പാൻ മുതൽ അമേരിക്ക വരെയുള്ള പ്രതിനിധികൾ പങ്കെടുത്തു."
+      },
+      "source": { "en": "WMC records" },
+      "photo": {
+        "src": "assets/opt/journey/2002-dingden-windmill.webp",
+        "alt": { "en": "Dingden, Germany" }
+      },
+      "people": []
+    },
+    {
+      "id": "gibs",
+      "date": { "en": "2008" },
+      "precision": "year",
+      "category": "partnerships",
+      "title": { "en": "Global Business Summit (GIBS), Cologne" },
+      "text": {
+        "en": "About ₹500 crore of investment projects for Kerala announced.",
+        "ml": "കേരളത്തിനായി ഏകദേശം ₹500 കോടിയുടെ നിക്ഷേപ പദ്ധതികൾ പ്രഖ്യാപിച്ചു."
+      },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": []
+    },
+    {
+      "id": "altius",
+      "date": { "en": "January 2009" },
+      "precision": "month",
+      "category": "projects",
+      "title": {
+        "en": "First three-day ALTIUS camp, Trivandrum",
+        "ml": "ആദ്യ മൂന്നു ദിവസ ALTIUS ക്യാമ്പ്, തിരുവനന്തപുരം"
+      },
+      "text": {
+        "en": "Launch of the youth leadership programme “Globally Competent and Socially Committed”.",
+        "ml": "“ആഗോള മികവും സാമൂഹിക പ്രതിബദ്ധതയും” എന്ന യുവ നേതൃത്വ പരിപാടിയുടെ തുടക്കം."
+      },
+      "source": { "en": "WMC records" },
+      "photo": {
+        "src": "assets/x/journey/2024-napier-museum.webp",
+        "alt": { "en": "Thiruvananthapuram" }
+      },
+      "people": []
+    },
+    {
+      "id": "split",
+      "date": { "en": "2010" },
+      "precision": "year",
+      "category": "growth",
+      "title": {
+        "en": "A breakaway group formed using the WMC name",
+        "ml": "WMC പേര് ഉപയോഗിച്ച് ഒരു വിഘടിത വിഭാഗം രൂപീകരിച്ചു"
+      },
+      "text": {
+        "en": "As described in the organisation’s own account.",
+        "ml": "സംഘടനയുടെ സ്വന്തം വിവരണം അനുസരിച്ച്."
+      },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": []
+    },
+    {
+      "id": "gc2016",
+      "date": { "en": "4 August 2016" },
+      "precision": "day",
+      "category": "growth",
+      "title": {
+        "en": "General Council meeting, Trivandrum",
+        "ml": "ജനറൽ കൗൺസിൽ യോഗം, തിരുവനന്തപുരം"
+      },
+      "text": {
+        "en": "Inaugurated by Minister K. Raju; new officers elected and the Sri Lanka conference declared, described as a turning point."
+      },
+      "source": { "en": "WMC records" },
+      "photo": {
+        "src": "assets/x/gallery/2016/general-council-trivandrum.webp",
+        "alt": {
+          "en": "Minister K. Raju inaugurates the General Council, Trivandrum, 4 August 2016"
+        }
+      },
+      "people": []
+    },
+    {
+      "id": "ihmf",
+      "date": { "en": "July 2022" },
+      "precision": "month",
+      "category": "growth",
+      "title": {
+        "en": "International Health & Medical Forum became active",
+        "ml": "അന്താരാഷ്ട്ര ആരോഗ്യ-മെഡിക്കൽ ഫോറം സജീവമായി"
+      },
+      "text": {
+        "en": "Expert database, health tourism portal and free medical camps followed.",
+        "ml": "തുടർന്ന് വിദഗ്ധ ഡാറ്റാബേസ്, ആരോഗ്യ ടൂറിസം പോർട്ടൽ, സൗജന്യ മെഡിക്കൽ ക്യാമ്പുകൾ."
+      },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": []
+    },
+    {
+      "id": "youth",
+      "date": { "en": "2022" },
+      "precision": "year",
+      "category": "growth",
+      "title": {
+        "en": "Youth Forum revived through Sharjah Province",
+        "ml": "ഷാർജ പ്രവിശ്യയിലൂടെ യൂത്ത് ഫോറം പുനരുജ്ജീവിപ്പിച്ചു"
+      },
+      "text": {
+        "en": "A bottom-up model, aligned to the UN Sustainable Development Goals.",
+        "ml": "താഴെത്തട്ടിൽ നിന്നുള്ള മാതൃക, ഐക്യരാഷ്ട്ര സുസ്ഥിര വികസന ലക്ഷ്യങ്ങളുമായി ചേർന്ന്."
+      },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": []
+    },
+    {
+      "id": "trademark",
+      "date": { "en": "2022–2026" },
+      "precision": "period",
+      "category": "recognition",
+      "title": { "en": "WMC name and logo protected", "ml": "WMC പേരും ലോഗോയും സംരക്ഷിച്ചു" },
+      "text": {
+        "en": "Stipulated judgement in Texas confirming ownership; trademarks registered in the USA, Europe, UK, Russia, Oman, UAE, Singapore, Canada, Australia, India, Africa and the Philippines. The Legal Forum won unauthorised-use cases in Ernakulam and Trivandrum (2024–26)."
+      },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": []
+    },
+    {
+      "id": "tvm2024",
+      "date": { "en": "2–5 August 2024" },
+      "precision": "day range",
+      "category": "conferences",
+      "title": {
+        "en": "14th Global Biennial Conference, Trivandrum",
+        "ml": "14-ാമത് ആഗോള ദ്വൈവാർഷിക സമ്മേളനം, തിരുവനന്തപുരം"
+      },
+      "text": {
+        "en": "At the Hyatt Regency with delegates from 45+ countries: 2024–26 office bearers ratified, Karunya Bhavanam keys handed over by CM Pinarayi Vijayan, Wayanad Rehabilitation Fund assurance presented.",
+        "ml": "45-ലധികം രാജ്യങ്ങളിൽ നിന്നുള്ള പ്രതിനിധികളോടെ ഹയാത്ത് റീജൻസിയിൽ: 2024–26 ഭാരവാഹികളെ അംഗീകരിച്ചു, മുഖ്യമന്ത്രി പിണറായി വിജയൻ കാരുണ്യ ഭവനം താക്കോൽ കൈമാറി, വയനാട് പുനരധിവാസ നിധി ഉറപ്പ് സമർപ്പിച്ചു."
+      },
+      "source": { "en": "WMC records" },
+      "photo": {
+        "src": "assets/x/gallery/2024/office-bearers-2024-26.webp",
+        "alt": { "en": "Global Office Bearers 2024–26, Trivandrum" }
+      },
+      "people": []
+    },
+    {
+      "id": "anniv30",
+      "date": { "en": "2025" },
+      "precision": "year",
+      "category": "recognition",
+      "title": { "en": "WMC 30th anniversary", "ml": "WMC 30-ാം വാർഷികം" },
+      "text": {
+        "en": "Marked with a mass wedding of 25 couples by the Philadelphia Province at Gandhi Bhavan, 2 October 2025.",
+        "ml": "2025 ഒക്ടോബർ 2-ന് ഗാന്ധിഭവനിൽ ഫിലാഡൽഫിയ പ്രവിശ്യ നടത്തിയ 25 ദമ്പതികളുടെ സമൂഹ വിവാഹത്തോടെ ആഘോഷിച്ചു."
+      },
+      "source": { "en": "WMC records" },
+      "photo": {
+        "src": "assets/x/gallery/regions/philadelphia-wedding-p115.webp",
+        "alt": { "en": "Mass wedding of 25 couples at Gandhi Bhavan, 2 October 2025" }
+      },
+      "people": []
+    },
+    {
+      "id": "india2026",
+      "date": { "en": "March–May 2026" },
+      "precision": "month range",
+      "category": "growth",
+      "title": { "en": "India Region reorganised", "ml": "ഇന്ത്യ മേഖല പുനഃസംഘടിപ്പിച്ചു" },
+      "text": {
+        "en": "Provinces formed in Mumbai, Dadra & Nagar Haveli and Daman & Diu, Bangalore, Delhi, Mysuru and Coimbatore (Pollachi and Pune also named)."
+      },
+      "source": { "en": "WMC records" },
+      "photo": null,
+      "people": []
+    },
+    {
+      "id": "dallas",
+      "date": { "en": "21–24 August 2026" },
+      "precision": "day range",
+      "category": "conferences",
+      "title": {
+        "en": "15th Biennial Global Conference, Dallas",
+        "ml": "15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം, ഡാളസ്"
+      },
+      "text": {
+        "en": "At the Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA, in the Council’s 30th-anniversary year; the 2026–28 Global Council was elected."
+      },
+      "source": { "en": "WMC records; official 2026–28 poster" },
+      "photo": {
+        "src": "assets/x/journey/2026-wyndham-dfw.webp",
+        "alt": { "en": "Wyndham DFW Airport, Dallas, venue of the 15th conference" }
+      },
+      "people": []
+    }
+  ],
+  "undated": [
+    {
+      "title": { "en": "Community Recovery after the Tsunami, Alappad, Kollam (after 2004)" },
+      "category": "projects"
+    },
+    {
+      "title": {
+        "en": "Children’s Heart Surgery Support, Chennai Province",
+        "ml": "കുട്ടികളുടെ ഹൃദയ ശസ്ത്രക്രിയാ സഹായം, ചെന്നൈ പ്രവിശ്യ"
+      },
+      "category": "projects"
+    },
+    {
+      "title": {
+        "en": "Navakerala village adoption, Chennilode and Vilanthara",
+        "ml": "നവകേരള ഗ്രാമ ദത്തെടുക്കൽ, ചെന്നിലോട്, വിളന്തറ"
+      },
+      "category": "projects"
+    },
+    {
+      "title": {
+        "en": "Eye-donation pledge, Limca Book of Records",
+        "ml": "നേത്രദാന പ്രതിജ്ഞ, ലിംക ബുക്ക് ഓഫ് റെക്കോർഡ്സ്"
+      },
+      "category": "recognition"
+    },
+    {
+      "title": {
+        "en": "Health Education and Health Tourism portal, NIMS Hospital MoU",
+        "ml": "ആരോഗ്യ വിദ്യാഭ്യാസ-ആരോഗ്യ ടൂറിസം പോർട്ടൽ, NIMS ആശുപത്രി ധാരണാപത്രം"
+      },
+      "category": "partnerships"
+    }
+  ]
+}

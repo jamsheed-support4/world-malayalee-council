@@ -1,0 +1,431 @@
+[
+  {
+    "year": 2026,
+    "slug": "15th-biennial-global-conference-dallas-2026-28-global-council-elected",
+    "date": "2026-08-24",
+    "dateLabel": { "en": "21–24 August 2026" },
+    "precision": "day range",
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "15th Biennial Global Conference, Dallas: 2026–28 Global Council elected" },
+    "summary": {
+      "en": "Delegates from WMC’s regions and provinces met at the Wyndham DFW Airport, Dallas, to mark WMC’s 30th anniversary and 31 years of service. Hosted by the America Region and Dallas Province, the conference celebrated the Wayanad housing fund, Karunya Bhavanam, the mass community marriages and support for Gandhi Bhavan, and released a commemorative souvenir."
+    },
+    "source": { "en": "WMC records; official poster" },
+    "legacyId": "n15",
+    "people": []
+  },
+  {
+    "year": 2026,
+    "slug": "america-region-biennial-conference-somerset-new-jersey",
+    "date": "2026-05-15",
+    "dateLabel": { "en": "15–17 May 2026" },
+    "precision": "day range",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "America Region Biennial Conference, Somerset, New Jersey" },
+    "summary": {
+      "en": "Held at Delta Hotels by Marriott Somerset, with North Jersey Province playing a key role."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2026,
+    "slug": "india-region-biennial-conference-elects-2026-28-office-bearers",
+    "date": "2026-05-14",
+    "dateLabel": { "en": "14 May 2026" },
+    "precision": "day",
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": {
+      "en": "India Region Biennial Conference elects 2026–28 office bearers",
+      "ml": "ഇന്ത്യ മേഖലാ ദ്വൈവാർഷിക സമ്മേളനം 2026–28 ഭാരവാഹികളെ തിരഞ്ഞെടുത്തു"
+    },
+    "summary": {
+      "en": "Held at Mercy Hotel, Kochi, and inaugurated by Global General Secretary Christopher Varghese, with guests including Dr. P.B. Boss, Raju Partekse from Sri Lanka and Adv. K.P. Sebastian, and around 100 members. Chairman Adv. K.V. Sabu, President Adv. M.G. Sreejith, Secretary Dr. R.K. Nair, Treasurer Ginnymon Thomas. Plans began for new provinces in Sri Lanka, Nepal, Bhutan and Myanmar."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n14",
+    "people": ["christopher-varghese", "ginnymon-thomas", "k-v-sabu", "m-g-sreejith", "r-k-nair"]
+  },
+  {
+    "year": 2026,
+    "slug": "ajman-province-honours-cbse-grade-12-achievers",
+    "date": "2026-05-13",
+    "dateLabel": { "en": "13 May 2026" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Ajman Province honours CBSE Grade 12 achievers" },
+    "summary": {
+      "en": "Excellence Awards for Anugraha David, Rachel Rajesh and Jefin John Wilson; Grade 10 awards followed on 18 April 2026."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2026,
+    "slug": "baden-wurttemberg-youth-forum-trip-to-amsterdam",
+    "date": "2026-04-26",
+    "dateLabel": { "en": "26 April 2026" },
+    "precision": "day",
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Baden-Württemberg Youth Forum trip to Amsterdam" },
+    "summary": {
+      "en": "A community trip for Malayalees from Stuttgart, organised by the province’s Youth Forum."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2026,
+    "slug": "six-new-provinces-across-india",
+    "date": "2026-03",
+    "dateLabel": { "en": "March–May 2026" },
+    "precision": "month range",
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Six new provinces across India" },
+    "summary": {
+      "en": "A team of Adv. K.V. Sabu, Adv. M.G. Sreejith and Christopher Varghese set up provinces in Mumbai, Dadra & Nagar Haveli and Daman & Diu, Bangalore, Delhi, Mysore and Coimbatore, with Pollachi and Pune also taken up."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": ["christopher-varghese", "k-v-sabu", "m-g-sreejith"]
+  },
+  {
+    "year": 2026,
+    "slug": "abu-dhabi-province-elects-its-2026-28-committee",
+    "date": "2026-02-27",
+    "dateLabel": { "en": "27 February 2026" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": {
+      "en": "Abu Dhabi Province elects its 2026–28 committee",
+      "ml": "അബുദാബി പ്രവിശ്യ 2026–28 കമ്മിറ്റിയെ തിരഞ്ഞെടുത്തു"
+    },
+    "summary": {
+      "en": "At Abu Dhabi Rose Hotel: Chairman E.A. Hakkim, President A.M. Shareef Anchal, Secretary Shibu Ebrahim and Treasurer Ignatius, with Youth, Women’s and Education Forum leaders."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n13",
+    "people": ["a-m-shareef", "e-a-hakkim", "shibu-ebrahim"]
+  },
+  {
+    "year": 2026,
+    "slug": "north-texas-kicks-off-dallas-2026-registrations",
+    "date": "2026-01-03",
+    "dateLabel": { "en": "3 January 2026" },
+    "precision": "day",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "North Texas kicks off Dallas 2026 registrations" },
+    "summary": {
+      "en": "Christmas and New Year at St. Ignatius Jacobite Church, with the new committee sworn in and the Global Conference registration kick-off."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "ontario-province-elects-its-2026-28-committee",
+    "date": "2025-12",
+    "dateLabel": { "en": "December 2025" },
+    "precision": "month",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": {
+      "en": "Ontario Province elects its 2026–28 committee",
+      "ml": "ഒന്റാരിയോ പ്രവിശ്യ 2026–28 കമ്മിറ്റിയെ തിരഞ്ഞെടുത്തു"
+    },
+    "summary": {
+      "en": "Provincial elections for 2026–2028, followed by the first Executive Committee meeting."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n11",
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "belfast-province-officially-inaugurated",
+    "date": "2025-11-21",
+    "dateLabel": { "en": "21 November 2025" },
+    "precision": "day",
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Belfast Province officially inaugurated" },
+    "summary": {
+      "en": "Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": ["jolly-m-padayattil", "raju-kunnakattu"]
+  },
+  {
+    "year": 2025,
+    "slug": "cork-recognised-as-an-official-province",
+    "date": "2025-11-01",
+    "dateLabel": { "en": "1 November 2025" },
+    "precision": "day",
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Cork recognised as an official province" },
+    "summary": {
+      "en": "Ireland Province declared Cork an independent province of the Europe Region at Cork GAA Club."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "mangalyam-25-couples-wed-at-gandhi-bhavan",
+    "date": "2025-10-02",
+    "dateLabel": { "en": "2 October 2025" },
+    "precision": "day",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "“Mangalyam”: 25 couples wed at Gandhi Bhavan" },
+    "summary": {
+      "en": "Philadelphia Province sponsored the weddings of 25 couples at Gandhi Bhavan, Pathanapuram, marking WMC’s 30th anniversary. More than 3,000 people attended; V.D. Satheesan inaugurated the ceremony."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n9",
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "virtual-seminar-on-artificial-intelligence",
+    "date": "2025-08-09",
+    "dateLabel": { "en": "9 August 2025" },
+    "precision": "day",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Virtual seminar on artificial intelligence" },
+    "summary": {
+      "en": "A workshop on the impact of AI, with keynote speaker Kurian Anjilimoottil."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n8",
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "press-conference-affirms-wmcs-official-status",
+    "date": "2025-07-25",
+    "dateLabel": { "en": "25 July 2025" },
+    "precision": "day",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Press conference affirms WMC’s official status" },
+    "summary": { "en": "Held with the Global WMC to oppose unauthorised use of WMC’s name." },
+    "source": { "en": "WMC records" },
+    "legacyId": "n7",
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "ras-al-khaimah-province-inaugurated",
+    "date": "2025-06-08",
+    "dateLabel": { "en": "8 June 2025" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": {
+      "en": "Ras Al Khaimah Province inaugurated",
+      "ml": "റാസൽ ഖൈമ പ്രവിശ്യ ഉദ്ഘാടനം ചെയ്തു"
+    },
+    "summary": {
+      "en": "Launched with about 120 families; it went on to win prizes at Pratheeksha 2025 and Mazhavill 2025."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n6",
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "sharjahs-snehavandhanam-2025-province-day",
+    "date": "2025-05-25",
+    "dateLabel": { "en": "25 May 2025" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Sharjah’s “Snehavandhanam 2025” Province Day" },
+    "summary": {
+      "en": "A self-funded Province Day with 65 members on stage, member ID badges, education support for 22 students and 50 saplings. Jeeja Kishan became WMC’s first woman Province President."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": ["jeeja-kishan"]
+  },
+  {
+    "year": 2025,
+    "slug": "sunnyvale-province-inaugurated",
+    "date": "2025-05-17",
+    "dateLabel": { "en": "17 May 2025" },
+    "precision": "day",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Sunnyvale Province inaugurated" },
+    "summary": { "en": "A virtual inauguration, with Hon. Mayor Saji George as guest of honour." },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "europe-region-conference-stoke-on-trent",
+    "date": "2025-05-02",
+    "dateLabel": { "en": "2–4 May 2025" },
+    "precision": "day range",
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Europe Region Conference, Stoke-on-Trent" },
+    "summary": {
+      "en": "Hosted by UK Province at the Crown Hotel. The Social Media Award went to S. Sreekumar (Asianet Europe, Anand TV) and the Social Commitment Award to Roy Joseph Manvettam."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "womens-forum-kalikkalam-2025-family-fun-day",
+    "date": "2025-02-16",
+    "dateLabel": { "en": "16 February 2025" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Women’s Forum “Kalikkalam 2025” Family Fun Day" },
+    "summary": { "en": "A family sports and cultural day at Al Hamidiya Park, Ajman." },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2025,
+    "slug": "belfast-province-formed",
+    "date": "2025-02",
+    "dateLabel": { "en": "February 2025" },
+    "precision": "month",
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Belfast Province formed" },
+    "summary": {
+      "en": "Members elected Chairman Anil Paul, President Pradeep Joseph, Secretary Clinto Thomas and Treasurer Joby George at Belfast City Centre Auditorium."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": ["anil-paul", "clinto-thomas", "joby-george", "pradeep-joseph"]
+  },
+  {
+    "year": 2025,
+    "slug": "ajmans-karunya-bhavanam-home-handed-over",
+    "date": "2025-01-19",
+    "dateLabel": { "en": "19 January 2025" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Ajman’s Karunya Bhavanam home handed over" },
+    "summary": { "en": "A ₹10 lakh home handed over to Mr. Shinu of Ranni." },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2024,
+    "slug": "14th-biennial-global-conference-trivandrum",
+    "date": "2024-08-02",
+    "dateLabel": { "en": "2–5 August 2024" },
+    "precision": "day range",
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "14th Biennial Global Conference, Trivandrum" },
+    "summary": {
+      "en": "At the Hyatt Regency, with delegates from over 45 countries: the 2024–26 Global Office Bearers took their oath, CM Pinarayi Vijayan handed over Karunya Bhavanam keys, and the Wayanad Rehabilitation Fund assurance was presented to the Government of Kerala."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n2",
+    "people": []
+  },
+  {
+    "year": 2024,
+    "slug": "middle-east-region-2024-26-office-bearers-take-oath",
+    "date": "2024-05-26",
+    "dateLabel": { "en": "26 May 2024" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Middle East Region 2024–26 office bearers take oath" },
+    "summary": {
+      "en": "Sworn in by Global President John Mathai at Lavendar Hotel, Dubai, with chief guest M.V. Govindan."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": "n1",
+    "people": ["john-mathai"]
+  },
+  {
+    "year": 2024,
+    "slug": "america-region-biennial-conference-orlando",
+    "date": "2024-04-05",
+    "dateLabel": { "en": "5–7 April 2024" },
+    "precision": "day range",
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "America Region Biennial Conference, Orlando" },
+    "summary": {
+      "en": "Hosted by Florida Province. North Texas Province won the Best Province Award."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  },
+  {
+    "year": 2024,
+    "slug": "jeddah-chapter-launched",
+    "date": "2024-03-01",
+    "dateLabel": { "en": "1 March 2024" },
+    "precision": "day",
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "type": { "en": "Announcement", "ml": "പ്രഖ്യാപനം" },
+    "forum": null,
+    "title": { "en": "Jeddah chapter launched" },
+    "summary": {
+      "en": "The chapter later raised about ₹40,000 towards the effort to free Abdul Rahim and held a virtual health seminar."
+    },
+    "source": { "en": "WMC records" },
+    "legacyId": null,
+    "people": []
+  }
+]

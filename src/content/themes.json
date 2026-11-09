@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "welfare",
+    "name": { "en": "Community Welfare", "ml": "സാമൂഹിക ക്ഷേമം" },
+    "description": {
+      "en": "Everyday support for Malayalee families and communities in need.",
+      "ml": "ആവശ്യത്തിലുള്ള മലയാളി കുടുംബങ്ങൾക്കും സമൂഹങ്ങൾക്കും ദൈനംദിന പിന്തുണ."
+    }
+  },
+  {
+    "slug": "housing",
+    "name": { "en": "Housing and Disaster Relief", "ml": "ഭവനവും ദുരിതാശ്വാസവും" },
+    "description": {
+      "en": "Homes, rebuilding and recovery after floods, landslides and other disasters.",
+      "ml": "വെള്ളപ്പൊക്കം, ഉരുൾപൊട്ടൽ തുടങ്ങിയ ദുരന്തങ്ങൾക്കു ശേഷം വീടുകൾ, പുനർനിർമ്മാണം, വീണ്ടെടുപ്പ്."
+    }
+  },
+  {
+    "slug": "education",
+    "name": { "en": "Education and Youth", "ml": "വിദ്യാഭ്യാസവും യുവജനങ്ങളും" },
+    "description": {
+      "en": "Scholarships, school support and leadership programmes for young people.",
+      "ml": "യുവജനങ്ങൾക്ക് സ്കോളർഷിപ്പുകൾ, വിദ്യാലയ പിന്തുണ, നേതൃത്വ പരിപാടികൾ."
+    }
+  },
+  {
+    "slug": "women",
+    "name": { "en": "Women and Livelihoods", "ml": "സ്ത്രീകളും ഉപജീവനവും" },
+    "description": {
+      "en": "Skills, enterprise and community assistance led by and for women.",
+      "ml": "സ്ത്രീകൾ നയിക്കുന്നതും സ്ത്രീകൾക്കുള്ളതുമായ നൈപുണ്യം, സംരംഭം, സാമൂഹിക സഹായം."
+    }
+  },
+  {
+    "slug": "health",
+    "name": { "en": "Health and Wellbeing", "ml": "ആരോഗ്യവും ക്ഷേമവും" },
+    "description": {
+      "en": "Medical camps, hospital support, surgery assistance and health education.",
+      "ml": "മെഡിക്കൽ ക്യാമ്പുകൾ, ആശുപത്രി പിന്തുണ, ശസ്ത്രക്രിയാ സഹായം, ആരോഗ്യ വിദ്യാഭ്യാസം."
+    }
+  },
+  {
+    "slug": "culture",
+    "name": { "en": "Culture and Heritage", "ml": "സംസ്കാരവും പൈതൃകവും" },
+    "description": {
+      "en": "Keeping Malayalam arts, language and traditions alive worldwide.",
+      "ml": "ലോകമെമ്പാടും മലയാള കലകളും ഭാഷയും പാരമ്പര്യങ്ങളും നിലനിർത്തുന്നു."
+    }
+  },
+  {
+    "slug": "environment",
+    "name": { "en": "Environment" },
+    "description": {
+      "en": "Environmental action and sustainable living in Kerala and beyond.",
+      "ml": "കേരളത്തിലും പുറത്തും പരിസ്ഥിതി പ്രവർത്തനവും സുസ്ഥിര ജീവിതവും."
+    }
+  },
+  {
+    "slug": "networks",
+    "name": { "en": "Professional Networks", "ml": "പ്രൊഫഷണൽ ശൃംഖലകൾ" },
+    "description": {
+      "en": "Connecting professionals and growing the Council’s network of provinces.",
+      "ml": "പ്രൊഫഷണലുകളെ ബന്ധിപ്പിക്കുകയും കൗൺസിലിന്റെ പ്രവിശ്യാ ശൃംഖല വളർത്തുകയും ചെയ്യുന്നു."
+    }
+  }
+]

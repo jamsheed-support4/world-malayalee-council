@@ -34,6 +34,12 @@ export function findBannedText(value: string): string | null {
   return null;
 }
 
+/**
+ * Marks an unknown value inside a longer displayed sentence, e.g. "Amount {needData}.".
+ * The renderer replaces it with <NeedData />. A wholly unknown value is null instead.
+ */
+export const NEED_DATA_TOKEN = "{needData}";
+
 /** A non-empty string that passes the content rules. */
 export const SafeText = z
   .string()

@@ -2,28 +2,39 @@
 // fails on any em-dash in src/content/ or src/messages/ (content-inventory §4.6).
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { Organisation, Stats } from "../src/lib/schemas/index.ts";
+import { SiteContent, Stats } from "../src/lib/schemas/index.ts";
 
 const SRC = join(import.meta.dirname, "..", "src");
 const read = (dir: string, file: string): unknown =>
   JSON.parse(readFileSync(join(SRC, dir, file), "utf8"));
+const content = (file: string) => read("content", file);
 
 const problems: string[] = [];
 
-const organisation = Organisation.safeParse({
-  people: read("content", "people.json"),
-  terms: read("content", "terms.json"),
-  bodies: read("content", "bodies.json"),
-  roles: read("content", "roles.json"),
-  roleGroups: read("content", "role-groups.json"),
-  regions: read("content", "regions.json"),
-  provinces: read("content", "provinces.json"),
-  forums: read("content", "forums.json"),
-  affiliates: read("content", "affiliates.json"),
+const site = SiteContent.safeParse({
+  organisation: {
+    people: content("people.json"),
+    terms: content("terms.json"),
+    bodies: content("bodies.json"),
+    roles: content("roles.json"),
+    roleGroups: content("role-groups.json"),
+    regions: content("regions.json"),
+    provinces: content("provinces.json"),
+    forums: content("forums.json"),
+    affiliates: content("affiliates.json"),
+  },
+  records: {
+    themes: content("themes.json"),
+    projects: content("projects.json"),
+    events: content("events.json"),
+    news: content("news.json"),
+    press: content("press.json"),
+    history: content("history.json"),
+    conferences: content("conferences.json"),
+  },
 });
-if (!organisation.success) {
-  for (const i of organisation.error.issues)
-    problems.push(`organisation ${i.path.join(".")}: ${i.message}`);
+if (!site.success) {
+  for (const i of site.error.issues) problems.push(`content ${i.path.join(".")}: ${i.message}`);
 }
 
 const stats = Stats.safeParse(read("content", "stats.json"));

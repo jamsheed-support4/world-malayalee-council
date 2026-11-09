@@ -1,0 +1,181 @@
+{
+  "online": [
+    {
+      "outlet": "Manorama Online",
+      "domain": "manoramaonline.com",
+      "language": { "en": "Malayalam" },
+      "date": { "en": "26 August 2026" },
+      "headline": { "en": "World Malayalee Council: new leadership takes charge" },
+      "url": "https://www.manoramaonline.com/global-malayali/us/2026/08/26/world-malayalee-council-new-leadership-takes-charge.html",
+      "people": []
+    },
+    {
+      "outlet": "Deepika",
+      "domain": "deepika.com",
+      "language": { "en": "Malayalam" },
+      "date": { "en": "August 2026", "ml": "2026 ഓഗസ്റ്റ്" },
+      "headline": {
+        "en": "World Malayalee Council’s 15th Global Conference off to a spectacular start in Dallas"
+      },
+      "url": "https://www.deepika.com/nri/world-malayalee-council-s-15th-global-conference-off-to-a-spectacular-start-in-dallas-175137",
+      "people": []
+    },
+    {
+      "outlet": "Society Today",
+      "domain": "societytodaynews.com",
+      "language": { "en": "Malayalam" },
+      "date": { "en": "September 2026" },
+      "headline": { "en": "World Malayalee Council concludes its 15th Global Biennial Conference" },
+      "url": "https://societytodaynews.com/world-malayalee-council-concludes-its-15th-global-biennial-conference/",
+      "people": []
+    },
+    {
+      "outlet": "Society Today",
+      "domain": "societytodaynews.com",
+      "language": { "en": "English" },
+      "date": { "en": "September 2026" },
+      "headline": { "en": "15th Global Biennial Conference in Dallas" },
+      "url": "https://societytodaynews.com/en/15th-global-biennial-conference-in-dallas/",
+      "people": []
+    }
+  ],
+  "social": [
+    {
+      "platform": "Facebook",
+      "label": { "en": "Facebook post" },
+      "url": "https://www.facebook.com/share/1APP4rLw8G/"
+    },
+    {
+      "platform": "Facebook",
+      "label": { "en": "Facebook post" },
+      "url": "https://www.facebook.com/share/p/1DrPKRjH5q/"
+    },
+    {
+      "platform": "Facebook",
+      "label": { "en": "Facebook post" },
+      "url": "https://www.facebook.com/share/p/19J21WSWbM/"
+    },
+    {
+      "platform": "Facebook",
+      "label": { "en": "Facebook video" },
+      "url": "https://www.facebook.com/share/v/1Bw6Vo6pur/"
+    },
+    {
+      "platform": "Instagram",
+      "label": { "en": "Instagram reel" },
+      "url": "https://www.instagram.com/reel/DcJMGbGz1uY/"
+    }
+  ],
+  "print": [
+    {
+      "id": "p08",
+      "publication": { "en": "9 Kerala dailies" },
+      "dateline": {
+        "en": "14–15 September 2026 · Malayala Manorama, Madhyamam, Kerala Kaumudi, Deepika, Mangalam, Janmabhumi, Metro Vaartha, Kerala Pranamam, Society Today"
+      },
+      "topic": "advocacy",
+      "headline": {
+        "en": "Expatriates should be able to vote from abroad: World Malayalee Council"
+      },
+      "image": "assets/press/p08.jpg",
+      "people": []
+    },
+    {
+      "id": "p06",
+      "publication": { "en": "Veekshanam" },
+      "dateline": { "en": "4 September 2026 · Page 9" },
+      "topic": "dallas-2026",
+      "headline": { "en": "World Malayalee Council Global Conference concludes" },
+      "image": "assets/press/p06.jpg",
+      "people": []
+    },
+    {
+      "id": "p10",
+      "publication": { "en": "Mathrubhumi" },
+      "dateline": { "en": "3 September 2026 · Kothamangalam–Muvattupuzha · Page 3" },
+      "topic": "dallas-2026",
+      "headline": { "en": "World Malayalee Council Global Biennial Conference" },
+      "image": "assets/press/p10.jpg",
+      "people": []
+    },
+    {
+      "id": "p02",
+      "publication": { "en": "Society Today" },
+      "dateline": { "en": "2 September 2026 · Page 5" },
+      "topic": "dallas-2026",
+      "headline": { "en": "World Malayalee Council’s 15th Global Biennial Conference concludes" },
+      "image": "assets/press/p02.jpg",
+      "people": []
+    },
+    {
+      "id": "p03",
+      "publication": { "en": "Metro Vaartha" },
+      "dateline": { "en": "2 September 2026 · Page 10" },
+      "topic": "dallas-2026",
+      "headline": { "en": "World Malayalee Council’s 15th Global Biennial Conference concludes" },
+      "image": "assets/press/p03.jpg",
+      "people": []
+    },
+    {
+      "id": "p05",
+      "publication": { "en": "Mathrubhumi" },
+      "dateline": { "en": "1 September 2026 · Ernakulam · Page 2" },
+      "topic": "leadership",
+      "headline": { "en": "Dr. P.B. Boss is World Malayalee Council Global Vice President" },
+      "image": "assets/press/p05.jpg",
+      "people": []
+    },
+    {
+      "id": "p07",
+      "publication": { "en": "Malayala Manorama" },
+      "dateline": { "en": "“Sarathi” column · date not shown on clipping" },
+      "topic": "leadership",
+      "headline": { "en": "Dr. P.B. Boss, Global Vice President" },
+      "image": "assets/press/p07.jpg",
+      "people": []
+    },
+    {
+      "id": "p11",
+      "publication": { "en": "Newspaper clipping" },
+      "dateline": { "en": "Outlet and date not shown on clipping" },
+      "topic": "youth",
+      "headline": { "en": "Prabha Nair crowned at the World Malayalee Council Youth Fashion Show" },
+      "image": "assets/press/p11.jpg",
+      "people": []
+    },
+    {
+      "id": "p01",
+      "publication": { "en": "Malayala Manorama" },
+      "dateline": { "en": "29 August 2026 · Kollam · Page 2" },
+      "topic": "kottarakkara-onam",
+      "headline": { "en": "World Malayalee Council holds family get-together" },
+      "image": "assets/press/p01.jpg",
+      "people": []
+    },
+    {
+      "id": "p12",
+      "publication": { "en": "Janmabhumi" },
+      "dateline": { "en": "Kottarakkara · date not shown on clipping" },
+      "topic": "kottarakkara-onam",
+      "headline": { "en": "World Malayalee Council Onam celebration" },
+      "image": "assets/press/p12.jpg",
+      "people": []
+    },
+    {
+      "id": "p09",
+      "publication": { "en": "Metro Vaartha" },
+      "dateline": { "en": "Kottarakkara · date not shown on clipping" },
+      "topic": "kottarakkara-onam",
+      "headline": { "en": "Onam celebration and family get-together" },
+      "image": "assets/press/p09.jpg",
+      "people": []
+    }
+  ],
+  "topics": [
+    { "slug": "dallas-2026", "name": { "en": "Dallas 2026" } },
+    { "slug": "leadership", "name": { "en": "Leadership", "ml": "നേതൃത്വം" } },
+    { "slug": "advocacy", "name": { "en": "Advocacy" } },
+    { "slug": "youth", "name": { "en": "Youth" } },
+    { "slug": "kottarakkara-onam", "name": { "en": "Kottarakkara Onam" } }
+  ]
+}

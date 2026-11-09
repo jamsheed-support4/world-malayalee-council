@@ -1,5 +1,6 @@
 // Extracts content from reference/ (read-only) into typed, validated JSON in src/content/.
-// Batch 1: organisation data. Run with `pnpm extract`.
+// Batch 1: organisation data. Batch 2 (scripts/extract/records.ts): projects, events,
+// news, press coverage, milestones and conferences. Run with `pnpm extract`.
 //
 // The only changes made to the content are the ones in docs/content-inventory.md §4.
 // Each one is written to docs/extraction-log.md.
@@ -15,6 +16,7 @@ import {
   type LocalizedText,
   Organisation,
   type Person,
+  SiteContent,
   type Province,
   type Region,
   type Role,
@@ -35,6 +37,7 @@ import {
   slugify,
 } from "./extract/clean.ts";
 import { type PhotoSlot, type Sighting, writePhotoCheck } from "./extract/photo-check.ts";
+import { extractRecords } from "./extract/records.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -981,6 +984,17 @@ if (!parsed.success) {
 }
 const organisation = parsed.data;
 
+// Batch 2, linked to the people above.
+const { records: rawRecords, links } = extractRecords(organisation.people);
+const site = SiteContent.safeParse({ organisation, records: rawRecords });
+if (!site.success) {
+  for (const issue of site.error.issues) console.error(`${issue.path.join(".")}: ${issue.message}`);
+  throw new Error(
+    `Validation failed with ${site.error.issues.length} issues; nothing was written.`,
+  );
+}
+const records = site.data.records;
+
 mkdirSync(CONTENT, { recursive: true });
 const prettierConfig = (await resolveConfig(join(CONTENT, "people.json"))) ?? {};
 const files: Record<string, unknown> = {
@@ -993,6 +1007,13 @@ const files: Record<string, unknown> = {
   "provinces.json": organisation.provinces,
   "forums.json": organisation.forums,
   "affiliates.json": organisation.affiliates,
+  "themes.json": records.themes,
+  "projects.json": records.projects,
+  "events.json": records.events,
+  "news.json": records.news,
+  "press.json": records.press,
+  "history.json": records.history,
+  "conferences.json": records.conferences,
 };
 for (const [file, data] of Object.entries(files)) {
   const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });
@@ -1063,6 +1084,47 @@ const table: Array<readonly [string, string, string, string]> = [
   ["Affiliates", String(organisation.affiliates.length), "", "1 (IWCC)"],
   ["Bodies", String(organisation.bodies.length), "", ""],
   ["People with photo", String(organisation.people.filter((p) => p.photo).length), "", ""],
+  ["Impact themes", String(records.themes.length), "", "8"],
+  ["Projects", String(records.projects.length), "", "28 (All projects 28)"],
+  [
+    "Project detail pages",
+    String(records.projects.filter((p) => p.detail).length),
+    "",
+    "7 (route-map table E lists 6)",
+  ],
+  [
+    "Project funding lines (pledged / paid / delivered)",
+    String(
+      records.projects.reduce(
+        (n, p) => n + [p.pledged, p.paid, p.delivered].filter(Boolean).length,
+        0,
+      ),
+    ),
+    "",
+    "1 (Karunya: Delivered; Pledged and Paid hidden)",
+  ],
+  ["Events", String(records.events.length), "", "15 (0 upcoming, 15 past on 9 Nov 2026)"],
+  ["WMC news", String(records.news.length), "", "25"],
+  ["Press: online", String(records.press.online.length), "", "4"],
+  ["Press: social", String(records.press.social.length), "", "5"],
+  ["Press: print clippings", String(records.press.print.length), "", "11"],
+  ["Press: clipping topics", String(records.press.topics.length), "", "5"],
+  ["Milestones (dated)", String(records.history.milestones.length), "", "15"],
+  ["Milestones (undated)", String(records.history.undated.length), "", "5"],
+  ["Milestone categories", String(records.history.categories.length), "", "5 (+ All)"],
+  ["Global conferences", String(records.conferences.length), "", "15"],
+  [
+    "Conferences with landmark image",
+    String(records.conferences.filter((c) => c.image).length),
+    "",
+    "15",
+  ],
+  [
+    "Person links in batch 2 records",
+    String(new Set(links.links.map((l) => l.where + l.personId)).size),
+    "",
+    "",
+  ],
 ];
 
 // Spellings that may be the same person but are not in the inventory's list (kept as displayed).
@@ -1108,6 +1170,34 @@ if (nearDuplicates.length) {
   );
   for (const names of nearDuplicates) lines.push(`- ${names.join(" / ")}`);
   lines.push("");
+}
+{
+  const esc = (s: string) => s.replace(/\|/g, "\\|");
+  const unique = <T>(xs: T[], key: (x: T) => string) => [
+    ...new Map(xs.map((x) => [key(x), x])).values(),
+  ];
+  lines.push(
+    "## person link: exact name in text (batch 2)",
+    "",
+    "People named in batch 2 records, linked to existing person records. Exact matches only.",
+    "",
+    "| Where | Name in text | Person |",
+    "|---|---|---|",
+    ...unique(links.links, (l) => l.where + l.personId).map(
+      (l) => `| ${esc(l.where)} | ${esc(l.text)} | ${l.personId} |`,
+    ),
+    "",
+  );
+  if (links.ambiguous.length || links.nearMisses.length) {
+    lines.push("## Not linked (batch 2)", "", "| Where | Name | Why |", "|---|---|---|");
+    for (const a of unique(links.ambiguous, (x) => x.where + x.text))
+      lines.push(
+        `| ${esc(a.where)} | ${esc(a.text)} | more than one person: ${a.personIds.join(", ")} |`,
+      );
+    for (const n of unique(links.nearMisses, (x) => x.where + x.personId))
+      lines.push(`| ${esc(n.where)} | ${esc(n.name)} | close spelling only, not exact |`);
+    lines.push("");
+  }
 }
 if (missingPhotos.size) {
   lines.push("## Photo paths that don't exist in reference/", "");

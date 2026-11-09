@@ -1,0 +1,294 @@
+[
+  {
+    "year": 1995,
+    "edition": { "en": "1st" },
+    "place": { "en": "New Jersey, USA", "ml": "ന്യൂജഴ്‌സി, യു.എസ്.എ" },
+    "details": [{ "en": "July 1995" }, { "en": "WMC formed on its final day" }],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/1995-liberty.webp",
+      "alt": { "en": "Statue of Liberty seen from Liberty State Park, Jersey City" }
+    },
+    "journey": {
+      "caption": { "en": "1st conference · July 1995", "ml": "1-ാമത് സമ്മേളനം · ജൂലൈ 1995" },
+      "city": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+      "line": {
+        "en": "Statue of Liberty from Liberty State Park, Jersey City",
+        "ml": "ലിബർട്ടി സ്റ്റേറ്റ് പാർക്കിൽ നിന്നുള്ള സ്റ്റാച്യു ഓഫ് ലിബർട്ടി, ജഴ്‌സി സിറ്റി"
+      },
+      "tag": { "en": "Founding convention", "ml": "സ്ഥാപക സമ്മേളനം" }
+    }
+  },
+  {
+    "year": 1998,
+    "edition": { "en": "2nd" },
+    "place": { "en": "Kochi, India" },
+    "details": [{ "en": "January 1998" }],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/1998-kochi-nets.webp",
+      "alt": { "en": "Chinese fishing nets at sunset, Fort Kochi" }
+    },
+    "journey": {
+      "caption": { "en": "2nd conference · January 1998", "ml": "2-ാമത് സമ്മേളനം · ജനുവരി 1998" },
+      "city": { "en": "Kochi", "ml": "കൊച്ചി" },
+      "line": { "en": "Chinese fishing nets, Fort Kochi", "ml": "ചീനവലകൾ, ഫോർട്ട് കൊച്ചി" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2000,
+    "edition": { "en": "3rd" },
+    "place": { "en": "Dallas, USA" },
+    "details": [],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2000-reunion-tower.webp",
+      "alt": { "en": "Reunion Tower, Dallas" }
+    },
+    "journey": {
+      "caption": { "en": "3rd conference · 2000", "ml": "3-ാമത് സമ്മേളനം · 2000" },
+      "city": { "en": "Dallas", "ml": "ഡാളസ്" },
+      "line": { "en": "Reunion Tower", "ml": "റീയൂണിയൻ ടവർ" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2002,
+    "edition": { "en": "4th" },
+    "place": { "en": "Dingden, Germany" },
+    "details": [{ "en": "delegates from Japan to America" }],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2002-dingden-windmill.webp",
+      "alt": { "en": "Nordbrock tower windmill, Dingden" }
+    },
+    "journey": {
+      "caption": { "en": "4th conference · 2002", "ml": "4-ാമത് സമ്മേളനം · 2002" },
+      "city": { "en": "Dingden, Germany", "ml": "ഡിങ്ഡൻ, ജർമ്മനി" },
+      "line": { "en": "Nordbrock tower windmill", "ml": "നോർഡ്ബ്രോക്ക് കാറ്റാടിമില്ല്" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2004,
+    "edition": { "en": "5th" },
+    "place": { "en": "Bahrain" },
+    "details": [],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2004-bab-al-bahrain.webp",
+      "alt": { "en": "Bab Al Bahrain, Manama" }
+    },
+    "journey": {
+      "caption": { "en": "5th conference · 2004", "ml": "5-ാമത് സമ്മേളനം · 2004" },
+      "city": { "en": "Bahrain", "ml": "ബഹ്റൈൻ" },
+      "line": { "en": "Bab Al Bahrain, Manama", "ml": "ബാബ് അൽ ബഹ്റൈൻ, മനാമ" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2006,
+    "edition": { "en": "6th" },
+    "place": { "en": "Kochi, India" },
+    "details": [],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2006-mattancherry.webp",
+      "alt": { "en": "Mattancherry Palace, Kochi" }
+    },
+    "journey": {
+      "caption": { "en": "6th conference · 2006", "ml": "6-ാമത് സമ്മേളനം · 2006" },
+      "city": { "en": "Kochi", "ml": "കൊച്ചി" },
+      "line": { "en": "Mattancherry Palace", "ml": "മട്ടാഞ്ചേരി കൊട്ടാരം" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2008,
+    "edition": { "en": "7th" },
+    "place": { "en": "Singapore" },
+    "details": [{ "en": "same year: GIBS, Cologne" }],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2008-merlion.webp",
+      "alt": { "en": "Merlion Park, Singapore" }
+    },
+    "journey": {
+      "caption": { "en": "7th conference · 2008", "ml": "7-ാമത് സമ്മേളനം · 2008" },
+      "city": { "en": "Singapore", "ml": "സിംഗപ്പൂർ" },
+      "line": { "en": "Merlion Park", "ml": "മെർലയൺ പാർക്ക്" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2010,
+    "edition": { "en": "8th" },
+    "place": { "en": "Doha, Qatar" },
+    "details": [],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2010-doha-mia.webp",
+      "alt": { "en": "Museum of Islamic Art on the Doha Corniche" }
+    },
+    "journey": {
+      "caption": { "en": "8th conference · 2010", "ml": "8-ാമത് സമ്മേളനം · 2010" },
+      "city": { "en": "Doha", "ml": "ദോഹ" },
+      "line": {
+        "en": "Museum of Islamic Art, Corniche",
+        "ml": "ഇസ്ലാമിക് ആർട്ട് മ്യൂസിയം, കോർണിഷ്"
+      },
+      "tag": null
+    }
+  },
+  {
+    "year": 2012,
+    "edition": { "en": "9th" },
+    "place": { "en": "Dallas, USA" },
+    "details": [],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2012-hunt-hill-bridge.webp",
+      "alt": { "en": "Margaret Hunt Hill Bridge, Dallas" }
+    },
+    "journey": {
+      "caption": { "en": "9th conference · 2012", "ml": "9-ാമത് സമ്മേളനം · 2012" },
+      "city": { "en": "Dallas", "ml": "ഡാളസ്" },
+      "line": { "en": "Margaret Hunt Hill Bridge", "ml": "മാർഗരറ്റ് ഹണ്ട് ഹിൽ പാലം" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2014,
+    "edition": { "en": "10th" },
+    "place": { "en": "Kumarakom, India" },
+    "details": [],
+    "current": false,
+    "image": {
+      "src": "assets/opt/journey/2014-vembanad-houseboat.webp",
+      "alt": { "en": "Houseboat on Vembanad Lake, Kumarakom" }
+    },
+    "journey": {
+      "caption": { "en": "10th conference · 2014", "ml": "10-ാമത് സമ്മേളനം · 2014" },
+      "city": { "en": "Kumarakom", "ml": "കുമരകം" },
+      "line": { "en": "Houseboats on Vembanad Lake", "ml": "വേമ്പനാട്ട് കായലിലെ ഹൗസ്ബോട്ടുകൾ" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2016,
+    "edition": { "en": "11th" },
+    "place": { "en": "Colombo, Sri Lanka", "ml": "കൊളംബോ, ശ്രീലങ്ക" },
+    "details": [{ "en": "declared at the 4 Aug 2016 General Council" }],
+    "current": false,
+    "image": {
+      "src": "assets/x/journey/2016-colombo-parliament.webp",
+      "alt": { "en": "Old Parliament Building, Galle Face, Colombo, Sri Lanka" }
+    },
+    "journey": {
+      "caption": { "en": "11th conference · 2016", "ml": "11-ാമത് സമ്മേളനം · 2016" },
+      "city": { "en": "Colombo, Sri Lanka", "ml": "കൊളംബോ, ശ്രീലങ്ക" },
+      "line": {
+        "en": "Old Parliament Building, Galle Face",
+        "ml": "മന്ത്രി കെ. രാജു WMC ജനറൽ കൗൺസിൽ യോഗം ഉദ്ഘാടനം ചെയ്തു, തിരുവനന്തപുരം, 2016 ഓഗസ്റ്റ് 4"
+      },
+      "tag": null
+    }
+  },
+  {
+    "year": 2018,
+    "edition": { "en": "12th" },
+    "place": { "en": "Bonn, Germany" },
+    "details": [{ "en": "August 2018" }, { "en": "“Dr. George Sudarshan Nagar”" }],
+    "current": false,
+    "image": {
+      "src": "assets/x/journey/2018-bonn-town-hall.webp",
+      "alt": { "en": "Old Town Hall, Bonn, Germany" }
+    },
+    "journey": {
+      "caption": {
+        "en": "12th conference · August 2018",
+        "ml": "12-ാമത് സമ്മേളനം · ഓഗസ്റ്റ് 2018"
+      },
+      "city": { "en": "Bonn, Germany", "ml": "ബോൺ, ജർമ്മനി" },
+      "line": {
+        "en": "Old Town Hall",
+        "ml": "ആഗോള സമ്മേളന പാനൽ, ബോൺ, 2018 ഓഗസ്റ്റ് 17–19, ഡോ. ജോർജ് സുദർശൻ നഗർ"
+      },
+      "tag": null
+    }
+  },
+  {
+    "year": 2022,
+    "edition": { "en": "13th" },
+    "place": { "en": "Bahrain" },
+    "details": [{ "en": "no conference in 2020" }],
+    "current": false,
+    "image": {
+      "src": "assets/x/journey/2022-bahrain-wtc.webp",
+      "alt": { "en": "Bahrain World Trade Center, Manama" }
+    },
+    "journey": {
+      "caption": { "en": "13th conference · 2022", "ml": "13-ാമത് സമ്മേളനം · 2022" },
+      "city": { "en": "Bahrain", "ml": "ബഹ്റൈൻ" },
+      "line": { "en": "Bahrain World Trade Center", "ml": "ബഹ്റൈൻ വേൾഡ് ട്രേഡ് സെന്റർ" },
+      "tag": null
+    }
+  },
+  {
+    "year": 2024,
+    "edition": { "en": "14th" },
+    "place": { "en": "Thiruvananthapuram, India" },
+    "details": [
+      { "en": "2–5 Aug 2024" },
+      { "en": "Hyatt Regency" },
+      { "en": "delegates from 45+ countries" }
+    ],
+    "current": false,
+    "image": {
+      "src": "assets/x/journey/2024-napier-museum.webp",
+      "alt": { "en": "Napier Museum, Thiruvananthapuram" }
+    },
+    "journey": {
+      "caption": {
+        "en": "14th conference · 2024 · Hyatt Regency",
+        "ml": "14-ാമത് സമ്മേളനം · 2024 · ഹയാത്ത് റീജൻസി"
+      },
+      "city": { "en": "Thiruvananthapuram", "ml": "തിരുവനന്തപുരം" },
+      "line": {
+        "en": "New Global Office Bearers, 14th Global Biennial Conference",
+        "ml": "പുതിയ ആഗോള ഭാരവാഹികൾ, 14-ാമത് ആഗോള ദ്വൈവാർഷിക സമ്മേളനം"
+      },
+      "tag": null
+    }
+  },
+  {
+    "year": 2026,
+    "edition": { "en": "15th" },
+    "place": { "en": "Dallas, USA" },
+    "details": [
+      { "en": "21–24 Aug 2026" },
+      { "en": "Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062" },
+      { "en": "30th anniversary", "ml": "30-ാം വാർഷികം" }
+    ],
+    "current": true,
+    "image": {
+      "src": "assets/x/journey/2026-wyndham-dfw.webp",
+      "alt": {
+        "en": "Wyndham DFW Airport, Dallas, Texas, venue of the 15th Biennial Global Conference"
+      }
+    },
+    "journey": {
+      "caption": {
+        "en": "15th conference · 21–24 Aug 2026 · Wyndham DFW Airport",
+        "ml": "15-ാമത് സമ്മേളനം · 21–24 ഓഗ. 2026 · വിൻഡം DFW എയർപോർട്ട്"
+      },
+      "city": { "en": "Dallas", "ml": "ഡാളസ്" },
+      "line": {
+        "en": "15th Biennial Global Conference · 30th anniversary",
+        "ml": "15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം · 30-ാം വാർഷികം"
+      },
+      "tag": { "en": "15th Biennial", "ml": "15-ാമത് ദ്വൈവാർഷികം" }
+    }
+  }
+]

@@ -3,27 +3,40 @@
 // with API calls; the functions in the other src/lib/data/* files keep their signatures.
 import affiliates from "@/content/affiliates.json";
 import bodies from "@/content/bodies.json";
+import conferences from "@/content/conferences.json";
+import events from "@/content/events.json";
 import forums from "@/content/forums.json";
+import history from "@/content/history.json";
+import news from "@/content/news.json";
 import people from "@/content/people.json";
+import press from "@/content/press.json";
+import projects from "@/content/projects.json";
 import provinces from "@/content/provinces.json";
 import regions from "@/content/regions.json";
 import roleGroups from "@/content/role-groups.json";
 import roles from "@/content/roles.json";
 import stats from "@/content/stats.json";
 import terms from "@/content/terms.json";
-import { Organisation, Stats } from "@/lib/schemas/index.ts";
+import themes from "@/content/themes.json";
+import { SiteContent, Stats } from "@/lib/schemas/index.ts";
 
-export const organisation: Organisation = Organisation.parse({
-  people,
-  terms,
-  bodies,
-  roles,
-  roleGroups,
-  regions,
-  provinces,
-  forums,
-  affiliates,
+const site = SiteContent.parse({
+  organisation: {
+    people,
+    terms,
+    bodies,
+    roles,
+    roleGroups,
+    regions,
+    provinces,
+    forums,
+    affiliates,
+  },
+  records: { themes, projects, events, news, press, history, conferences },
 });
+
+export const organisation = site.organisation;
+export const records = site.records;
 
 export const statistics: Stats = Stats.parse(stats);
 
@@ -35,4 +48,10 @@ export const index = {
   region: new Map(organisation.regions.map((r) => [r.slug, r])),
   province: new Map(organisation.provinces.map((p) => [p.slug, p])),
   forum: new Map(organisation.forums.map((f) => [f.slug, f])),
+  theme: new Map(records.themes.map((t) => [t.slug, t])),
+  project: new Map(records.projects.flatMap((p) => (p.slug ? [[p.slug, p] as const] : []))),
+  event: new Map(records.events.map((e) => [e.slug, e])),
+  news: new Map(records.news.map((n) => [`${n.year}/${n.slug}`, n])),
+  milestone: new Map(records.history.milestones.map((m) => [m.id, m])),
+  conference: new Map(records.conferences.map((c) => [c.year, c])),
 };

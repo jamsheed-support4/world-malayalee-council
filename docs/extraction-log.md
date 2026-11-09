@@ -34,10 +34,26 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 73 |  |  |
 | People with photo | 87 |  |  |
+| Impact themes | 8 |  | 8 |
+| Projects | 28 |  | 28 (All projects 28) |
+| Project detail pages | 7 |  | 7 (route-map table E lists 6) |
+| Project funding lines (pledged / paid / delivered) | 1 |  | 1 (Karunya: Delivered; Pledged and Paid hidden) |
+| Events | 15 |  | 15 (0 upcoming, 15 past on 9 Nov 2026) |
+| WMC news | 25 |  | 25 |
+| Press: online | 4 |  | 4 |
+| Press: social | 5 |  | 5 |
+| Press: print clippings | 11 |  | 11 |
+| Press: clipping topics | 5 |  | 5 |
+| Milestones (dated) | 15 |  | 15 |
+| Milestones (undated) | 5 |  | 5 |
+| Milestone categories | 5 |  | 5 (+ All) |
+| Global conferences | 15 |  | 15 |
+| Conferences with landmark image | 15 |  | 15 |
+| Person links in batch 2 records | 53 |  |  |
 
 Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (18)
+## name: 2026–28 spelling (19)
 
 | Where | Before | After |
 |---|---|---|
@@ -59,14 +75,18 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | province-north-central-kerala-2024-26 · President | V Kesavan (Supdt of Police Retd) | Kesavan V (Supdt of Police Retd) |
 | province-north-kerala-2024-26 · President | Swapna Lekha KT | Swapnalekha |
 | forum-women-2024-26 · Global President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
+| project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Mannikarottu |
 
-## unknown value → <NeedData /> (3)
+## unknown value → <NeedData /> (6)
 
 | Where | Before | After |
 |---|---|---|
 | dallas-2026-committee · Host Committee General Secretary, Treasurer, Hospitality/Venue | Need data from WMC | null |
 | kerala-council-2026-28 · Treasurer | Need data from WMC | null |
 | forum-tourism-current · President | Need data from WMC | null |
+| project karunya timeline 4 precision | unknown | null |
+| project karunya timeline 5 precision | unknown | null |
+| project karunya timeline 5 | Need data from WMC | null |
 
 ## poster note → <NeedData /> (2)
 
@@ -75,14 +95,15 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | election-commission · Chief NEC | Not on the official 2026–28 poster | null |
 | advisory-board · Chairman | Gopala Pillai is not on the official 2026–28 poster; | null |
 
-## designer note removed (2)
+## designer note removed (3)
 
 | Where | Before | After |
 |---|---|---|
 | advisory-board · Chairman | the Chairman will be shown as confirmed once the Secretariat approves. |  |
 | region india territory | India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan. [“Mali” as printed in the By-Laws; probably Maldives.] | India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan. |
+| milestone founding | WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. (The Chairman’s letter on p17 says 5 July, treated as a typo.) | WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. |
 
-## remove Souvenir page citation (24)
+## remove Souvenir page citation (53)
 
 | Where | Before | After |
 |---|---|---|
@@ -110,8 +131,37 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | province sunnyvale activity 3 | August 23, 2025: Onam celebrated jointly with North Texas Province at St. Ignatius Jacobite church (per p109). | August 23, 2025: Onam celebrated jointly with North Texas Province at St. Ignatius Jacobite church. |
 | province sharjah activity 9 | Karunya Bhavanam house key handover by CM Pinarayi Vijayan (p220 caption). | Karunya Bhavanam house key handover by CM Pinarayi Vijayan. |
 | province ajman activity 2 | Karunya Bhavanam: Rs. 10 lakh home handed over to Mr. Shinu (Ranni) on 19 January 2025; keys by CM Pinarayi Vijayan (p196 caption). | Karunya Bhavanam: Rs. 10 lakh home handed over to Mr. Shinu (Ranni) on 19 January 2025; keys by CM Pinarayi Vijayan. |
+| project karunya source | Source: WMC project detailsPDF p.35, p.189, p.197, p.205, p.209, p.225 | Source: WMC project details |
+| project karunya Delivered | Keys handed over, Trivandrum 2024 · 4 of 6 houses traced · PDF p.35 | Keys handed over, Trivandrum 2024 · 4 of 6 houses traced |
+| project north-texas-house source | Source: WMC project detailsPDF p.83, p.109 | Source: WMC project details |
+| project wayanad source | Source: WMC project detailsPDF p.47 | Source: WMC project details |
+| project tsunami source | Source: WMC project detailsPDF p.31, p.35 | Source: WMC project details |
+| project mangalyam source | Source: WMC project detailsPDF p.30, p.116, p.117 | Source: WMC project details |
+| project marriage-aid source | Source: WMC project detailsPDF p.69, p.35 | Source: WMC project details |
+| project heart source | Source: WMC project detailsPDF p.31, p.35 | Source: WMC project details |
+| project hospitals source | Source: WMC project detailsPDF p.30, p.31, p.35 | Source: WMC project details |
+| project cancer-rooms source | Source: WMC project detailsPDF p.30 | Source: WMC project details |
+| project medical-aid source | Source: WMC project detailsPDF p.69, p.101 | Source: WMC project details |
+| project ihmf source | Source: WMC project detailsPDF p.35 | Source: WMC project details |
+| project mobile-hospital source | Source: WMC project detailsPDF p.31 | Source: WMC project details |
+| project poonthura source | Source: WMC project detailsPDF p.73 | Source: WMC project details |
+| project mushroom source | Source: WMC project detailsPDF p.35, p.209 | Source: WMC project details |
+| project livelihood source | Source: WMC project detailsPDF p.209, p.101, p.35 | Source: WMC project details |
+| project womens-aid source | Source: WMC project detailsPDF p.35 | Source: WMC project details |
+| project navakerala source | Source: WMC project detailsPDF p.31 | Source: WMC project details |
+| project scholarships source | Source: WMC project detailsPDF p.30 | Source: WMC project details |
+| project school-support source | Source: WMC project detailsPDF p.35, p.69, p.75, p.197, p.221 | Source: WMC project details |
+| project altius source | Source: WMC project detailsPDF p.31 | Source: WMC project details |
+| project ramadan source | Source: WMC project detailsPDF p.35, p.51, p.189, p.205, p.221, p.225 | Source: WMC project details |
+| project stranded source | Source: WMC project detailsPDF p.30, p.203 | Source: WMC project details |
+| project welfare-other source | Source: WMC project detailsPDF p.69, p.75, p.83, p.101, p.113, p.137, p.203 | Source: WMC project details |
+| project heritage source | Source: WMC project detailsPDF p.51, p.53, p.189 | Source: WMC project details |
+| project go-green source | Source: WMC project detailsPDF p.51, p.221 | Source: WMC project details |
+| project harithajeevanam source | Source: WMC project detailsPDF p.31 | Source: WMC project details |
+| project diaspora source | Source: WMC project detailsPDF p.129, p.141, p.203, p.191 | Source: WMC project details |
+| project sharjah source | Source: WMC project detailsPDF p.49, p.220–221 | Source: WMC project details |
 
-## name in text: 2026–28 spelling (4)
+## name in text: 2026–28 spelling (7)
 
 | Where | Before | After |
 |---|---|---|
@@ -119,6 +169,9 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | province belfast activity 2 | Province officially inaugurated by Jolly Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). | Province officially inaugurated by Jolly M Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). |
 | province umm-al-quwain activity 1 | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindhakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). |
 | forum legal activity 2 | Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly Padayattil | Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly M Padayattil |
+| project poonthura · History | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly M Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph |
+| event belfast-inauguration-2025 | Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. | Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. |
+| news 2025/belfast-province-officially-inaugurated | Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. | Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. |
 
 ## map pin name matched to province (8)
 
@@ -153,3 +206,109 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | Where | Before | After |
 |---|---|---|
 | forum youth Middle East Youth Forum | (no term) | null |
+
+## unknown value in text → {needData} (3)
+
+| Where | Before | After |
+|---|---|---|
+| project karunya timeline 4 | Date need data from WMC | Date {needData} |
+| project karunya · Contributions by provinces meta | Date need data from WMC | Date {needData} |
+| project wayanad | Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount need data from WMC. | Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount {needData}. |
+
+## outcome without evidence → not stored (2)
+
+| Where | Before | After |
+|---|---|---|
+| project karunya Pledged | Homes or funds promised: Need data from WMC |  |
+| project karunya Paid | Funds actually transferred: Need data from WMC |  |
+
+## not displayed → not stored (15)
+
+| Where | Before | After |
+|---|---|---|
+| event dallas-2026 report | report identical to summary | null |
+| event somerset-2026 report | report identical to summary | null |
+| event kochi-2026 report | report identical to summary | null |
+| event bw-amsterdam-2026 report | report identical to summary | null |
+| event belfast-inauguration-2025 report | report identical to summary | null |
+| event mangalyam-2025 report | report identical to summary | null |
+| event ai-seminar-2025 report | report identical to summary | null |
+| event rak-inauguration-2025 report | report identical to summary | null |
+| event sharjah-snehavandhanam-2025 report | report identical to summary | null |
+| event sunnyvale-inauguration-2025 report | report identical to summary | null |
+| event stoke-2025 report | report identical to summary | null |
+| event kalikkalam-2025 report | report identical to summary | null |
+| event trivandrum-2024 report | report identical to summary | null |
+| event me-oath-2024 report | report identical to summary | null |
+| event orlando-2024 report | report identical to summary | null |
+
+## person link: exact name in text (batch 2)
+
+People named in batch 2 records, linked to existing person records. Exact matches only.
+
+| Where | Name in text | Person |
+|---|---|---|
+| project mangalyam | Gopala Pillai | gopala-pillai |
+| project mangalyam | John Mathai | john-mathai |
+| project mangalyam | Christopher Varghese | christopher-varghese |
+| project mangalyam | Johnson Thalachelloor | johnson-thalachelloor |
+| project mangalyam | Ninan Mathai | ninan-mathai |
+| project mangalyam | Prof. Sam Mannikarottu | sam-mannikarottu |
+| project ihmf | Dr. Jimmy Lonappan Moyalan | jimmy-lonappan-moyalan |
+| project poonthura | Mercy Thadathil | mercy-thadathil |
+| project poonthura | Jolly M Padayattil | jolly-m-padayattil |
+| project poonthura | Babu Thottapilly | babu-thottapilly |
+| project poonthura | Jolly Thadathil | jolly-thadathil |
+| project poonthura | Shybu Joseph | shybu-joseph |
+| project altius | Johnson Thalachelloor | johnson-thalachelloor |
+| project sharjah | Krishnakiran Kishan | krishnakiran-kishan |
+| project sharjah | Jeeja Kishan | jeeja-kishan |
+| project sharjah | John Mathai | john-mathai |
+| event dallas-2026 | Johnson Thalachelloor | johnson-thalachelloor |
+| event dallas-2026 | Gopala Pillai | gopala-pillai |
+| event dallas-2026 | Prof. Sam Mannikarottu | sam-mannikarottu |
+| event dallas-2026 | Jolly M Padayattil | jolly-m-padayattil |
+| event dallas-2026 | Adv. M.G. Sreejith | m-g-sreejith |
+| event dallas-2026 | Babu Thanglathil | babu-thanglathil |
+| event dallas-2026 | Ninan Mathai | ninan-mathai |
+| event dallas-2026 | Anish James | anish-james |
+| event kochi-2026 | Christopher Varghese | christopher-varghese |
+| event kochi-2026 | Adv. M.G. Sreejith | m-g-sreejith |
+| event kochi-2026 | Ginnymon Thomas | ginnymon-thomas |
+| event kochi-2026 | Adv. K.V. Sabu | k-v-sabu |
+| event kochi-2026 | Dr. R.K. Nair | r-k-nair |
+| event belfast-inauguration-2025 | Jolly M Padayattil | jolly-m-padayattil |
+| event belfast-inauguration-2025 | Raju Kunnakattu | raju-kunnakattu |
+| event sharjah-snehavandhanam-2025 | Jeeja Kishan | jeeja-kishan |
+| event me-oath-2024 | John Mathai | john-mathai |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Christopher Varghese | christopher-varghese |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Adv. M.G. Sreejith | m-g-sreejith |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Ginnymon Thomas | ginnymon-thomas |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Adv. K.V. Sabu | k-v-sabu |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Dr. R.K. Nair | r-k-nair |
+| news 2026/six-new-provinces-across-india | Christopher Varghese | christopher-varghese |
+| news 2026/six-new-provinces-across-india | Adv. M.G. Sreejith | m-g-sreejith |
+| news 2026/six-new-provinces-across-india | Adv. K.V. Sabu | k-v-sabu |
+| news 2026/abu-dhabi-province-elects-its-2026-28-committee | Shibu Ebrahim | shibu-ebrahim |
+| news 2026/abu-dhabi-province-elects-its-2026-28-committee | A.M. Shareef | a-m-shareef |
+| news 2026/abu-dhabi-province-elects-its-2026-28-committee | E.A. Hakkim | e-a-hakkim |
+| news 2025/belfast-province-officially-inaugurated | Jolly M Padayattil | jolly-m-padayattil |
+| news 2025/belfast-province-officially-inaugurated | Raju Kunnakattu | raju-kunnakattu |
+| news 2025/sharjahs-snehavandhanam-2025-province-day | Jeeja Kishan | jeeja-kishan |
+| news 2025/belfast-province-formed | Pradeep Joseph | pradeep-joseph |
+| news 2025/belfast-province-formed | Clinto Thomas | clinto-thomas |
+| news 2025/belfast-province-formed | Joby George | joby-george |
+| news 2025/belfast-province-formed | Anil Paul | anil-paul |
+| news 2024/middle-east-region-2024-26-office-bearers-take-oath | John Mathai | john-mathai |
+| milestone journal | Jolly Thadathil | jolly-thadathil |
+
+## Not linked (batch 2)
+
+| Where | Name | Why |
+|---|---|---|
+| event kochi-2026 | Dr. P. B. Boss | close spelling only, not exact |
+| event ai-seminar-2025 | Kurian A | close spelling only, not exact |
+| news 2026/india-region-biennial-conference-elects-2026-28-office-bearers | Dr. P. B. Boss | close spelling only, not exact |
+| news 2025/virtual-seminar-on-artificial-intelligence | Kurian A | close spelling only, not exact |
+| press print p05 | Dr. P. B. Boss | close spelling only, not exact |
+| press print p07 | Dr. P. B. Boss | close spelling only, not exact |

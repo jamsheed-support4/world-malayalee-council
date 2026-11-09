@@ -101,6 +101,8 @@ const CITATIONS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\s+per\s+(?:region report\s+)?p\d+(?:[–-]\d+)?(?=\))/g, ""],
   // "p127 says last Saturday monthly" → "last Saturday monthly"
   [/\bp\d+(?:[–-]\d+)?\s+says\s+/g, ""],
+  // "… · 4 of 6 houses traced · PDF p.35" → "… · 4 of 6 houses traced"
+  [/\s*·\s*(?:Souvenir|PDF)\s+p\.?\s?\d+(?:[–-]\d+)?(?:,\s*p\.?\s?\d+(?:[–-]\d+)?)*/g, ""],
   [/\s*\(?(?:Souvenir|PDF)\s+p\.?\s?\d+(?:[–-]\d+)?(?:,\s*p\.?\s?\d+(?:[–-]\d+)?)*\)?/g, ""],
   [/\s*\(?verified against[^).]*[).]?/gi, ""],
 ];
@@ -147,6 +149,16 @@ export function knownOrNull(value: string | null | undefined, where: string): st
     return null;
   }
   return value!.trim();
+}
+
+/**
+ * "Amount need data from WMC." → "Amount {needData}.": an unknown value inside a longer
+ * displayed string. The renderer swaps the token for <NeedData /> (src/lib/schemas/common.ts).
+ */
+export function inlineNeedData(text: string, where: string): string {
+  const out = text.replace(/\bneed data from WMC\b/gi, "{needData}");
+  record("unknown value in text → {needData}", where, text, out);
+  return out;
 }
 
 /** Records a change made by hand in the extractor (a designer note removed, etc.). */

@@ -5,3 +5,7 @@ export * from "./leadership.ts";
 export * from "./network.ts";
 export * from "./forums.ts";
 export * from "./stats.ts";
+export * from "./impact.ts";
+export * from "./events.ts";
+export * from "./news.ts";
+export * from "./history.ts";

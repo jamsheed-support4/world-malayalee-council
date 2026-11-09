@@ -1,0 +1,1543 @@
+[
+  {
+    "id": "karunya",
+    "slug": "karunya-bhavanam",
+    "name": { "en": "Karunya Bhavanam – Home for the Homeless" },
+    "themes": ["housing", "welfare"],
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Six complete houses for homeless families in Kerala (Ranni, Kalayapuram in Kollam, Palakkad and others), 2024–25, by the Middle East Region with the Ajman, Dubai, Fujairah, Sharjah and Umm Al Quwain provinces. Keys handed over by CM Pinarayi Vijayan at Trivandrum, August 2024. Ajman (Mr. Shinu, Ranni, 19 Jan 2025) and Umm Al Quwain each built a ₹10 lakh home."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": {
+      "what": { "en": "Homes handed over to families", "ml": "കുടുംബങ്ങൾക്ക് കൈമാറിയ വീടുകൾ" },
+      "evidence": { "en": "Keys handed over, Trivandrum 2024 · 4 of 6 houses traced" }
+    },
+    "detail": {
+      "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+      "primaryTheme": "housing",
+      "purpose": [
+        {
+          "en": "Karunya Bhavanam is a “Home for the Homeless” project started by the World Malayalee Council’s Middle East Region, to give secure, stable and comfortable homes to families facing extreme economic hardship."
+        },
+        {
+          "en": "Six fully built houses are being constructed and donated to carefully selected homeless families across Kerala. Beyond the building itself, the project gives these families a fresh start and restores their dignity, and a safe, permanent home raises local living standards and community stability."
+        },
+        {
+          "en": "WMC lists Karunya Bhavanam among its main charity work, alongside the Wayanad housing fund, mass community marriages and support for orphanages and senior care homes such as Gandhi Bhavan."
+        }
+      ],
+      "quote": null,
+      "quoteBy": null,
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Key handover" },
+          "intro": {
+            "en": "At the WMC Global Conference in Trivandrum (August 2024), the Chief Minister of Kerala, Shri Pinarayi Vijayan, handed over the keys to the project’s beneficiaries."
+          },
+          "rows": []
+        },
+        {
+          "title": { "en": "Contributions by provinces" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Ajman Province: completed a ₹10 lakh home and handed it over to Mr. Shinu of Ranni"
+              },
+              "meta": { "en": "19 Jan 2025" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Fujairah Province: financial help to build a house for Mrs. Parvathy, Thenkara Grama Panchayath, Manaladi, Palakkad"
+              },
+              "meta": { "en": "2024" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Umm Al Quwain Province: a ₹10 lakh home for Sri. James, Kalayapuram, Kollam; foundation stone by Finance Minister K.N. Balagopal on 28 April 2024"
+              },
+              "meta": { "en": "2024" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Sharjah Province: built a house; keys handed over by CM Pinarayi Vijayan"
+              },
+              "meta": { "en": "2024" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Dubai Province: built and handed over a “Sneha Veedu” (home of love)"
+              },
+              "meta": { "en": "Date {needData}" },
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": { "en": "Lead organisation", "ml": "നേതൃ സംഘടന" },
+          "value": { "en": "Middle East Regional Council", "ml": "മിഡിൽ ഈസ്റ്റ് മേഖലാ കൗൺസിൽ" }
+        },
+        {
+          "label": {
+            "en": "Contributors (one record, all credited)",
+            "ml": "സംഭാവകർ (ഒരു രേഖ, എല്ലാവർക്കും ക്രെഡിറ്റ്)"
+          },
+          "value": { "en": "Ajman, Fujairah, Dubai, Sharjah and Umm Al Quwain provinces" }
+        },
+        { "label": { "en": "Houses" }, "value": { "en": "Six complete houses" } },
+        {
+          "label": { "en": "Location", "ml": "സ്ഥലം" },
+          "value": { "en": "Kerala, India", "ml": "കേരളം, ഇന്ത്യ" }
+        }
+      ],
+      "timeline": [
+        {
+          "text": {
+            "en": "Fujairah Province: construction support for Mrs. Parvathy, Manaladi, Palakkad"
+          },
+          "when": { "en": "2024" },
+          "precision": "year"
+        },
+        {
+          "text": {
+            "en": "Keys handed over by CM Pinarayi Vijayan at the 14th Global Biennial Conference"
+          },
+          "when": { "en": "Trivandrum, August 2024" },
+          "precision": "month"
+        },
+        {
+          "text": { "en": "Ajman Province: ₹10 lakh home for Mr. Shinu, Ranni, handed over" },
+          "when": { "en": "19 January 2025" },
+          "precision": "day"
+        },
+        {
+          "text": { "en": "Dubai Province: “Sneha Veedu” at Nenmara, Palakkad" },
+          "when": { "en": "Date {needData}" },
+          "precision": null
+        },
+        {
+          "text": { "en": "Remaining houses, total cost and completion" },
+          "when": null,
+          "precision": null
+        }
+      ]
+    },
+    "people": []
+  },
+  {
+    "id": "north-texas-house",
+    "slug": null,
+    "name": { "en": "Sponsored houses" },
+    "themes": ["housing"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "One family each, 2024–25: North Texas Province (key handed over 7 January 2024); Florida Province (Pathanamthitta); South Kerala Province (Ranni, Kozhikode and Adoor)."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "wayanad",
+    "slug": null,
+    "name": { "en": "Wayanad Rehabilitation Fund" },
+    "themes": ["housing"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Rehabilitation fund assurance", "ml": "പുനരധിവാസ നിധി ഉറപ്പ്" },
+    "statusKey": "other",
+    "summary": {
+      "en": "Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount {needData}."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "tsunami",
+    "slug": null,
+    "name": { "en": "Tsunami rebuild, Alappad" },
+    "themes": ["housing"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Public library and community hall rebuilt in tsunami-hit Alappad, Kollam. The Kerala Council was among the first responders to the 2004 tsunami."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "mangalyam",
+    "slug": "mangalyam-mass-wedding",
+    "name": { "en": "Mangalyam – mass wedding for 25 couples" },
+    "themes": ["welfare"],
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Philadelphia Province sponsored the weddings of 25 couples at Gandhi Bhavan, Pathanapuram, on 2 October 2025, for WMC’s 30th anniversary. Inaugurated by V.D. Satheesan; more than 3,000 attended."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": {
+      "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+      "primaryTheme": "welfare",
+      "purpose": [
+        {
+          "en": "As part of WMC’s 30th anniversary, the Philadelphia Province sponsored a mass wedding for 25 deserving couples from different parts of Kerala. Called “Mangalyam”, it was organised with Gandhi Bhavan, Pathanapuram, and held on 2 October 2025, making married life possible for financially struggling couples."
+        },
+        {
+          "en": "V.D. Satheesan, then Leader of the Opposition in Kerala, inaugurated the ceremony. Many political, religious, social and community leaders took part, showing a strong spirit of unity. The marriage of 25 couples is a proud milestone in the history of WMC, and especially of the Philadelphia Province."
+        }
+      ],
+      "quote": null,
+      "quoteBy": null,
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Guests who blessed the couples" },
+          "intro": null,
+          "rows": [
+            { "text": { "en": "K.B. Ganesh Kumar" }, "meta": null, "personId": null },
+            { "text": { "en": "Kodikunnil Suresh" }, "meta": null, "personId": null },
+            { "text": { "en": "N.K. Premachandran" }, "meta": null, "personId": null },
+            { "text": { "en": "Rev. Geevarghese Ramban" }, "meta": null, "personId": null },
+            { "text": { "en": "Janab Thadikkadu Syed Faisy" }, "meta": null, "personId": null },
+            { "text": { "en": "Geethananda Swamy" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "Dr. Punalur Somarajan, Director, Gandhi Bhavan" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "WMC representatives" },
+          "intro": null,
+          "rows": [
+            {
+              "text": { "en": "Gopala Pillai" },
+              "meta": { "en": "Global Chairman" },
+              "personId": "gopala-pillai"
+            },
+            {
+              "text": { "en": "John Mathai" },
+              "meta": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+              "personId": "john-mathai"
+            },
+            {
+              "text": { "en": "Christopher Varghese" },
+              "meta": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+              "personId": "christopher-varghese"
+            },
+            {
+              "text": { "en": "Johnson Thalachelloor" },
+              "meta": { "en": "America Region President" },
+              "personId": "johnson-thalachelloor"
+            },
+            {
+              "text": { "en": "Ninan Mathai" },
+              "meta": { "en": "Philadelphia Province President" },
+              "personId": "ninan-mathai"
+            },
+            {
+              "text": { "en": "Prof. Sam Mannikarottu" },
+              "meta": { "en": "New York Province President" },
+              "personId": "sam-mannikarottu"
+            },
+            {
+              "text": {
+                "en": "Other WMC leaders, Philadelphia Province officials and members of the North Texas Province"
+              },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": { "en": "Lead organisation", "ml": "നേതൃ സംഘടന" },
+          "value": { "en": "Philadelphia Province, America Region" }
+        },
+        { "label": { "en": "Partner" }, "value": { "en": "Gandhi Bhavan, Pathanapuram" } },
+        { "label": { "en": "Date", "ml": "തീയതി" }, "value": { "en": "2 October 2025" } },
+        { "label": { "en": "Couples" }, "value": { "en": "25" } },
+        { "label": { "en": "Attendance" }, "value": { "en": "More than 3,000 people" } }
+      ],
+      "timeline": []
+    },
+    "people": [
+      "christopher-varghese",
+      "gopala-pillai",
+      "john-mathai",
+      "johnson-thalachelloor",
+      "ninan-mathai",
+      "sam-mannikarottu"
+    ]
+  },
+  {
+    "id": "marriage-aid",
+    "slug": null,
+    "name": { "en": "Marriage assistance" },
+    "themes": ["welfare", "women"],
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "America Region Women’s Forum gave ₹1,00,000 towards the marriage of a young woman who lost her father to kidney failure. The Kerala Council also runs marriages for underprivileged youth."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "heart",
+    "slug": null,
+    "name": { "en": "Paediatric heart surgeries" },
+    "themes": ["health"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Free heart surgeries for children from poor families, by the Kerala Council with the India Region and earlier by Chennai Province; “hundreds of children” supported. Numbers and hospitals not given."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "hospitals",
+    "slug": null,
+    "name": { "en": "Government hospital upgrades" },
+    "themes": ["health"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Ranni Government Hospital maternity ward rebuilt; Thiruvalla and Punalur hospitals equipped; twenty-five 32-inch LED TVs for Punalur Taluk Hospital."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "cancer-rooms",
+    "slug": null,
+    "name": { "en": "Kozhikode Cancer Hospital rooms" },
+    "themes": ["health", "welfare"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "₹25 lakh for rooms giving free food and accommodation to relatives of cancer patients."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "medical-aid",
+    "slug": null,
+    "name": { "en": "Individual medical aid" },
+    "themes": ["health", "welfare"],
+    "region": { "en": "America", "ml": "അമേരിക്ക" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "America Region Women’s Forum: ₹10,000 a month for a year (₹1,20,000) for a family caring for a paralysed person. New York Province: ₹1,16,397 for a kidney patient in Thiruvananthapuram."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "ihmf",
+    "slug": "international-health-and-medical-forum",
+    "name": {
+      "en": "International Health & Medical Forum",
+      "ml": "അന്താരാഷ്ട്ര ആരോഗ്യ-മെഡിക്കൽ ഫോറം"
+    },
+    "themes": ["health", "networks"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Active since July 2022 under Dr. Jimmy Lonappan Moyalan: about 150 experts, 20 online seminars, conference seminars at Trivandrum, a NIMS MoU, seven helplines, and over the last two years the one-window health tourism system for Kerala."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": {
+      "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+      "primaryTheme": "health",
+      "purpose": [
+        {
+          "en": "The International Health and Medical Forum (IHMF) has been active since July 2022 under its President, Dr. Jimmy Lonappan Moyalan, an orthopaedic surgeon in the UK. It is a global platform for medical education, public health awareness, health tourism, telemedicine support, helplines, professional networking and community service."
+        },
+        {
+          "en": "About 100 members and associates form its coordination network, with a database of about 150 medical and allied-health experts, from doctors, nurses and physiotherapists to Ayurveda professionals, hospital administrators and health tourism partners."
+        }
+      ],
+      "quote": null,
+      "quoteBy": null,
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Online medical and health tourism seminars" },
+          "intro": null,
+          "rows": [
+            {
+              "text": { "en": "Rehabilitation medicine" },
+              "meta": { "en": "Dr. Jimi Jose" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Replacing lost teeth" },
+              "meta": { "en": "Dr. Milen Mariam Rajeev" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Hidden health biases" },
+              "meta": { "en": "Psychologist Dia Therese Jose" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Kerala health tourism trends and future" },
+              "meta": { "en": "Dr. K. A. Saju, GM, NIMS" },
+              "personId": null
+            },
+            {
+              "text": { "en": "SK Hospital’s vision in health tourism" },
+              "meta": { "en": "Dr. Sandhya K. S." },
+              "personId": null
+            },
+            {
+              "text": { "en": "Development, marketing and training" },
+              "meta": { "en": "Eng. Najeeb Kasim" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Health tourism investment" },
+              "meta": { "en": "Mr. Ravi Raj N. A." },
+              "personId": null
+            },
+            {
+              "text": { "en": "Home healthcare in health tourism" },
+              "meta": { "en": "Mr. Aluvila Prasad Kumar" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Diabetes awareness" },
+              "meta": { "en": "Prof. Dr. Godwin Simon" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Psychological stress" },
+              "meta": { "en": "Dr. Sharaffudheen Kadambot" },
+              "personId": null
+            },
+            {
+              "text": { "en": "UK nurse jobs" },
+              "meta": { "en": "Mr. Jinoy Madan" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Infection prevention" },
+              "meta": { "en": "Dr. Rajesh Rajendran" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Diabetes prevention and care" },
+              "meta": { "en": "Dr. Sadakkathulla" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Robotics in medicine and surgery" },
+              "meta": { "en": "Mr. Akhil" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Memory enhancement" },
+              "meta": { "en": "Dr. Gracious Simon" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Learning disability, autism and intellectual disability awareness" },
+              "meta": { "en": "Mrs. Krupa Lijin" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Nursing recruitment and German job training" },
+              "meta": { "en": "Mr. Jeeson Maliakal" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Stroke awareness" },
+              "meta": { "en": "Dr. V. T. Haridas" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Healthy lifestyle motivation" },
+              "meta": { "en": "Dr. Paul Inasu" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Preventive radiology" },
+              "meta": { "en": "Dr. Rijo Mathew C." },
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "At the Trivandrum Global Conference, 2024" },
+          "intro": {
+            "en": "The forum launched its health tourism seminars, the WMC organ donation mandate and a demonstration of the one-window system; NIMS presented a medical and educational MoU with WMC; NIMS, SK Hospital and KIMS gave free health checks and sponsored the conference."
+          },
+          "rows": [
+            {
+              "text": { "en": "Organ donation" },
+              "meta": { "en": "Dr. Noble Gracious, Kerala’s nodal officer" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Lifestyle illness" },
+              "meta": { "en": "Dr. Manju Thampi" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Common gynaecological problems" },
+              "meta": { "en": "Dr. Cemmy Noble" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Heart diseases and recent advances" },
+              "meta": { "en": "Dr. Shifas Babu M." },
+              "personId": null
+            },
+            {
+              "text": { "en": "End-stage liver diseases" },
+              "meta": { "en": "Dr. Subhash R." },
+              "personId": null
+            },
+            {
+              "text": { "en": "Cosmetic surgery" },
+              "meta": { "en": "Dr. Sharika Chandran" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Health tourism and value travel" },
+              "meta": { "en": "Mr. Ajay Kumar, Mr. Ravi Raj N. A., Dr. Jimmy" },
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Health Tourism One-Window System" },
+          "intro": {
+            "en": "wmchealthtourism.org coordinates health, medical, Ayurveda, wellness and tourism services in Kerala and India for expatriate Malayalees, WMC members and the public, with telemedicine where suitable."
+          },
+          "rows": [
+            { "text": { "en": "Surgery and hospital treatment" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "Ayurveda treatment, massage and physiotherapy" },
+              "meta": null,
+              "personId": null
+            },
+            { "text": { "en": "Wellness and yoga" }, "meta": null, "personId": null },
+            { "text": { "en": "Dental treatment" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "Specialist medical opinions and counselling" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Home care for parents of expatriates" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Resort, heritage and cultural tourism" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Travel and hotel booking, and Golden Triangle tours" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Recruitment of nurses, carers and students abroad" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Helplines" },
+          "intro": {
+            "en": "Send a message with your contact details through the helpdesk and it is passed to the right expert group."
+          },
+          "rows": [
+            {
+              "text": { "en": "Medical opinion from expert doctors across specialties" },
+              "meta": null,
+              "personId": null
+            },
+            { "text": { "en": "Mental health and counselling" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "Job training and guidance abroad for nurses and carers" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Job and training guidance abroad for junior doctors" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Public and community health advice" },
+              "meta": null,
+              "personId": null
+            },
+            { "text": { "en": "Medical support and care" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "Medical experts for magazines, TV and media" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Province, unit and community work" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Unit pilot meetings in Kottayam and Ernakulam, with India Region and Kerala Council office bearers"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Meetings with Thrissur and Ernakulam officials" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "UK North West Province pioneer meeting" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Activity inaugurations for Surrey and Sussex, and Northern Ireland provinces"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Europe Region meeting at Stone, UK; Cologne and the German Province reception"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "WMC Samooha Vivaham (community wedding) in Kerala" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Speech and press meet at the Kerala Government international tourism exhibition, Trivandrum"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Trauma and orthopaedics presentation at the Bahrain Global Biennial Conference"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Short videos in English and Malayalam; the ~950-page book “Be Disaster Ready”, on Amazon"
+              },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Future plans" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Onsite Medical Forum activities at the Global Biennial Conference in Texas"
+              },
+              "meta": null,
+              "personId": null
+            },
+            { "text": { "en": "Free medical camps" }, "meta": null, "personId": null },
+            { "text": { "en": "Organ donation awareness" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "More medical and health tourism work" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Closer work with WMC provinces and forums" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": { "en": "Lead" },
+          "value": {
+            "en": "International Health & Medical Forum · President Dr. Jimmy Lonappan Moyalan"
+          }
+        },
+        {
+          "label": { "en": "Network" },
+          "value": { "en": "About 100 members · about 150 experts" }
+        },
+        {
+          "label": { "en": "Services" },
+          "value": { "en": "11 health tourism packages · 7 helpline categories" }
+        },
+        {
+          "label": { "en": "Conference sponsors" },
+          "value": { "en": "NIMS, SK Hospital and KIMS" }
+        }
+      ],
+      "timeline": []
+    },
+    "people": ["jimmy-lonappan-moyalan"]
+  },
+  {
+    "id": "mobile-hospital",
+    "slug": null,
+    "name": { "en": "Mobile hospital and eye-donation drive" },
+    "themes": ["health"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "WMC’s first mobile hospital in Trivandrum, hearing-aid donations, and a record eye-donation pledge entered in the Limca Book of Records."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "poonthura",
+    "slug": "poonthura-womens-training-centre",
+    "name": { "en": "Poonthura coastal women’s training centre" },
+    "themes": ["women"],
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "The Europe Region’s flagship: vocational training for about 100 women a year from the Poonthura fishing community, Trivandrum, inaugurated on 6 August 2021 and founded by Mercy Thadathil."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": {
+      "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+      "primaryTheme": "women",
+      "purpose": [
+        {
+          "en": "WMC runs a vocational training programme for women of the fishing community in Poonthura, Trivandrum. It is now the Europe Region’s flagship project."
+        },
+        {
+          "en": "The project chooses skill-building over simple charity, creating a self-reliant and prosperous environment for women by working within the community and addressing its deeper challenges. It follows Sree Narayana Guru’s teaching that material aid gives only temporary relief, while education and vocational training make people truly independent."
+        }
+      ],
+      "quote": {
+        "en": "“Our aim is to empower the women to rise and face challenges to build a new society where there is no distinction based on caste, creed and gender.”"
+      },
+      "quoteBy": { "en": "Project aim" },
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Facilities" },
+          "intro": {
+            "en": "WMC members donated the training centre’s equipment and fund its teachers."
+          },
+          "rows": [
+            {
+              "text": { "en": "Advanced sewing and embroidery machines" },
+              "meta": null,
+              "personId": null
+            },
+            { "text": { "en": "Video cameras for teaching" }, "meta": null, "personId": null },
+            {
+              "text": { "en": "Salaries for expert teaching staff" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Impact" },
+          "intro": null,
+          "rows": [
+            {
+              "text": { "en": "About 100 women trained each year" },
+              "meta": { "en": "Each year" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Skills to build sustainable careers and earn a dignified living" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "At last year’s certificate ceremony, trainees spoke of the self-reliance the training gave them"
+              },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "History" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Inaugurated by Adv. Antony Raju, then Kerala Minister for Transport and a native of Poonthura"
+              },
+              "meta": { "en": "6 Aug 2021" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Founded and organised by Mercy Thadathil, Global Vice Chairperson, Europe Region"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Supported by the Global Women’s Forum and the wider WMC family from the start"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Run by the Europe Region: Chairman Jolly Thadathil, President Jolly M Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph"
+              },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": { "en": "Lead organisation", "ml": "നേതൃ സംഘടന" },
+          "value": { "en": "Europe Regional Council", "ml": "യൂറോപ്പ് മേഖലാ കൗൺസിൽ" }
+        },
+        {
+          "label": { "en": "Local partner" },
+          "value": { "en": "Cheru Resmi Centre, led by Sr. Mercy Mathew" }
+        },
+        { "label": { "en": "Trainees" }, "value": { "en": "About 100 women a year" } },
+        {
+          "label": { "en": "Location", "ml": "സ്ഥലം" },
+          "value": { "en": "Poonthura, Trivandrum, Kerala" }
+        }
+      ],
+      "timeline": []
+    },
+    "people": [
+      "babu-thottapilly",
+      "jolly-m-padayattil",
+      "jolly-thadathil",
+      "mercy-thadathil",
+      "shybu-joseph"
+    ]
+  },
+  {
+    "id": "mushroom",
+    "slug": null,
+    "name": { "en": "Mushroom cultivation self-employment" },
+    "themes": ["women"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Global Women’s Forum mushroom-farming livelihoods for women in Ernakulam, with significant support from Fujairah’s Women’s Forum in 2024."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "livelihood",
+    "slug": null,
+    "name": { "en": "Sewing machines and livelihood distributions" },
+    "themes": ["women", "welfare"],
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Fujairah Province sewing machines at YMCA Hall, Kozhencherry (5 January 2024); a machine from New York Province; sewing machines, goats and cows from the Kerala Council."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "womens-aid",
+    "slug": "global-womens-forum-aid",
+    "name": { "en": "Global Women’s Forum aid" },
+    "themes": ["women", "welfare"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "About ₹6 lakh in 2024–26, all from members’ voluntary contributions: mushroom farming, education support, ₹2 lakh of equipment for Sabarmati Special School in Haripad, Alappuzha, and Poonthura training. America Region’s forum reports ₹4.8 lakh more."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": {
+      "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+      "primaryTheme": "women",
+      "purpose": [
+        {
+          "en": "The Global Women’s Forum (“Snehitha”) works under the vision “Social Betterment through Women Empowerment”. In the 2024–2026 term it gave about ₹6 lakh in charity, all from WMC members’ voluntary contributions, with no outside sponsorship or corporate funding."
+        }
+      ],
+      "quote": null,
+      "quoteBy": null,
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Global Women’s Forum" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Mushroom farming for women: a self-employment project in Ernakulam district; members joined the harvest"
+              },
+              "meta": { "en": "Ernakulam" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Education support so that students from poor families could continue their studies"
+              },
+              "meta": { "en": "Kerala" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Sabarmati Special School, Haripad: therapy equipment for children with disabilities, handed over before about 1,000 people with Home Minister Ramesh Chennithala"
+              },
+              "meta": { "en": "₹2,00,000" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Poonthura Women’s Training: supporting the centre since it started"
+              },
+              "meta": { "en": "Trivandrum" },
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "America Region Women’s Forum" },
+          "intro": {
+            "en": "The forum reports ₹4.8 lakh in medical, education and marriage aid across Kerala; the items listed below add up to ₹4.125 lakh."
+          },
+          "rows": [
+            {
+              "text": { "en": "Family caring for a paralysed person: ₹10,000 a month for a year" },
+              "meta": { "en": "₹1,20,000" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Marriage of a young woman who lost her father to kidney failure" },
+              "meta": { "en": "₹1,00,000" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Single-parent nursing student, to finish her final year" },
+              "meta": { "en": "₹50,000" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Two nursing students from a poor family, ₹25,000 each" },
+              "meta": { "en": "₹50,000" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "A remote school in Palakkad: desks, benches, uniforms, books and supplies"
+              },
+              "meta": { "en": "₹45,000" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Christmas gift to an old age home in Kerala" },
+              "meta": { "en": "₹30,000" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Snehalaya Old Age Home" },
+              "meta": { "en": "₹17,500" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Seminars: parenting (Dr. Suja Koshy), AI in healthcare and cardiology awareness (Dr. Jayapal), self-grooming and saree draping (Preethi Susan Alexander)"
+              },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Province women’s forums" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Bahrain: food supplies for 50 low-income women (Charity Drive 2024); Women’s Day Charity Drive 2025; honoured the Sisters Network"
+              },
+              "meta": { "en": "Bahrain" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Fujairah: supported the Mushroom Cultivation Project" },
+              "meta": { "en": "Fujairah" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Sharjah: eco-friendly candle and soap-making training" },
+              "meta": { "en": "13 Oct 2024" },
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        { "label": { "en": "Lead" }, "value": { "en": "Global Women’s Forum (“Snehitha”)" } },
+        {
+          "label": { "en": "Global total, 2024–26" },
+          "value": { "en": "About ₹6 lakh, member-funded" }
+        },
+        {
+          "label": { "en": "America Region", "ml": "അമേരിക്ക മേഖല" },
+          "value": { "en": "₹4.8 lakh reported" }
+        }
+      ],
+      "timeline": []
+    },
+    "people": []
+  },
+  {
+    "id": "navakerala",
+    "slug": null,
+    "name": { "en": "Navakerala village adoption" },
+    "themes": ["women", "welfare"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Over 500 women at Chennilode trained and placed in work; Vilanthara supported women entrepreneurs; tailoring schools trained and rehabilitated women."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "scholarships",
+    "slug": null,
+    "name": { "en": "Scholarships through Chiramel Achen" },
+    "themes": ["education"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": { "en": "₹25 lakh in student scholarships, WMC’s largest education commitment." },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "school-support",
+    "slug": null,
+    "name": { "en": "School and student support" },
+    "themes": ["education"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Nursing students (₹50,000 and 2 × ₹25,000), Sabarmati Special School, Haripad, Alappuzha, therapy equipment (₹2 lakh, Global Women’s Forum), a remote Palakkad school (₹45,000), Tiroor school supplies (Alberta), back-to-school aid for 22 students (Sharjah, 25 May 2025), Idukki orphans (Education Forum) and Ajman CBSE awards."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "altius",
+    "slug": "altius-leadership-programme",
+    "name": { "en": "ALTIUS leadership programme" },
+    "themes": ["education"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Non-profit leadership training for selected Kerala college students, to become “Globally Competent and Socially Committed” leaders. First three-day camp: Trivandrum, January 2009."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": {
+      "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+      "primaryTheme": "education",
+      "purpose": [
+        {
+          "en": "ALTIUS is a non-profit initiative of the World Malayalee Council. It gives quality training to students from colleges across Kerala, preparing them to become the “Globally Competent and Socially Committed” leaders of tomorrow. “Altius” is Latin for “higher”: the programme encourages students to rise higher in thought and life while staying rooted in their values."
+        },
+        {
+          "en": "It works with selected students of high intellectual ability from colleges around Kerala, building their confidence and their sensitivity to the social realities around them, towards a new social order."
+        },
+        {
+          "en": "At the first three-day camp, in Trivandrum in January 2009, participants promised: “I hereby promise the World Malayalee Council that what you have given us through this camp shall reach the entire Kerala society.” That pledge has inspired a growing network of young leaders."
+        }
+      ],
+      "quote": {
+        "en": "“I congratulate WMC for founding the most creative project ALTIUS. It is a unique movement promoting the selected youth with high intellectual capacity from the colleges around Kerala to build and promote the necessary confidence, sensitivity towards the social realities around them and a new social order.”"
+      },
+      "quoteBy": {
+        "en": "Johnson Thalachelloor, General Convener, WMC Biennial Global Conference 2026"
+      },
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Timeline", "ml": "സമയരേഖ" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "First three-day ALTIUS camp, Trivandrum",
+                "ml": "ആദ്യ മൂന്നു ദിവസ ALTIUS ക്യാമ്പ്, തിരുവനന്തപുരം"
+              },
+              "meta": { "en": "January 2009" },
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": { "en": "Lead organisation", "ml": "നേതൃ സംഘടന" },
+          "value": { "en": "World Malayalee Council" }
+        },
+        {
+          "label": { "en": "Who it is for" },
+          "value": { "en": "Selected students from colleges across Kerala" }
+        },
+        {
+          "label": { "en": "Location", "ml": "സ്ഥലം" },
+          "value": { "en": "Kerala, India", "ml": "കേരളം, ഇന്ത്യ" }
+        }
+      ],
+      "timeline": []
+    },
+    "people": ["johnson-thalachelloor"]
+  },
+  {
+    "id": "ramadan",
+    "slug": null,
+    "name": { "en": "Desert Ramadan grocery kits" },
+    "themes": ["welfare"],
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Youth Forum groceries for remote UAE desert-camp workers in Ramadan 2025 and 2026; Umm Al Quwain food kits for shepherds; 60+ Dubai Iftar kits; Sharjah kits on 19 March 2025."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "stranded",
+    "slug": null,
+    "name": { "en": "Stranded NRIs flown home" },
+    "themes": ["welfare"],
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Free tickets home to Kerala for 37 NRI Malayalees stranded in the Gulf; Bahrain Province later helped arrange chartered flights during a travel crisis."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "welfare-other",
+    "slug": null,
+    "name": { "en": "Other welfare support" },
+    "themes": ["welfare"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Bahrain food supplies for 50 women; Florida orphanage sponsorships; America Women’s Forum old-age home gifts (₹30,000 and ₹17,500); Alberta meals and drives; New York ₹50,000 towards a widow’s house; Ontario Onam proceeds to the CM’s Relief Fund; Cork charity funds."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "heritage",
+    "slug": null,
+    "name": {
+      "en": "Malayalee Arts and Cultural Heritage",
+      "ml": "മലയാളി കലകളും സാംസ്കാരിക പൈതൃകവും"
+    },
+    "themes": ["culture"],
+    "region": { "en": "Global", "ml": "ആഗോളം" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Arts & Cultural Forum “Prathibha” programmes, carol and reels competitions and Keralolsavam (1 November 2025); Sharjah’s first WMC Chendamelam team (Onam 2025) and Mazhavillu festival."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "go-green",
+    "slug": null,
+    "name": { "en": "Go-Green and Green Challenge" },
+    "themes": ["environment"],
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Global Youth Forum recycling drive (January 2026; Sharjah collected 60 kg on 22 Dec 2025) and Sharjah’s 50-sapling Green Challenge, reviewed on World Environment Day 2026."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "harithajeevanam",
+    "slug": null,
+    "name": { "en": "Clean Kerala and Harithajeevanam" },
+    "themes": ["environment"],
+    "region": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": { "en": "Completed", "ml": "പൂർത്തിയായി" },
+    "statusKey": "completed",
+    "summary": {
+      "en": "Earlier awareness and integrated domestic-waste campaigns (“waste into wealth and health”) and river-water testing across Kerala."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "diaspora",
+    "slug": null,
+    "name": { "en": "Diaspora support abroad" },
+    "themes": ["networks", "welfare"],
+    "region": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "Baden-Württemberg helped 100+ students with housing and about 50 people into work; German Province integration counselling; Bahrain charter flights; Middle East Women’s Forum career guidance."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": null,
+    "people": []
+  },
+  {
+    "id": "sharjah",
+    "slug": "sharjah-province-programme",
+    "name": { "en": "Sharjah Province: education and community programme" },
+    "themes": ["education", "women", "environment"],
+    "region": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+    "statusKey": "ongoing",
+    "summary": {
+      "en": "A self-reliant province programme, August 2024 to May 2026: aid for 22 students, the self-funded Snehavandhanam 2025 Province Day, Women for Women training, youth wellness and recycling drives, and WMC’s first woman Province President."
+    },
+    "source": { "en": "WMC project details" },
+    "pledged": null,
+    "paid": null,
+    "delivered": null,
+    "detail": {
+      "status": { "en": "Ongoing", "ml": "തുടരുന്നു" },
+      "primaryTheme": "education",
+      "purpose": [
+        {
+          "en": "Sharjah Province has grown into a mature, self-reliant and community-focused unit of WMC, with an emphasis on involving everyone and running programmes that sustain themselves."
+        },
+        {
+          "en": "Shri John Mathai, from Sharjah, is WMC Global President; Krishnakiran Kishan is Global Youth Forum President; Riya Bijith served as Global Education Forum General Secretary; and on 22 December 2024 Jeeja Kishan became the first woman Province President in WMC."
+        }
+      ],
+      "quote": null,
+      "quoteBy": null,
+      "source": { "en": "WMC project details, Nov 2026" },
+      "sections": [
+        {
+          "title": { "en": "Snehavandhanam 2025, Province Day (25 May 2025)" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "A self-funded Province Day with 65 members taking part, most on stage for the first time"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": { "en": "Lifetime Achievement honour presented to the Global President" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Member ID badges introduced; 50 saplings given out under the Green Challenge"
+              },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Covered the programme costs, student support and the province’s running costs for the whole year"
+              },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Education support" },
+          "intro": null,
+          "rows": [
+            {
+              "text": {
+                "en": "Educational aid for 22 students in Kerala, through back-to-school and Snehavandhanam 2025"
+              },
+              "meta": { "en": "22 students" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Financial awareness session by Nikhil Gopalakrishnan" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Women’s Forum: “Women for Women”" },
+          "intro": null,
+          "rows": [
+            {
+              "text": { "en": "Eco-friendly candle and soap-making training" },
+              "meta": { "en": "13 Oct 2024" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Barbecue Day Out" },
+              "meta": { "en": "9 Feb 2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Wellness and ergonomics session" },
+              "meta": { "en": "13 Jul 2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Regular dance training, performances and leadership roles" },
+              "meta": null,
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Youth, wellness and sustainability" },
+          "intro": null,
+          "rows": [
+            {
+              "text": { "en": "WMC’s first-ever Kerala Piravi Day celebration" },
+              "meta": { "en": "1 Nov 2024" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Iftar kit distribution" },
+              "meta": { "en": "19 Mar 2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "International Yoga Day session on mindful living" },
+              "meta": { "en": "21 Jun 2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "First Chendamelam team in WMC history, at Onam" },
+              "meta": { "en": "5 Oct 2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Recycling drive: 60 kg to authorised UAE centres" },
+              "meta": { "en": "22 Dec 2025" },
+              "personId": null
+            }
+          ]
+        },
+        {
+          "title": { "en": "Culture, awards and environment" },
+          "intro": null,
+          "rows": [
+            {
+              "text": { "en": "Onam, Diwali and Eid celebrations" },
+              "meta": { "en": "2024 · 2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "2nd place, Pratheeksha 2025 global carol competition" },
+              "meta": { "en": "2025" },
+              "personId": null
+            },
+            {
+              "text": { "en": "Four Group Dance titles in a row at Mazhavil Middle East" },
+              "meta": null,
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Karunya Bhavanam house built; keys handed over by CM Pinarayi Vijayan"
+              },
+              "meta": { "en": "2024" },
+              "personId": null
+            },
+            {
+              "text": {
+                "en": "Members recognised as Green Champions; Snehavandhanam saplings checked"
+              },
+              "meta": { "en": "World Environment Day 2026" },
+              "personId": null
+            }
+          ]
+        }
+      ],
+      "facts": [
+        { "label": { "en": "Lead" }, "value": { "en": "Sharjah Province, Middle East Region" } },
+        { "label": { "en": "Period" }, "value": { "en": "August 2024 to May 2026" } },
+        { "label": { "en": "Students supported" }, "value": { "en": "22" } },
+        {
+          "label": { "en": "Vision", "ml": "ദർശനം" },
+          "value": { "en": "Sustainability, women’s empowerment and youth leadership" }
+        }
+      ],
+      "timeline": []
+    },
+    "people": ["jeeja-kishan", "john-mathai", "krishnakiran-kishan"]
+  }
+]
