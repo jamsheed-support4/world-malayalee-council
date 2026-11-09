@@ -71,7 +71,8 @@ Similar status notes to check at the same time: History "To be added from the au
 
 Added 9 November 2026 (batch 3). Status: **needs the hosted URL.**
 
-- The Souvenir (about 61 MB) is not stored in the site. `publications.json` holds `file: "souvenir2026Pdf"`, and `src/lib/config/files.ts` maps it to `NEXT_PUBLIC_SOUVENIR_PDF_URL`. Upload `reference/WMC-Souvenir-2026.pdf` to Cloudflare R2 and set that variable in Cloudflare Pages. Until then `fileUrl()` returns null and the page should show no download link.
+- The Souvenir (about 61 MB) is not stored in the site. `publications.json` holds `file: "souvenir2026Pdf"`, and `src/lib/config/files.ts` maps it to `NEXT_PUBLIC_SOUVENIR_PDF_URL`. Upload `reference/WMC-Souvenir-2026.pdf` to Cloudflare R2 and set that variable in Cloudflare Pages. Until then `fileUrl()` returns null.
+- **Publications page (decided 9 November 2026):** when `fileUrl("souvenir2026Pdf")` is null, hide the Download PDF and Open in new tab buttons and the viewer, so there are no broken links.
 
 ## 9. Gallery: albums to check with WMC
 
@@ -91,8 +92,8 @@ Added 9 November 2026 (batch 3). Status: **project decision, 9 November 2026; qu
 
 Added 9 November 2026 (batch 3). Status: **question for WMC.**
 
-- None of the 16 FAQ questions or answers has Malayalam in the reference, so `/ml/faq` would show English. Ask WMC for translations, or mark the English text `lang="en"` inside the Malayalam site.
-- Two answers mention tracking an enquiry with its reference number ("How long will a reply take?", "I lost my enquiry reference"), while Track my enquiry is hidden in Phase 1. Kept as displayed; review the wording with WMC when building the FAQ page.
+- None of the 16 FAQ questions or answers has Malayalam in the reference, so `/ml/faq` would show English. All 16 are on the Malayalam review list (item 14). Until translations arrive, mark the English text `lang="en"` inside the Malayalam site.
+- **Track my enquiry wording (decided 9 November 2026):** two answers mention tracking an enquiry with its reference number ("How long will a reply take?", "I lost my enquiry reference"), while Track my enquiry is hidden in Phase 1. At page build, reword the tracking part to "contact the helpdesk with your reference number". `faq.json` keeps the reference wording until then.
 
 ## 12. Anniversary archives and publications: unknown values
 
@@ -110,6 +111,21 @@ Added 9 November 2026 (batch 3). Status: **review when building pages.**
 - 284 English texts whose Malayalam is already stored with the content are not in the message files (listed in `docs/extraction-log.md`, "Messages"). When a page needs one as a label, read it from the content or add a hand-written message.
 - 60 strings were not used: placeholder labels ("Pending verification", "Sample album", "to be confirmed"), Souvenir page citations, values that are wholly unknown (the members figure: the page renders `<NeedData />`), and one string shown only in the staff tools. Each is listed under "message not used" in the log.
 - `Common.needData` is the label for `<NeedData />` ("Need data from WMC" and its Malayalam). It is the only message allowed to contain that text.
+
+## 14. Malayalam review list
+
+Added 9 November 2026 (batch 3). Status: **send to WMC for Malayalam translation and review.**
+
+Text the site shows that has no Malayalam in the reference. Add new items here as they are found.
+
+- **FAQ, all 16 Q&A** (`src/content/faq.json`, from `FAQ` in `WMC Contact.dc.html`):
+  - About WMC: What is the World Malayalee Council? · When and where was WMC founded? · Is WMC political or religious?
+  - Membership: Who can become a member? · How do I join? · Can I pay dues or donate on this website? · Can I vote in WMC elections?
+  - Provinces and regions: There is no province near me. What can I do? · How is the Council organised?
+  - Events and conferences: How often is the Global Conference held? · How do I register for an event?
+  - Projects and support: How can I support a project? · How are project outcomes reported?
+  - Enquiries and this website: How long will a reply take? · I lost my enquiry reference. What now? · How do I report an accessibility problem?
+  - Translate the two tracking answers from the reworded text (item 11), not the reference wording.
 
 ---
 
