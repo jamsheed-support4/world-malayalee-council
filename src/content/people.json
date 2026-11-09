@@ -209,7 +209,7 @@
   { "id": "smithamol-g-thomas", "name": "Smithamol G. Thomas", "photo": null },
   {
     "id": "saji-b-pulimoottil",
-    "name": "Saji B. Pulimoottil",
+    "name": "Saji B Pulimoottil",
     "photo": "assets/opt/members/saji-b-pulimoottil.jpg"
   },
   { "id": "alice-manchery", "name": "Alice Manchery", "photo": null },
@@ -281,11 +281,6 @@
   { "id": "heera-paul", "name": "Heera Paul", "photo": null },
   { "id": "georgekutty-vengal", "name": "Georgekutty Vengal", "photo": null },
   { "id": "john-k-george", "name": "John K George", "photo": null },
-  {
-    "id": "saji-b-pulimoottil-2",
-    "name": "Saji B Pulimoottil",
-    "photo": "assets/opt/members/saji-b-pulimoottil.jpg"
-  },
   { "id": "simon-valacheril", "name": "Simon Valacheril", "photo": null },
   { "id": "roy-c-mathew", "name": "Roy C Mathew", "photo": null },
   { "id": "jinse-mathew", "name": "Jinse Mathew", "photo": null },

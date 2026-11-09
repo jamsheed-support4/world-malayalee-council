@@ -93,3 +93,4 @@ reference/                original mockup export (read-only)
 - If mockup data conflicts with the knowledge base, the mockup files win; flag the conflict.
 - Ask before adding any new dependency not listed above.
 - Don't leave a dev server running after a task. Use pnpm build to verify; I run pnpm dev myself.
+- Record anything to fix later in docs/follow-ups.md.

@@ -7,7 +7,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 363 |  | not shown as a total |
+| People (unique) | 362 |  | not shown as a total |
 | Roles (seats) | 578 | 125 | not shown as a total |
 | Role lists | 121 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
@@ -33,11 +33,11 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 73 |  |  |
-| People with photo | 88 |  |  |
+| People with photo | 87 |  |  |
 
 Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (17)
+## name: 2026–28 spelling (18)
 
 | Where | Before | After |
 |---|---|---|
@@ -45,6 +45,7 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | global-council-2024-26 · Women’s Forum President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | dallas-2026-committee · Global Treasurer | Sasikumar R Nair | Sasikumar Nair |
 | dallas-2026-committee · Cultural Committee Coordinator | Ancy Thalachelloor | Ancy Thalachalloor |
+| region-america-2024-26-america-region · Treasurer | Saji B. Pulimoottil | Saji B Pulimoottil |
 | region-europe-2024-26-europe-region · President | Jolly M. Padayattil | Jolly M Padayattil |
 | region-india-2024-26-india-region · Secretary | R.K. Nair | Dr. R.K. Nair |
 | region-india-2024-26-india-region · Treasurer | Ginnymon V. Thomas | Ginnymon Thomas |
@@ -145,9 +146,3 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | Where | Before | After |
 |---|---|---|
 | forum youth Middle East Youth Forum | (no term) | null |
-
-## Similar names kept as displayed
-
-Not in the inventory's same-person list, so each keeps its own spelling.
-
-- Saji B. Pulimoottil / Saji B Pulimoottil

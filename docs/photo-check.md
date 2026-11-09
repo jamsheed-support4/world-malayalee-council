@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 88 of 363
+- People with a photo: 87 of 362
 - Photo slots checked: 135
 - New photo where the reference showed initials: 1
 - Same slot, different photo file: 0
 - Photo the reference showed but the person now lacks: 0
-- People merged from different spellings: 14
-- Photos matched by another spelling or the loose lookup: 4
+- People merged from different spellings: 15
+- Photos matched by another spelling or the loose lookup: 3
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -52,6 +52,7 @@ docs/content-inventory.md §2A; brackets such as "(late)" stay in the list that 
 | Ginnymon Thomas | **Ginnymon Thomas**: region-india-2026-28<br>**Ginnymon V. Thomas**: region-india-2024-26-india-region |
 | K.V. Shaji | **K.V. Shaji**: region-india-2026-28-other, province-central-kerala-2026-28<br>**KV Shaji**: province-central-kerala-2024-26 |
 | Prasad Kuzhikkala | **Prasad Kuzhikkala**: kerala-council-2026-28<br>**Prasad Kuzhikala**: region-india-2024-26-kerala-council |
+| Saji B Pulimoottil | **Saji B. Pulimoottil**: region-america-2024-26-america-region<br>**Saji B Pulimoottil**: province-houston-2026-28 |
 | Jacob Ephrem | **Jacob Ephrem**: province-california-2026-28<br>**Jacob-Ephrem**: province-california-2024-26 |
 | Benoy Kurien Joseph | **Benoy Kurien Joseph**: province-alberta-2026-28<br>**Benoy Joseph**: province-alberta-2024-26 |
 | Denson | **Denson**: province-jeddah-2026-28<br>**Denson Chacko**: province-jeddah-2024-26 |
@@ -67,7 +68,6 @@ Check these first: the photo was found under a different name than the person's 
 |---|---|---|
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
-| Saji B. Pulimoottil | `assets/opt/members/saji-b-pulimoottil.jpg` | Global Network loose match (titles and punctuation ignored), "Saji B. Pulimoottil" |
 | Sooraj Lal T.S. | `assets/opt/leaders/sooraj-lal.webp` | photo given in the list |
 
 ## 6. Same name with posts in more than one region
@@ -134,11 +134,10 @@ but with one photo per person they now follow the person everywhere.
 | Prasad Kuzhikkala | `assets/opt/members/prasad-kuzhikkala.jpg` | Global Network photos, name "Prasad Kuzhikkala" |
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
-| Saji B. Pulimoottil | `assets/opt/members/saji-b-pulimoottil.jpg` | Global Network loose match (titles and punctuation ignored), "Saji B. Pulimoottil" |
+| Saji B Pulimoottil | `assets/opt/members/saji-b-pulimoottil.jpg` | Global Network photos, name "Saji B Pulimoottil" |
 | Prince Samuel | `assets/opt/members/prince-samuel.jpg` | Global Network photos, name "Prince Samuel" |
 | Reshma Puthen | `assets/opt/members/reshma-puthen.jpg` | Global Network photos, name "Reshma Puthen" |
 | Dolamma Panicker | `assets/opt/members/dolamma-panicker.jpg` | Global Network photos, name "Dolamma Panicker" |
-| Saji B Pulimoottil | `assets/opt/members/saji-b-pulimoottil.jpg` | Global Network photos, name "Saji B Pulimoottil" |
 | Jacob Ephrem | `assets/opt/members/jacob-ephrem.jpg` | Global Network photos, name "Jacob Ephrem" |
 | John Samson | `assets/opt/members/john-samson.jpg` | Global Network photos, name "John Samson" |
 | Manu Danny | `assets/opt/members/manu-danny.jpg` | Global Network photos, name "Manu Danny" |
