@@ -27,12 +27,14 @@ import {
   knownOrNull,
   localized,
   localizedOrNull,
+  NAME_ALIGN,
   log,
   nameCore,
   note,
   setDictionary,
   slugify,
 } from "./extract/clean.ts";
+import { type PhotoSlot, type Sighting, writePhotoCheck } from "./extract/photo-check.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -123,20 +125,41 @@ const PKEY = (s: string) =>
     .replace(/[^a-z0-9]+/g, "");
 const PIDX = Object.fromEntries(Object.entries(PHOTO_MAPS[1]!).map(([k, v]) => [PKEY(k), v]));
 const missingPhotos = new Set<string>();
+const MAP_LABELS = ["home page photos", "Global Network photos", "Governance photos"];
 
-function photoFor(names: string[], hint?: string): string | null {
-  const candidates = [
-    hint,
-    ...names.flatMap((n) => PHOTO_MAPS.map((m) => m[n])),
-    ...names.map((n) => PIDX[PKEY(n)]),
+/** Picks a person's one photo, and says how it was matched (for docs/photo-check.md). */
+function photoFor(names: string[], hint?: string): { path: string; via: string } | null {
+  const candidates: Array<[string | undefined, string]> = [
+    [hint, "photo given in the list"],
+    ...names.flatMap((n) =>
+      PHOTO_MAPS.map(
+        (m, i) => [m[n], `${MAP_LABELS[i]}, name "${n}"`] as [string | undefined, string],
+      ),
+    ),
+    ...names.map(
+      (n) =>
+        [PIDX[PKEY(n)], `Global Network loose match (titles and punctuation ignored), "${n}"`] as [
+          string | undefined,
+          string,
+        ],
+    ),
   ];
-  for (const c of candidates) {
+  for (const [c, via] of candidates) {
     if (!c) continue;
-    if (existsSync(join(REFERENCE, c))) return c;
+    if (existsSync(join(REFERENCE, c))) return { path: c, via };
     missingPhotos.add(c);
   }
   return null;
 }
+
+// What the reference itself shows in each photo slot, to compare with the one photo per person.
+const LANDING_PHOTOS = PHOTO_MAPS[0]!;
+const GN_PHOTOS = PHOTO_MAPS[1]!;
+const GOV_PHOTOS = PHOTO_MAPS[2]!;
+/** The Global Network page's lookup: exact name, then the loose key. */
+const gnLookup = (n: string) => GN_PHOTOS[n] ?? PIDX[PKEY(n)] ?? null;
+type PhotoSlotSpec = { page: string; ref: (raw: string) => string | null };
+const photoSlots: PhotoSlot[] = [];
 
 // ---------------------------------------------------------------- Registries
 
@@ -147,6 +170,10 @@ const groups = new Map<string, RoleGroup>();
 const seatIndex = new Map<string, Role>();
 const roleGroups = new Map<string, Set<string>>();
 
+/** How each person's photo was matched, and every place a name was read (for docs/photo-check.md). */
+const photoVia = new Map<string, string>();
+const sightings: Sighting[] = [];
+
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
 const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
 
@@ -155,24 +182,33 @@ function person(
   raw: string | null | undefined,
   where: string,
   photo?: string,
-): { id: string | null; shown?: string } {
+): { id: string | null; shown?: string; raw?: string } {
   const known = knownOrNull(raw, where);
   if (!known) return { id: null };
   const shownName = alignName(known, where);
-  // "(late)", "(Interim)", a nickname or a post after the name: shown in the list, not part of the name.
-  const suffix = shownName.match(/^(.*?)\s+\([^)]*\)$/);
-  const name = SAME_PERSON[shownName] ?? (suffix ? suffix[1]! : shownName);
+  // A bracket after the name stays in the list that shows it. It only joins two names into one
+  // person for "(late)"/"(Interim)", or when the name before it is in the inventory's same-person
+  // table (e.g. "V Kesavan (Supdt of Police Retd)"). "Joseph Mathew (Sijo)" stays its own person.
+  const bracket = known.match(/^(.*?)\s+\(([^)]*)\)$/);
+  const joins = bracket && (/^(late|Interim)$/.test(bracket[2]!) || bracket[1]! in NAME_ALIGN);
+  const name =
+    SAME_PERSON[shownName] ?? (joins ? shownName.replace(/\s+\([^)]*\)$/, "") : shownName);
   let p = people.get(name);
   if (!p) {
     let id = slugify(nameCore(name));
     for (let n = 2; [...people.values()].some((x) => x.id === id); n++)
       id = `${slugify(nameCore(name))}-${n}`;
-    p = { id, name, photo: photoFor([name, known, shownName], photo) };
+    const found = photoFor([name, known, shownName], photo);
+    p = { id, name, photo: found?.path ?? null };
+    if (found) photoVia.set(id, found.via);
     people.set(name, p);
   } else if (!p.photo && photo) {
-    p.photo = photoFor([], photo);
+    const found = photoFor([], photo);
+    p.photo = found?.path ?? null;
+    if (found) photoVia.set(p.id, found.via);
   }
-  return { id: p.id, shown: shownName !== name ? shownName : undefined };
+  sightings.push({ personId: p.id, raw: known, where });
+  return { id: p.id, shown: shownName !== name ? shownName : undefined, raw: known };
 }
 
 function body(
@@ -216,6 +252,8 @@ type ListOptions = {
   photo?: string;
   /** Position stored on the seat when the list's label is a list-specific one (e.g. an ordinal). */
   seatPosition?: string;
+  /** Photo slots the reference shows for this line, with the lookup it uses there. */
+  slots?: PhotoSlotSpec[];
 };
 
 /**
@@ -249,6 +287,17 @@ function list(g: RoleGroup, o: ListOptions): void {
   if (!roleGroups.has(role.id)) roleGroups.set(role.id, new Set());
   roleGroups.get(role.id)!.add(g.id);
   g.entries.push({ roleId: role.id, position, place, ...(who.shown ? { name: who.shown } : {}) });
+  if (who.id && who.raw) {
+    for (const s of o.slots ?? []) {
+      photoSlots.push({
+        page: s.page,
+        list: g.id,
+        personId: who.id,
+        raw: who.raw,
+        ref: s.ref(who.raw),
+      });
+    }
+  }
 }
 
 /** "Biju Joseph, Raju Kunnakkatt" or "A and B": one seat per person, same post. */
@@ -351,7 +400,17 @@ const globalBody = (position: string) =>
 govStatic.forEach(([title, rows]) => {
   const g = group(`global-council-2026-28-${slugify(title)}`, title, "global-council", "2026-28");
   for (const [position, name, place] of rows)
-    list(g, { bodyId: globalBody(position), termId: "2026-28", name, position, place });
+    list(g, {
+      bodyId: globalBody(position),
+      termId: "2026-28",
+      name,
+      position,
+      place,
+      slots: [
+        { page: "Home: Global Council", ref: (n) => LANDING_PHOTOS[n] ?? null },
+        { page: "Governance: Current leadership", ref: (n) => GOV_PHOTOS[n] ?? null },
+      ],
+    });
 });
 
 // ---------------------------------------------------------------- Past leadership
@@ -416,6 +475,7 @@ const govScript = pageScript(GOV);
     name: nec[1],
     position: "Chief NEC",
     note: null,
+    slots: [{ page: "Governance: Election Commission", ref: (n) => GOV_PHOTOS[n] ?? null }],
   });
   for (const region of gov<string[]>("const REGIONS =")) {
     list(g, {
@@ -429,6 +489,10 @@ const govScript = pageScript(GOV);
 }
 
 {
+  const advisoryPhoto =
+    readReference(GOV).match(
+      /aria-label="[^"]+" style="[^"]*background-image:url\('([^']+)'\)[^"]*"><\/span>\s*<span><span[^>]*>Chairman, Advisory Board/,
+    )?.[1] ?? null;
   const html = readReference(GOV).replace(/ style="[^"]*"/g, "");
   const card = html.match(
     /<span>Chairman, Advisory Board<\/span><span>([^<]+)<\/span><span><span>([^<]+)<\/span>/,
@@ -459,6 +523,7 @@ const govScript = pageScript(GOV);
     position: "Chairman, Advisory Board",
     place: card[2],
     note: null,
+    slots: [{ page: "Governance: Advisory Board card", ref: () => advisoryPhoto }],
   });
   const prev = group(
     "advisory-board-2024-26",
@@ -546,6 +611,7 @@ for (const [name, rows] of Object.entries(REG2628)) {
       name: person,
       position,
       place: place || null,
+      slots: [{ page: "Global Network: Regional committee cards", ref: gnLookup }],
     });
   }
 }
@@ -595,6 +661,7 @@ for (const [name, rows] of Object.entries(REG2628)) {
       name,
       position,
       photo: photo || undefined,
+      slots: [{ page: "Global Network: Kerala Council cards", ref: (n) => photo || gnLookup(n) }],
     });
   }
 }
@@ -692,7 +759,25 @@ const provinces: Province[] = NET.provinces.map((p) => {
       ["Treasurer", ""],
       ["Chairperson", ""],
     ];
-  for (const [position, name] of rows) list(g, { bodyId, termId: "2026-28", name, position });
+  // The page shows the president's photo with the loose lookup, and other photos by exact name only.
+  const lead = Math.max(
+    0,
+    rows.findIndex(([role]) => /^president$/i.test(role.trim())),
+  );
+  rows.forEach(([position, name], i) =>
+    list(g, {
+      bodyId,
+      termId: "2026-28",
+      name,
+      position,
+      slots: [
+        {
+          page: "Global Network: Provincial committee",
+          ref: i === lead ? gnLookup : (n) => GN_PHOTOS[n] ?? null,
+        },
+      ],
+    }),
+  );
 
   // Previous term 2024–26, shown on the province page when it isn't the current committee.
   if (!full && !isNew && main.length) {
@@ -729,6 +814,20 @@ const forums: Forum[] = RAW_FORUMS.map((f) => {
   const bodyId = `forum-${slug}`;
   const where = `forum ${slug}`;
   const president = person(f.president || null, `${where} card`, forumPhoto(f.photo));
+  if (president.id && president.raw) {
+    const pages = f.core
+      ? ["Forums: index card", "Forum page: president photo"]
+      : ["Forum page: president photo"];
+    for (const page of pages) {
+      photoSlots.push({
+        page,
+        list: `forum-${slug}`,
+        personId: president.id,
+        raw: president.raw,
+        ref: forumPhoto(f.photo) ?? null,
+      });
+    }
+  }
   const secretary = person(f.secretary || null, `${where} card`);
 
   for (const lead of f.lead ?? []) {
@@ -994,6 +1093,13 @@ if (missingPhotos.size) {
   lines.push("");
 }
 writeFileSync(join(ROOT, "docs", "extraction-log.md"), lines.join("\n"));
+const photoCheck = writePhotoCheck(
+  join(ROOT, "docs", "photo-check.md"),
+  organisation,
+  photoSlots,
+  sightings,
+  photoVia,
+);
 
 console.table(
   table.map(([data, extracted, unknown, shown]) => ({ data, extracted, unknown, shown })),
@@ -1007,4 +1113,9 @@ if (nearDuplicates.length)
     nearDuplicates.map((n) => n.join(" / ")).join("; "),
   );
 if (missingPhotos.size) console.log("Missing photo files:", [...missingPhotos].join(", "));
-console.log(`Wrote ${Object.keys(files).length} files to src/content/ and docs/extraction-log.md.`);
+console.log(
+  `Photo check: ${photoCheck.newPhotos} new photos, ${photoCheck.differentFile} different files, ${photoCheck.merged} merged spellings.`,
+);
+console.log(
+  `Wrote ${Object.keys(files).length} files to src/content/, docs/extraction-log.md and docs/photo-check.md.`,
+);

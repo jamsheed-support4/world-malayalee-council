@@ -7,7 +7,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 362 |  | not shown as a total |
+| People (unique) | 363 |  | not shown as a total |
 | Roles (seats) | 578 | 125 | not shown as a total |
 | Role lists | 121 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |

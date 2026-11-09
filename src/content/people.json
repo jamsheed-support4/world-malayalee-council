@@ -246,7 +246,7 @@
   { "id": "smita-joseph", "name": "Smita Joseph", "photo": null },
   { "id": "cyril-cherian", "name": "Cyril Cherian", "photo": null },
   { "id": "joppan-john-alukkal", "name": "Joppan John Alukkal", "photo": null },
-  { "id": "joseph-mathew", "name": "Joseph Mathew", "photo": null },
+  { "id": "joseph-mathew-sijo", "name": "Joseph Mathew (Sijo)", "photo": null },
   {
     "id": "prince-samuel",
     "name": "Prince Samuel",
@@ -347,6 +347,7 @@
   { "id": "chinu-padayattil", "name": "Chinu Padayattil", "photo": null },
   { "id": "saramma-joseph", "name": "Saramma Joseph", "photo": null },
   { "id": "babu-elambaseril", "name": "Babu Elambaseril", "photo": null },
+  { "id": "joseph-mathew", "name": "Joseph Mathew", "photo": null },
   {
     "id": "annakutty-findeis-valiamangalam",
     "name": "Prof. Annakutty Findeis Valiamangalam",
