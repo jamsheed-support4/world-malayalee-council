@@ -1,0 +1,39 @@
+"use client";
+
+import * as NavigationMenu from "@radix-ui/react-navigation-menu";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { CONTACT_MENU } from "@/lib/navigation";
+
+/** Utility bar "Contact" dropdown (above 640px). Opens on hover, click or keyboard. */
+export function ContactMenu() {
+  const t = useTranslations();
+
+  return (
+    <NavigationMenu.Root delayDuration={0} className="relative hidden tablet:block">
+      <NavigationMenu.List className="m-0 flex list-none p-0">
+        <NavigationMenu.Item className="relative">
+          <NavigationMenu.Trigger className="block cursor-pointer border-0 bg-transparent py-[5px] text-[13px] leading-none font-medium text-mint hover:text-gold-light max-desktop:py-1.5 data-[state=open]:text-gold-light">
+            {t(CONTACT_MENU.label)}
+          </NavigationMenu.Trigger>
+          <NavigationMenu.Content className="absolute top-full left-[-14px] z-70 min-w-[220px] border border-t-2 border-gold-border border-t-kasavu bg-white py-2 shadow-dropdown">
+            <ul className="m-0 list-none p-0">
+              {CONTACT_MENU.links.map((link) => (
+                <li key={link.label}>
+                  <NavigationMenu.Link asChild>
+                    <Link
+                      href={link.href}
+                      className="block px-4 py-2.5 text-sm leading-[1.2] font-medium text-ink hover:bg-cream hover:text-action"
+                    >
+                      {t(link.label)}
+                    </Link>
+                  </NavigationMenu.Link>
+                </li>
+              ))}
+            </ul>
+          </NavigationMenu.Content>
+        </NavigationMenu.Item>
+      </NavigationMenu.List>
+    </NavigationMenu.Root>
+  );
+}

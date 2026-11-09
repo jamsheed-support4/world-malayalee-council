@@ -33,10 +33,49 @@
   --color-pink: #e5177e; /* logo pink */
   --color-need-data: #c62828; /* "Need data from WMC" marker only */
 
+  /* Header and footer details from WMC Landing Page.dc.html */
+  --color-wordmark: #fe3379; /* "World Malayalee Council" wordmark */
+  --color-slim: #e2307c; /* slim header bar text */
+  --color-slim-hover: #c81e68;
+  --color-tag: #1f67c4; /* tagline pill under the wordmark */
+  --color-rule: #d8c79f; /* header bottom rule, burger border */
+  --color-rule-soft: #f1ecdd; /* dividers inside menus */
+  --color-pale-gold: #faf4e2; /* active language pill on the utility bar */
+  --color-foot-gold: #d8b24a; /* footer headings, kasavu zigzag */
+  --color-foot-text: #e9efea;
+  --color-foot-muted: #9fb2a8;
+  --color-foot-soft: #b7c5bd;
+  --color-foot-ink: #13201b; /* text on the gold language pill */
+  --color-desc: #6b7a72; /* menu link descriptions */
+  --color-foot-mail: #d6e0da; /* helpdesk email in the footer */
+  --color-logo-frame: #e8d9a8; /* footer logo frame */
+  --color-logo-ring: #6b5a1e;
+  --color-body: #33443c; /* long-form text */
+  --color-watermark: #b08a29; /* decorative watermark, also secondary button border */
+
+  /* Shadows */
+  --shadow-mega: 0 18px 40px rgb(4 61 50 / 0.14);
+  --shadow-dropdown: 0 12px 30px rgb(4 61 50 / 0.14);
+  --shadow-panel: 0 14px 30px rgb(4 61 50 / 0.16);
+
+  /* Status badges (WMC Global Network.dc.html) */
+  --color-status-active-bg: #e3f0e6;
+  --color-status-inactive-bg: #eef0ee;
+  --color-status-forming: #8a4b00;
+  --color-status-forming-bg: #fdf0dc;
+  --color-status-proposed: #0b4f7a;
+  --color-status-proposed-bg: #e3eef6;
+
   /* Breakpoints (mobile first). Below "tablet" is the phone layout. */
   --breakpoint-*: initial;
+  --breakpoint-xs: 25.0625rem; /* 401px */
+  --breakpoint-sm: 30.0625rem; /* 481px */
+  --breakpoint-compact: 32.5625rem; /* 521px */
+  --breakpoint-tag: 35.0625rem; /* 561px: tagline pill shows */
   --breakpoint-tablet: 40.0625rem; /* 641px: leaves the phone layout (640 and below) */
   --breakpoint-nav: 56.3125rem; /* 901px: full menu instead of the hamburger (900 and below) */
+  --breakpoint-wide: 65.0625rem; /* 1041px: footer and card grids go full width */
+  --breakpoint-mail: 68.8125rem; /* 1101px: utility bar mail link shows */
   --breakpoint-desktop: 73.8125rem; /* 1181px: menu sits in the logo row (above 1180) */
 }
 
@@ -62,4 +101,102 @@
       font-size: 16px;
     }
   }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Anchored sections stop below the sticky header. --hh is set by the header. */
+  [id] {
+    scroll-margin-top: calc(var(--hh, 96px) + 14px);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-kasavu);
+    outline-offset: 2px;
+  }
+
+  /* Malayalam text always uses Manjari, with no extra letter-spacing. */
+  [lang="ml"] {
+    font-family: var(--font-ml);
+    letter-spacing: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/*
+ * Main menu on its own row under the logo: 901-1180px, and on any desktop width when the
+ * header has data-navwrap (Malayalam labels are too long for one row).
+ */
+@custom-variant navwrap {
+  @media (width >= 56.3125rem) and (width < 73.8125rem) {
+    @slot;
+  }
+  @media (width >= 56.3125rem) {
+    [data-navwrap] & {
+      @slot;
+    }
+  }
+}
+/* Menu in the logo row: above 1180px, unless the header has data-navwrap. */
+@custom-variant desktop-row {
+  @media (width >= 73.8125rem) {
+    &:not([data-navwrap] *) {
+      @slot;
+    }
+  }
+}
+
+/* Malayalam text uses Manjari with no letter-spacing (reference rule), except text marked English. */
+[lang="ml"]
+  :is(h1, h2, h3, h4, p, a, span, li, dt, dd, button, label, option, select, input, figcaption):not(
+    [lang="en"],
+    [lang="en"] *
+  ) {
+  font-family: var(--font-ml) !important;
+  letter-spacing: 0 !important;
+}
+
+/* Header: the slim bar (scrolled) and the logo when it expands again. */
+@keyframes wmc-tab-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(1.9);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+@keyframes wmc-logo-in {
+  from {
+    opacity: 0;
+    transform: translateY(-30px) scale(0.45);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Kasavu zigzag band (footer edge). */
+@utility bg-kasavu-zigzag {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='14'%3E%3Cpath d='M0 11 L11 3 L22 11' fill='none' stroke='%23D8B24A' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 22px 14px;
+}
+
+@theme {
+  --animate-tab-in: wmc-tab-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-logo-in: wmc-logo-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --ease-head: cubic-bezier(0.22, 1, 0.36, 1);
 }

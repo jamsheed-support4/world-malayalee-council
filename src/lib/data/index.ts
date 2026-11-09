@@ -10,3 +10,4 @@ export * from "./events.ts";
 export * from "./news.ts";
 export * from "./history.ts";
 export * from "./resources.ts";
+export * from "./site.ts";

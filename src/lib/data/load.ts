@@ -22,11 +22,12 @@ import publications from "@/content/publications.json";
 import regions from "@/content/regions.json";
 import roleGroups from "@/content/role-groups.json";
 import roles from "@/content/roles.json";
+import siteContact from "@/content/site.json";
 import stats from "@/content/stats.json";
 import terms from "@/content/terms.json";
 import themes from "@/content/themes.json";
 import videos from "@/content/videos.json";
-import { SiteContent, Stats } from "@/lib/schemas/index.ts";
+import { SiteContact, SiteContent, Stats } from "@/lib/schemas/index.ts";
 
 const site = SiteContent.parse({
   organisation: {
@@ -49,6 +50,8 @@ export const records = site.records;
 export const resources = site.resources;
 
 export const statistics: Stats = Stats.parse(stats);
+
+export const contact: SiteContact = SiteContact.parse(siteContact);
 
 /** Lookup tables built once from the validated data. */
 export const index = {

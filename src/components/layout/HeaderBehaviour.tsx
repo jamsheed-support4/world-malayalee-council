@@ -1,0 +1,182 @@
+"use client";
+
+import { useEffect, useRef, useState, type ReactNode } from "react";
+
+/** Below this scroll position the header always shows in full. */
+const TOP_ZONE = 120;
+/** Past this the logo switches to its compact size. */
+const COMPACT_AT = 160;
+/** After this long without scrolling, an expanded header shrinks again. */
+const IDLE_MS = 3000;
+
+type Props = {
+  /** Text on the slim bar ("World Malayalee Council", shown uppercase). */
+  slimLabel: string;
+  /** Accessible name of the slim bar ("Show menu"). */
+  showMenuLabel: string;
+  /** Put the main menu on its own row at every desktop width (long Malayalam labels). */
+  wrapNav?: boolean;
+  children: ReactNode;
+};
+
+/**
+ * Sticky header that shrinks to a slim pink-text bar when scrolling down and comes back
+ * when scrolling up, hovering, focusing or clicking it (WMC Landing Page.dc.html).
+ * With reduced motion it still shrinks, but without animation.
+ */
+export function HeaderBehaviour({ slimLabel, showMenuLabel, wrapNav = false, children }: Props) {
+  const headerRef = useRef<HTMLElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const [expanding, setExpanding] = useState(false);
+  const [compact, setCompact] = useState(false);
+
+  useEffect(() => {
+    const header = headerRef.current;
+    const bar = barRef.current;
+    if (!header || !bar) return;
+
+    const root = document.documentElement;
+    const y = () => Math.max(window.scrollY, root.scrollTop);
+    let isScrolled = false;
+    let hovering = false;
+    let last = y();
+    let frame = 0;
+    let idle: ReturnType<typeof setTimeout> | undefined;
+    let expandEnd: ReturnType<typeof setTimeout> | undefined;
+
+    // Full header height: keeps the page from jumping when it shrinks, and offsets anchors.
+    const measure = () => {
+      if (isScrolled) return;
+      const h = `${header.offsetHeight}px`;
+      header.style.setProperty("--head-h", h);
+      root.style.setProperty("--hh", h);
+    };
+
+    const shrink = () => {
+      if (isScrolled || hovering || y() <= TOP_ZONE || header.hasAttribute("data-navopen")) return;
+      measure();
+      isScrolled = true;
+      setScrolled(true);
+    };
+
+    const expand = () => {
+      if (!isScrolled) return;
+      const hadFocus = document.activeElement === bar;
+      isScrolled = false;
+      setScrolled(false);
+      setExpanding(true);
+      clearTimeout(expandEnd);
+      expandEnd = setTimeout(() => setExpanding(false), 600);
+      if (hadFocus)
+        requestAnimationFrame(() => header.querySelector<HTMLElement>("a, button")?.focus());
+    };
+
+    const arm = () => {
+      clearTimeout(idle);
+      idle = setTimeout(() => {
+        if (!hovering && y() > TOP_ZONE) shrink();
+      }, IDLE_MS);
+    };
+
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const now = y();
+        setCompact(now > COMPACT_AT);
+        if (now <= TOP_ZONE) {
+          expand();
+          clearTimeout(idle);
+        } else {
+          if (now - last > 4) shrink();
+          else if (last - now > 4) expand();
+          arm();
+        }
+        last = now;
+      });
+    };
+
+    const onEnter = () => {
+      hovering = true;
+      clearTimeout(idle);
+      expand();
+    };
+    const onLeave = () => {
+      hovering = false;
+      arm();
+    };
+    // While slim, a click anywhere on the bar only brings the header back.
+    const onClick = (e: MouseEvent) => {
+      if (!isScrolled) return;
+      e.preventDefault();
+      e.stopPropagation();
+      expand();
+      arm();
+    };
+    const onFocus = () => {
+      clearTimeout(idle);
+      expand();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (isScrolled && e.target === bar && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        expand();
+      }
+    };
+
+    const resize = new ResizeObserver(measure);
+    resize.observe(header);
+    measure();
+    setCompact(y() > COMPACT_AT);
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    header.addEventListener("mouseenter", onEnter);
+    header.addEventListener("mouseleave", onLeave);
+    header.addEventListener("click", onClick, true);
+    header.addEventListener("focusin", onFocus);
+    header.addEventListener("keydown", onKey);
+    return () => {
+      resize.disconnect();
+      cancelAnimationFrame(frame);
+      clearTimeout(idle);
+      clearTimeout(expandEnd);
+      window.removeEventListener("scroll", onScroll);
+      header.removeEventListener("mouseenter", onEnter);
+      header.removeEventListener("mouseleave", onLeave);
+      header.removeEventListener("click", onClick, true);
+      header.removeEventListener("focusin", onFocus);
+      header.removeEventListener("keydown", onKey);
+    };
+  }, []);
+
+  return (
+    <header
+      ref={headerRef}
+      data-scrolled={scrolled ? "" : undefined}
+      data-expand={expanding ? "" : undefined}
+      data-compact={compact ? "" : undefined}
+      data-navwrap={wrapNav ? "" : undefined}
+      className="group/head sticky top-0 z-40 bg-white data-scrolled:pointer-events-none data-scrolled:h-(--head-h) data-scrolled:bg-transparent"
+    >
+      <div
+        ref={barRef}
+        role={scrolled ? "button" : undefined}
+        tabIndex={scrolled ? 0 : undefined}
+        aria-label={scrolled ? showMenuLabel : undefined}
+        title={scrolled ? showMenuLabel : undefined}
+        className="group/bar relative mx-auto flex min-h-24 w-full max-w-[1600px] flex-nowrap items-center gap-4 border-b border-rule bg-white px-[clamp(20px,3vw,56px)] py-2.5 transition-[min-height,padding,background-color,border-color] duration-[450ms] ease-head max-mail:min-h-0 max-mail:gap-3.5 max-mail:px-6 max-mail:py-3.5 max-nav:px-4 max-nav:py-2.5 max-compact:gap-2 max-compact:px-3 max-compact:py-2 motion-reduce:transition-none navwrap:min-h-0 navwrap:flex-wrap navwrap:gap-y-0 navwrap:pt-2 navwrap:pb-0 group-data-scrolled/head:pointer-events-auto group-data-scrolled/head:h-[30px] group-data-scrolled/head:min-h-[30px]! group-data-scrolled/head:max-w-full group-data-scrolled/head:cursor-pointer group-data-scrolled/head:justify-center group-data-scrolled/head:border-b-kasavu/55 group-data-scrolled/head:bg-white/90 group-data-scrolled/head:p-0! group-data-scrolled/head:backdrop-blur-[10px]"
+      >
+        {scrolled ? (
+          <span
+            aria-hidden="true"
+            className="block animate-tab-in text-center text-[12.5px] leading-[30px] font-bold tracking-[0.14em] whitespace-nowrap text-slim uppercase group-hover/bar:text-slim-hover group-focus-visible/bar:text-slim-hover motion-reduce:animate-none"
+          >
+            {slimLabel}
+          </span>
+        ) : null}
+        <div className="contents group-data-scrolled/head:hidden">{children}</div>
+      </div>
+    </header>
+  );
+}
