@@ -1,0 +1,665 @@
+[
+  {
+    "id": "global-council",
+    "type": "global",
+    "name": { "en": "Global Council", "ml": "ഗ്ലോബൽ കൗൺസിൽ" },
+    "parentId": null,
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "advisory-board",
+    "type": "committee",
+    "name": { "en": "Advisory Board", "ml": "ഉപദേശക സമിതി" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "election-commission",
+    "type": "committee",
+    "name": {
+      "en": "Nomination and Election Commission",
+      "ml": "നാമനിർദ്ദേശ-തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+    },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "dallas-2026-committee",
+    "type": "committee",
+    "name": { "en": "Dallas 2026 organising committee", "ml": "ഡാളസ് 2026 സംഘാടക സമിതി" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "region-america",
+    "type": "region",
+    "name": { "en": "America Regional Council", "ml": "അമേരിക്ക മേഖലാ കൗൺസിൽ" },
+    "parentId": "global-council",
+    "regionSlug": "america",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "region-europe",
+    "type": "region",
+    "name": { "en": "Europe Regional Council", "ml": "യൂറോപ്പ് മേഖലാ കൗൺസിൽ" },
+    "parentId": "global-council",
+    "regionSlug": "europe",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "region-africa",
+    "type": "region",
+    "name": { "en": "Africa Regional Council" },
+    "parentId": "global-council",
+    "regionSlug": "africa",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "region-middle-east",
+    "type": "region",
+    "name": { "en": "Middle East Regional Council", "ml": "മിഡിൽ ഈസ്റ്റ് മേഖലാ കൗൺസിൽ" },
+    "parentId": "global-council",
+    "regionSlug": "middle-east",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "region-india",
+    "type": "region",
+    "name": { "en": "India Regional Council" },
+    "parentId": "global-council",
+    "regionSlug": "india",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "region-far-east-australia",
+    "type": "region",
+    "name": { "en": "Far East & Australia Regional Council" },
+    "parentId": "global-council",
+    "regionSlug": "far-east-australia",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "kerala-council",
+    "type": "region",
+    "name": { "en": "Kerala Council", "ml": "കേരള കൗൺസിൽ" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "forum-women",
+    "type": "forum",
+    "name": { "en": "Women's Forum ('Snehitha')" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "women"
+  },
+  {
+    "id": "forum-youth",
+    "type": "forum",
+    "name": { "en": "Youth Forum", "ml": "യൂത്ത് ഫോറം" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "youth"
+  },
+  {
+    "id": "forum-health-medical",
+    "type": "forum",
+    "name": {
+      "en": "International Health & Medical Forum",
+      "ml": "അന്താരാഷ്ട്ര ആരോഗ്യ-മെഡിക്കൽ ഫോറം"
+    },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "health-medical"
+  },
+  {
+    "id": "forum-education",
+    "type": "forum",
+    "name": { "en": "Education Forum", "ml": "വിദ്യാഭ്യാസ ഫോറം" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "education"
+  },
+  {
+    "id": "forum-art-culture",
+    "type": "forum",
+    "name": { "en": "Arts & Cultural Forum", "ml": "കലാ-സാംസ്കാരിക ഫോറം" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "art-culture"
+  },
+  {
+    "id": "forum-nrk",
+    "type": "forum",
+    "name": { "en": "NRK Forum", "ml": "NRK ഫോറം" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "nrk"
+  },
+  {
+    "id": "forum-legal",
+    "type": "forum",
+    "name": { "en": "Legal Forum", "ml": "നിയമ ഫോറം" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "legal"
+  },
+  {
+    "id": "forum-business",
+    "type": "forum",
+    "name": { "en": "Business Forum (WMCCI)" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "business"
+  },
+  {
+    "id": "forum-tourism",
+    "type": "forum",
+    "name": { "en": "Tourism Forum", "ml": "ടൂറിസം ഫോറം" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": "tourism"
+  },
+  {
+    "id": "forum-women-india",
+    "type": "forum",
+    "name": { "en": "India Region Women’s Forum" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": null,
+    "forumSlug": "women"
+  },
+  {
+    "id": "forum-youth-india",
+    "type": "forum",
+    "name": { "en": "India Region Youth Forum" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": null,
+    "forumSlug": "youth"
+  },
+  {
+    "id": "forum-women-america",
+    "type": "forum",
+    "name": { "en": "America Region Women’s Forum" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": null,
+    "forumSlug": "women"
+  },
+  {
+    "id": "forum-youth-europe",
+    "type": "forum",
+    "name": { "en": "Europe Region Youth Forum" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": null,
+    "forumSlug": "youth"
+  },
+  {
+    "id": "forum-women-europe",
+    "type": "forum",
+    "name": { "en": "Europe Region Women’s Forum" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": null,
+    "forumSlug": "women"
+  },
+  {
+    "id": "forum-women-middle-east",
+    "type": "forum",
+    "name": { "en": "Middle East Region Women’s Forum" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": null,
+    "forumSlug": "women"
+  },
+  {
+    "id": "province-north-texas",
+    "type": "province",
+    "name": { "en": "North Texas Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "north-texas",
+    "forumSlug": null
+  },
+  {
+    "id": "province-dallas",
+    "type": "province",
+    "name": { "en": "Dallas Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "dallas",
+    "forumSlug": null
+  },
+  {
+    "id": "province-florida",
+    "type": "province",
+    "name": { "en": "Florida Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "florida",
+    "forumSlug": null
+  },
+  {
+    "id": "province-new-york",
+    "type": "province",
+    "name": { "en": "New York Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "new-york",
+    "forumSlug": null
+  },
+  {
+    "id": "province-houston",
+    "type": "province",
+    "name": { "en": "Houston Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "houston",
+    "forumSlug": null
+  },
+  {
+    "id": "province-philadelphia",
+    "type": "province",
+    "name": { "en": "Philadelphia Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "philadelphia",
+    "forumSlug": null
+  },
+  {
+    "id": "province-california",
+    "type": "province",
+    "name": { "en": "California Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "california",
+    "forumSlug": null
+  },
+  {
+    "id": "province-south-jersey",
+    "type": "province",
+    "name": { "en": "South Jersey Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "south-jersey",
+    "forumSlug": null
+  },
+  {
+    "id": "province-north-jersey",
+    "type": "province",
+    "name": { "en": "North Jersey Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "north-jersey",
+    "forumSlug": null
+  },
+  {
+    "id": "province-sunnyvale",
+    "type": "province",
+    "name": { "en": "Sunnyvale Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "sunnyvale",
+    "forumSlug": null
+  },
+  {
+    "id": "province-alberta",
+    "type": "province",
+    "name": { "en": "Alberta Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "alberta",
+    "forumSlug": null
+  },
+  {
+    "id": "province-ontario",
+    "type": "province",
+    "name": { "en": "Ontario Province" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "ontario",
+    "forumSlug": null
+  },
+  {
+    "id": "province-german",
+    "type": "province",
+    "name": { "en": "German Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "german",
+    "forumSlug": null
+  },
+  {
+    "id": "province-frankfurt",
+    "type": "province",
+    "name": { "en": "Frankfurt Province", "ml": "ഫ്രാങ്ക്ഫർട്ട് പ്രവിശ്യ" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "frankfurt",
+    "forumSlug": null
+  },
+  {
+    "id": "province-baden-wurttemberg",
+    "type": "province",
+    "name": { "en": "Baden Württemberg Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "baden-wurttemberg",
+    "forumSlug": null
+  },
+  {
+    "id": "province-uk",
+    "type": "province",
+    "name": { "en": "UK Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "uk",
+    "forumSlug": null
+  },
+  {
+    "id": "province-uk-north-west",
+    "type": "province",
+    "name": { "en": "UK North West Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "uk-north-west",
+    "forumSlug": null
+  },
+  {
+    "id": "province-belfast",
+    "type": "province",
+    "name": { "en": "Belfast Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "belfast",
+    "forumSlug": null
+  },
+  {
+    "id": "province-ireland",
+    "type": "province",
+    "name": { "en": "Ireland Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "ireland",
+    "forumSlug": null
+  },
+  {
+    "id": "province-cork-ireland",
+    "type": "province",
+    "name": { "en": "Cork Ireland Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "cork-ireland",
+    "forumSlug": null
+  },
+  {
+    "id": "province-sussex",
+    "type": "province",
+    "name": { "en": "Sussex Province" },
+    "parentId": "region-europe",
+    "regionSlug": "europe",
+    "provinceSlug": "sussex",
+    "forumSlug": null
+  },
+  {
+    "id": "province-abu-dhabi",
+    "type": "province",
+    "name": { "en": "Abu Dhabi Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "abu-dhabi",
+    "forumSlug": null
+  },
+  {
+    "id": "province-dubai",
+    "type": "province",
+    "name": { "en": "Dubai Province", "ml": "ദുബായ് പ്രവിശ്യ" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "dubai",
+    "forumSlug": null
+  },
+  {
+    "id": "province-sharjah",
+    "type": "province",
+    "name": { "en": "Sharjah Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "sharjah",
+    "forumSlug": null
+  },
+  {
+    "id": "province-ajman",
+    "type": "province",
+    "name": { "en": "Ajman Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "ajman",
+    "forumSlug": null
+  },
+  {
+    "id": "province-umm-al-quwain",
+    "type": "province",
+    "name": { "en": "Umm Al Quwain Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "umm-al-quwain",
+    "forumSlug": null
+  },
+  {
+    "id": "province-fujairah",
+    "type": "province",
+    "name": { "en": "Fujairah Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "fujairah",
+    "forumSlug": null
+  },
+  {
+    "id": "province-ras-al-khaimah",
+    "type": "province",
+    "name": { "en": "Ras Al Khaimah Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "ras-al-khaimah",
+    "forumSlug": null
+  },
+  {
+    "id": "province-al-ain",
+    "type": "province",
+    "name": { "en": "Al Ain Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "al-ain",
+    "forumSlug": null
+  },
+  {
+    "id": "province-bahrain",
+    "type": "province",
+    "name": { "en": "Bahrain Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "bahrain",
+    "forumSlug": null
+  },
+  {
+    "id": "province-riyadh",
+    "type": "province",
+    "name": { "en": "Riyadh Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "riyadh",
+    "forumSlug": null
+  },
+  {
+    "id": "province-jeddah",
+    "type": "province",
+    "name": { "en": "Jeddah Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "jeddah",
+    "forumSlug": null
+  },
+  {
+    "id": "province-oman",
+    "type": "province",
+    "name": { "en": "Oman Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "oman",
+    "forumSlug": null
+  },
+  {
+    "id": "province-dammam",
+    "type": "province",
+    "name": { "en": "Dammam Province" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": "dammam",
+    "forumSlug": null
+  },
+  {
+    "id": "province-south-kerala",
+    "type": "province",
+    "name": { "en": "South Kerala Province" },
+    "parentId": "kerala-council",
+    "regionSlug": "india",
+    "provinceSlug": "south-kerala",
+    "forumSlug": null
+  },
+  {
+    "id": "province-central-kerala",
+    "type": "province",
+    "name": { "en": "Central Kerala Province" },
+    "parentId": "kerala-council",
+    "regionSlug": "india",
+    "provinceSlug": "central-kerala",
+    "forumSlug": null
+  },
+  {
+    "id": "province-north-central-kerala",
+    "type": "province",
+    "name": { "en": "North Central Kerala Province" },
+    "parentId": "kerala-council",
+    "regionSlug": "india",
+    "provinceSlug": "north-central-kerala",
+    "forumSlug": null
+  },
+  {
+    "id": "province-north-kerala",
+    "type": "province",
+    "name": { "en": "North Kerala Province" },
+    "parentId": "kerala-council",
+    "regionSlug": "india",
+    "provinceSlug": "north-kerala",
+    "forumSlug": null
+  },
+  {
+    "id": "province-delhi",
+    "type": "province",
+    "name": { "en": "Delhi Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "delhi",
+    "forumSlug": null
+  },
+  {
+    "id": "province-bangalore",
+    "type": "province",
+    "name": { "en": "Bangalore Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "bangalore",
+    "forumSlug": null
+  },
+  {
+    "id": "province-mumbai",
+    "type": "province",
+    "name": { "en": "Mumbai Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "mumbai",
+    "forumSlug": null
+  },
+  {
+    "id": "province-mysuru",
+    "type": "province",
+    "name": { "en": "Mysuru Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "mysuru",
+    "forumSlug": null
+  },
+  {
+    "id": "province-coimbatore",
+    "type": "province",
+    "name": { "en": "Coimbatore Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "coimbatore",
+    "forumSlug": null
+  },
+  {
+    "id": "province-dadra-and-nagar-haveli-and-daman-and-diu",
+    "type": "province",
+    "name": { "en": "Dadra and Nagar Haveli & Daman and Diu Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "forumSlug": null
+  },
+  {
+    "id": "province-pollachi",
+    "type": "province",
+    "name": { "en": "Pollachi Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "pollachi",
+    "forumSlug": null
+  },
+  {
+    "id": "province-pune",
+    "type": "province",
+    "name": { "en": "Pune Province" },
+    "parentId": "region-india",
+    "regionSlug": "india",
+    "provinceSlug": "pune",
+    "forumSlug": null
+  },
+  {
+    "id": "forum-youth-middle-east",
+    "type": "forum",
+    "name": { "en": "Middle East Youth Forum" },
+    "parentId": "region-middle-east",
+    "regionSlug": "middle-east",
+    "provinceSlug": null,
+    "forumSlug": "youth"
+  }
+]

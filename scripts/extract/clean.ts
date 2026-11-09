@@ -1,0 +1,193 @@
+// The only changes extraction makes to reference content (docs/content-inventory.md §4).
+// Every change is recorded in the log so it can be reviewed in docs/extraction-log.md.
+
+export type LogEntry = { rule: string; where: string; before: string; after: string };
+export const log: LogEntry[] = [];
+
+function record(rule: string, where: string, before: string, after: string): void {
+  if (before !== after) log.push({ rule, where, before, after });
+}
+
+/**
+ * Inventory §2A: the same person spelled differently; the 2026–28 leadership
+ * spelling is used everywhere. Keys are other spellings the reference displays.
+ */
+export const NAME_ALIGN: Readonly<Record<string, string>> = {
+  "Johnson Thalachellor": "Johnson Thalachelloor",
+  "Dr Jimmy Lonappan Moyalan": "Dr. Jimmy Lonappan Moyalan",
+  "Dr Jero Varghese": "Dr. Jero Varghese",
+  "Prof. Dr. Lalitha Mathew": "Prof. Lalitha Mathew",
+  "Sam Luke Mannikarottu": "Prof. Sam Mannikarottu",
+  "Sasikumar R Nair": "Sasikumar Nair",
+  "Jithin Aravindhakshan": "Jithin Aravindakshan",
+  "Jolly M. Padayattil": "Jolly M Padayattil",
+  "Jolly Padayattil": "Jolly M Padayattil",
+  "Johnny Kunnumpuram": "Johny Kunnumpuram",
+  "Adv KV Sabu": "Adv. K.V. Sabu",
+  "Adv MG Sreejith": "Adv. M.G. Sreejith",
+  "R.K Nair": "Dr. R.K. Nair",
+  "Dr. R. K. Nair": "Dr. R.K. Nair",
+  // The India Region 2024–26 list shows "R.K. Nair" in the same post (Secretary).
+  "R.K. Nair": "Dr. R.K. Nair",
+  "Ginnymon V Thomas": "Ginnymon Thomas",
+  "Ginnymon V. Thomas": "Ginnymon Thomas",
+  "Adv. Charles T David": "Adv. Charles T. David",
+  "K.V Shaji": "K.V. Shaji",
+  "KV Shaji": "K.V. Shaji",
+  "KV.Shaji": "K.V. Shaji",
+  "Prasad Kuzhikala": "Prasad Kuzhikkala",
+  "Dr. Shankar Iyer": "Dr. Sankar Iyer",
+  "Shankar Iyer": "Dr. Sankar Iyer",
+  "Adv Asha Paul": "Adv. Asha Paul",
+  "Ancy Thalachelloor": "Ancy Thalachalloor",
+  "Benesh Joseph": "Prof. Dr. Benesh Joseph",
+  "Sibin K Abraham": "Sibin Abraham",
+  "Benoy Joseph": "Benoy Kurien Joseph",
+  "Jacob-Ephrem": "Jacob Ephrem",
+  "Jinu M Jacob": "Jinu Jacob",
+  Casius: "Casius C. Issac",
+  "Denson Chacko": "Denson",
+  "Swapna Lekha KT": "Swapnalekha",
+  "V Kesavan": "Kesavan V",
+  "K. A. Varghese": "K.A. Varghese",
+  "Sasikumar N": "K.N. Sasikumar",
+};
+
+const TITLE = /^(?:(?:Prof|Dr|Adv|Mr|Mrs|Shri|Smt)\.?\s+)+/;
+
+/** A name without its titles (Dr., Prof., Adv.). */
+export function nameCore(name: string): string {
+  return name.replace(TITLE, "").trim();
+}
+
+/** Aligns a name field to the 2026–28 spelling. */
+export function alignName(name: string, where: string): string {
+  const trimmed = name.trim();
+  // A bracket after the name ("(late)", a nickname or post) is kept as displayed.
+  const match = trimmed.match(/^(.*?)(\s+\([^)]*\))?$/);
+  const base = match?.[1] ?? trimmed;
+  const aligned = (NAME_ALIGN[base] ?? base) + (match?.[2] ?? "");
+  record("name: 2026–28 spelling", where, trimmed, aligned);
+  return aligned;
+}
+
+/**
+ * In running text only the spelling of the name changes; any title written in
+ * the text stays (inventory §2, "Running text keeps its own titles").
+ */
+const TEXT_ALIGN: ReadonlyArray<readonly [RegExp, string]> = Object.entries(NAME_ALIGN)
+  .map(([from, to]) => [nameCore(from), nameCore(to)] as const)
+  .filter(([from, to]) => from !== to)
+  .sort((a, b) => b[0].length - a[0].length)
+  .map(([from, to]) => {
+    const escaped = from.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    // Skip text that already continues with the 2026–28 spelling (e.g. "Casius C. Issac").
+    const rest = to.startsWith(from) ? to.slice(from.length) : "";
+    const guard = rest ? `(?!${rest.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})` : "";
+    return [new RegExp(`(?<![\\w.])${escaped}(?![\\w-])${guard}`, "g"), to] as const;
+  });
+
+/** Souvenir page citations, removed with the punctuation that framed them. */
+const CITATIONS: ReadonlyArray<readonly [RegExp, string]> = [
+  // "(p127; p134-135 article also by Jolly M. Padayattil)"
+  [/\s*\(p\d+(?:[–-]\d+)?;[^)]*\)/g, ""],
+  // "(per region report p65)", "(per p109)", "(p135)", "(p196 caption)"
+  [/\s*\((?:per\s+)?(?:region report\s+)?p\.?\s?\d+(?:[–-]\d+)?(?:\s+caption)?\)/g, ""],
+  // "(January 25, 2025 per p65)" → "(January 25, 2025)"
+  [/\s+per\s+(?:region report\s+)?p\d+(?:[–-]\d+)?(?=\))/g, ""],
+  // "p127 says last Saturday monthly" → "last Saturday monthly"
+  [/\bp\d+(?:[–-]\d+)?\s+says\s+/g, ""],
+  [/\s*\(?(?:Souvenir|PDF)\s+p\.?\s?\d+(?:[–-]\d+)?(?:,\s*p\.?\s?\d+(?:[–-]\d+)?)*\)?/g, ""],
+  [/\s*\(?verified against[^).]*[).]?/gi, ""],
+];
+
+/** Em-dashes found in organisation data must be added here with their replacement (inventory §4.6). */
+const EM_DASH_FIXES: ReadonlyArray<readonly [string, string]> = [];
+
+/** Cleans running text: citations, em-dashes and name spellings. */
+export function cleanText(text: string, where: string): string {
+  let out = text;
+  for (const [pattern, replacement] of CITATIONS) out = out.replace(pattern, replacement);
+  record("remove Souvenir page citation", where, text, out);
+
+  let dashed = out;
+  for (const [from, to] of EM_DASH_FIXES) dashed = dashed.split(from).join(to);
+  if (dashed.includes("—"))
+    throw new Error(`Em-dash without a listed replacement at ${where}: ${dashed}`);
+  record("replace em-dash", where, out, dashed);
+
+  let aligned = dashed;
+  for (const [pattern, to] of TEXT_ALIGN) aligned = aligned.replace(pattern, to);
+  record("name in text: 2026–28 spelling", where, dashed, aligned);
+  return aligned.trim();
+}
+
+const UNKNOWN = [
+  /^need data from wmc$/i,
+  /^tbc$/i,
+  /^verification in progress$/i,
+  /^സ്ഥിരീകരണം നടക്കുന്നു$/,
+];
+
+/** True when a displayed value stands for missing data (rendered with <NeedData />). */
+export function isUnknown(value: string | null | undefined): boolean {
+  if (value == null) return true;
+  const v = value.trim();
+  return v === "" || UNKNOWN.some((re) => re.test(v));
+}
+
+/** Returns null for unknown values and logs the replacement. */
+export function knownOrNull(value: string | null | undefined, where: string): string | null {
+  if (isUnknown(value)) {
+    if (value && value.trim()) record("unknown value → <NeedData />", where, value, "null");
+    return null;
+  }
+  return value!.trim();
+}
+
+/** Records a change made by hand in the extractor (a designer note removed, etc.). */
+export function note(rule: string, where: string, before: string, after: string): void {
+  record(rule, where, before, after);
+}
+
+// ---------------------------------------------------------------- Malayalam
+
+let dictionary: Map<string, string> = new Map();
+
+export function setDictionary(entries: Map<string, string>): void {
+  dictionary = entries;
+}
+
+/**
+ * English text with its Malayalam, when the reference's Malayalam dictionary
+ * has an exact entry for it (the Malayalam site is rendered from that lookup).
+ */
+export function localized(en: string, where: string): { en: string; ml?: string } {
+  const text = cleanText(en, where);
+  const ml = dictionary.get(en.trim()) ?? dictionary.get(text);
+  if (!ml) return { en: text };
+  const mlClean = cleanText(ml, `${where} (ml)`);
+  return { en: text, ml: mlClean };
+}
+
+/** Like `localized`, for values that may be unknown. */
+export function localizedOrNull(
+  value: string | null | undefined,
+  where: string,
+): { en: string; ml?: string } | null {
+  const known = knownOrNull(value, where);
+  return known === null ? null : localized(known, where);
+}
+
+// ---------------------------------------------------------------- Slugs
+
+/** "Baden Württemberg" → "baden-wurttemberg"; "&" reads as "and". */
+export function slugify(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/&/g, " and ")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}

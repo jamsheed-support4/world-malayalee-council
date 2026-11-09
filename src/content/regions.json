@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "america",
+    "name": { "en": "America", "ml": "അമേരിക്ക" },
+    "title": { "en": "America Regional Council", "ml": "അമേരിക്ക മേഖലാ കൗൺസിൽ" },
+    "territory": { "en": "The continent of North and South America and the Caribbean Islands." },
+    "territoryShort": {
+      "en": "North and South America and the Caribbean",
+      "ml": "വടക്കേ-തെക്കേ അമേരിക്കയും കരീബിയനും"
+    },
+    "intro": {
+      "en": "The America Regional Council co-ordinates the provinces of the United States and Canada. Its 14th Regional Biennial Conference was held in Orlando, Florida, in April 2024.",
+      "ml": "അമേരിക്ക മേഖലാ കൗൺസിൽ യു.എസിലെയും കാനഡയിലെയും പ്രവിശ്യകളെ ഏകോപിപ്പിക്കുന്നു. 14-ാമത് മേഖലാ ദ്വൈവാർഷിക സമ്മേളനം 2024 ഏപ്രിലിൽ ഫ്ലോറിഡയിലെ ഒർലാൻഡോയിൽ നടന്നു."
+    },
+    "countries": [
+      {
+        "en": "Other countries of North and South America and the Caribbean",
+        "ml": "വടക്കേ-തെക്കേ അമേരിക്കയിലെയും കരീബിയനിലെയും മറ്റ് രാജ്യങ്ങൾ"
+      }
+    ],
+    "mapPosition": { "x": 25.6, "y": 32 },
+    "councils": null,
+    "committeeElected": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Biennial Conference and executive elections held in Orlando, Florida, April 5-7 (2024), hosted by Florida Province; elections by NEC Agent Gopal Pillai for NEC Mary Philip."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Women's Forum inauguration on May 25, 2024 with social activist Daya Bhai as chief guest, alongside Dr. Maria Oommen and Hon. Manu Danny."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "10-member delegation attended 14th Global Biennial Conference in Trivandrum, August 2-5, 2024; resolution passed to host next Global Biennial Conference in the USA."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Virtual Zoom seminar on Artificial Intelligence on August 9, 2025; keynote by Mr. Kurian Anjilimoottil."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Regional Christmas and New Year celebration on January 25, 2025, organized by Houston Province."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Global Pratheeksha competitions: North Texas Province 3rd place in Global Carol Singing; Heera (New York Province) 1st place in Global Reel Competition."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Sunnyvale Province (Texas) inaugurated virtually on May 17, 2025; Hon. Mayor Saji George guest of honor."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Press conference on WMC legitimacy held July 25, 2025 with Global WMC, opposing unauthorized use of the WMC name."
+        },
+        "attribution": null
+      }
+    ]
+  },
+  {
+    "slug": "europe",
+    "name": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "title": { "en": "Europe Regional Council", "ml": "യൂറോപ്പ് മേഖലാ കൗൺസിൽ" },
+    "territory": { "en": "The continent of Europe." },
+    "territoryShort": { "en": "The continent of Europe", "ml": "യൂറോപ്പ് ഭൂഖണ്ഡം" },
+    "intro": {
+      "en": "The Europe Regional Council co-ordinates the provinces from Ireland and the United Kingdom to Germany, where WMC’s first province was formed in 1995.",
+      "ml": "അയർലൻഡ്, യു.കെ. മുതൽ ജർമ്മനി വരെയുള്ള പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് ജർമ്മനിയിലാണ്."
+    },
+    "countries": [{ "en": "Other countries of Europe", "ml": "യൂറോപ്പിലെ മറ്റ് രാജ്യങ്ങൾ" }],
+    "mapPosition": { "x": 52.9, "y": 25 },
+    "councils": null,
+    "committeeElected": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Since 2023 runs a virtual 'Kala Samskarika Vedi' (arts and cultural forum) for diaspora Malayalees worldwide; last Saturday monthly, 24 sessions held so far."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Vedi guests included V.D. Satheesan (then Opposition Leader, described as current Chief Minister), Goa Governor P.S. Sreedharan Pillai, ex-ministers, Supreme/High Court lawyers, NORKA representatives."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Vedi moderated by Global Vice Chairman Gregory Medayil (Germany) and Anna Tom (England)."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "During COVID-19, organised seminars and awareness classes in provinces on mental health and coping, led by psychologists, doctors and health experts."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Four new provinces formed last year (Sussex, Cork, Belfast, Baden Württemberg); region reported as having nine provinces."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Sussex Province formed under Associate Secretary Sam David Mathew; inauguration with cultural evening by film actor Tiny Tom."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Baden Württemberg Province formation led by Region Chairman Jolly Thadathil, with Mercy Thadathil, Jolly M Padayattil, Jose Kumpiluvelil, Chinu Padayattil attending."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Cork Province formation led by Region Vice President Raju Kunnakkattu and Treasurer Shybu Joseph Kattikkattu."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Belfast Province inauguration attended by Global Vice Chairman Gregory Medayil, Jolly Thadathil, Mercy Thadathil, Raju Kunnakkattu, Jose Kumpiluvelil."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Belfast activities inauguration featured art programmes led by Kalabhavan Pradeep; Raju Kunnakkattu received Kalaratnam award; Jolly M Padayattil honoured with ponnada."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Europe Regional Conference, 2-4 May (2025), Crown Hotel, Stone, Staffordshire, UK; region awards presented there."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "2025 Social Media Award to S. Sreekumar (Asianet Europe, Anand TV director); Social Commitment Award to Roy Joseph Manvettam."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Region worked with central and state governments on projects including waste management plants in Kerala."
+        },
+        "attribution": "Jolly M Padayattil, President, Europe Region"
+      }
+    ]
+  },
+  {
+    "slug": "africa",
+    "name": { "en": "Africa", "ml": "ആഫ്രിക്ക" },
+    "title": null,
+    "territory": { "en": "The continent of Africa." },
+    "territoryShort": null,
+    "intro": null,
+    "countries": [{ "en": "All countries of Africa", "ml": "ആഫ്രിക്കയിലെ എല്ലാ രാജ്യങ്ങളും" }],
+    "mapPosition": { "x": 55.5, "y": 56.2 },
+    "councils": null,
+    "committeeElected": null,
+    "activities": []
+  },
+  {
+    "slug": "middle-east",
+    "name": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "title": { "en": "Middle East Regional Council", "ml": "മിഡിൽ ഈസ്റ്റ് മേഖലാ കൗൺസിൽ" },
+    "territory": { "en": "All Gulf countries, Israel, Lebanon, Syria, Iraq and Iran." },
+    "territoryShort": {
+      "en": "All Gulf countries, Israel, Lebanon, Syria, Iraq and Iran",
+      "ml": "എല്ലാ ഗൾഫ് രാജ്യങ്ങളും, ഇസ്രായേൽ, ലെബനൻ, സിറിയ, ഇറാഖ്, ഇറാൻ"
+    },
+    "intro": {
+      "en": "The Middle East Regional Council spans 13 provinces across the UAE, Bahrain, Oman and Saudi Arabia, and initiated the Karunya Bhavanam housing programme.",
+      "ml": "യു.എ.ഇ., ബഹ്റൈൻ, ഒമാൻ, സൗദി അറേബ്യ എന്നിവിടങ്ങളിലായി 13 പ്രവിശ്യകളുള്ള മിഡിൽ ഈസ്റ്റ് മേഖലാ കൗൺസിലാണ് കാരുണ്യ ഭവനം പദ്ധതിക്ക് തുടക്കമിട്ടത്."
+    },
+    "countries": [
+      { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+      { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
+      { "en": "Qatar" },
+      { "en": "Kuwait" },
+      { "en": "Oman" },
+      { "en": "Bahrain" },
+      { "en": "Israel" },
+      { "en": "Lebanon" },
+      { "en": "Syria" },
+      { "en": "Iraq" },
+      { "en": "Iran" }
+    ],
+    "mapPosition": { "x": 63.3, "y": 41.2 },
+    "councils": null,
+    "committeeElected": null,
+    "activities": [
+      {
+        "text": {
+          "en": "26 May 2024: oath-taking of Middle East Region officials by Global President John Mathai at Lavendar Hotel, Dubai; chief guest M.V. Govindan."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": {
+          "en": "Guests at oath-taking included Dr. P.V. Unnikrishnan (K-DISC Member Secretary) and N.M. Panicker (Goodwill Ambassador, WMC Middle East Region)."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": {
+          "en": "Karunya Bhavanam 'Home for the Homeless': six houses for homeless Kerala families; keys handed over by CM Pinarayi Vijayan at Trivandrum Global Conference."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": {
+          "en": "Mazhavillu cultural festival with seven competitions: painting/drawing, Payasamalsaram, group song, cinematic dance, TikTok, Malayalee Manka, Purushakesari."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": {
+          "en": "Onam celebrations held by all provinces; Christmas and New Year celebrations held."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": { "en": "Family picnics and sports events organised for members." },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": {
+          "en": "Kalikkalam cultural/sports event organised by the Middle East Women's Forum."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      },
+      {
+        "text": {
+          "en": "Youth Forum distributed grocery kits to workers and residents in remote desert areas during Ramadan."
+        },
+        "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
+      }
+    ]
+  },
+  {
+    "slug": "india",
+    "name": { "en": "India", "ml": "ഇന്ത്യ" },
+    "title": {
+      "en": "India Regional Council, including the Kerala Council",
+      "ml": "ഇന്ത്യ മേഖലാ കൗൺസിൽ, കേരള കൗൺസിൽ ഉൾപ്പെടെ"
+    },
+    "territory": {
+      "en": "India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan."
+    },
+    "territoryShort": {
+      "en": "India, Sri Lanka, Maldives, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan and Uzbekistan",
+      "ml": "ഇന്ത്യ, ശ്രീലങ്ക, മാലിദ്വീപ്, ബംഗ്ലാദേശ്, മ്യാൻമർ, നേപ്പാൾ, പാകിസ്ഥാൻ, അഫ്ഗാനിസ്ഥാൻ, ഉസ്ബെക്കിസ്ഥാൻ"
+    },
+    "intro": {
+      "en": "WMC India Region connects Malayalees across India through friendship, cultural preservation, youth empowerment, welfare support, professional networking and community service. It has grown rapidly since 2024: between March and May 2026 it added new provinces in Mumbai, Dadra & Nagar Haveli and Daman & Diu, Bangalore, Delhi, Mysore and Coimbatore, building a stronger nationwide network for Malayalees."
+    },
+    "countries": [
+      { "en": "India", "ml": "ഇന്ത്യ" },
+      { "en": "Sri Lanka", "ml": "ശ്രീലങ്ക" },
+      { "en": "Maldives" },
+      { "en": "Bangladesh" },
+      { "en": "Myanmar" },
+      { "en": "Nepal" },
+      { "en": "Pakistan" },
+      { "en": "Afghanistan" },
+      { "en": "Uzbekistan" }
+    ],
+    "mapPosition": { "x": 70.9, "y": 43.2 },
+    "councils": {
+      "en": "Kerala Council: four provinces and 20 named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode."
+    },
+    "committeeElected": {
+      "en": "Elected at the India Region Biennial Conference, Mercy Hotel, Kochi, 14 May 2026."
+    },
+    "activities": [
+      {
+        "text": {
+          "en": "Biennial Conference held 14 May 2026 at Mercy Hotel, Kochi; inaugurated by Global General Secretary Christopher Varghese; guests Dr. P.B. Boss, Adv. K.P. Sebastian and special guest Raju Partekse (Sri Lanka); around 100 members from provinces attended."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "March-May 2026: new provinces formed in Mumbai, Dadra & Nagar Haveli & Daman & Diu, Bangalore, Delhi, Mysore and Coimbatore."
+        },
+        "attribution": null
+      }
+    ]
+  },
+  {
+    "slug": "far-east-australia",
+    "name": { "en": "Far East & Australia", "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ" },
+    "title": null,
+    "territory": {
+      "en": "Malaysia, Singapore, Indonesia, Australia, the Philippines, New Zealand, Papua New Guinea, Thailand, Vietnam, Laos, Cambodia, China, Japan and the Fiji Islands."
+    },
+    "territoryShort": null,
+    "intro": null,
+    "countries": [
+      { "en": "Malaysia" },
+      { "en": "Singapore" },
+      { "en": "Indonesia" },
+      { "en": "Australia" },
+      { "en": "Philippines" },
+      { "en": "New Zealand", "ml": "ന്യൂസിലാൻഡ്" },
+      { "en": "Papua New Guinea", "ml": "പാപ്പുവ ന്യൂഗിനി" },
+      { "en": "Thailand" },
+      { "en": "Vietnam" },
+      { "en": "Laos" },
+      { "en": "Cambodia" },
+      { "en": "China" },
+      { "en": "Japan" },
+      { "en": "Fiji" }
+    ],
+    "mapPosition": { "x": 86.5, "y": 73.8 },
+    "councils": null,
+    "committeeElected": null,
+    "activities": []
+  }
+]

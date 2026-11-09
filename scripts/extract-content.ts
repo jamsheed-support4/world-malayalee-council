@@ -1,0 +1,1010 @@
+// Extracts content from reference/ (read-only) into typed, validated JSON in src/content/.
+// Batch 1: organisation data. Run with `pnpm extract`.
+//
+// The only changes made to the content are the ones in docs/content-inventory.md §4.
+// Each one is written to docs/extraction-log.md.
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { format, resolveConfig } from "prettier";
+import { join } from "node:path";
+import {
+  type Affiliate,
+  type Body,
+  type BodyType,
+  type Forum,
+  type ForumRegionalWing,
+  type LocalizedText,
+  Organisation,
+  type Person,
+  type Province,
+  type Region,
+  type Role,
+  type RoleGroup,
+  type Term,
+} from "../src/lib/schemas/index.ts";
+import {
+  alignName,
+  cleanText,
+  knownOrNull,
+  localized,
+  localizedOrNull,
+  log,
+  nameCore,
+  note,
+  setDictionary,
+  slugify,
+} from "./extract/clean.ts";
+import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
+
+const ROOT = join(import.meta.dirname, "..");
+const CONTENT = join(ROOT, "src", "content");
+
+const GN = "WMC Global Network.dc.html";
+const GOV = "WMC Governance.dc.html";
+const LP = "WMC Landing Page.dc.html";
+const FO = "WMC Forums.dc.html";
+
+type LT = LocalizedText;
+type Row2 = [string, string];
+type Row3 = [string, string, string];
+
+// ---------------------------------------------------------------- Sources
+
+const mlWindow = runAssets(["assets/wmc-ml-dict.js"]);
+const dictionary = new Map<string, string>();
+for (const part of (mlWindow.WMC_ML_PENDING ?? []) as Array<Record<string, string>>) {
+  for (const [en, ml] of Object.entries(part)) dictionary.set(en.replace(/\s+/g, " ").trim(), ml);
+}
+setDictionary(dictionary);
+
+type Unit = { ob: string[][]; acts: string[][] };
+type NetProvince = {
+  short: string;
+  name: string;
+  region: string;
+  country: string;
+  council: string;
+  status: Province["status"];
+  aliases: string;
+  prev: string[][];
+  acts: string[][];
+};
+const network = runAssets([
+  "assets/wmc-finder.js",
+  "assets/wmc-units.js",
+  "assets/wmc-network.js",
+]) as {
+  WMC_UNITS: Record<string, Unit>;
+  WMC_NETWORK: {
+    regions: Array<{ key: string; name: string; territory: string }>;
+    provinces: NetProvince[];
+  };
+};
+const UNITS = network.WMC_UNITS;
+const NET = network.WMC_NETWORK;
+
+const MP = (f: string) => "assets/opt/members/" + f + ".jpg";
+const gn = <T>(marker: string) => pageLiteral<T>(GN, marker, { MP });
+const gov = <T>(marker: string) => pageLiteral<T>(GOV, marker);
+const P = (role: string, name: string, region: string) => [role, name, region];
+const L = (post: string, name: string, region?: string) => ({ post, name, region: region || "" });
+
+const REGION_SLUG: Record<string, string> = {
+  America: "america",
+  Europe: "europe",
+  "Middle East": "middle-east",
+  India: "india",
+  "Far East & Australia": "far-east-australia",
+  Africa: "africa",
+};
+const regionSlug = (name: string): string => {
+  const slug = REGION_SLUG[name];
+  if (!slug) throw new Error(`Unknown region ${name}`);
+  return slug;
+};
+
+// ---------------------------------------------------------------- Photos
+
+const PH_GOV = gov<Record<string, string>>("const PH =");
+const PHOTO_MAPS: Array<Record<string, string>> = [
+  pageLiteral<Record<string, string>>(LP, "const PHOTOS ="),
+  gn<Record<string, string>>("const PHOTOS ="),
+  Object.fromEntries(
+    Object.entries(PH_GOV).map(([n, f]) => [
+      n,
+      "assets/opt/leaders/" + (f.includes(".") ? f : f + ".webp"),
+    ]),
+  ),
+];
+// The Global Network page also matches photos by a loose key (titles and punctuation dropped).
+const PKEY = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/\b(dr|adv|prof|shri|smt)\.?\s+/g, "")
+    .replace(/[^a-z0-9]+/g, "");
+const PIDX = Object.fromEntries(Object.entries(PHOTO_MAPS[1]!).map(([k, v]) => [PKEY(k), v]));
+const missingPhotos = new Set<string>();
+
+function photoFor(names: string[], hint?: string): string | null {
+  const candidates = [
+    hint,
+    ...names.flatMap((n) => PHOTO_MAPS.map((m) => m[n])),
+    ...names.map((n) => PIDX[PKEY(n)]),
+  ];
+  for (const c of candidates) {
+    if (!c) continue;
+    if (existsSync(join(REFERENCE, c))) return c;
+    missingPhotos.add(c);
+  }
+  return null;
+}
+
+// ---------------------------------------------------------------- Registries
+
+const people = new Map<string, Person>();
+const bodies = new Map<string, Body>();
+const roles: Role[] = [];
+const groups = new Map<string, RoleGroup>();
+const seatIndex = new Map<string, Role>();
+const roleGroups = new Map<string, Set<string>>();
+
+/** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
+const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
+
+/** Returns the person id and the name the list shows when it differs from the person's name. */
+function person(
+  raw: string | null | undefined,
+  where: string,
+  photo?: string,
+): { id: string | null; shown?: string } {
+  const known = knownOrNull(raw, where);
+  if (!known) return { id: null };
+  const shownName = alignName(known, where);
+  // "(late)", "(Interim)", a nickname or a post after the name: shown in the list, not part of the name.
+  const suffix = shownName.match(/^(.*?)\s+\([^)]*\)$/);
+  const name = SAME_PERSON[shownName] ?? (suffix ? suffix[1]! : shownName);
+  let p = people.get(name);
+  if (!p) {
+    let id = slugify(nameCore(name));
+    for (let n = 2; [...people.values()].some((x) => x.id === id); n++)
+      id = `${slugify(nameCore(name))}-${n}`;
+    p = { id, name, photo: photoFor([name, known, shownName], photo) };
+    people.set(name, p);
+  } else if (!p.photo && photo) {
+    p.photo = photoFor([], photo);
+  }
+  return { id: p.id, shown: shownName !== name ? shownName : undefined };
+}
+
+function body(
+  id: string,
+  type: BodyType,
+  name: string,
+  parentId: string | null,
+  refs: Partial<Pick<Body, "regionSlug" | "provinceSlug" | "forumSlug">> = {},
+): string {
+  if (!bodies.has(id)) {
+    bodies.set(id, {
+      id,
+      type,
+      name: localized(name, `body ${id}`),
+      parentId,
+      regionSlug: refs.regionSlug ?? null,
+      provinceSlug: refs.provinceSlug ?? null,
+      forumSlug: refs.forumSlug ?? null,
+    });
+  }
+  return id;
+}
+
+function group(id: string, title: string, shownOn: string, termId: string | null): RoleGroup {
+  let g = groups.get(id);
+  if (!g) {
+    g = { id, title: localized(title, `group ${id}`), shownOn, termId, entries: [] };
+    groups.set(id, g);
+  }
+  return g;
+}
+
+type ListOptions = {
+  bodyId: string;
+  termId: string | null;
+  name: string | null | undefined;
+  position: string;
+  place?: string | null;
+  period?: string | null;
+  note?: LT | null;
+  photo?: string;
+  /** Position stored on the seat when the list's label is a list-specific one (e.g. an ordinal). */
+  seatPosition?: string;
+};
+
+/**
+ * Adds one line to a list. A person who already holds a seat in the same body and
+ * term from another list is the same seat (e.g. Global Council and forum page).
+ */
+function list(g: RoleGroup, o: ListOptions): void {
+  const where = `${g.id} · ${o.position}`;
+  const who = person(o.name, where, o.photo);
+  const position = localized(o.position, where);
+  const place = localizedOrNull(o.place, where);
+  const key = `${o.bodyId}|${o.termId}|${who.id}`;
+  // Historical posts have no term, so they are never merged (a chair and a president are two seats).
+  const mergeable = !!who.id && o.termId !== null;
+  let role = mergeable ? seatIndex.get(key) : undefined;
+  if (role && roleGroups.get(role.id)?.has(g.id)) role = undefined;
+  if (!role) {
+    role = {
+      id: `${o.bodyId}-${o.termId ?? "past"}-${roles.filter((r) => r.bodyId === o.bodyId && r.termId === o.termId).length + 1}`,
+      bodyId: o.bodyId,
+      termId: o.termId,
+      personId: who.id,
+      position: o.seatPosition ? localized(o.seatPosition, where) : position,
+      place,
+      period: localizedOrNull(o.period, where),
+      ...(o.note !== undefined ? { note: o.note } : {}),
+    };
+    roles.push(role);
+    if (mergeable) seatIndex.set(key, role);
+  }
+  if (!roleGroups.has(role.id)) roleGroups.set(role.id, new Set());
+  roleGroups.get(role.id)!.add(g.id);
+  g.entries.push({ roleId: role.id, position, place, ...(who.shown ? { name: who.shown } : {}) });
+}
+
+/** "Biju Joseph, Raju Kunnakkatt" or "A and B": one seat per person, same post. */
+function splitNames(names: string): string[] {
+  return names
+    .split(/,\s*|\s+and\s+/)
+    .map((n) => n.trim())
+    .filter(Boolean);
+}
+
+const termOf = (label: string): string | null => {
+  const m = label.match(/(\d{4})[–-](\d{2})/);
+  return m ? `${m[1]}-${m[2]}` : null;
+};
+
+// ---------------------------------------------------------------- Terms and bodies
+
+const terms: Term[] = [
+  { id: "2026-28", label: "2026–28", start: 2026, end: 2028, current: true },
+  { id: "2024-26", label: "2024–26", start: 2024, end: 2026, current: false },
+];
+
+body("global-council", "global", "Global Council", null);
+body("advisory-board", "committee", "Advisory Board", "global-council");
+body("election-commission", "committee", "Nomination and Election Commission", "global-council");
+body("dallas-2026-committee", "committee", "Dallas 2026 organising committee", "global-council");
+for (const r of NET.regions) {
+  const slug = regionSlug(r.name);
+  body(`region-${slug}`, "region", `${r.name} Regional Council`, "global-council", {
+    regionSlug: slug,
+  });
+}
+body("kerala-council", "region", "Kerala Council", "region-india", { regionSlug: "india" });
+
+// ---------------------------------------------------------------- Forums (bodies first; content below)
+
+const FORUM_SLUG: Record<string, string> = { health: "health-medical", arts: "art-culture" };
+type RawForum = {
+  key: string;
+  name: string;
+  short: string;
+  core?: boolean;
+  purpose: string;
+  about?: string;
+  objectives?: string[];
+  motto?: string;
+  president: string;
+  secretary?: string;
+  region: string;
+  photo: string;
+  lead?: Array<{ term: string; rows: Array<{ post: string; name: string; region: string }> }>;
+  acts?: Row2[];
+  actsTitle?: string;
+  services?: Row2[];
+  plans?: string[];
+  regional?: Array<{
+    name: string;
+    lead?: Array<{ post: string; name: string; region: string }>;
+    text?: string;
+    itemsTitle?: string;
+    items?: Row2[];
+  }>;
+  provincial?: Row2[];
+};
+const RAW_FORUMS = pageLiteral<RawForum[]>(FO, "const F =", { L });
+const forumSlug = (key: string) => FORUM_SLUG[key] ?? key;
+for (const f of RAW_FORUMS) {
+  const slug = forumSlug(f.key);
+  body(`forum-${slug}`, "forum", f.name, "global-council", { forumSlug: slug });
+}
+const forumWing = (forum: "women" | "youth", region: string, name: string) => {
+  const slug = regionSlug(region);
+  return body(`forum-${forum}-${slug}`, "forum", name, `region-${slug}`, {
+    forumSlug: forum,
+    regionSlug: slug,
+  });
+};
+const forumPhoto = (f: string) =>
+  f ? "assets/opt/leaders/" + (f.includes(".") ? f : f + ".webp") : undefined;
+
+// ---------------------------------------------------------------- Global Council 2026–28
+
+const principal = pageLiteral<Row3[]>(LP, "const PRINCIPAL =", { P });
+const executive = pageLiteral<Row3[]>(LP, "const EXECUTIVE =", { P });
+const forumHeads = pageLiteral<Row3[]>(LP, "const FORUM_HEADS =", { P });
+const govStatic = gov<Array<[string, Row3[]]>>("const STATIC =");
+if (
+  JSON.stringify(govStatic.map(([, rows]) => rows)) !==
+  JSON.stringify([principal, executive, forumHeads])
+) {
+  throw new Error("Global Council 2026–28 differs between the home page and Governance");
+}
+const globalBody = (position: string) =>
+  /^Women'?’?s Forum/i.test(position)
+    ? "forum-women"
+    : /^Youth Forum/i.test(position)
+      ? "forum-youth"
+      : "global-council";
+
+govStatic.forEach(([title, rows]) => {
+  const g = group(`global-council-2026-28-${slugify(title)}`, title, "global-council", "2026-28");
+  for (const [position, name, place] of rows)
+    list(g, { bodyId: globalBody(position), termId: "2026-28", name, position, place });
+});
+
+// ---------------------------------------------------------------- Past leadership
+
+{
+  const g = group("global-council-2024-26", "Global Council 2024–26", "global-council", "2024-26");
+  for (const [position, name, place] of gov<Row3[]>("const PAST_2426 =")) {
+    const bodyId = /Chief NEC/.test(position)
+      ? "election-commission"
+      : /Advisory Board/.test(position)
+        ? "advisory-board"
+        : globalBody(position);
+    list(g, { bodyId, termId: "2024-26", name, position, place });
+  }
+}
+for (const [marker, id, title, seat] of [
+  ["const CHAIRS =", "global-chairpersons", "Global Chairpersons since 1995", "Global Chairperson"],
+  ["const PRESIDENTS =", "global-presidents", "Global Presidents since 1995", "Global President"],
+] as const) {
+  const g = group(id, title, "global-council", null);
+  for (const [n, name, place, period] of gov<string[][]>(marker)) {
+    list(g, {
+      bodyId: "global-council",
+      termId: null,
+      name,
+      position: n!,
+      seatPosition: seat,
+      place: place === "-" ? null : place,
+      period: period || null,
+    });
+  }
+}
+
+// ---------------------------------------------------------------- Dallas 2026, NEC, Advisory Board
+
+{
+  const g = group(
+    "dallas-2026-committee",
+    "Dallas 2026 organising committee",
+    "dallas-2026-committee",
+    null,
+  );
+  for (const [position, name] of gov<Row2[]>("const DALLAS =")) {
+    list(g, { bodyId: "dallas-2026-committee", termId: null, name, position });
+  }
+}
+
+const govScript = pageScript(GOV);
+{
+  const nec = govScript.match(/\[\['Chief NEC', '([^']+)', '([^']+)'\]\]\.concat\(REGIONS/);
+  if (!nec) throw new Error("NEC card not found");
+  note("poster note → <NeedData />", "election-commission · Chief NEC", nec[2]!, "null");
+  const g = group(
+    "election-commission-2026-28",
+    "Nomination and Election Commission",
+    "election-commission",
+    "2026-28",
+  );
+  list(g, {
+    bodyId: "election-commission",
+    termId: "2026-28",
+    name: nec[1],
+    position: "Chief NEC",
+    note: null,
+  });
+  for (const region of gov<string[]>("const REGIONS =")) {
+    list(g, {
+      bodyId: "election-commission",
+      termId: "2026-28",
+      name: null,
+      position: "Regional member",
+      place: region,
+    });
+  }
+}
+
+{
+  const html = readReference(GOV).replace(/ style="[^"]*"/g, "");
+  const card = html.match(
+    /<span>Chairman, Advisory Board<\/span><span>([^<]+)<\/span><span><span>([^<]+)<\/span>/,
+  );
+  const para = html.match(/<p>([^<]*is not on the official 2026–28 poster[^<]*)<\/p>/);
+  const expected =
+    "Gopala Pillai is not on the official 2026–28 poster; the Chairman will be shown as confirmed once the Secretariat approves. Previous term 2024–26: Chairman James John (Middle East – Bahrain). Jolly Thadathil is a former Advisory Board Chairman. Source: WMC records.";
+  if (!card || !para || para[1] !== expected)
+    throw new Error("Advisory Board text changed; review the extractor");
+  note(
+    "poster note → <NeedData />",
+    "advisory-board · Chairman",
+    "Gopala Pillai is not on the official 2026–28 poster;",
+    "null",
+  );
+  note(
+    "designer note removed",
+    "advisory-board · Chairman",
+    "the Chairman will be shown as confirmed once the Secretariat approves.",
+    "",
+  );
+
+  const now = group("advisory-board-2026-28", "Advisory Board", "advisory-board", "2026-28");
+  list(now, {
+    bodyId: "advisory-board",
+    termId: "2026-28",
+    name: card[1],
+    position: "Chairman, Advisory Board",
+    place: card[2],
+    note: null,
+  });
+  const prev = group(
+    "advisory-board-2024-26",
+    "Previous term 2024–26",
+    "advisory-board",
+    "2024-26",
+  );
+  list(prev, {
+    bodyId: "advisory-board",
+    termId: "2024-26",
+    name: "James John",
+    position: "Chairman",
+    place: "Middle East – Bahrain",
+  });
+  const former = group(
+    "advisory-board-former",
+    "Former Advisory Board Chairman",
+    "advisory-board",
+    null,
+  );
+  list(former, {
+    bodyId: "advisory-board",
+    termId: null,
+    name: "Jolly Thadathil",
+    position: "Chairman",
+  });
+}
+
+// ---------------------------------------------------------------- Regions
+
+const gnScript = pageScript(GN);
+const RG = gn<Record<string, [string, string, string]>>("const RG =");
+const REGION_XY = gn<Record<string, [number, number]>>("const REGION_XY =");
+const TERR = gn<Record<string, string[]>>("const TERR_COUNTRIES =");
+const REGION_UNIT: Record<string, string> = {
+  America: "America Region",
+  Europe: "Europe Region",
+  "Middle East": "Middle East Region",
+  India: "India Region",
+};
+const keralaUnits = gnScript.match(/'(Kerala Council: four provinces[^']+)'/)?.[1];
+const indiaElected = gnScript.match(
+  /'(Elected at the India Region Biennial Conference[^.]+\.)/,
+)?.[1];
+if (!keralaUnits || !indiaElected) throw new Error("India region text not found");
+
+const activities = (acts: string[][] | undefined, where: string) =>
+  (acts ?? []).map((a, i) => ({
+    text: localized(a[0]!, `${where} activity ${i + 1}`),
+    attribution: a[1] ? cleanText(a[1], `${where} activity ${i + 1} attribution`) : null,
+  }));
+
+const regions: Region[] = NET.regions.map((r) => {
+  const slug = regionSlug(r.name);
+  const where = `region ${slug}`;
+  const territory = r.territory.replace(/\s*\[[^\]]*\]\s*$/, "");
+  note("designer note removed", `${where} territory`, r.territory, territory);
+  const rg = RG[r.name];
+  const xy = REGION_XY[r.name];
+  if (!xy) throw new Error(`No map position for ${r.name}`);
+  return {
+    slug,
+    name: localized(r.name, where),
+    title: rg ? localized(rg[0], where) : null,
+    territory: localized(territory, where),
+    territoryShort: rg ? localized(rg[1], where) : null,
+    intro: rg ? localized(rg[2], where) : null,
+    countries: (TERR[r.name] ?? []).map((c) => localized(c, where)),
+    mapPosition: { x: xy[0], y: xy[1] },
+    councils: slug === "india" ? localized(keralaUnits, where) : null,
+    committeeElected: slug === "india" ? localized(indiaElected, where) : null,
+    activities: activities(REGION_UNIT[r.name] ? UNITS[REGION_UNIT[r.name]!]?.acts : [], where),
+  };
+});
+
+// Regional committee 2026–28
+const REG2628 = gn<Record<string, Row3[]>>("const REG2628 =");
+for (const [name, rows] of Object.entries(REG2628)) {
+  const slug = regionSlug(name);
+  const g = group(`region-${slug}-2026-28`, "Regional committee", `region-${slug}`, "2026-28");
+  for (const [position, person, place] of rows) {
+    list(g, {
+      bodyId: `region-${slug}`,
+      termId: "2026-28",
+      name: person,
+      position,
+      place: place || null,
+    });
+  }
+}
+{
+  // The India page shows rows 5–8 of the full committee as "Other office bearers";
+  // rows 1–4 are the same seats as the regional committee cards.
+  const IND2628 = gn<Row2[]>("const IND2628 =");
+  const others = group(
+    "region-india-2026-28-other",
+    "Other office bearers",
+    "region-india",
+    "2026-28",
+  );
+  for (const [position, names] of IND2628.slice(4)) {
+    const bodyId = /^Women’s Forum/.test(position)
+      ? forumWing("women", "India", "India Region Women’s Forum")
+      : /^Youth Forum/.test(position)
+        ? forumWing("youth", "India", "India Region Youth Forum")
+        : "region-india";
+    for (const name of splitNames(names))
+      list(others, { bodyId, termId: "2026-28", name, position });
+  }
+  const ec = group(
+    "region-india-2026-28-executive",
+    "Executive Committee members",
+    "region-india",
+    "2026-28",
+  );
+  for (const name of gn<string[]>("const IND_EC =")) {
+    list(ec, {
+      bodyId: "region-india",
+      termId: "2026-28",
+      name,
+      position: "Executive Committee member",
+    });
+  }
+  const kc = group(
+    "kerala-council-2026-28",
+    "Kerala Council committee",
+    "kerala-council",
+    "2026-28",
+  );
+  for (const [position, name, photo] of gn<Row3[]>("kcCards:")) {
+    list(kc, {
+      bodyId: "kerala-council",
+      termId: "2026-28",
+      name,
+      position,
+      photo: photo || undefined,
+    });
+  }
+}
+
+// Former committees 2024–26
+const FORMER2426 = gn<Record<string, Array<[string, Row2[]]>>>("const FORMER2426 =");
+for (const [regionName, regionGroups] of Object.entries(FORMER2426)) {
+  const slug = regionSlug(regionName);
+  for (const [title, rows] of regionGroups) {
+    const g = group(`region-${slug}-2024-26-${slugify(title)}`, title, `region-${slug}`, "2024-26");
+    for (const [position, names] of rows) {
+      const bodyId =
+        title === "Kerala Council"
+          ? "kerala-council"
+          : /Women’s Forum/.test(title) || /^Women’s Forum/.test(position)
+            ? forumWing("women", regionName, `${regionName} Region Women’s Forum`)
+            : /^Youth Forum/.test(position)
+              ? forumWing("youth", regionName, `${regionName} Region Youth Forum`)
+              : `region-${slug}`;
+      for (const name of splitNames(names)) list(g, { bodyId, termId: "2024-26", name, position });
+    }
+  }
+}
+
+// ---------------------------------------------------------------- Provinces
+
+const rawCoords = JSON.parse(readReference("assets/province-coords.json")) as Record<
+  string,
+  [number, number]
+>;
+// province-coords.json names 8 of its 43 provinces differently from the province list,
+// so the reference's lookup by short name misses them. The inventory counts 43 pins.
+const COORD_NAMES: Record<string, string> = {
+  "Southern Alberta": "Alberta",
+  Germany: "German",
+  "Baden-Württemberg": "Baden Württemberg",
+  "United Kingdom": "UK",
+  "Northwest UK": "UK North West",
+  Cork: "Cork Ireland",
+  "North Central": "North Central Kerala",
+  Mysore: "Mysuru",
+};
+const coords: Record<string, [number, number]> = {};
+for (const [name, xy] of Object.entries(rawCoords)) {
+  const short = COORD_NAMES[name] ?? name;
+  if (short !== name) note("map pin name matched to province", "province-coords.json", name, short);
+  if (coords[short]) throw new Error(`Two pins for ${short}`);
+  coords[short] = xy;
+}
+const homePins = new Map<string, { x: number; y: number }>();
+for (const m of readReference(LP).matchAll(
+  /data-cdot="" title="([^"]+)" style="[^"]*left:([\d.]+)%;top:([\d.]+)%/g,
+)) {
+  homePins.set(m[1]!.replace(/&amp;/g, "&"), { x: Number(m[2]), y: Number(m[3]) });
+}
+const PRES2628 = gn<Record<string, string>>("const PRES2628 =");
+const FULL2628 = gn<Record<string, Row2[]>>("const FULL2628 =");
+const NEW2026 = gn<Record<string, number>>("const NEW2026 =");
+const abuDhabiElected = gnScript.match(
+  /PV\.short === 'Abu Dhabi' \? ' \(elected (\d+) February 2026\)'/,
+)?.[1];
+if (!abuDhabiElected) throw new Error("Abu Dhabi election date not found");
+
+const provinces: Province[] = NET.provinces.map((p) => {
+  const slug = slugify(p.short);
+  const rSlug = regionSlug(p.region);
+  const where = `province ${slug}`;
+  const councilId = p.council === "Kerala Council" ? "kerala-council" : null;
+  const bodyId = body(`province-${slug}`, "province", p.name, councilId ?? `region-${rSlug}`, {
+    regionSlug: rSlug,
+    provinceSlug: slug,
+  });
+  const main = p.prev.filter((r) => r[0] === "Main");
+  const pres = PRES2628[p.short];
+  const full = FULL2628[p.short];
+  const isNew = !!NEW2026[p.short];
+
+  // Provincial committee 2026–28, built the way the province page builds it.
+  const g = group(`province-${slug}-2026-28`, "Provincial committee", bodyId, "2026-28");
+  let rows: Row2[];
+  if (full) rows = full;
+  else if (isNew && main.length) {
+    rows = main.map((r) => [r[1]!, r[2]!]);
+    if (pres) {
+      const i = rows.findIndex(([role]) => /^president$/i.test(role.trim()));
+      if (i > -1) {
+        note("province page: 2026–28 president replaces 2024–26 name", where, rows[i]![1], pres);
+        rows[i] = [rows[i]![0], pres];
+      } else rows.unshift(["President", pres]);
+    }
+  } else
+    rows = [
+      ["President", pres ?? ""],
+      ["Secretary", ""],
+      ["Treasurer", ""],
+      ["Chairperson", ""],
+    ];
+  for (const [position, name] of rows) list(g, { bodyId, termId: "2026-28", name, position });
+
+  // Previous term 2024–26, shown on the province page when it isn't the current committee.
+  if (!full && !isNew && main.length) {
+    const prev = group(`province-${slug}-2024-26`, "Previous term 2024–26", bodyId, "2024-26");
+    for (const r of main) list(prev, { bodyId, termId: "2024-26", name: r[2], position: r[1]! });
+  }
+
+  return {
+    slug,
+    name: localized(p.name, where),
+    short: localized(p.short, where),
+    regionSlug: rSlug,
+    councilId,
+    country: localized(p.country, where),
+    status: p.status,
+    aliases: p.aliases
+      .split(",")
+      .map((a) => a.trim())
+      .filter(Boolean),
+    activities: activities(p.acts, where),
+    formedIn2026: isNew,
+    electedOn:
+      full && p.short === "Abu Dhabi" ? `2026-02-${abuDhabiElected.padStart(2, "0")}` : null,
+    networkPin: coords[p.short] ? { x: coords[p.short]![0], y: coords[p.short]![1] } : null,
+    homePin: homePins.get(p.name) ?? null,
+  };
+});
+
+// ---------------------------------------------------------------- Forums
+
+const provinceByShort = new Map(provinces.map((p) => [p.short.en, p.slug]));
+const forums: Forum[] = RAW_FORUMS.map((f) => {
+  const slug = forumSlug(f.key);
+  const bodyId = `forum-${slug}`;
+  const where = `forum ${slug}`;
+  const president = person(f.president || null, `${where} card`, forumPhoto(f.photo));
+  const secretary = person(f.secretary || null, `${where} card`);
+
+  for (const lead of f.lead ?? []) {
+    const termId = termOf(lead.term);
+    const g = group(`forum-${slug}-${termId ?? slugify(lead.term)}`, lead.term, bodyId, termId);
+    for (const row of lead.rows) {
+      for (const name of splitNames(row.name))
+        list(g, { bodyId, termId, name, position: row.post, place: row.region || null });
+    }
+  }
+
+  const regional: ForumRegionalWing[] | null = f.regional
+    ? f.regional.map((w) => {
+        const regionName = Object.keys(REGION_SLUG).find((r) => w.name.startsWith(r + " "));
+        if (!regionName) throw new Error(`No region for ${w.name}`);
+        let wingBody: string | null = null;
+        if (w.lead?.length) {
+          wingBody = forumWing(f.key as "women" | "youth", regionName, w.name);
+          // A wing lists no term; it is the 2026–28 committee when the post says so, and
+          // the 2024–26 committee when the region's former committees show the same people.
+          const explicit = w.lead.map((r) => termOf(r.post)).find(Boolean) ?? null;
+          const known2426 = w.lead.every((r) =>
+            splitNames(r.name).every((n) => {
+              const id = [...people.values()].find((p) => p.name === alignName(n, "lookup"))?.id;
+              return !!id && seatIndex.has(`${wingBody}|2024-26|${id}`);
+            }),
+          );
+          const termId = explicit ?? (known2426 ? "2024-26" : null);
+          if (!termId) note("term not shown → null", `${where} ${w.name}`, "(no term)", "null");
+          const g = group(`forum-${slug}-${regionSlug(regionName)}`, w.name, bodyId, termId);
+          for (const r of w.lead) {
+            for (const name of splitNames(r.name)) {
+              list(g, {
+                bodyId: wingBody,
+                termId,
+                name,
+                position: r.post,
+                place: r.region || null,
+              });
+            }
+          }
+        }
+        return {
+          name: localized(w.name, where),
+          bodyId: wingBody,
+          text: w.text ? localized(w.text, `${where} ${w.name}`) : null,
+          itemsTitle: w.itemsTitle ? localized(w.itemsTitle, where) : null,
+          items: (w.items ?? []).map(([t, m]) => ({
+            text: localized(t, where),
+            meta: localizedOrNull(m, where),
+          })),
+        };
+      })
+    : null;
+
+  return {
+    slug,
+    legacyKey: f.key,
+    bodyId,
+    name: localized(f.name, where),
+    short: localized(f.short, where),
+    core: !!f.core,
+    purpose: localized(f.purpose, where),
+    about: localized(f.about || f.purpose, where),
+    objectives: (f.objectives ?? [f.purpose]).map((o) => localized(o, where)),
+    motto: f.motto ? localized(f.motto, where) : null,
+    card: {
+      presidentId: president.id,
+      secretaryId: secretary.id,
+      detail: localizedOrNull(f.region || null, `${where} card`),
+    },
+    activitiesTitle: f.actsTitle ? localized(f.actsTitle, where) : null,
+    activities: (f.acts ?? []).map(([t, m], i) => ({
+      text: localized(t, `${where} activity ${i + 1}`),
+      meta: localizedOrNull(m, `${where} activity ${i + 1}`),
+    })),
+    services: (f.services ?? []).map(([t, m]) => ({
+      text: localized(t, where),
+      meta: localizedOrNull(m, where),
+    })),
+    plans: (f.plans ?? []).map((t) => localized(t, where)),
+    regional,
+    provincial: f.provincial
+      ? f.provincial.map(([name, text]) => {
+          const provinceSlug = provinceByShort.get(name);
+          if (!provinceSlug) throw new Error(`${where}: unknown province ${name}`);
+          return { provinceSlug, text: localized(text, where) };
+        })
+      : null,
+  };
+});
+
+const affiliates: Affiliate[] = (() => {
+  const html = readReference(FO).replace(/ style="[^"]*"/g, "");
+  const m = html.match(
+    /<section>\s*<p>(Affiliate organisation)<\/p>\s*<h2>([^<]+)<\/h2>\s*<p>([^<]+)<\/p>\s*<p>Source: <a[^>]*>([^<]+)<\/a><\/p>/,
+  );
+  if (!m) throw new Error("IWCC affiliate not found");
+  return [
+    {
+      slug: "iwcc",
+      eyebrow: localized(m[1]!, "affiliate iwcc"),
+      name: localized(m[2]!, "affiliate iwcc"),
+      text: localized(m[3]!, "affiliate iwcc"),
+      source: localized(m[4]!, "affiliate iwcc"),
+    },
+  ];
+})();
+
+// ---------------------------------------------------------------- Validate and write
+
+const parsed = Organisation.safeParse({
+  people: [...people.values()],
+  terms,
+  bodies: [...bodies.values()],
+  roles,
+  roleGroups: [...groups.values()],
+  regions,
+  provinces,
+  forums,
+  affiliates,
+});
+if (!parsed.success) {
+  for (const issue of parsed.error.issues)
+    console.error(`${issue.path.join(".")}: ${issue.message}`);
+  throw new Error(
+    `Validation failed with ${parsed.error.issues.length} issues; nothing was written.`,
+  );
+}
+const organisation = parsed.data;
+
+mkdirSync(CONTENT, { recursive: true });
+const prettierConfig = (await resolveConfig(join(CONTENT, "people.json"))) ?? {};
+const files: Record<string, unknown> = {
+  "people.json": organisation.people,
+  "terms.json": organisation.terms,
+  "bodies.json": organisation.bodies,
+  "roles.json": organisation.roles,
+  "role-groups.json": organisation.roleGroups,
+  "regions.json": organisation.regions,
+  "provinces.json": organisation.provinces,
+  "forums.json": organisation.forums,
+  "affiliates.json": organisation.affiliates,
+};
+for (const [file, data] of Object.entries(files)) {
+  const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });
+  writeFileSync(join(CONTENT, file), json);
+}
+
+// ---------------------------------------------------------------- Report
+
+const entriesOf = (prefix: string | RegExp) =>
+  organisation.roleGroups
+    .filter((g) => (typeof prefix === "string" ? g.id.startsWith(prefix) : prefix.test(g.id)))
+    .flatMap((g) => g.entries);
+const unknownIn = (entries: Array<{ roleId: string }>) =>
+  entries.filter((e) => organisation.roles.find((r) => r.id === e.roleId)?.personId === null)
+    .length;
+const count = (label: string, entries: Array<{ roleId: string }>, shown: string) =>
+  [label, String(entries.length), String(unknownIn(entries)), shown] as const;
+
+const table: Array<readonly [string, string, string, string]> = [
+  ["People (unique)", String(organisation.people.length), "", "not shown as a total"],
+  [
+    "Roles (seats)",
+    String(organisation.roles.length),
+    String(organisation.roles.filter((r) => !r.personId).length),
+    "not shown as a total",
+  ],
+  ["Role lists", String(organisation.roleGroups.length), "", ""],
+  count("Global Council 2026–28", entriesOf("global-council-2026-28-"), "17 (4 + 9 + 4)"),
+  count("Global Council 2024–26", entriesOf("global-council-2024-26"), "17"),
+  count("Global Chairpersons", entriesOf("global-chairpersons"), "10"),
+  count("Global Presidents", entriesOf("global-presidents"), "6"),
+  count(
+    "Dallas 2026 committee",
+    entriesOf("dallas-2026-committee"),
+    "23 rows (inventory: 22 roles)",
+  ),
+  count("Election Commission", entriesOf("election-commission-"), "7 (1 + 6 regional)"),
+  count("Advisory Board", entriesOf("advisory-board-"), "1 card + 2 in text"),
+  count("Regional committees 2026–28", entriesOf(/^region-[a-z-]+-2026-28$/), "4 regions × 4"),
+  count("India other office bearers", entriesOf("region-india-2026-28-other"), "4 rows (5 people)"),
+  count("India Executive Committee", entriesOf("region-india-2026-28-executive"), "6"),
+  count("Kerala Council 2026–28", entriesOf("kerala-council-2026-28"), "4"),
+  count("Former regional committees 2024–26", entriesOf(/^region-.*-2024-26-/), "4 regions"),
+  count("Province committees 2026–28", entriesOf(/^province-.*-2026-28$/), "46 provinces"),
+  count("Province previous term 2024–26", entriesOf(/^province-.*-2024-26$/), ""),
+  count("Forum leadership lists", entriesOf(/^forum-/), ""),
+  ["Regions", String(organisation.regions.length), "", "6"],
+  ["Provinces", String(organisation.provinces.length), "", "46"],
+  [
+    "Provinces with Global Network pin",
+    String(organisation.provinces.filter((p) => p.networkPin).length),
+    "",
+    "43 pins in province-coords.json",
+  ],
+  [
+    "Provinces with home map pin",
+    String(organisation.provinces.filter((p) => p.homePin).length),
+    "",
+    "",
+  ],
+  [
+    "Province activities",
+    String(organisation.provinces.reduce((n, p) => n + p.activities.length, 0)),
+    "",
+    "",
+  ],
+  ["Forums", String(organisation.forums.length), "", "9 + IWCC affiliate"],
+  ["Affiliates", String(organisation.affiliates.length), "", "1 (IWCC)"],
+  ["Bodies", String(organisation.bodies.length), "", ""],
+  ["People with photo", String(organisation.people.filter((p) => p.photo).length), "", ""],
+];
+
+// Spellings that may be the same person but are not in the inventory's list (kept as displayed).
+const byCore = new Map<string, string[]>();
+for (const p of organisation.people) {
+  const key = nameCore(p.name)
+    .toLowerCase()
+    .replace(/[^a-z]/g, "");
+  byCore.set(key, [...(byCore.get(key) ?? []), p.name]);
+}
+const nearDuplicates = [...byCore.values()].filter((names) => names.length > 1);
+
+const mlCount = JSON.stringify(organisation).match(/"ml":/g)?.length ?? 0;
+const lines = [
+  "# Extraction log",
+  "",
+  "Generated by `pnpm extract` (scripts/extract-content.ts). Do not edit by hand.",
+  "Every change made to reference content, grouped by rule (docs/content-inventory.md §4).",
+  "",
+  "## Counts",
+  "",
+  "| Data | Extracted | Of which unknown (NeedData) | Reference shows |",
+  "|---|---|---|---|",
+  ...table.map((r) => `| ${r.join(" | ")} |`),
+  "",
+  `Malayalam: ${mlCount} text fields have Malayalam from the reference dictionary.`,
+  "",
+];
+const byRule = new Map<string, typeof log>();
+for (const e of log) byRule.set(e.rule, [...(byRule.get(e.rule) ?? []), e]);
+for (const [rule, entries] of byRule) {
+  lines.push(`## ${rule} (${entries.length})`, "", "| Where | Before | After |", "|---|---|---|");
+  const esc = (s: string) => s.replace(/\|/g, "\\|").replace(/\n/g, " ");
+  for (const e of entries) lines.push(`| ${esc(e.where)} | ${esc(e.before)} | ${esc(e.after)} |`);
+  lines.push("");
+}
+if (nearDuplicates.length) {
+  lines.push(
+    "## Similar names kept as displayed",
+    "",
+    "Not in the inventory's same-person list, so each keeps its own spelling.",
+    "",
+  );
+  for (const names of nearDuplicates) lines.push(`- ${names.join(" / ")}`);
+  lines.push("");
+}
+if (missingPhotos.size) {
+  lines.push("## Photo paths that don't exist in reference/", "");
+  for (const p of missingPhotos) lines.push(`- ${p}`);
+  lines.push("");
+}
+writeFileSync(join(ROOT, "docs", "extraction-log.md"), lines.join("\n"));
+
+console.table(
+  table.map(([data, extracted, unknown, shown]) => ({ data, extracted, unknown, shown })),
+);
+console.log(
+  `Malayalam fields: ${mlCount}. Changes logged: ${log.length}. Unknown values: ${log.filter((e) => e.after === "null").length}.`,
+);
+if (nearDuplicates.length)
+  console.log(
+    "Similar names kept as displayed:",
+    nearDuplicates.map((n) => n.join(" / ")).join("; "),
+  );
+if (missingPhotos.size) console.log("Missing photo files:", [...missingPhotos].join(", "));
+console.log(`Wrote ${Object.keys(files).length} files to src/content/ and docs/extraction-log.md.`);

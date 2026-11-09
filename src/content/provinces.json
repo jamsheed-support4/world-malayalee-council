@@ -1,0 +1,1877 @@
+[
+  {
+    "slug": "north-texas",
+    "name": { "en": "North Texas Province" },
+    "short": { "en": "North Texas" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["texas", "plano", "frisco", "fort worth", "denton", "mckinney"],
+    "activities": [
+      {
+        "text": {
+          "en": "January 7, 2024: province-sponsored house in Kerala completed; key handed over to the family."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "January 15, 2024: Christmas/New Year celebrated at Sri Guruvayurappan Temple."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "April 2024: delegates attended 14th America Region Biennial Conference, Orlando, FL; province received Best Province Award."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "August 2024: delegates attended 14th Global Biennial Conference in Trivandrum, Kerala."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "September 21, 2024: Onam celebrated at St. Ignatius Jacobite church with Ona Sadya and entertainment."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "January 25, 2025: participated in America Region Christmas/New Year celebration organized by Houston Province."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "January 26, 2025: won 3rd prize in Global Pratheeksha Christmas Carol singing competition."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "August 23, 2025: Onam jointly celebrated with Sunnyvale Province at St. Ignatius Jacobite church."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "September (2025): President visited Global President John Mathai in Dubai and met Sharjah Province members."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "October 2, 2025: attended Philadelphia Province Mangalyam mass wedding of 25 couples at Gandhi Bhavan, Pathanapuram."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "October 26, 2025: met Abu Dhabi Province members and attended their Onam program."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Members joined Europe Region cultural programs on Zoom; helped find hotel venues for Global Conference in Dallas."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "January 3, 2026: Christmas/New Year at St. Ignatius Jacobite church; Global Conference registration kick-off."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "January 31, 2026: participated in Global Pratheeksha Christmas Carol singing competition."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Hosting province for WMC 15th Biennial Global Conference, handling logistics."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 24.78, "y": 35.83 },
+    "homePin": { "x": 24.78, "y": 35.83 }
+  },
+  {
+    "slug": "dallas",
+    "name": { "en": "Dallas Province" },
+    "short": { "en": "Dallas" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["texas", "dfw", "irving", "garland", "richardson", "carrollton"],
+    "activities": [
+      {
+        "text": {
+          "en": "Held monthly meetings; celebrated Onam, Christmas and New Year with families."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Organized seminars on financial planning and cultural development; supported fellow provinces' programs."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Represented at Global WMC Conference in Trivandrum by Secretary Alex Alexander and Advisory Board Chairman Philip Thomas."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 24.83, "y": 36.09 },
+    "homePin": { "x": 24.83, "y": 36.09 }
+  },
+  {
+    "slug": "florida",
+    "name": { "en": "Florida Province" },
+    "short": { "en": "Florida" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["miami", "orlando", "tampa", "jacksonville", "fort lauderdale"],
+    "activities": [
+      {
+        "text": {
+          "en": "Sponsored orphanages across various Kerala districts, providing one month of financial support at each."
+        },
+        "attribution": "Executive Committee Florida Province"
+      },
+      {
+        "text": {
+          "en": "Online Onam cultural programs featuring folk dances, nadan pattu and Bharatanatyam by adults and youth."
+        },
+        "attribution": "Executive Committee Florida Province"
+      },
+      {
+        "text": {
+          "en": "Women's Forum health sessions with experts, including breast cancer awareness on Women's Day."
+        },
+        "attribution": "Executive Committee Florida Province"
+      },
+      {
+        "text": {
+          "en": "Educational and career guidance programs for high school and college students."
+        },
+        "attribution": "Executive Committee Florida Province"
+      },
+      {
+        "text": {
+          "en": "Completed and handed over a housing project for a deserving family in Pathanamthitta District."
+        },
+        "attribution": "Executive Committee Florida Province"
+      },
+      {
+        "text": { "en": "Hosted the America Region Biennial Conference in Orlando." },
+        "attribution": "Executive Committee Florida Province"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 28.49, "y": 39.17 },
+    "homePin": { "x": 28.49, "y": 39.17 }
+  },
+  {
+    "slug": "new-york",
+    "name": { "en": "New York Province" },
+    "short": { "en": "New York" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["nyc", "manhattan", "queens", "brooklyn", "long island", "yonkers"],
+    "activities": [
+      {
+        "text": {
+          "en": "New office bearers took charge at Christmas-New Year celebration in Staten Island on January 21, 2024."
+        },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": {
+          "en": "Celebrated New Year, Christmas-Easter-Vishu, picnic, Mother's Day, Father's Day, Onam and family night with cultural programs."
+        },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": {
+          "en": "Ten members represented the province at the 2024 America Region conference in Orlando."
+        },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": { "en": "Women's Forum gave a sewing machine to a woman in Kottayam." },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": {
+          "en": "Rs. 50,000 given to a widow in Thiruvananthapuram for house construction."
+        },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": { "en": "Rs. 1,16,397 medical aid to a kidney patient in Thiruvananthapuram." },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": { "en": "Three new members joined by paying membership fees." },
+        "attribution": "Secretary | President (names not printed)"
+      },
+      {
+        "text": { "en": "Heera (Paul) won 1st place in Global Pratheeksha Reel Competition." },
+        "attribution": "Secretary | President (names not printed)"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 31.35, "y": 30.94 },
+    "homePin": { "x": 31.35, "y": 30.94 }
+  },
+  {
+    "slug": "houston",
+    "name": { "en": "Houston Province" },
+    "short": { "en": "Houston" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["texas", "sugar land", "katy", "pearland"],
+    "activities": [
+      {
+        "text": {
+          "en": "Hosted America Region Christmas/New Year celebration at MAG hall (Kerala House), Houston, with student dances and songs (January 25, 2025)."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Presented awards to high school graduates and US Presidential Volunteer Service Award (PVSA) certificates to eligible students."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 24.95, "y": 38.06 },
+    "homePin": { "x": 24.95, "y": 38.06 }
+  },
+  {
+    "slug": "philadelphia",
+    "name": { "en": "Philadelphia Province" },
+    "short": { "en": "Philadelphia" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["pennsylvania", "pa"],
+    "activities": [
+      {
+        "text": { "en": "Held province meetings every month without break during 2024-2026." },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      },
+      {
+        "text": {
+          "en": "Celebrated Veterans Day, Republic Day, Mother's Day, Father's Day, International Women's Day, Gandhi Jayanti, Christmas and New Year."
+        },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      },
+      {
+        "text": {
+          "en": "Mother's and Father's Day events in 2024 and 2025 at St. Thomas Indian Orthodox Church hall with dignitaries and professional artists."
+        },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      },
+      {
+        "text": {
+          "en": "October 2, 2025: sponsored mass wedding of 25 deserving couples with Gandhi Bhavan, Pathanapuram, Kerala; over 3,000 attended; marking WMC 30th anniversary."
+        },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      },
+      {
+        "text": {
+          "en": "Mass wedding inaugurated by V.D. Satheesan; attended by K.B. Ganesh Kumar, Kodikunnil Suresh, N.K. Premachandran and WMC global leaders."
+        },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      },
+      {
+        "text": {
+          "en": "Provided medical aid to people unable to afford treatment in Kerala and education aid to children of poor families."
+        },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      },
+      {
+        "text": { "en": "Organized tour programs and cruise trips for members." },
+        "attribution": "Lukose Mathew (signed in Malayalam; designation not printed, Secretary per office bearers page)"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 30.98, "y": 31.39 },
+    "homePin": { "x": 30.98, "y": 31.39 }
+  },
+  {
+    "slug": "california",
+    "name": { "en": "California Province" },
+    "short": { "en": "California" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["los angeles", "san diego", "sacramento", "san jose", "la"],
+    "activities": [
+      { "text": { "en": "Annual Onam Festival organized." }, "attribution": null },
+      {
+        "text": { "en": "Dance Dhamaka dance competitions, music and entertainment programs." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Tax and financial awareness seminars, youth and family activities, and community service initiatives."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 19.4, "y": 33.47 },
+    "homePin": { "x": 19.4, "y": 33.47 }
+  },
+  {
+    "slug": "south-jersey",
+    "name": { "en": "South Jersey Province" },
+    "short": { "en": "South Jersey" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["new jersey", "nj", "cherry hill", "camden"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 31.03, "y": 31.65 },
+    "homePin": { "x": 31.03, "y": 31.65 }
+  },
+  {
+    "slug": "north-jersey",
+    "name": { "en": "North Jersey Province" },
+    "short": { "en": "North Jersey" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["new jersey", "nj", "newark", "jersey city", "paterson"],
+    "activities": [
+      {
+        "text": {
+          "en": "Played a key role in WMC America Region biennial conference, May 15-17, 2026, at Delta Hotels by Marriott Somerset, NJ."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Organized Kerala Piravi celebration on November 1, 2025, with strong participation and quality arts programs."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Supported and coordinated province charity contributions during 2024-2026."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Food pantry donations made locally to help needy families." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Members actively supported WMC America Region programs and cooperated with Global WMC activities."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 31.31, "y": 30.81 },
+    "homePin": { "x": 31.31, "y": 30.81 }
+  },
+  {
+    "slug": "sunnyvale",
+    "name": { "en": "Sunnyvale Province" },
+    "short": { "en": "Sunnyvale" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "United States" },
+    "status": "Active",
+    "aliases": ["california", "bay area", "san francisco", "santa clara"],
+    "activities": [
+      {
+        "text": {
+          "en": "Province inaugurated virtually on May 17, 2025 with Hon. Mayor Saji George as guest of honor."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Community Picnic 2025 for families, youth and seniors." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "August 23, 2025: Onam celebrated jointly with North Texas Province at St. Ignatius Jacobite church."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Christmas and New Year Celebration 2026 with cultural programs, entertainment and community recognition."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 18.81, "y": 33.08 },
+    "homePin": { "x": 18.81, "y": 33.08 }
+  },
+  {
+    "slug": "alberta",
+    "name": { "en": "Alberta Province" },
+    "short": { "en": "Alberta" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "Canada" },
+    "status": "Active",
+    "aliases": ["alberta", "calgary", "lethbridge", "southern alberta"],
+    "activities": [
+      {
+        "text": {
+          "en": "Monthly family bonding and friendship gatherings for members and families."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": {
+          "en": "Donated 100 plates, a washbasin, school uniforms and backpacks to Palakkad Tiroor School, Kerala."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": { "en": "Clothing and toy drive; collected items distributed to needy families." },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": {
+          "en": "WMC Southern Alberta women prepared and distributed hot meals to homeless people locally."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": { "en": "Coordinated a 4-day group trip to Las Vegas for members." },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": {
+          "en": "Bottle recycling drive raised Rs. 15,000, donated to an old age home in India; non-perishable food delivered to Mustard Seed."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": { "en": "Hosted Onam and Christmas cultural celebrations." },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": {
+          "en": "Member Bibi Mohan received Best Jury Award for a short film he produced and directed."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": {
+          "en": "Naturopathy seminar 'How to Live Healthy Without Medicine' by Dr. Rajan."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      },
+      {
+        "text": {
+          "en": "Assisted newcomers with settlement, resume writing and finding survival jobs."
+        },
+        "attribution": "Rajesh Aravindan, Secretary, WMC Alberta"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 22.82, "y": 24.66 },
+    "homePin": { "x": 22.82, "y": 24.66 }
+  },
+  {
+    "slug": "ontario",
+    "name": { "en": "Ontario Province" },
+    "short": { "en": "Ontario" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "Canada" },
+    "status": "Active",
+    "aliases": ["toronto", "mississauga", "brampton", "ottawa"],
+    "activities": [
+      {
+        "text": {
+          "en": "January 2024: cultural dance performance at 75th Indian Republic Day Global Celebration by WMC IAC Forum."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "February 2024: Women's Forum WhatsApp group set up; WMC Ontario WhatsApp group grew to 340 members."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "April 2024: 'Perfect Pitch' children's music workshop with Soul Music Academy; about 100 children registered."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "July 2024: annual Family Picnic at Jack Darling Memorial Park, Mississauga."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "July 2024: online congratulatory meeting for newly selected Loka Kerala Sabha representatives."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "August 2024: co-organized 'Orumich Oronam' at Mississauga Valley Community Centre; proceeds to Chief Minister's Relief Fund."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "January 2025: free online chess workshop with Leopard Chess School; about 80 children aged 5-17."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "August 2025: Treasurer presented financial statements to the Executive Committee."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 30.27, "y": 29 },
+    "homePin": { "x": 30.27, "y": 29 }
+  },
+  {
+    "slug": "german",
+    "name": { "en": "German Province" },
+    "short": { "en": "German" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "Germany" },
+    "status": "Active",
+    "aliases": ["berlin", "munich", "cologne", "hamburg", "germany"],
+    "activities": [
+      {
+        "text": {
+          "en": "Annual Onam celebrations in Germany with traditional Onam Sadya, cultural performances and Mahabali's arrival."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      },
+      {
+        "text": {
+          "en": "Christmas and New Year celebrations with carol singing, community feasts and children's stage performances."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      },
+      {
+        "text": {
+          "en": "Integration guidance and counselling for incoming international students and new professionals; coordinated voluntary emergency support."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      },
+      {
+        "text": {
+          "en": "Delegation attended the European Regional Conference in the United Kingdom."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      },
+      {
+        "text": {
+          "en": "Executive members attended a WMC meeting in Ireland on European Region strategic planning."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      },
+      {
+        "text": {
+          "en": "Leadership travelled to Belfast, Northern Ireland, and took part in the new Belfast Province's inaugural meeting."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      },
+      {
+        "text": {
+          "en": "New Baden-Württemberg Province established; German office bearers attended its inauguration and Onam celebration."
+        },
+        "attribution": "Jose Kumpiluvelil, President; Chinnu Padayattil, Secretary, WMC German Province"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 52.48, "y": 24.23 },
+    "homePin": { "x": 52.48, "y": 24.23 }
+  },
+  {
+    "slug": "frankfurt",
+    "name": { "en": "Frankfurt Province", "ml": "ഫ്രാങ്ക്ഫർട്ട് പ്രവിശ്യ" },
+    "short": { "en": "Frankfurt" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "Germany" },
+    "status": "Active",
+    "aliases": ["hesse", "wiesbaden", "mainz"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 52.09, "y": 24.92 },
+    "homePin": { "x": 52.09, "y": 24.92 }
+  },
+  {
+    "slug": "baden-wurttemberg",
+    "name": { "en": "Baden Württemberg Province" },
+    "short": { "en": "Baden Württemberg" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "Germany" },
+    "status": "Active",
+    "aliases": ["baden wurttemberg", "stuttgart", "karlsruhe", "heidelberg", "baden-wurttemberg"],
+    "activities": [
+      {
+        "text": {
+          "en": "Helped 100+ students find accommodation; provided temporary free stays, airport pickups and settlement support."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Helped nearly 50 individuals secure jobs and part-time work; supported job transitions and career guidance."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Offered medical and emergency assistance, including hospital transportation."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Women's Forum organised meetups, rescue and support initiatives, and promoted a safe, inclusive environment for women."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Youth Forum ran self-defense workshops for children, youth and women, plus monthly laser tag, bowling, trekking and hiking."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Community trip to Amsterdam on 26.04.2026 for Malayalees from Stuttgart."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Teams in football, tug of war, badminton and karate; multiple tug-of-war championship wins."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Regular house meetups, grill gatherings and social events; Onam event 'In Tübingen 2025' (photo)."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Digital outreach via Instagram pages such as Nurseonwallsreet, German Mallus in Tübingen and Nazini Ektha."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 52.18, "y": 25.8 },
+    "homePin": { "x": 52.18, "y": 25.8 }
+  },
+  {
+    "slug": "uk",
+    "name": { "en": "UK Province" },
+    "short": { "en": "UK" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "United Kingdom" },
+    "status": "Active",
+    "aliases": ["uk", "england", "london", "birmingham", "united kingdom", "england", "stoke"],
+    "activities": [
+      {
+        "text": {
+          "en": "Online and offline cultural programmes including Onam celebrations and New Year programmes."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Educational, health and awareness seminars on yoga, health and medicine."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Hosted WMC Europe Region conference at Stoke-on-Trent, UK, 2-4 May 2025, with cultural events, meetings and awards."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Dr Jimmy Lonappan Moyalan coordinated international health and medical forum activities with the province and region."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Women's Forum, Youth Forum and other forums active (no office bearers named)."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 49.65, "y": 23.41 },
+    "homePin": { "x": 49.65, "y": 23.41 }
+  },
+  {
+    "slug": "uk-north-west",
+    "name": { "en": "UK North West Province" },
+    "short": { "en": "UK North West" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "United Kingdom" },
+    "status": "Active",
+    "aliases": ["uk", "manchester", "liverpool", "preston", "northwest uk"],
+    "activities": [
+      {
+        "text": {
+          "en": "Organised Onam, Christmas, Vishu, Easter and New Year celebrations with cultural performances and community feasts."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Held regular online and offline meetings for event planning and administration."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Participated in local associations' events and supported social and charitable initiatives."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 49.39, "y": 22.61 },
+    "homePin": { "x": 49.39, "y": 22.61 }
+  },
+  {
+    "slug": "belfast",
+    "name": { "en": "Belfast Province" },
+    "short": { "en": "Belfast" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "United Kingdom" },
+    "status": "Active",
+    "aliases": ["uk", "northern ireland"],
+    "activities": [
+      {
+        "text": {
+          "en": "Inaugural meeting February 2025, Belfast City Centre Auditorium, with Jolly Thadathil, Gregory, Jose Kumpiluvelil, Mercy Thadathil and Raju Kunnakkattu's Ireland team; office bearers elected."
+        },
+        "attribution": "Pradeep Joseph, President, WMC Belfast Province, Northern Ireland"
+      },
+      {
+        "text": {
+          "en": "Province officially inaugurated by Jolly M Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music)."
+        },
+        "attribution": "Pradeep Joseph, President, WMC Belfast Province, Northern Ireland"
+      },
+      {
+        "text": { "en": "Onam celebrations scheduled for 5 September (year not stated)." },
+        "attribution": "Pradeep Joseph, President, WMC Belfast Province, Northern Ireland"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 48.62, "y": 22.12 },
+    "homePin": { "x": 48.62, "y": 22.12 }
+  },
+  {
+    "slug": "ireland",
+    "name": { "en": "Ireland Province" },
+    "short": { "en": "Ireland" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "Ireland" },
+    "status": "Active",
+    "aliases": ["dublin", "galway", "limerick"],
+    "activities": [
+      {
+        "text": {
+          "en": "General body elected office bearers for 2024-26 plus 25 executive committee members (province formed 24 August 2009)."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      },
+      {
+        "text": {
+          "en": "Onam 2024 on 21 September 2024 at St. Lorcan's School Hall, Parmerstown, Dublin, with Onam Sadhya and cultural programmes."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      },
+      {
+        "text": {
+          "en": "Kerala Piravi gathering on 2 November 2024 at youth secretary Jijo Peedikamala's house."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      },
+      {
+        "text": {
+          "en": "Women's Forum Kerala Piravi celebration on 9 November 2024 at St. Lorcan's School Hall, Dublin, with cultural programmes and dinner."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      },
+      {
+        "text": {
+          "en": "10 Ireland office bearers attended Belfast Province formation meeting, February 2025, Belfast City Hall, with Jolly Thadathil and other leaders."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      },
+      {
+        "text": {
+          "en": "Raju Kunnakattu, Shybu Joseph and Elsy Raju attended the Europe Region Biennial Conference in Stoke-on-Trent, UK."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      },
+      {
+        "text": {
+          "en": "Initiated declaration of Cork unit as independent province, 1 November 2025, Cork GAA Club; addressed by Raju Kunnnakattu, Roy Mathew, Biju Edekunnath, Mathew Kuriakose."
+        },
+        "attribution": "Roy Mathew Perayil, Secretary, WMC Ireland Province (Dublin, 2026/06/24)"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 48.19, "y": 22.98 },
+    "homePin": { "x": 48.19, "y": 22.98 }
+  },
+  {
+    "slug": "cork-ireland",
+    "name": { "en": "Cork Ireland Province" },
+    "short": { "en": "Cork Ireland" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "Ireland" },
+    "status": "Active",
+    "aliases": ["munster", "cork"],
+    "activities": [
+      {
+        "text": {
+          "en": "Cork officially recognised as a WMC Province in 2025; guided by 23 Executive Members plus a seven-member committee."
+        },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      },
+      {
+        "text": {
+          "en": "Organised Onam celebrations with cultural performances, Onam games and competitions."
+        },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      },
+      {
+        "text": {
+          "en": "Wonder Glow Christmas Celebrations 2024, jointly organised with other Cork community organisations."
+        },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      },
+      {
+        "text": { "en": "Observed Air India Kanishka Tragedy Remembrance Day." },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      },
+      {
+        "text": {
+          "en": "Raised and distributed charity funds and gave financial assistance to community members and deserving causes."
+        },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      },
+      {
+        "text": {
+          "en": "Kerala Piravi celebrations 2025 with cultural performances and traditional presentations."
+        },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      },
+      {
+        "text": { "en": "Kids Colouring Competition recognising and rewarding young talent." },
+        "attribution": "Secretary, WMC Cork Province (name not given)"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 47.98, "y": 23.79 },
+    "homePin": { "x": 47.98, "y": 23.79 }
+  },
+  {
+    "slug": "sussex",
+    "name": { "en": "Sussex Province" },
+    "short": { "en": "Sussex" },
+    "regionSlug": "europe",
+    "councilId": null,
+    "country": { "en": "United Kingdom" },
+    "status": "Active",
+    "aliases": ["brighton", "crawley", "east sussex", "west sussex"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": null,
+    "homePin": { "x": 49.93, "y": 24.41 }
+  },
+  {
+    "slug": "abu-dhabi",
+    "name": { "en": "Abu Dhabi Province" },
+    "short": { "en": "Abu Dhabi" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae", "al ain"],
+    "activities": [
+      {
+        "text": {
+          "en": "20 February 2024: general body at Siscom College elected 2024-26 office bearers; over 50 members attended."
+        },
+        "attribution": "A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block"
+      },
+      {
+        "text": {
+          "en": "2024: Iftar meet, Onam and Christmas-New Year celebrations organised by the province."
+        },
+        "attribution": "A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block"
+      },
+      {
+        "text": {
+          "en": "Participated in Middle East Mazhavillu 2024 and Mazhavillu 2025 competitions, winning several prizes."
+        },
+        "attribution": "A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block"
+      },
+      {
+        "text": {
+          "en": "Members took part in World Health Organisation-linked programmes, Women's Day, Environment Day, Women's Forum awareness campaign and Youth Forum sports meet."
+        },
+        "attribution": "A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block"
+      },
+      {
+        "text": {
+          "en": "August 2024: members actively attended the 14th Biennial Global Conference in Thiruvananthapuram."
+        },
+        "attribution": "A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block"
+      },
+      {
+        "text": {
+          "en": "Preparations begun to attend the 15th Biennial Conference in America, August 2026."
+        },
+        "attribution": "A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": "2026-02-27",
+    "networkPin": { "x": 64.49, "y": 41.53 },
+    "homePin": { "x": 64.49, "y": 41.53 }
+  },
+  {
+    "slug": "dubai",
+    "name": { "en": "Dubai Province", "ml": "ദുബായ് പ്രവിശ്യ" },
+    "short": { "en": "Dubai" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae"],
+    "activities": [
+      {
+        "text": {
+          "en": "25 June 2023: general body elected the new governing committee (report covers 2023-2025)."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Ponnonam 2023, Ponnonam 2024 and Thiruvathira Nilavu 2025 organised." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Breast Cancer Awareness Program, Iftar meets and family gatherings held; Women's Forum Desert Camp and X'mas 2024 (photos)."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Karunya Bhavanam: 'Snehaveedu' house built and handed over at Nemmara, Palakkad."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Youth Forum donated over 60 kits for Iftar kit distribution." },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Many prizes won at Mazhavillu 2023, 2024 and 2025." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Over 28 delegates from Dubai attended the 14th Biennial Global Conference, Thiruvananthapuram."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Report dedicated to late member Sri Ujay, who died 21 January 2025." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Members holding wider posts: TN Krishnakumar, Shine Chandrasenan, Baiju KS, Ganesh Naik, Unnikrishnan, Shalini Binoy, Sooraj Lal."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 64.71, "y": 41.07 },
+    "homePin": { "x": 64.71, "y": 41.07 }
+  },
+  {
+    "slug": "sharjah",
+    "name": { "en": "Sharjah Province" },
+    "short": { "en": "Sharjah" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae"],
+    "activities": [
+      {
+        "text": {
+          "en": "22 December 2024: Ms. Jeeja Kishan became the first woman Province President in WMC."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "25 May 2025: Snehavandhanam 2025 Province Day, 65 members; Lifetime Achievement honour to Global President; 22 students supported; 50 saplings distributed."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Self-reliance model met programme, student support and full-year operational expenses; member ID badges introduced."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Women's Forum: candle/soap-making training 13 Oct 2024; Barbecue Day Out 9 Feb 2025; wellness and ergonomics session 13 Jul 2025."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Youth: Yoga Day 21 Jun 2025; Iftar kits 19 Mar 2025; Chendamelam at Onam 5 Oct 2025; recycling drive 22 Dec 2025 (60 kg)."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Onam, Diwali, Eid 2024-2025 celebrated; carol competitions led to 2nd place at Pratheeksha 2025 Global."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Mazhavil Middle East: four consecutive group dance titles plus wins in payasam making and cake decoration."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "World Environment Day 2026 sapling review; Green Champions recognised; financial awareness session by Nikhil Gopalakrishnan."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Karunya Bhavanam house key handover by CM Pinarayi Vijayan." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Members in global roles: Kumari Krishnakiran Kishan (Global Youth Forum President); Ms. Riya Bijith (Global Education Forum General Secretary)."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 64.73, "y": 40.97 },
+    "homePin": { "x": 64.73, "y": 40.97 }
+  },
+  {
+    "slug": "ajman",
+    "name": { "en": "Ajman Province" },
+    "short": { "en": "Ajman" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae"],
+    "activities": [
+      {
+        "text": {
+          "en": "92 active members; 27 Executive Council meetings and 6 CPST strategic planning sessions held."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Karunya Bhavanam: Rs. 10 lakh home handed over to Mr. Shinu (Ranni) on 19 January 2025; keys by CM Pinarayi Vijayan."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Mrs. Bhava Rachel won Best Cover Page Design Award at WMC Global Conference (2024)."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Second place globally at Global Carol Fest - Pratheeksha 2025." },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Launched the first WMC Short Film Festival during Mayooram Fest 2025." },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Multiple prizes at Mazhavillu 2025 cultural competitions." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "About 50-member delegation at the 2026 Middle East Regional Biennial Conference."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Charity, Onam, wellness, picnics, Iftar Meet, Spring Gathering and Thailand Delegation outreach conducted."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "CBSE Grade 10 awards (18 April 2026): Deepthi Bijoy, Almik Praphul, Alan Sunny Panackal, Aksa Anna Prince."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "CBSE Grade 12 awards (13 May 2026): Anugraha David, Rachel Rajesh, Jefin John Wilson."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 64.75, "y": 40.94 },
+    "homePin": { "x": 64.75, "y": 40.94 }
+  },
+  {
+    "slug": "umm-al-quwain",
+    "name": { "en": "Umm Al Quwain Province" },
+    "short": { "en": "Umm Al Quwain" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae"],
+    "activities": [
+      {
+        "text": {
+          "en": "Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary)."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Committee for Mazhavillu Season 5 set at first EC; held at Dubai Study World Campus, Academic City; UAQ won drama, folk song, cinematic dance prizes."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Maximum members attended WMC Global Conference in Thiruvananthapuram." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "With ME Youth Wing, distributed one month's food and grocery kits to desert shepherds during Ramadan."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Members took part in Mazhavillu Season 6 and in the global Pratheeksha online programme on Zoom."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Joined Global Women's Forum financial aid to Sabarmathi special needs school, Haripad, handed over via Ramesh Chennithala."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Karunya Bhavanam: Rs 10 lakh house for Sri James, Kalayapuram village, Kollam; keys by CM Pinarayi Vijayan at Global Conference."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 64.77, "y": 40.84 },
+    "homePin": { "x": 64.77, "y": 40.84 }
+  },
+  {
+    "slug": "fujairah",
+    "name": { "en": "Fujairah Province" },
+    "short": { "en": "Fujairah" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae"],
+    "activities": [
+      {
+        "text": {
+          "en": "5 January 2024: sewing machine distribution at YMCA Hall, Kozhenchery, Kerala, for disadvantaged families."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Women's Forum supported the Mushroom Cultivation Project 2024 for women's income generation."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Karunya Bhavanam 2024: financial aid for a house for Mrs. Parvathy, Thenkara Grama Panchayath, Manaladi, Palakkad; keys by CM Pinarayi Vijayan."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Members joined Fujairah Marathon, Keralotsavam Fujairah and Onam celebrations in 2024 and 2025."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Recognition ceremony for writer and member P.V. Rajesh." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Iftar Gathering 2024 and community interaction session (15 March 2024); general body and EC meetings held."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Food stalls at ISC and Eminence events; awareness session 'How a Will Can Be Beneficial'."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 64.98, "y": 41.13 },
+    "homePin": { "x": 64.98, "y": 41.13 }
+  },
+  {
+    "slug": "ras-al-khaimah",
+    "name": { "en": "Ras Al Khaimah Province" },
+    "short": { "en": "Ras Al Khaimah" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["uae", "rak"],
+    "activities": [
+      {
+        "text": { "en": "WMC RAK Province inaugurated 8 June 2025, adding around 120 families." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Mazhavill 2025 (Middle East): first prizes in drawing, cake decoration and Sreeman/Sreemathi; second prize Sreeman/Sreemathi."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Mazhavill 2025: drama second prize, Best Actress, Best Supporting Actor and Actress awards, Nadan Pattu second, group dance third."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Pratheeksha 2025 (WMC Global): Christmas Carol first prize, TikTok first and second prizes."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 64.84, "y": 40.68 },
+    "homePin": { "x": 64.84, "y": 40.68 }
+  },
+  {
+    "slug": "al-ain",
+    "name": { "en": "Al Ain Province" },
+    "short": { "en": "Al Ain" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
+    "status": "Active",
+    "aliases": ["al ain", "alain", "abu dhabi emirate", "uae"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": null,
+    "homePin": { "x": 64.86, "y": 41.72 }
+  },
+  {
+    "slug": "bahrain",
+    "name": { "en": "Bahrain Province" },
+    "short": { "en": "Bahrain" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "Bahrain" },
+    "status": "Active",
+    "aliases": ["manama"],
+    "activities": [
+      {
+        "text": {
+          "en": "Charity Drive 2024: food supplies to 50 low-income women, about two weeks' household support."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Coffee painting workshop, yoga workshop and Art Workshop 2025 conducted."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Naalam Fusion Show showcasing Kerala traditional art forms and costumes."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Second Prize in Pookkalam Competition organised by the Indian Club." },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Patriotic dance album released for India's Republic Day." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "International Women's Day: honoured the Sisters Network; Women's Day Charity Drive 2025 for women in need."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Onam celebration (Onanilavu) and executive committee fellowship outings held."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Helped facilitate chartered flights with community organisations during the recent regional travel crisis."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 63.42, "y": 40.41 },
+    "homePin": { "x": 63.42, "y": 40.41 }
+  },
+  {
+    "slug": "riyadh",
+    "name": { "en": "Riyadh Province" },
+    "short": { "en": "Riyadh" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
+    "status": "Active",
+    "aliases": ["ksa"],
+    "activities": [
+      {
+        "text": {
+          "en": "2024-2026 committee came into force on 8 March 2024 with a 24-member Executive Committee."
+        },
+        "attribution": "Jayakumar Balakrishnan (ജയകുമാർ ബാലകൃഷ്ണൻ), General Secretary, WMC Riyadh Province"
+      },
+      {
+        "text": {
+          "en": "52 members (29 family, 23 individual), including an active team from Al Kharj; 19 new members joined."
+        },
+        "attribution": "Jayakumar Balakrishnan (ജയകുമാർ ബാലകൃഷ്ണൻ), General Secretary, WMC Riyadh Province"
+      },
+      {
+        "text": {
+          "en": "Celebrated Onam, Vishu, Christmas, New Year, Eid and Women's Day; monthly family gatherings with children's talent programmes."
+        },
+        "attribution": "Jayakumar Balakrishnan (ജയകുമാർ ബാലകൃഷ്ണൻ), General Secretary, WMC Riyadh Province"
+      },
+      {
+        "text": {
+          "en": "Pre-Summer Bang-2025 held 3 July 2025 at Cherries Restaurant (poster photo)."
+        },
+        "attribution": "Jayakumar Balakrishnan (ജയകുമാർ ബാലകൃഷ്ണൻ), General Secretary, WMC Riyadh Province"
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 62.43, "y": 41.4 },
+    "homePin": { "x": 62.43, "y": 41.4 }
+  },
+  {
+    "slug": "jeddah",
+    "name": { "en": "Jeddah Province" },
+    "short": { "en": "Jeddah" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
+    "status": "Active",
+    "aliases": ["ksa", "makkah", "mecca"],
+    "activities": [
+      {
+        "text": { "en": "Jeddah Province (chapter) officially began functioning on 1 March 2024." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "2024: about Rs 40,000 collected from members for the release fund of Kozhikode native Abdul Rahim, on death row in Saudi Arabia."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "28 June 2024: virtual health awareness programme 'Truth About Covid Vaccine' led by WMC Jeddah Medical Wing."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "First family gathering held at a villa in Jeddah with dances, songs, live orchestra, prizes and food."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 60.51, "y": 43.49 },
+    "homePin": { "x": 60.51, "y": 43.49 }
+  },
+  {
+    "slug": "oman",
+    "name": { "en": "Oman Province" },
+    "short": { "en": "Oman" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "Oman" },
+    "status": "Active",
+    "aliases": ["muscat", "salalah", "sohar"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 65.59, "y": 42.12 },
+    "homePin": { "x": 65.59, "y": 42.12 }
+  },
+  {
+    "slug": "dammam",
+    "name": { "en": "Dammam Province" },
+    "short": { "en": "Dammam" },
+    "regionSlug": "middle-east",
+    "councilId": null,
+    "country": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
+    "status": "Active",
+    "aliases": ["ksa", "khobar", "al khobar", "dhahran"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 63.28, "y": 40.28 },
+    "homePin": { "x": 63.28, "y": 40.28 }
+  },
+  {
+    "slug": "south-kerala",
+    "name": { "en": "South Kerala Province" },
+    "short": { "en": "South Kerala" },
+    "regionSlug": "india",
+    "councilId": "kerala-council",
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["kerala", "thiruvananthapuram", "trivandrum", "kollam", "pathanamthitta"],
+    "activities": [
+      {
+        "text": {
+          "en": "Province covers Thiruvananthapuram, Kollam and Pathanamthitta districts; Kerala reorganised from one province into four after 2013."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Built a house for a poor family centred at Adoor with social worker M.S. Sunil and overseas WMC members."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Another house built at Kozhikode under leadership of a province in America."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "House construction project completed at Mothiravayal, Ranni with support of global leadership."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Community wedding organised in Pathanamthitta led by the Philadelphia Province (America)."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Active units: Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta; also education, health, poverty-alleviation and volunteer work."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 71.01, "y": 51.84 },
+    "homePin": { "x": 71.01, "y": 51.84 }
+  },
+  {
+    "slug": "central-kerala",
+    "name": { "en": "Central Kerala Province" },
+    "short": { "en": "Central Kerala" },
+    "regionSlug": "india",
+    "councilId": "kerala-council",
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["kerala", "kochi", "ernakulam", "kottayam", "alappuzha", "idukki"],
+    "activities": [
+      {
+        "text": { "en": "Province covers Alappuzha, Ernakulam, Kottayam and Idukki districts." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Distributed food kits to economically weak families and study materials to students."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Hosted/arranged facilities for Kerala Council and India Region meetings, conferences and consultations, especially programmes centred on Ernakulam."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Formed new units at Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam and Alappuzha."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Future plans: more units, charity work, membership growth, youth and women participation, education, health, environmental protection."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 70.82, "y": 51 },
+    "homePin": { "x": 70.82, "y": 51 }
+  },
+  {
+    "slug": "north-central-kerala",
+    "name": { "en": "North Central Kerala Province" },
+    "short": { "en": "North Central Kerala" },
+    "regionSlug": "india",
+    "councilId": "kerala-council",
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["kerala", "thrissur", "palakkad", "north central"],
+    "activities": [
+      {
+        "text": {
+          "en": "Social, cultural and charity programmes: child welfare, aid to families in hardship, social awareness and public service projects."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Arranged facilities for Kerala Council meetings and consultation conferences held centred on Thrissur."
+        },
+        "attribution": null
+      },
+      {
+        "text": { "en": "Palakkad unit led by Dr. Rajamani made notable organisational progress." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Malappuram unit led by Ravi Thelath active in service and membership activities."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Chairman K. Nandakumar led welfare schemes and centres for elderly protection."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Future: expand to panchayat level, new units, two-year plan for health, education, culture, youth and women empowerment."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 70.78, "y": 50.48 },
+    "homePin": { "x": 70.78, "y": 50.48 }
+  },
+  {
+    "slug": "north-kerala",
+    "name": { "en": "North Kerala Province" },
+    "short": { "en": "North Kerala" },
+    "regionSlug": "india",
+    "councilId": "kerala-council",
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["kerala", "kozhikode", "calicut", "kannur", "kasaragod", "wayanad", "malappuram"],
+    "activities": [
+      {
+        "text": { "en": "Province covers Kozhikode, Wayanad, Kannur and Kasaragod districts." },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Leadership camps and study classes centred in Wayanad with participation of global leaders and office bearers from other provinces."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Regular online and offline meetings coordinating activities across the four districts."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Formed/strengthened units at Kasaragod, Kanhangad, Taliparamba, Wayanad and Kozhikode."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Charity work, awareness programmes, cultural meets and social interventions."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Future: units down to panchayat level, more youth and women members, education and cultural projects."
+        },
+        "attribution": null
+      }
+    ],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 70.64, "y": 49.82 },
+    "homePin": { "x": 70.64, "y": 49.82 }
+  },
+  {
+    "slug": "delhi",
+    "name": { "en": "Delhi Province" },
+    "short": { "en": "Delhi" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["new delhi", "ncr", "noida", "gurgaon", "gurugram"],
+    "activities": [],
+    "formedIn2026": true,
+    "electedOn": null,
+    "networkPin": { "x": 70.34, "y": 38.84 },
+    "homePin": { "x": 70.34, "y": 38.84 }
+  },
+  {
+    "slug": "bangalore",
+    "name": { "en": "Bangalore Province" },
+    "short": { "en": "Bangalore" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["bengaluru", "karnataka"],
+    "activities": [],
+    "formedIn2026": true,
+    "electedOn": null,
+    "networkPin": { "x": 71.11, "y": 49.04 },
+    "homePin": { "x": 71.11, "y": 49.04 }
+  },
+  {
+    "slug": "mumbai",
+    "name": { "en": "Mumbai Province" },
+    "short": { "en": "Mumbai" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["bombay", "maharashtra", "thane", "navi mumbai"],
+    "activities": [],
+    "formedIn2026": true,
+    "electedOn": null,
+    "networkPin": { "x": 69.64, "y": 45.06 },
+    "homePin": { "x": 69.64, "y": 45.06 }
+  },
+  {
+    "slug": "mysuru",
+    "name": { "en": "Mysuru Province" },
+    "short": { "en": "Mysuru" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["mysuru", "karnataka", "mysore"],
+    "activities": [],
+    "formedIn2026": true,
+    "electedOn": null,
+    "networkPin": { "x": 70.85, "y": 49.5 },
+    "homePin": { "x": 70.85, "y": 49.5 }
+  },
+  {
+    "slug": "coimbatore",
+    "name": { "en": "Coimbatore Province" },
+    "short": { "en": "Coimbatore" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["coimbatore", "tiruppur", "tamil nadu"],
+    "activities": [],
+    "formedIn2026": true,
+    "electedOn": null,
+    "networkPin": { "x": 70.98, "y": 50.33 },
+    "homePin": { "x": 70.98, "y": 50.33 }
+  },
+  {
+    "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "name": { "en": "Dadra and Nagar Haveli & Daman and Diu Province" },
+    "short": { "en": "Dadra and Nagar Haveli & Daman and Diu" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["silvassa", "daman", "diu", "dadra", "nagar haveli", "daddar"],
+    "activities": [],
+    "formedIn2026": true,
+    "electedOn": null,
+    "networkPin": { "x": 69.63, "y": 44.3 },
+    "homePin": { "x": 69.63, "y": 44.3 }
+  },
+  {
+    "slug": "pollachi",
+    "name": { "en": "Pollachi Province" },
+    "short": { "en": "Pollachi" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["tamil nadu", "coimbatore"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": { "x": 71, "y": 50.54 },
+    "homePin": { "x": 71, "y": 50.54 }
+  },
+  {
+    "slug": "pune",
+    "name": { "en": "Pune Province" },
+    "short": { "en": "Pune" },
+    "regionSlug": "india",
+    "councilId": null,
+    "country": { "en": "India", "ml": "ഇന്ത്യ" },
+    "status": "Active",
+    "aliases": ["pune", "pimpri", "chinchwad", "maharashtra"],
+    "activities": [],
+    "formedIn2026": false,
+    "electedOn": null,
+    "networkPin": null,
+    "homePin": { "x": 69.92, "y": 45.44 }
+  }
+]

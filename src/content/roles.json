@@ -1,0 +1,5245 @@
+[
+  {
+    "id": "global-council-2026-28-1",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "john-mathai",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": { "en": "Middle East – Sharjah", "ml": "മിഡിൽ ഈസ്റ്റ് – ഷാർജ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-2",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "jolly-thadathil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-3",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "christopher-varghese",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-4",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "johnson-thalachelloor",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": { "en": "America", "ml": "അമേരിക്ക" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-5",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "jimmy-lonappan-moyalan",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": { "en": "Europe – London, UK", "ml": "യൂറോപ്പ് – ലണ്ടൻ, യു.കെ." },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-6",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "jero-varghese",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-7",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "lalitha-mathew",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": { "en": "India – Central Kerala", "ml": "ഇന്ത്യ – മധ്യ കേരളം" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-8",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "gregory-medayil",
+    "position": {
+      "en": "Vice President – Administration",
+      "ml": "വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ"
+    },
+    "place": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-9",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "rajesh-pillai",
+    "position": { "en": "Vice President – Organisation", "ml": "വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-10",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "p-b-boss",
+    "position": { "en": "Vice President – Organisation", "ml": "വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ" },
+    "place": { "en": "India", "ml": "ഇന്ത്യ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-11",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "smitha-sony",
+    "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
+    "place": { "en": "America", "ml": "അമേരിക്ക" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-12",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "sam-mannikarottu",
+    "position": { "en": "Associate Treasurer", "ml": "അസോസിയേറ്റ് ട്രഷറർ" },
+    "place": { "en": "America – New York", "ml": "അമേരിക്ക – ന്യൂയോർക്ക്" },
+    "period": null
+  },
+  {
+    "id": "global-council-2026-28-13",
+    "bodyId": "global-council",
+    "termId": "2026-28",
+    "personId": "sasikumar-nair",
+    "position": { "en": "Auditor", "ml": "ഓഡിറ്റർ" },
+    "place": { "en": "India – South Kerala", "ml": "ഇന്ത്യ – ദക്ഷിണ കേരളം" },
+    "period": null
+  },
+  {
+    "id": "forum-women-2026-28-1",
+    "bodyId": "forum-women",
+    "termId": "2026-28",
+    "personId": "sindhu-harikrishnan",
+    "position": { "en": "Women's Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "forum-women-2026-28-2",
+    "bodyId": "forum-women",
+    "termId": "2026-28",
+    "personId": "salini-binoy",
+    "position": { "en": "Women's Forum Secretary", "ml": "വനിതാ ഫോറം സെക്രട്ടറി" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "forum-youth-2026-28-1",
+    "bodyId": "forum-youth",
+    "termId": "2026-28",
+    "personId": "krishnakiran-kishan",
+    "position": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+    "place": { "en": "Middle East – Sharjah", "ml": "മിഡിൽ ഈസ്റ്റ് – ഷാർജ" },
+    "period": null
+  },
+  {
+    "id": "forum-youth-2026-28-2",
+    "bodyId": "forum-youth",
+    "termId": "2026-28",
+    "personId": "jithin-aravindakshan",
+    "position": { "en": "Youth Forum Secretary", "ml": "യൂത്ത് ഫോറം സെക്രട്ടറി" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-1",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "gopala-pillai",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": { "en": "America – North Texas", "ml": "അമേരിക്ക – നോർത്ത് ടെക്സസ്" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-2",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "john-mathai",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Middle East – Sharjah", "ml": "മിഡിൽ ഈസ്റ്റ് – ഷാർജ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-3",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "christopher-varghese",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-4",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "sasikumar-nair",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": { "en": "India – South Kerala", "ml": "ഇന്ത്യ – ദക്ഷിണ കേരളം" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-5",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "mercy-thadathil",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-6",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "joseph-gregory-medayil",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-7",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "george-k-john",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": { "en": "America – New York", "ml": "അമേരിക്ക – ന്യൂയോർക്ക്" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-8",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "pinto-kannampally",
+    "position": { "en": "Vice President – Admin", "ml": "വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ" },
+    "place": { "en": "America – South Jersey", "ml": "അമേരിക്ക – സൗത്ത് ജഴ്‌സി" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-9",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "thomas-arambankudy",
+    "position": { "en": "Vice President – Org", "ml": "വൈസ് പ്രസിഡന്റ് – ഓർഗ്." },
+    "place": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-10",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "rajesh-pillai",
+    "position": { "en": "Vice President – Org", "ml": "വൈസ് പ്രസിഡന്റ് – ഓർഗ്." },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-11",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "sindhu-harikrishnan",
+    "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-2024-26-12",
+    "bodyId": "global-council",
+    "termId": "2024-26",
+    "personId": "babu-thangalathil",
+    "position": { "en": "Associate Treasurer", "ml": "അസോസിയേറ്റ് ട്രഷറർ" },
+    "place": { "en": "Middle East – Bahrain", "ml": "മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ" },
+    "period": null
+  },
+  {
+    "id": "election-commission-2024-26-1",
+    "bodyId": "election-commission",
+    "termId": "2024-26",
+    "personId": "philip-thomas",
+    "position": { "en": "Chief NEC", "ml": "ചീഫ് NEC" },
+    "place": { "en": "America – Dallas" },
+    "period": null
+  },
+  {
+    "id": "advisory-board-2024-26-1",
+    "bodyId": "advisory-board",
+    "termId": "2024-26",
+    "personId": "james-john",
+    "position": { "en": "Global Advisory Board Chairman" },
+    "place": { "en": "Middle East – Bahrain", "ml": "മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ" },
+    "period": null
+  },
+  {
+    "id": "forum-women-2024-26-1",
+    "bodyId": "forum-women",
+    "termId": "2024-26",
+    "personId": "lalitha-mathew",
+    "position": { "en": "Women’s Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+    "place": { "en": "India – Central Kerala", "ml": "ഇന്ത്യ – മധ്യ കേരളം" },
+    "period": null
+  },
+  {
+    "id": "forum-youth-2024-26-1",
+    "bodyId": "forum-youth",
+    "termId": "2024-26",
+    "personId": "krishnakiran-kishan",
+    "position": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+    "place": { "en": "Middle East – Sharjah", "ml": "മിഡിൽ ഈസ്റ്റ് – ഷാർജ" },
+    "period": null
+  },
+  {
+    "id": "forum-youth-2024-26-2",
+    "bodyId": "forum-youth",
+    "termId": "2024-26",
+    "personId": "jithin-aravindakshan",
+    "position": { "en": "Youth Forum Secretary", "ml": "യൂത്ത് ഫോറം സെക്രട്ടറി" },
+    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-1",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "t-n-seshan-ias",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Chennai" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-2",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "babu-paul",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Kerala" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-3",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "padmavibhushan-dr-e-c-g-sudarshan",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Texas" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-4",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "lekha-sreenivasan",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Trivandrum" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-5",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "andrew-pappachen",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-6",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "soman-baby",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Bahrain" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-7",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "jolly-thadathil",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Germany" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-8",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "ibrahim-haji",
+    "position": { "en": "Global Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "global-council-past-9",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "vijayalekshmy",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Kerala" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-10",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "gopala-pillai",
+    "position": { "en": "Global Chairperson" },
+    "place": { "en": "Dallas / North Texas", "ml": "ഡാളസ് / നോർത്ത് ടെക്സസ്" },
+    "period": { "en": "2024–2026" }
+  },
+  {
+    "id": "global-council-past-11",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "k-p-p-nambiar",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Bangalore" },
+    "period": { "en": "First Global President, 1995", "ml": "ആദ്യ ഗ്ലോബൽ പ്രസിഡന്റ്, 1995" }
+  },
+  {
+    "id": "global-council-past-12",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "andrew-pappachen",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-13",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "gopala-pillai",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Dallas" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-14",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "jolly-thadathil",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Germany" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-15",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "jacob-mathew",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Germany" },
+    "period": null
+  },
+  {
+    "id": "global-council-past-16",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "john-mathai",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Sharjah" },
+    "period": { "en": "2024–2026" }
+  },
+  {
+    "id": "dallas-2026-committee-past-1",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "gopala-pillai",
+    "position": { "en": "Global & Conference Chairman", "ml": "ഗ്ലോബൽ & സമ്മേളന ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-2",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "john-mathai",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-3",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "christopher-varghese",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-4",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "sasikumar-nair",
+    "position": { "en": "Global Treasurer", "ml": "ഗ്ലോബൽ ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-5",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "johnson-thalachelloor",
+    "position": { "en": "Conference General Convener", "ml": "സമ്മേളന ജനറൽ കൺവീനർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-6",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "ninan-mathai",
+    "position": {
+      "en": "Co-Convener & Sponsorship Committee Coordinator",
+      "ml": "കോ-കൺവീനർ & സ്പോൺസർഷിപ്പ് കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-7",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "jolly-m-padayattil",
+    "position": { "en": "Co-Convener" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-8",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "babu-thanglathil",
+    "position": { "en": "Co-Convener" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-9",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "sam-mannikarottu",
+    "position": {
+      "en": "Co-Convener & Souvenir Committee Coordinator",
+      "ml": "കോ-കൺവീനർ & സുവനീർ കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-10",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "m-g-sreejith",
+    "position": {
+      "en": "Co-Convener & Program Committee Coordinator",
+      "ml": "കോ-കൺവീനർ & പ്രോഗ്രാം കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-11",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "anish-james",
+    "position": { "en": "Co-Convener" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-12",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "ancy-thalachalloor",
+    "position": {
+      "en": "Cultural Committee Coordinator",
+      "ml": "സാംസ്കാരിക കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-13",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "mercy-thadathil",
+    "position": {
+      "en": "Souvenir Committee Co-Coordinator",
+      "ml": "സുവനീർ കമ്മിറ്റി സഹ കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-14",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "aji-panicker",
+    "position": {
+      "en": "Cultural Committee Co-Coordinator",
+      "ml": "സാംസ്കാരിക കമ്മിറ്റി സഹ കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-15",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "ambily-liza-tom",
+    "position": {
+      "en": "Reception Committee Coordinator",
+      "ml": "സ്വീകരണ കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-16",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "sony-kannottuthara",
+    "position": {
+      "en": "Registration Committee Coordinator",
+      "ml": "രജിസ്ട്രേഷൻ കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-17",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "smitha-sony",
+    "position": {
+      "en": "Program Committee Co-Coordinator",
+      "ml": "പ്രോഗ്രാം കമ്മിറ്റി സഹ കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-18",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "santha-pillai",
+    "position": {
+      "en": "Reception Committee Co-Coordinator",
+      "ml": "സ്വീകരണ കമ്മിറ്റി സഹ കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-19",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "suku-varghese",
+    "position": {
+      "en": "Sponsorship Committee Co-Coordinator",
+      "ml": "സ്പോൺസർഷിപ്പ് കമ്മിറ്റി സഹ കോ-ഓർഡിനേറ്റർ"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-20",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "sam-mannikarottu",
+    "position": { "en": "Souvenir Chief Editor", "ml": "സുവനീർ ചീഫ് എഡിറ്റർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-21",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "mercy-thadathil",
+    "position": { "en": "Souvenir Associate Editor", "ml": "സുവനീർ അസോസിയേറ്റ് എഡിറ്റർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-22",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": "smitha-sony",
+    "position": { "en": "Souvenir Editorial Member", "ml": "സുവനീർ എഡിറ്റോറിയൽ അംഗം" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "dallas-2026-committee-past-23",
+    "bodyId": "dallas-2026-committee",
+    "termId": null,
+    "personId": null,
+    "position": {
+      "en": "Host Committee General Secretary, Treasurer, Hospitality/Venue",
+      "ml": "ആതിഥേയ സമിതി ജനറൽ സെക്രട്ടറി, ട്രഷറർ, ആതിഥ്യം/വേദി"
+    },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "election-commission-2026-28-1",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": "james-john",
+    "position": { "en": "Chief NEC", "ml": "ചീഫ് NEC" },
+    "place": null,
+    "period": null,
+    "note": null
+  },
+  {
+    "id": "election-commission-2026-28-2",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Regional member", "ml": "മേഖലാ അംഗം" },
+    "place": { "en": "America", "ml": "അമേരിക്ക" },
+    "period": null
+  },
+  {
+    "id": "election-commission-2026-28-3",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Regional member", "ml": "മേഖലാ അംഗം" },
+    "place": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "period": null
+  },
+  {
+    "id": "election-commission-2026-28-4",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Regional member", "ml": "മേഖലാ അംഗം" },
+    "place": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
+    "period": null
+  },
+  {
+    "id": "election-commission-2026-28-5",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Regional member", "ml": "മേഖലാ അംഗം" },
+    "place": { "en": "India", "ml": "ഇന്ത്യ" },
+    "period": null
+  },
+  {
+    "id": "election-commission-2026-28-6",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Regional member", "ml": "മേഖലാ അംഗം" },
+    "place": { "en": "Far East & Australia", "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ" },
+    "period": null
+  },
+  {
+    "id": "election-commission-2026-28-7",
+    "bodyId": "election-commission",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Regional member", "ml": "മേഖലാ അംഗം" },
+    "place": { "en": "Africa", "ml": "ആഫ്രിക്ക" },
+    "period": null
+  },
+  {
+    "id": "advisory-board-2026-28-1",
+    "bodyId": "advisory-board",
+    "termId": "2026-28",
+    "personId": "gopala-pillai",
+    "position": { "en": "Chairman, Advisory Board", "ml": "ചെയർമാൻ, ഉപദേശക സമിതി" },
+    "place": { "en": "America", "ml": "അമേരിക്ക" },
+    "period": null,
+    "note": null
+  },
+  {
+    "id": "advisory-board-past-1",
+    "bodyId": "advisory-board",
+    "termId": null,
+    "personId": "jolly-thadathil",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2026-28-1",
+    "bodyId": "region-america",
+    "termId": "2026-28",
+    "personId": "johny-kunnumpuram",
+    "position": { "en": "Region Chairman" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2026-28-2",
+    "bodyId": "region-america",
+    "termId": "2026-28",
+    "personId": "pinto-kannampally",
+    "position": { "en": "Region President" },
+    "place": { "en": "South Jersey Province" },
+    "period": null
+  },
+  {
+    "id": "region-america-2026-28-3",
+    "bodyId": "region-america",
+    "termId": "2026-28",
+    "personId": "anish-james",
+    "position": { "en": "Region Secretary" },
+    "place": { "en": "South Jersey Province" },
+    "period": null
+  },
+  {
+    "id": "region-america-2026-28-4",
+    "bodyId": "region-america",
+    "termId": "2026-28",
+    "personId": "nivin-wilfred",
+    "position": { "en": "Region Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-1",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "jolly-m-padayattil",
+    "position": { "en": "Region Chairman" },
+    "place": { "en": "German Province" },
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-2",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "mercy-thadathil",
+    "position": { "en": "Region President" },
+    "place": { "en": "German Province" },
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-3",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "jose-kumbiluvelil",
+    "position": { "en": "Region Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-4",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "sam-david-mathew",
+    "position": { "en": "Region Treasurer" },
+    "place": { "en": "Sussex Province, UK" },
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-1",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "k-v-sabu",
+    "position": { "en": "Region Chairperson" },
+    "place": { "en": "India", "ml": "ഇന്ത്യ" },
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-2",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "m-g-sreejith",
+    "position": { "en": "Region President" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-3",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "r-k-nair",
+    "position": { "en": "Region Secretary" },
+    "place": { "en": "Dadra and Nagar Haveli Province" },
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-4",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "ginnymon-thomas",
+    "position": { "en": "Region Treasurer" },
+    "place": { "en": "Mumbai Province" },
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2026-28-1",
+    "bodyId": "region-middle-east",
+    "termId": "2026-28",
+    "personId": "shine-chandrasenan",
+    "position": { "en": "Region Chairman" },
+    "place": { "en": "Dubai Province", "ml": "ദുബായ് പ്രവിശ്യ" },
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2026-28-2",
+    "bodyId": "region-middle-east",
+    "termId": "2026-28",
+    "personId": "daies-idiculla",
+    "position": { "en": "Region President" },
+    "place": { "en": "Ajman Province" },
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2026-28-3",
+    "bodyId": "region-middle-east",
+    "termId": "2026-28",
+    "personId": "johnson-baby",
+    "position": { "en": "Region Secretary" },
+    "place": { "en": "Umm Al Quwain Province" },
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2026-28-4",
+    "bodyId": "region-middle-east",
+    "termId": "2026-28",
+    "personId": "harikrishnan",
+    "position": { "en": "Region Treasurer" },
+    "place": { "en": "Umm Al Quwain Province" },
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-5",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "p-r-vijayalakshmi",
+    "position": { "en": "Vice President (Org)" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-6",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "charles-t-david",
+    "position": { "en": "Associate Secretaries", "ml": "അസോസിയേറ്റ് സെക്രട്ടറിമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-7",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "k-v-shaji",
+    "position": { "en": "Associate Secretaries", "ml": "അസോസിയേറ്റ് സെക്രട്ടറിമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-india-2026-28-1",
+    "bodyId": "forum-women-india",
+    "termId": "2026-28",
+    "personId": "monamma-kokkatt",
+    "position": { "en": "Women’s Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-youth-india-2026-28-1",
+    "bodyId": "forum-youth-india",
+    "termId": "2026-28",
+    "personId": "akhil-kattadi",
+    "position": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-8",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "reji-nisa",
+    "position": { "en": "Executive Committee member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-9",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "anil-joseph",
+    "position": { "en": "Executive Committee member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-10",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "sheena-anilkumar",
+    "position": { "en": "Executive Committee member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-11",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "jose-mallippuram",
+    "position": { "en": "Executive Committee member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-12",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "k-s-joshy",
+    "position": { "en": "Executive Committee member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2026-28-13",
+    "bodyId": "region-india",
+    "termId": "2026-28",
+    "personId": "george-thomas",
+    "position": { "en": "Executive Committee member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2026-28-1",
+    "bodyId": "kerala-council",
+    "termId": "2026-28",
+    "personId": "prasad-kuzhikkala",
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2026-28-2",
+    "bodyId": "kerala-council",
+    "termId": "2026-28",
+    "personId": "sankar-iyer",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2026-28-3",
+    "bodyId": "kerala-council",
+    "termId": "2026-28",
+    "personId": "asha-paul",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2026-28-4",
+    "bodyId": "kerala-council",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-1",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "chacko-koyikalethu",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-2",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "santha-pillai",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-3",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "tom-kizhakkedam-james",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-4",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "johnson-thalachelloor",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-5",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "johny-kunnumpuram",
+    "position": { "en": "Vice President (Admin)" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-6",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "chacko-abraham",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-7",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "anish-james",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-8",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "smithamol-g-thomas",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-america-2024-26-9",
+    "bodyId": "region-america",
+    "termId": "2024-26",
+    "personId": "saji-b-pulimoottil",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-1",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "alice-manchery",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-2",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "jaisy-baiju",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-3",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "susan-chandy",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-4",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "alice-stephan",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-5",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "soosamma-alexander",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-6",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "ancy-joseph",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-7",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "leelamma-vergis",
+    "position": { "en": "Board Members" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-america-2024-26-8",
+    "bodyId": "forum-women-america",
+    "termId": "2024-26",
+    "personId": "rosily-james",
+    "position": { "en": "Board Members" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-1",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "jolly-thadathil",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-2",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "sunil-francis",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-3",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "jolly-m-padayattil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-4",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "biju-joseph",
+    "position": { "en": "Vice Presidents", "ml": "വൈസ് പ്രസിഡന്റുമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-5",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "raju-kunnakkatt",
+    "position": { "en": "Vice Presidents", "ml": "വൈസ് പ്രസിഡന്റുമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-6",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "babu-thottapilly",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-7",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "sam-david-mathew",
+    "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2024-26-8",
+    "bodyId": "region-europe",
+    "termId": "2024-26",
+    "personId": "shybu-joseph-kattikatt",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-youth-europe-2024-26-1",
+    "bodyId": "forum-youth-europe",
+    "termId": "2024-26",
+    "personId": "sanu-padayattil",
+    "position": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-europe-2024-26-1",
+    "bodyId": "forum-women-europe",
+    "termId": "2024-26",
+    "personId": "blessy-tom-kallarackal",
+    "position": { "en": "Women’s Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-europe-2024-26-2",
+    "bodyId": "forum-women-europe",
+    "termId": "2024-26",
+    "personId": "ancy-varghese",
+    "position": { "en": "Women’s Forum Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2024-26-1",
+    "bodyId": "region-india",
+    "termId": "2024-26",
+    "personId": "k-v-sabu",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2024-26-2",
+    "bodyId": "region-india",
+    "termId": "2024-26",
+    "personId": "m-g-sreejith",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2024-26-3",
+    "bodyId": "region-india",
+    "termId": "2024-26",
+    "personId": "r-k-nair",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-india-2024-26-4",
+    "bodyId": "region-india",
+    "termId": "2024-26",
+    "personId": "ginnymon-thomas",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2024-26-1",
+    "bodyId": "kerala-council",
+    "termId": "2024-26",
+    "personId": "prasad-kuzhikkala",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2024-26-2",
+    "bodyId": "kerala-council",
+    "termId": "2024-26",
+    "personId": "sankar-iyer",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2024-26-3",
+    "bodyId": "kerala-council",
+    "termId": "2024-26",
+    "personId": "asha-paul",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "kerala-council-2024-26-4",
+    "bodyId": "kerala-council",
+    "termId": "2024-26",
+    "personId": "lissy-biju",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-1",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "radhakrishnan-theruvath",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-2",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "shemily-abrahm",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-3",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "anil-thalavadi",
+    "position": { "en": "Vice Chairmen" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-4",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "chackochan-varghese",
+    "position": { "en": "Vice Chairmen" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-5",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "shine-chandrasenan",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-6",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "a-v-baiju",
+    "position": { "en": "Vice Presidents", "ml": "വൈസ് പ്രസിഡന്റുമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-7",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "jayachandran",
+    "position": { "en": "Vice Presidents", "ml": "വൈസ് പ്രസിഡന്റുമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-8",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "nijas-pampadiyil",
+    "position": { "en": "Vice Presidents", "ml": "വൈസ് പ്രസിഡന്റുമാർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-9",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "jero-varghese",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-10",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "baiju-k-s",
+    "position": { "en": "Joint Secretaries" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-11",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "faizal-kaliyath",
+    "position": { "en": "Joint Secretaries" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-12",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "manoj-mathew",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-13",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "mathews-varghese",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-middle-east-2024-26-14",
+    "bodyId": "region-middle-east",
+    "termId": "2024-26",
+    "personId": "ganesh-naik",
+    "position": { "en": "NEC" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-middle-east-2024-26-1",
+    "bodyId": "forum-women-middle-east",
+    "termId": "2024-26",
+    "personId": "bava-samuel",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-middle-east-2024-26-2",
+    "bodyId": "forum-women-middle-east",
+    "termId": "2024-26",
+    "personId": "salini-binoy",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-middle-east-2024-26-3",
+    "bodyId": "forum-women-middle-east",
+    "termId": "2024-26",
+    "personId": "hamna-faisal",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2026-28-1",
+    "bodyId": "province-north-texas",
+    "termId": "2026-28",
+    "personId": "ancy-thalachalloor",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2026-28-2",
+    "bodyId": "province-north-texas",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2026-28-3",
+    "bodyId": "province-north-texas",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2026-28-4",
+    "bodyId": "province-north-texas",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-1",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "suku-varghese",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-2",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "ancy-thalachalloor",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-3",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "smita-joseph",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-4",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "cyril-cherian",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-5",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "joppan-john-alukkal",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-6",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "ambily-liza-tom",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-texas-2024-26-7",
+    "bodyId": "province-north-texas",
+    "termId": "2024-26",
+    "personId": "joseph-mathew",
+    "position": { "en": "Vice President Admin" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2026-28-1",
+    "bodyId": "province-dallas",
+    "termId": "2026-28",
+    "personId": "prince-samuel",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2026-28-2",
+    "bodyId": "province-dallas",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2026-28-3",
+    "bodyId": "province-dallas",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2026-28-4",
+    "bodyId": "province-dallas",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2024-26-1",
+    "bodyId": "province-dallas",
+    "termId": "2024-26",
+    "personId": "cherian-alexander",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2024-26-2",
+    "bodyId": "province-dallas",
+    "termId": "2024-26",
+    "personId": "prince-samuel",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2024-26-3",
+    "bodyId": "province-dallas",
+    "termId": "2024-26",
+    "personId": "alex-alexander",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dallas-2024-26-4",
+    "bodyId": "province-dallas",
+    "termId": "2024-26",
+    "personId": "sabu-yohannan",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-1",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": "reshma-puthen",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-2",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-3",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-4",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-1",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "mathew-thomas",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-2",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "sony-kannottuthara",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-3",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "thomas-daniel",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-4",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "santhosh-thomas",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-5",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "scaria-kallarackal",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-6",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "anoop-pulickal",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-7",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "regimon-antony",
+    "position": { "en": "Vice President Org." },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-8",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "alex-yohannan",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2024-26-9",
+    "bodyId": "province-florida",
+    "termId": "2024-26",
+    "personId": "biju-thomas",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2026-28-1",
+    "bodyId": "province-new-york",
+    "termId": "2026-28",
+    "personId": "dolamma-panicker",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2026-28-2",
+    "bodyId": "province-new-york",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2026-28-3",
+    "bodyId": "province-new-york",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2026-28-4",
+    "bodyId": "province-new-york",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-1",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "moncy-varghese",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-2",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "sam-mannikarottu",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-3",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "george-k-john",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-4",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "shaji-mathew",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-5",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "rachael-david",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-6",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "pinky-ann-thomas",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-7",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "aleyamma-mathew",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-8",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "heera-paul",
+    "position": { "en": "Cultural Prog. Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-9",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "georgekutty-vengal",
+    "position": { "en": "Treasurer (from Jan 2024 until Jan 2025, per Malayalam report)" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-new-york-2024-26-10",
+    "bodyId": "province-new-york",
+    "termId": "2024-26",
+    "personId": "john-k-george",
+    "position": { "en": "Secretary (from March 2025, per Malayalam report)" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2026-28-1",
+    "bodyId": "province-houston",
+    "termId": "2026-28",
+    "personId": "saji-b-pulimoottil-2",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2026-28-2",
+    "bodyId": "province-houston",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2026-28-3",
+    "bodyId": "province-houston",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2026-28-4",
+    "bodyId": "province-houston",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-1",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "simon-valacheril",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-2",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "roy-c-mathew",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-3",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "jinse-mathew",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-4",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "thomas-mammen",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-5",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "santhosh-iype",
+    "position": { "en": "Vice President Admin" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-6",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "joji-joseph",
+    "position": { "en": "Vice President Org" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-7",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "joshy-mathew",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-houston-2024-26-8",
+    "bodyId": "province-houston",
+    "termId": "2024-26",
+    "personId": "jenumon-thomas",
+    "position": { "en": "Cultural Forum Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-1",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "ninan-mathai",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-2",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-3",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-4",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-1",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "mariamma-george",
+    "position": { "en": "Chair Person" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-2",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "ninan-mathai",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-3",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "lukose-mathew",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-4",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "thomaskutty-varghese",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-5",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "alice-attupuram",
+    "position": { "en": "Vice Chair Person" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-6",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "george-nadavayal",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-7",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "jose-attupuram",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-8",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "joe-thomas",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-9",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "thomas-daniel",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-10",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "leelamma-vergis",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-11",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "aji-panicker",
+    "position": { "en": "Cultural Program Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2024-26-12",
+    "bodyId": "province-philadelphia",
+    "termId": "2024-26",
+    "personId": "james-peter",
+    "position": { "en": "Program Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2026-28-1",
+    "bodyId": "province-california",
+    "termId": "2026-28",
+    "personId": "jacob-ephrem",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2026-28-2",
+    "bodyId": "province-california",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2026-28-3",
+    "bodyId": "province-california",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2026-28-4",
+    "bodyId": "province-california",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2024-26-1",
+    "bodyId": "province-california",
+    "termId": "2024-26",
+    "personId": "reenu-cherian",
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2024-26-2",
+    "bodyId": "province-california",
+    "termId": "2024-26",
+    "personId": "jacob-ephrem",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2024-26-3",
+    "bodyId": "province-california",
+    "termId": "2024-26",
+    "personId": "revathi-nirmala-satheesan",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-california-2024-26-4",
+    "bodyId": "province-california",
+    "termId": "2024-26",
+    "personId": "jojo-mathew",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2026-28-1",
+    "bodyId": "province-south-jersey",
+    "termId": "2026-28",
+    "personId": "john-samson",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2026-28-2",
+    "bodyId": "province-south-jersey",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2026-28-3",
+    "bodyId": "province-south-jersey",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2026-28-4",
+    "bodyId": "province-south-jersey",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2024-26-1",
+    "bodyId": "province-south-jersey",
+    "termId": "2024-26",
+    "personId": "civichan-joseph",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2024-26-2",
+    "bodyId": "province-south-jersey",
+    "termId": "2024-26",
+    "personId": "john-samson",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2024-26-3",
+    "bodyId": "province-south-jersey",
+    "termId": "2024-26",
+    "personId": "jaison-sebastian",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-jersey-2024-26-4",
+    "bodyId": "province-south-jersey",
+    "termId": "2024-26",
+    "personId": "libin-benny",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2026-28-1",
+    "bodyId": "province-north-jersey",
+    "termId": "2026-28",
+    "personId": "bobby-thomas",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2026-28-2",
+    "bodyId": "province-north-jersey",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2026-28-3",
+    "bodyId": "province-north-jersey",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2026-28-4",
+    "bodyId": "province-north-jersey",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2024-26-1",
+    "bodyId": "province-north-jersey",
+    "termId": "2024-26",
+    "personId": "jinu-kurian",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2024-26-2",
+    "bodyId": "province-north-jersey",
+    "termId": "2024-26",
+    "personId": "thomas-mathew",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2024-26-3",
+    "bodyId": "province-north-jersey",
+    "termId": "2024-26",
+    "personId": "arun-chemparathy",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-jersey-2024-26-4",
+    "bodyId": "province-north-jersey",
+    "termId": "2024-26",
+    "personId": "shibumon-mathew",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2026-28-1",
+    "bodyId": "province-sunnyvale",
+    "termId": "2026-28",
+    "personId": "manu-danny",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2026-28-2",
+    "bodyId": "province-sunnyvale",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2026-28-3",
+    "bodyId": "province-sunnyvale",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2026-28-4",
+    "bodyId": "province-sunnyvale",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-1",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "saji-joseph",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-2",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "manu-danny",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-3",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "sajo-thomas",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-4",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "prasad-varghese",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-5",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "shalom-t-v",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-6",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "kurian-a",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sunnyvale-2024-26-7",
+    "bodyId": "province-sunnyvale",
+    "termId": "2024-26",
+    "personId": "dessy-thomas",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2026-28-1",
+    "bodyId": "province-alberta",
+    "termId": "2026-28",
+    "personId": "benoy-kurien-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2026-28-2",
+    "bodyId": "province-alberta",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2026-28-3",
+    "bodyId": "province-alberta",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2026-28-4",
+    "bodyId": "province-alberta",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2024-26-1",
+    "bodyId": "province-alberta",
+    "termId": "2024-26",
+    "personId": "anil-jacob",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2024-26-2",
+    "bodyId": "province-alberta",
+    "termId": "2024-26",
+    "personId": "benoy-kurien-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2024-26-3",
+    "bodyId": "province-alberta",
+    "termId": "2024-26",
+    "personId": "rajesh-nair",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-alberta-2024-26-4",
+    "bodyId": "province-alberta",
+    "termId": "2024-26",
+    "personId": "bibi-mohan",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2026-28-1",
+    "bodyId": "province-ontario",
+    "termId": "2026-28",
+    "personId": "davis-fernandez",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2026-28-2",
+    "bodyId": "province-ontario",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2026-28-3",
+    "bodyId": "province-ontario",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2026-28-4",
+    "bodyId": "province-ontario",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2024-26-1",
+    "bodyId": "province-ontario",
+    "termId": "2024-26",
+    "personId": "nivin-wilfred",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2024-26-2",
+    "bodyId": "province-ontario",
+    "termId": "2024-26",
+    "personId": "davis-fernandez",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2024-26-3",
+    "bodyId": "province-ontario",
+    "termId": "2024-26",
+    "personId": "betsy-joseph",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ontario-2024-26-4",
+    "bodyId": "province-ontario",
+    "termId": "2024-26",
+    "personId": "vijo-kurian",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2026-28-1",
+    "bodyId": "province-german",
+    "termId": "2026-28",
+    "personId": "libin-karuvallil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2026-28-2",
+    "bodyId": "province-german",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2026-28-3",
+    "bodyId": "province-german",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2026-28-4",
+    "bodyId": "province-german",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-1",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "babu-chembakathinal",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-2",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "jose-kumpiluvelil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-3",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "chinu-padayattil",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-4",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "saramma-joseph",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-5",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "babu-elambaseril",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-6",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "joseph-mathew",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-7",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "annakutty-findeis-valiamangalam",
+    "position": { "en": "Vice Chair Person" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-8",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "jaimes-pathickal",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-9",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "jose-puthusery",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-10",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "sebastian-karimpil",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-11",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "jose-thomas",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-german-2024-26-12",
+    "bodyId": "province-german",
+    "termId": "2024-26",
+    "personId": "joseph-kalathiparambil",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2026-28-1",
+    "bodyId": "province-frankfurt",
+    "termId": "2026-28",
+    "personId": "benesh-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2026-28-2",
+    "bodyId": "province-frankfurt",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2026-28-3",
+    "bodyId": "province-frankfurt",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2026-28-4",
+    "bodyId": "province-frankfurt",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-1",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "george-joseph-choorapoykayil",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-2",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "benesh-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-3",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "manoj-cherian",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-4",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "thomas-johny-devasia",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-5",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "arunkumar-a-nair",
+    "position": { "en": "Vice-Chairman" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-6",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "sibo-mathew",
+    "position": { "en": "Vice-President" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-7",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "peter-thekkanath",
+    "position": { "en": "Joint-Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-8",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "antony-thevarpadam",
+    "position": { "en": "Exec. Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-9",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "john-mathew",
+    "position": { "en": "Exec. Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-10",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "manoj-parummottil",
+    "position": { "en": "Exec. Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-11",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "nikhil-sambashivan",
+    "position": { "en": "Exec. Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-12",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "rojan-george",
+    "position": { "en": "Exec. Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-frankfurt-2024-26-13",
+    "bodyId": "province-frankfurt",
+    "termId": "2024-26",
+    "personId": "xavier-pallivathukal",
+    "position": { "en": "Exec. Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2026-28-1",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2026-28",
+    "personId": "dhanesh-krishna",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2026-28-2",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2026-28-3",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2026-28-4",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-1",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "rajesh-pillai",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-2",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "dhanesh-krishna",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-3",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "thomson-kalpada",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-4",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "anson-jose-chakiyath",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-5",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "anup-anilkumar",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-6",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "hari-prasad",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-7",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "justin-nelson",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-8",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "tibin-abraham",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-baden-wurttemberg-2024-26-9",
+    "bodyId": "province-baden-wurttemberg",
+    "termId": "2024-26",
+    "personId": "reethu-mohan",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2026-28-1",
+    "bodyId": "province-uk",
+    "termId": "2026-28",
+    "personId": "babu-thomas-thottapillil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2026-28-2",
+    "bodyId": "province-uk",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2026-28-3",
+    "bodyId": "province-uk",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2026-28-4",
+    "bodyId": "province-uk",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2024-26-1",
+    "bodyId": "province-uk",
+    "termId": "2024-26",
+    "personId": "srinath-nair",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2024-26-2",
+    "bodyId": "province-uk",
+    "termId": "2024-26",
+    "personId": "saibin-palatty",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2024-26-3",
+    "bodyId": "province-uk",
+    "termId": "2024-26",
+    "personId": "adarsh-chandrasekhar",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2024-26-4",
+    "bodyId": "province-uk",
+    "termId": "2024-26",
+    "personId": "jiyo-vazhappilly",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-2024-26-5",
+    "bodyId": "province-uk",
+    "termId": "2024-26",
+    "personId": "venu-chalakudy",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2026-28-1",
+    "bodyId": "province-uk-north-west",
+    "termId": "2026-28",
+    "personId": "lidheshraj-thomas",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2026-28-2",
+    "bodyId": "province-uk-north-west",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2026-28-3",
+    "bodyId": "province-uk-north-west",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2026-28-4",
+    "bodyId": "province-uk-north-west",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-1",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "lidheeshraj-thomas",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-2",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "sebastian-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-3",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "vishnu-nateshan",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-4",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "linton-lazar",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-5",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "liji-joby",
+    "position": { "en": "Vice Chair Person" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-6",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "femi-ronald-thondickal",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-7",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "benson-devasia",
+    "position": { "en": "Executive Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-uk-north-west-2024-26-8",
+    "bodyId": "province-uk-north-west",
+    "termId": "2024-26",
+    "personId": "vipin-thomas",
+    "position": { "en": "Executive Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2026-28-1",
+    "bodyId": "province-belfast",
+    "termId": "2026-28",
+    "personId": "pradeep-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2026-28-2",
+    "bodyId": "province-belfast",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2026-28-3",
+    "bodyId": "province-belfast",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2026-28-4",
+    "bodyId": "province-belfast",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-1",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "anil-paul",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-2",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "pradeep-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-3",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "clinto-thomas",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-4",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "joby-george",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-5",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "sunny-kattappana",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-6",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "sanu",
+    "position": { "en": "Executive Committee Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-7",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "soji-eappen",
+    "position": { "en": "Executive Committee Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-8",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "jeemon",
+    "position": { "en": "Executive Committee Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-9",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "siju",
+    "position": { "en": "Executive Committee Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-belfast-2024-26-10",
+    "bodyId": "province-belfast",
+    "termId": "2024-26",
+    "personId": "dijo",
+    "position": { "en": "Executive Committee Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2026-28-1",
+    "bodyId": "province-ireland",
+    "termId": "2026-28",
+    "personId": "shybu-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2026-28-2",
+    "bodyId": "province-ireland",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2026-28-3",
+    "bodyId": "province-ireland",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2026-28-4",
+    "bodyId": "province-ireland",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2024-26-1",
+    "bodyId": "province-ireland",
+    "termId": "2024-26",
+    "personId": "deepu-sridhar",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2024-26-2",
+    "bodyId": "province-ireland",
+    "termId": "2024-26",
+    "personId": "biju-sebastian",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2024-26-3",
+    "bodyId": "province-ireland",
+    "termId": "2024-26",
+    "personId": "roy-mathew-perayil",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ireland-2024-26-4",
+    "bodyId": "province-ireland",
+    "termId": "2024-26",
+    "personId": "mathew-kuriakose",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-1",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "lijo-joseph",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-2",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "sibin-abraham",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-3",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "shyjo-eldhose",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-4",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "sinto-m-a",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-5",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "sheena-supin",
+    "position": { "en": "Women’s Forum Representative" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-6",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "angel-maria-titus",
+    "position": { "en": "Youth Wing Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sussex-2026-28-1",
+    "bodyId": "province-sussex",
+    "termId": "2026-28",
+    "personId": "jeena-john",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sussex-2026-28-2",
+    "bodyId": "province-sussex",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sussex-2026-28-3",
+    "bodyId": "province-sussex",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sussex-2026-28-4",
+    "bodyId": "province-sussex",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-abu-dhabi-2026-28-1",
+    "bodyId": "province-abu-dhabi",
+    "termId": "2026-28",
+    "personId": "a-m-shareef",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-abu-dhabi-2026-28-2",
+    "bodyId": "province-abu-dhabi",
+    "termId": "2026-28",
+    "personId": "shibu-ebrahim",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-abu-dhabi-2026-28-3",
+    "bodyId": "province-abu-dhabi",
+    "termId": "2026-28",
+    "personId": "ignatius-ambrose",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-abu-dhabi-2026-28-4",
+    "bodyId": "province-abu-dhabi",
+    "termId": "2026-28",
+    "personId": "e-a-hakkim",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2026-28-1",
+    "bodyId": "province-dubai",
+    "termId": "2026-28",
+    "personId": "paulson-antony",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2026-28-2",
+    "bodyId": "province-dubai",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2026-28-3",
+    "bodyId": "province-dubai",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2026-28-4",
+    "bodyId": "province-dubai",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2024-26-1",
+    "bodyId": "province-dubai",
+    "termId": "2024-26",
+    "personId": "paulson-antony",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2024-26-2",
+    "bodyId": "province-dubai",
+    "termId": "2024-26",
+    "personId": "chandra-pratap",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2024-26-3",
+    "bodyId": "province-dubai",
+    "termId": "2024-26",
+    "personId": "jerome-thomas",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dubai-2024-26-4",
+    "bodyId": "province-dubai",
+    "termId": "2024-26",
+    "personId": "binoy-pillai",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2026-28-1",
+    "bodyId": "province-sharjah",
+    "termId": "2026-28",
+    "personId": "jeeja-kishan",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2026-28-2",
+    "bodyId": "province-sharjah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2026-28-3",
+    "bodyId": "province-sharjah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2026-28-4",
+    "bodyId": "province-sharjah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2024-26-1",
+    "bodyId": "province-sharjah",
+    "termId": "2024-26",
+    "personId": "mohan-george",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2024-26-2",
+    "bodyId": "province-sharjah",
+    "termId": "2024-26",
+    "personId": "jeeja-kishan",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2024-26-3",
+    "bodyId": "province-sharjah",
+    "termId": "2024-26",
+    "personId": "mansoor-rasic",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2024-26-4",
+    "bodyId": "province-sharjah",
+    "termId": "2024-26",
+    "personId": "subin-kumar",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2024-26-5",
+    "bodyId": "province-sharjah",
+    "termId": "2024-26",
+    "personId": "madhusoodhanan",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-sharjah-2024-26-6",
+    "bodyId": "province-sharjah",
+    "termId": "2024-26",
+    "personId": "roy-simon",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2026-28-1",
+    "bodyId": "province-ajman",
+    "termId": "2026-28",
+    "personId": "thomas-oommen",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2026-28-2",
+    "bodyId": "province-ajman",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2026-28-3",
+    "bodyId": "province-ajman",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2026-28-4",
+    "bodyId": "province-ajman",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2024-26-1",
+    "bodyId": "province-ajman",
+    "termId": "2024-26",
+    "personId": "thomas-oommen",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2024-26-2",
+    "bodyId": "province-ajman",
+    "termId": "2024-26",
+    "personId": "daies-idiculla",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2024-26-3",
+    "bodyId": "province-ajman",
+    "termId": "2024-26",
+    "personId": "swapna-david",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ajman-2024-26-4",
+    "bodyId": "province-ajman",
+    "termId": "2024-26",
+    "personId": "james-mathew",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2026-28-1",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2026-28",
+    "personId": "thulaseedharan-pillai",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2026-28-2",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2026-28-3",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2026-28-4",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2024-26-1",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2024-26",
+    "personId": "thulaseedharan-pillai",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2024-26-2",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2024-26",
+    "personId": "harikrishnan",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2024-26-3",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2024-26",
+    "personId": "sankar-narayanan",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-umm-al-quwain-2024-26-4",
+    "bodyId": "province-umm-al-quwain",
+    "termId": "2024-26",
+    "personId": "johnson-baby",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2026-28-1",
+    "bodyId": "province-fujairah",
+    "termId": "2026-28",
+    "personId": "zareena",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2026-28-2",
+    "bodyId": "province-fujairah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2026-28-3",
+    "bodyId": "province-fujairah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2026-28-4",
+    "bodyId": "province-fujairah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2024-26-1",
+    "bodyId": "province-fujairah",
+    "termId": "2024-26",
+    "personId": "binoy-k-philip",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2024-26-2",
+    "bodyId": "province-fujairah",
+    "termId": "2024-26",
+    "personId": "shabu-musthafa",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2024-26-3",
+    "bodyId": "province-fujairah",
+    "termId": "2024-26",
+    "personId": "shabeer-kochubava",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-fujairah-2024-26-4",
+    "bodyId": "province-fujairah",
+    "termId": "2024-26",
+    "personId": "najumudheen",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2026-28-1",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2026-28",
+    "personId": "anil-thalavady",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2026-28-2",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2026-28-3",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2026-28-4",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2024-26-1",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2024-26",
+    "personId": "unnikrishnan",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2024-26-2",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2024-26",
+    "personId": "anil-placheril",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2024-26-3",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2024-26",
+    "personId": "vivek-pillai",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-ras-al-khaimah-2024-26-4",
+    "bodyId": "province-ras-al-khaimah",
+    "termId": "2024-26",
+    "personId": "boban-thomas",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-al-ain-2026-28-1",
+    "bodyId": "province-al-ain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-al-ain-2026-28-2",
+    "bodyId": "province-al-ain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-al-ain-2026-28-3",
+    "bodyId": "province-al-ain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-al-ain-2026-28-4",
+    "bodyId": "province-al-ain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2026-28-1",
+    "bodyId": "province-bahrain",
+    "termId": "2026-28",
+    "personId": "babu-thangalathil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2026-28-2",
+    "bodyId": "province-bahrain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2026-28-3",
+    "bodyId": "province-bahrain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2026-28-4",
+    "bodyId": "province-bahrain",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-1",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "devraj-k-g",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-2",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "abraham-samuel",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-3",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "amaldev-o-k",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-4",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "hareesh-nair",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-5",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "surabhila-pattali",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-6",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "vinod-narayanan",
+    "position": { "en": "WMC - Vice Chairman" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-7",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "nazer-a-m",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-8",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "usha-suresh",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-9",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "desmond-gomez",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-10",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "thomas-vaidyan",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-11",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "samraj-r-nair",
+    "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-12",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "abdulla-bellipadi",
+    "position": { "en": "EC Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-13",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "sujith-koottala",
+    "position": { "en": "EC Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-14",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "vijesh-kondedath",
+    "position": { "en": "EC Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bahrain-2024-26-15",
+    "bodyId": "province-bahrain",
+    "termId": "2024-26",
+    "personId": "jijo-baby",
+    "position": { "en": "EC Member" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2026-28-1",
+    "bodyId": "province-riyadh",
+    "termId": "2026-28",
+    "personId": "jayakumar-balakrishna",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2026-28-2",
+    "bodyId": "province-riyadh",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2026-28-3",
+    "bodyId": "province-riyadh",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2026-28-4",
+    "bodyId": "province-riyadh",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2024-26-1",
+    "bodyId": "province-riyadh",
+    "termId": "2024-26",
+    "personId": "shine",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2024-26-2",
+    "bodyId": "province-riyadh",
+    "termId": "2024-26",
+    "personId": "thankachan",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2024-26-3",
+    "bodyId": "province-riyadh",
+    "termId": "2024-26",
+    "personId": "jayakumar-balakrishnan",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2024-26-4",
+    "bodyId": "province-riyadh",
+    "termId": "2024-26",
+    "personId": "rajendran",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-riyadh-2024-26-5",
+    "bodyId": "province-riyadh",
+    "termId": "2024-26",
+    "personId": "david-luke",
+    "position": { "en": "Patron" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2026-28-1",
+    "bodyId": "province-jeddah",
+    "termId": "2026-28",
+    "personId": "denson",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2026-28-2",
+    "bodyId": "province-jeddah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2026-28-3",
+    "bodyId": "province-jeddah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2026-28-4",
+    "bodyId": "province-jeddah",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-1",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "jibu-thomas",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-2",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "denson",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-3",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "mansoor-manu",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-4",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "anvar-ks",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-5",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "abdulla-manjeri",
+    "position": { "en": "Global Goodwill Ambassador" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-6",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "salah-karadan",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-7",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "indu-chandrasekhar",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-8",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "dileep-ravuthar-thamarakkulam",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-9",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "shabeer-subairuddeen",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-10",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "jibu",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-11",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "jassi-najeeb",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-12",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "amjad",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-13",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "dileep-ravuthar",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-jeddah-2024-26-14",
+    "bodyId": "province-jeddah",
+    "termId": "2024-26",
+    "personId": "siji-mary",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-oman-2026-28-1",
+    "bodyId": "province-oman",
+    "termId": "2026-28",
+    "personId": "deepu-john",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-oman-2026-28-2",
+    "bodyId": "province-oman",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-oman-2026-28-3",
+    "bodyId": "province-oman",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-oman-2026-28-4",
+    "bodyId": "province-oman",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dammam-2026-28-1",
+    "bodyId": "province-dammam",
+    "termId": "2026-28",
+    "personId": "jc-menon",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dammam-2026-28-2",
+    "bodyId": "province-dammam",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dammam-2026-28-3",
+    "bodyId": "province-dammam",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dammam-2026-28-4",
+    "bodyId": "province-dammam",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2026-28-1",
+    "bodyId": "province-south-kerala",
+    "termId": "2026-28",
+    "personId": "k-n-sasikumar",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2026-28-2",
+    "bodyId": "province-south-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2026-28-3",
+    "bodyId": "province-south-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2026-28-4",
+    "bodyId": "province-south-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2024-26-1",
+    "bodyId": "province-south-kerala",
+    "termId": "2024-26",
+    "personId": "h-sajeev",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2024-26-2",
+    "bodyId": "province-south-kerala",
+    "termId": "2024-26",
+    "personId": "k-n-sasikumar",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2024-26-3",
+    "bodyId": "province-south-kerala",
+    "termId": "2024-26",
+    "personId": "biju-raj",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-south-kerala-2024-26-4",
+    "bodyId": "province-south-kerala",
+    "termId": "2024-26",
+    "personId": "sethunadh-malayalapuzha",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2026-28-1",
+    "bodyId": "province-central-kerala",
+    "termId": "2026-28",
+    "personId": "k-v-shaji",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2026-28-2",
+    "bodyId": "province-central-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2026-28-3",
+    "bodyId": "province-central-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2026-28-4",
+    "bodyId": "province-central-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2024-26-1",
+    "bodyId": "province-central-kerala",
+    "termId": "2024-26",
+    "personId": "vk-varghese",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2024-26-2",
+    "bodyId": "province-central-kerala",
+    "termId": "2024-26",
+    "personId": "k-v-shaji",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2024-26-3",
+    "bodyId": "province-central-kerala",
+    "termId": "2024-26",
+    "personId": "sahal-m-k",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-central-kerala-2024-26-4",
+    "bodyId": "province-central-kerala",
+    "termId": "2024-26",
+    "personId": "pa-mary-anitha",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2026-28-1",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2026-28",
+    "personId": "kesavan-v",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2026-28-2",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2026-28-3",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2026-28-4",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2024-26-1",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2024-26",
+    "personId": "k-nandakumar",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2024-26-2",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2024-26",
+    "personId": "kesavan-v",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2024-26-3",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2024-26",
+    "personId": "ravi-thelath",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-central-kerala-2024-26-4",
+    "bodyId": "province-north-central-kerala",
+    "termId": "2024-26",
+    "personId": "sasikumar-n-r",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2026-28-1",
+    "bodyId": "province-north-kerala",
+    "termId": "2026-28",
+    "personId": "swapnalekha",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2026-28-2",
+    "bodyId": "province-north-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2026-28-3",
+    "bodyId": "province-north-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2026-28-4",
+    "bodyId": "province-north-kerala",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2024-26-1",
+    "bodyId": "province-north-kerala",
+    "termId": "2024-26",
+    "personId": "vk-sajeevan",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2024-26-2",
+    "bodyId": "province-north-kerala",
+    "termId": "2024-26",
+    "personId": "swapnalekha",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2024-26-3",
+    "bodyId": "province-north-kerala",
+    "termId": "2024-26",
+    "personId": "williams-joseph",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-north-kerala-2024-26-4",
+    "bodyId": "province-north-kerala",
+    "termId": "2024-26",
+    "personId": "mohamed-zahir-pc",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-delhi-2026-28-1",
+    "bodyId": "province-delhi",
+    "termId": "2026-28",
+    "personId": "kuriakose-varghese",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-delhi-2026-28-2",
+    "bodyId": "province-delhi",
+    "termId": "2026-28",
+    "personId": "casius-c-issac",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-delhi-2026-28-3",
+    "bodyId": "province-delhi",
+    "termId": "2026-28",
+    "personId": "biju-tv",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-delhi-2026-28-4",
+    "bodyId": "province-delhi",
+    "termId": "2026-28",
+    "personId": "shyam",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bangalore-2026-28-1",
+    "bodyId": "province-bangalore",
+    "termId": "2026-28",
+    "personId": "narayanan-nambiar",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bangalore-2026-28-2",
+    "bodyId": "province-bangalore",
+    "termId": "2026-28",
+    "personId": "moby-k-babu",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bangalore-2026-28-3",
+    "bodyId": "province-bangalore",
+    "termId": "2026-28",
+    "personId": "k-m-stanly",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-bangalore-2026-28-4",
+    "bodyId": "province-bangalore",
+    "termId": "2026-28",
+    "personId": "chinson-cherian",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mumbai-2026-28-1",
+    "bodyId": "province-mumbai",
+    "termId": "2026-28",
+    "personId": "p-c-cherian",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mumbai-2026-28-2",
+    "bodyId": "province-mumbai",
+    "termId": "2026-28",
+    "personId": "jinu-jacob",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mumbai-2026-28-3",
+    "bodyId": "province-mumbai",
+    "termId": "2026-28",
+    "personId": "shiju-thomas",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mumbai-2026-28-4",
+    "bodyId": "province-mumbai",
+    "termId": "2026-28",
+    "personId": "benny-abraham",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mysuru-2026-28-1",
+    "bodyId": "province-mysuru",
+    "termId": "2026-28",
+    "personId": "subin-roy",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mysuru-2026-28-2",
+    "bodyId": "province-mysuru",
+    "termId": "2026-28",
+    "personId": "k-a-varghese",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mysuru-2026-28-3",
+    "bodyId": "province-mysuru",
+    "termId": "2026-28",
+    "personId": "joji",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-mysuru-2026-28-4",
+    "bodyId": "province-mysuru",
+    "termId": "2026-28",
+    "personId": "nandu",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-coimbatore-2026-28-1",
+    "bodyId": "province-coimbatore",
+    "termId": "2026-28",
+    "personId": "gunasekharan",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-coimbatore-2026-28-2",
+    "bodyId": "province-coimbatore",
+    "termId": "2026-28",
+    "personId": "ganesh",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-coimbatore-2026-28-3",
+    "bodyId": "province-coimbatore",
+    "termId": "2026-28",
+    "personId": "selven",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-coimbatore-2026-28-4",
+    "bodyId": "province-coimbatore",
+    "termId": "2026-28",
+    "personId": "kumar",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dadra-and-nagar-haveli-and-daman-and-diu-2026-28-1",
+    "bodyId": "province-dadra-and-nagar-haveli-and-daman-and-diu",
+    "termId": "2026-28",
+    "personId": "sajeev-c-nair",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dadra-and-nagar-haveli-and-daman-and-diu-2026-28-2",
+    "bodyId": "province-dadra-and-nagar-haveli-and-daman-and-diu",
+    "termId": "2026-28",
+    "personId": "joel-george-joseph",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dadra-and-nagar-haveli-and-daman-and-diu-2026-28-3",
+    "bodyId": "province-dadra-and-nagar-haveli-and-daman-and-diu",
+    "termId": "2026-28",
+    "personId": "mohan-ks",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-dadra-and-nagar-haveli-and-daman-and-diu-2026-28-4",
+    "bodyId": "province-dadra-and-nagar-haveli-and-daman-and-diu",
+    "termId": "2026-28",
+    "personId": "muralidhar-nair",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pollachi-2026-28-1",
+    "bodyId": "province-pollachi",
+    "termId": "2026-28",
+    "personId": "nazrudhin",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pollachi-2026-28-2",
+    "bodyId": "province-pollachi",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pollachi-2026-28-3",
+    "bodyId": "province-pollachi",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pollachi-2026-28-4",
+    "bodyId": "province-pollachi",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pune-2026-28-1",
+    "bodyId": "province-pune",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pune-2026-28-2",
+    "bodyId": "province-pune",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pune-2026-28-3",
+    "bodyId": "province-pune",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-pune-2026-28-4",
+    "bodyId": "province-pune",
+    "termId": "2026-28",
+    "personId": null,
+    "position": { "en": "Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-2024-26-2",
+    "bodyId": "forum-women",
+    "termId": "2024-26",
+    "personId": "sindhu-harikrishnan",
+    "position": { "en": "Global Secretary" },
+    "place": { "en": "Umm Al Quwain, Middle East" },
+    "period": null
+  },
+  {
+    "id": "forum-youth-middle-east-past-1",
+    "bodyId": "forum-youth-middle-east",
+    "termId": null,
+    "personId": "unnikrishnan-s-p",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-youth-middle-east-past-2",
+    "bodyId": "forum-youth-middle-east",
+    "termId": null,
+    "personId": "keseya-idiculla",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-health-medical-2024-26-1",
+    "bodyId": "forum-health-medical",
+    "termId": "2024-26",
+    "personId": "jimmy-lonappan-moyalan",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Orthopaedic surgeon, UK" },
+    "period": null
+  },
+  {
+    "id": "forum-education-2024-26-1",
+    "bodyId": "forum-education",
+    "termId": "2024-26",
+    "personId": "shemily-p-john",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-education-2024-26-2",
+    "bodyId": "forum-education",
+    "termId": "2024-26",
+    "personId": "riya-koshy",
+    "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-art-culture-2024-26-1",
+    "bodyId": "forum-art-culture",
+    "termId": "2024-26",
+    "personId": "sooraj-lal-t-s",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Dubai, Middle East" },
+    "period": null
+  },
+  {
+    "id": "forum-art-culture-2024-26-2",
+    "bodyId": "forum-art-culture",
+    "termId": "2024-26",
+    "personId": "raju-kunnakattu",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": { "en": "Europe", "ml": "യൂറോപ്പ്" },
+    "period": null
+  },
+  {
+    "id": "forum-nrk-2024-26-1",
+    "bodyId": "forum-nrk",
+    "termId": "2024-26",
+    "personId": "e-a-hakkim",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Abu Dhabi, Middle East" },
+    "period": null
+  },
+  {
+    "id": "forum-legal-2024-26-1",
+    "bodyId": "forum-legal",
+    "termId": "2024-26",
+    "personId": "a-j-antony",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "North Kerala, India" },
+    "period": null
+  },
+  {
+    "id": "forum-business-2024-26-1",
+    "bodyId": "forum-business",
+    "termId": "2024-26",
+    "personId": "t-n-krishnakumar",
+    "position": { "en": "International Business Forum President" },
+    "place": { "en": "Dubai Province, Middle East" },
+    "period": null
+  },
+  {
+    "id": "forum-tourism-past-1",
+    "bodyId": "forum-tourism",
+    "termId": null,
+    "personId": null,
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  }
+]

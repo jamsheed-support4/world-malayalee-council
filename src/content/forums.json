@@ -1,0 +1,665 @@
+[
+  {
+    "slug": "women",
+    "legacyKey": "women",
+    "bodyId": "forum-women",
+    "name": { "en": "Women's Forum ('Snehitha')" },
+    "short": { "en": "Women's Forum" },
+    "core": true,
+    "purpose": {
+      "en": "Vision: “Social Betterment through Women Empowerment.” About ₹6 lakh in charity in 2024–26, funded entirely by members’ voluntary contributions."
+    },
+    "about": {
+      "en": "The Global Women’s Forum, “Snehitha”, works under the vision “Social Betterment through Women Empowerment”. In the 2024–2026 term it delivered about ₹6 lakh in charity, funded entirely by WMC members’ voluntary contributions with no outside sponsorship. It inspires and guides the regional and province women’s forums."
+    },
+    "objectives": [
+      { "en": "Women’s empowerment and social good in every region and province." },
+      { "en": "Self-employment and livelihood projects for women." },
+      { "en": "Education, medical and special-school support for families in need." }
+    ],
+    "motto": { "en": "“Service is the greatest leadership.”" },
+    "card": {
+      "presidentId": "sindhu-harikrishnan",
+      "secretaryId": "salini-binoy",
+      "detail": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" }
+    },
+    "activitiesTitle": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Mushroom farming for women: a self-employment project in Ernakulam district giving families in financial difficulty their own income. Forum members joined the harvest."
+        },
+        "meta": { "en": "Ernakulam" }
+      },
+      {
+        "text": {
+          "en": "Education support so that students from poor families could continue their studies."
+        },
+        "meta": { "en": "Kerala" }
+      },
+      {
+        "text": {
+          "en": "Sabarmati Special School, Haripad, Alappuzha: ₹2 lakh for therapy equipment for children with disabilities, handed over by Prof. Dr. Lalitha Mathew and Sindhu Harikrishnan before about 1,000 people, with Home Minister Ramesh Chennithala, Christopher Varghese and Rajesh Pillai."
+        },
+        "meta": { "en": "₹2,00,000" }
+      },
+      {
+        "text": {
+          "en": "Poonthura Women’s Training: supporting the vocational centre for women of the fishing community in Poonthura, Trivandrum, since it began."
+        },
+        "meta": { "en": "Trivandrum" }
+      },
+      {
+        "text": {
+          "en": "Webinars and culture: International Women’s Day with Usha Uthup and High Court judges; “Jayachandra Vasudevam”, songs of P. Jayachandran; a documentary interview with P. Susheela by Prof. Dr. Lalitha Mathew."
+        },
+        "meta": { "en": "Online" }
+      }
+    ],
+    "services": [],
+    "plans": [],
+    "regional": [
+      {
+        "name": { "en": "America Region Women’s Forum" },
+        "bodyId": "forum-women-america",
+        "text": {
+          "en": "Seminars on parenting and child development (Dr. Suja Koshy), artificial intelligence in healthcare, a cardiology awareness programme (Dr. Jayapal, Hridhyalaya Hospital, Thiruvananthapuram), and a self-grooming and saree-draping workshop (Preethi Susan Alexander, Kozhencherry)."
+        },
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Middle East Women’s Forum" },
+        "bodyId": "forum-women-middle-east",
+        "text": {
+          "en": "Charitable projects, career guidance for parents and students, International Women’s Day and UAE National Day events, wellness and awareness programmes, skill development, food festivals, Mazhavillu, Onam and Christmas celebrations, Iftar gatherings and the Kalikkalam family fun day."
+        },
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Europe Region Women’s Forum" },
+        "bodyId": "forum-women-europe",
+        "text": null,
+        "itemsTitle": { "en": "Assistance given" },
+        "items": [
+          {
+            "text": {
+              "en": "Family caring for a paralysed person: ₹10,000 a month for a year, for physiotherapy, medicines and housing"
+            },
+            "meta": { "en": "₹1,20,000" }
+          },
+          {
+            "text": { "en": "Marriage of a young woman who lost her father to kidney failure" },
+            "meta": { "en": "₹1,00,000" }
+          },
+          {
+            "text": { "en": "Single-parent nursing student, to finish her final year" },
+            "meta": { "en": "₹50,000" }
+          },
+          {
+            "text": { "en": "Two nursing students from a poor family, ₹25,000 each" },
+            "meta": { "en": "₹50,000" }
+          },
+          {
+            "text": {
+              "en": "A remote school in Palakkad: desks, benches, uniforms, books and supplies"
+            },
+            "meta": { "en": "₹45,000" }
+          },
+          {
+            "text": { "en": "Christmas gift to an old age home in Kerala" },
+            "meta": { "en": "₹30,000" }
+          },
+          { "text": { "en": "Snehalaya Old Age Home" }, "meta": { "en": "₹17,500" } }
+        ]
+      },
+      {
+        "name": { "en": "India Region Women’s Forum" },
+        "bodyId": "forum-women-india",
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Far East & Australia Region Women’s Forum" },
+        "bodyId": null,
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Africa Region Women’s Forum" },
+        "bodyId": null,
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      }
+    ],
+    "provincial": [
+      {
+        "provinceSlug": "bahrain",
+        "text": {
+          "en": "Food supplies for 50 low-income women, about two weeks of household support each (Charity Drive 2024); support for women in need at the Women’s Day Charity Drive 2025; honoured the Sisters Network on International Women’s Day."
+        }
+      },
+      {
+        "provinceSlug": "fujairah",
+        "text": {
+          "en": "Supported the Mushroom Cultivation Project for women’s income and empowerment."
+        }
+      },
+      {
+        "provinceSlug": "sharjah",
+        "text": {
+          "en": "Eco-friendly candle and soap-making training (13 October 2024) and a wellness and ergonomics session (13 July 2025), led by the forum’s own mentors."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "youth",
+    "legacyKey": "youth",
+    "bodyId": "forum-youth",
+    "name": { "en": "Youth Forum", "ml": "യൂത്ത് ഫോറം" },
+    "short": { "en": "Youth Forum", "ml": "യൂത്ത് ഫോറം" },
+    "core": true,
+    "purpose": {
+      "en": "Revived WMC’s youth wing in 2022 through Sharjah Province, growing from province to Middle East Region to global level, aligned with the UN Sustainable Development Goals."
+    },
+    "about": {
+      "en": "The Global Youth Forum revived WMC’s youth wing after many years of inactivity. Started in 2022 through Sharjah Province, it grew from province to Middle East Region to global level, with a vision aligned with the UN Sustainable Development Goals."
+    },
+    "objectives": [
+      { "en": "Grow young leaders, bottom-up from provinces to regions to global." },
+      { "en": "Service and wellbeing aligned with the UN Sustainable Development Goals." },
+      { "en": "Keep young Malayalees connected to their culture and community." }
+    ],
+    "motto": null,
+    "card": {
+      "presidentId": "krishnakiran-kishan",
+      "secretaryId": "jithin-aravindakshan",
+      "detail": { "en": "Middle East – Sharjah", "ml": "മിഡിൽ ഈസ്റ്റ് – ഷാർജ" }
+    },
+    "activitiesTitle": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Ramadan Desert Kit Distribution: food grains and groceries for desert camp workers across the UAE"
+        },
+        "meta": { "en": "Mar 2026 & Mar 2025 · Middle East" }
+      },
+      {
+        "text": {
+          "en": "Go-Green Recycling Drive: recyclables collected and given to government-approved centres"
+        },
+        "meta": { "en": "Jan 2026 · Global" }
+      },
+      {
+        "text": { "en": "First Chendamelam (traditional percussion) team in WMC history" },
+        "meta": { "en": "Onam 2025 · Sharjah" }
+      },
+      {
+        "text": { "en": "International Yoga Day: yoga and meditation with a certified coach" },
+        "meta": { "en": "21 Jun 2025 · Sharjah" }
+      },
+      {
+        "text": { "en": "Back-to-school support: educational aid for 22 students in Kerala" },
+        "meta": { "en": "May 2025 · Sharjah" }
+      },
+      {
+        "text": { "en": "Dairy Farm Daycation: family trip to Al Rawabi Dairy Farm" },
+        "meta": { "en": "26 Jan 2025 · Middle East" }
+      },
+      {
+        "text": {
+          "en": "Official Global Youth Forum social media page launched, over 95,000 reel views"
+        },
+        "meta": { "en": "3 Jan 2025 · Global" }
+      },
+      {
+        "text": { "en": "Kerala Piravi Day: WMC’s first celebration of Kerala Formation Day" },
+        "meta": { "en": "1 Nov 2024 · Sharjah" }
+      },
+      {
+        "text": {
+          "en": "World Mental Health Day session by Ms. Nimmi, life manifestation coach and emotions healer"
+        },
+        "meta": { "en": "14 Oct 2024 · Middle East" }
+      },
+      {
+        "text": {
+          "en": "International Day of Peace: Dr. Sagee Geetha Sethu on mindful conflict resolution and Dr. Prasad M.V. on mental wellness"
+        },
+        "meta": { "en": "6 Oct 2024 · Global" }
+      }
+    ],
+    "services": [],
+    "plans": [],
+    "regional": [
+      {
+        "name": { "en": "Middle East Youth Forum" },
+        "bodyId": "forum-youth-middle-east",
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Europe Region Youth Forum" },
+        "bodyId": "forum-youth-europe",
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "India Region Youth Forum" },
+        "bodyId": "forum-youth-india",
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "America Region Youth Forum" },
+        "bodyId": null,
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Far East & Australia Region Youth Forum" },
+        "bodyId": null,
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      },
+      {
+        "name": { "en": "Africa Region Youth Forum" },
+        "bodyId": null,
+        "text": null,
+        "itemsTitle": null,
+        "items": []
+      }
+    ],
+    "provincial": [
+      {
+        "provinceSlug": "sharjah",
+        "text": {
+          "en": "Where the revived Youth Forum began in 2022: Kerala Piravi Day, Yoga Day, back-to-school aid for 22 students and WMC’s first Chendamelam team."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "health-medical",
+    "legacyKey": "health",
+    "bodyId": "forum-health-medical",
+    "name": {
+      "en": "International Health & Medical Forum",
+      "ml": "അന്താരാഷ്ട്ര ആരോഗ്യ-മെഡിക്കൽ ഫോറം"
+    },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": {
+      "en": "Active since July 2022: medical education, public-health awareness, health tourism, helplines and professional networking."
+    },
+    "about": {
+      "en": "The International Health and Medical Forum (IHMF), active since July 2022, is WMC’s global platform for medical education, public health awareness, health tourism, helplines and professional networking."
+    },
+    "objectives": [
+      {
+        "en": "A network of about 100 members and a database of about 150 medical and allied-health experts."
+      },
+      { "en": "Free helplines and expert opinions for patients, nurses, carers and doctors." },
+      { "en": "Reliable health tourism in Kerala and India through one window." }
+    ],
+    "motto": null,
+    "card": {
+      "presidentId": "jimmy-lonappan-moyalan",
+      "secretaryId": null,
+      "detail": { "en": "Orthopaedic surgeon, UK" }
+    },
+    "activitiesTitle": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Professional network: doctors, nurses, physiotherapists, pharmacists, psychologists, nutritionists and Ayurveda professionals; working groups on mental health, job guidance for nurses, carers and junior doctors, medical opinions, charity, IT and media, and province coordination."
+        },
+        "meta": { "en": "Since 2022" }
+      },
+      {
+        "text": {
+          "en": "Online seminars: rehabilitation medicine, dental care, diabetes, stress, stroke, infection prevention, robotic surgery, memory, autism and learning disability, preventive radiology, UK and German nursing jobs, Kerala health tourism."
+        },
+        "meta": { "en": "Online" }
+      },
+      {
+        "text": {
+          "en": "Global Biennial Conference, Trivandrum: seminars on organ donation, lifestyle illness, gynaecology, heart, liver and cosmetic surgery; the WMC organ-donation mandate; free health checks with NIMS, SK Hospital and KIMS; a NIMS–WMC MoU."
+        },
+        "meta": { "en": "Trivandrum 2024" }
+      },
+      {
+        "text": {
+          "en": "Province and unit work: unit meetings in Kottayam and Ernakulam; UK North West, Surrey and Sussex, and Northern Ireland provinces; Europe Region meeting at Stone, UK; German Province reception in Cologne."
+        },
+        "meta": { "en": "Kerala · Europe" }
+      },
+      {
+        "text": {
+          "en": "Public awareness: short videos in English and Malayalam, and the book “Be Disaster Ready: A Simple Guide to Preparedness, Survival, and Recovery for Everyone” (about 950 pages), on Amazon."
+        },
+        "meta": { "en": "Book · Video" }
+      }
+    ],
+    "services": [
+      {
+        "text": {
+          "en": "WMC Health Tourism One-Window System (wmchealthtourism.org): hospital treatment and surgery, Ayurveda, physiotherapy, wellness and yoga, dental care, specialist opinions, counselling, home care for parents of expatriates, heritage tourism, travel and hotel booking, with telemedicine where suitable."
+        },
+        "meta": { "en": "Kerala · India" }
+      },
+      {
+        "text": {
+          "en": "Seven helplines: expert medical opinion; mental health and counselling; job guidance abroad for nurses and carers; guidance for junior doctors; public and community health; medical support and care; medical experts for media."
+        },
+        "meta": { "en": "Via the helpdesk" }
+      }
+    ],
+    "plans": [
+      { "en": "Onsite Medical Forum activities at the Global Biennial Conference in Texas" },
+      { "en": "Free medical camps and organ-donation awareness" },
+      { "en": "More health tourism work and closer collaboration with provinces and forums" }
+    ],
+    "regional": null,
+    "provincial": null
+  },
+  {
+    "slug": "education",
+    "legacyKey": "education",
+    "bodyId": "forum-education",
+    "name": { "en": "Education Forum", "ml": "വിദ്യാഭ്യാസ ഫോറം" },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": { "en": "Academic cooperation, youth leadership and career guidance." },
+    "about": {
+      "en": "The Education Forum promotes academic cooperation, youth leadership and career guidance. WMC also partners with NICHE University, Kanyakumari, on educational initiatives."
+    },
+    "objectives": [
+      { "en": "Academic cooperation across regions." },
+      { "en": "Youth leadership and career guidance." },
+      { "en": "Learning support for children in need." }
+    ],
+    "motto": null,
+    "card": {
+      "presidentId": "shemily-p-john",
+      "secretaryId": null,
+      "detail": { "en": "General Secretary Riya Koshy" }
+    },
+    "activitiesTitle": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Support for orphans: educational materials and learning supplies for orphaned children"
+        },
+        "meta": { "en": "Idukki, Kerala" }
+      },
+      {
+        "text": {
+          "en": "Global Educational Seminar: Divya S. Iyer and T. P. Sreenivasan addressed over 200 students worldwide on leadership and career paths"
+        },
+        "meta": { "en": "Online" }
+      },
+      {
+        "text": {
+          "en": "Linguistic League Club formed with over 30 student members, to build communication and language skills"
+        },
+        "meta": { "en": "May 2026 · Bahrain" }
+      },
+      {
+        "text": { "en": "Partnership with NICHE University on educational initiatives" },
+        "meta": { "en": "Kanyakumari" }
+      }
+    ],
+    "services": [],
+    "plans": [],
+    "regional": null,
+    "provincial": null
+  },
+  {
+    "slug": "art-culture",
+    "legacyKey": "arts",
+    "bodyId": "forum-art-culture",
+    "name": { "en": "Arts & Cultural Forum", "ml": "കലാ-സാംസ്കാരിക ഫോറം" },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": {
+      "en": "Brings together WMC’s arts and cultural activities; about 30 members, one representative from each province."
+    },
+    "about": {
+      "en": "The International Arts & Cultural Forum organises and brings together WMC’s arts and cultural activities. It grew to about 30 members, with one representative from each province, so its programmes reach every province directly."
+    },
+    "objectives": [
+      { "en": "Arts and culture programmes that reach every province." },
+      { "en": "Keep second-generation children connected to their roots." },
+      { "en": "Celebrate Kerala’s festivals together across the world." }
+    ],
+    "motto": null,
+    "card": {
+      "presidentId": "sooraj-lal-t-s",
+      "secretaryId": null,
+      "detail": { "en": "Dubai, Middle East · Secretary Raju Kunnakattu" }
+    },
+    "activitiesTitle": null,
+    "activities": [
+      {
+        "text": {
+          "en": "“Pratheeksha”: global Christmas, New Year and Republic Day celebrations on Zoom for the last two years, with provinces worldwide"
+        },
+        "meta": { "en": "Online" }
+      },
+      {
+        "text": {
+          "en": "Carol and Reels competitions: Heera of New York Province won 1st in the Global Reel Competition; North Texas Province won 3rd in the Global Carol Singing Competition"
+        },
+        "meta": { "en": "Pratheeksha" }
+      },
+      {
+        "text": {
+          "en": "“Keralolsavam”: a combined Onam and Kerala Piravi celebration, inaugurated by former Chief Secretary and poet K. Jayakumar"
+        },
+        "meta": { "en": "1 Nov 2025" }
+      },
+      {
+        "text": {
+          "en": "Digital cultural programmes: online assemblies, regional traditional dance, musical tributes and literary seminars"
+        },
+        "meta": { "en": "Online" }
+      }
+    ],
+    "services": [],
+    "plans": [],
+    "regional": null,
+    "provincial": null
+  },
+  {
+    "slug": "nrk",
+    "legacyKey": "nrk",
+    "bodyId": "forum-nrk",
+    "name": { "en": "NRK Forum", "ml": "NRK ഫോറം" },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": {
+      "en": "One of WMC’s specialised forums serving the Non-Resident Keralite diaspora."
+    },
+    "about": {
+      "en": "The NRK (Non-Resident Keralites) Forum is one of WMC’s specialised forums serving the Malayalee diaspora."
+    },
+    "objectives": [{ "en": "Serve non-resident Keralites and their families." }],
+    "motto": null,
+    "card": {
+      "presidentId": "e-a-hakkim",
+      "secretaryId": null,
+      "detail": { "en": "Abu Dhabi, Middle East" }
+    },
+    "activitiesTitle": null,
+    "activities": [],
+    "services": [],
+    "plans": [],
+    "regional": null,
+    "provincial": null
+  },
+  {
+    "slug": "legal",
+    "legacyKey": "legal",
+    "bodyId": "forum-legal",
+    "name": { "en": "Legal Forum", "ml": "നിയമ ഫോറം" },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": {
+      "en": "Voluntary, free legal support to Malayalees worldwide; won the WMC trademark cases in Ernakulam and Trivandrum."
+    },
+    "about": {
+      "en": "The Global Legal Forum gives voluntary, free legal support to Malayalees worldwide."
+    },
+    "objectives": [
+      { "en": "Free legal help for WMC members worldwide." },
+      { "en": "Guidance on employment law and residence rights." },
+      { "en": "Protect WMC’s name and legal status." }
+    ],
+    "motto": null,
+    "card": {
+      "presidentId": "a-j-antony",
+      "secretaryId": null,
+      "detail": { "en": "North Kerala, India" }
+    },
+    "activitiesTitle": null,
+    "activities": [
+      {
+        "text": {
+          "en": "Free legal help: answered legal questions from WMC members around the world without charge"
+        },
+        "meta": { "en": "Global", "ml": "ആഗോളം" }
+      },
+      {
+        "text": {
+          "en": "Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly M Padayattil"
+        },
+        "meta": { "en": "Europe", "ml": "യൂറോപ്പ്" }
+      },
+      {
+        "text": {
+          "en": "Protecting WMC’s name: with Adv. A.J. Antony, Adv. M.G. Sreejith and Adv. K.V. Sabu, WMC won the cases on unauthorised use of its trademark, at minimal cost"
+        },
+        "meta": { "en": "Ernakulam · Trivandrum" }
+      }
+    ],
+    "services": [],
+    "plans": [
+      {
+        "en": "Global Legal & Career Help Desks: an online platform with round-the-clock help desks connecting new immigrants and students with legal advisers and career networks"
+      }
+    ],
+    "regional": null,
+    "provincial": null
+  },
+  {
+    "slug": "business",
+    "legacyKey": "business",
+    "bodyId": "forum-business",
+    "name": { "en": "Business Forum (WMCCI)" },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": {
+      "en": "WMC Chamber of Commerce & Industries: cross-border business and entrepreneurship networks, the Global Business Summit and the Business Achievement Awards."
+    },
+    "about": {
+      "en": "The Business Forum is one of WMC’s specialised forums that runs activities for the Malayalee community worldwide. Its chamber, the World Malayalee Council Chamber of Commerce & Industries (WMCCI), was newly registered and used the 14th Global Biennial Conference in Trivandrum (August 2024) to build cross-border business and entrepreneurship networks."
+    },
+    "objectives": [
+      { "en": "Build cross-border business and entrepreneurship networks among Malayalees." },
+      { "en": "Support investment and development projects for Kerala." },
+      { "en": "Recognise and encourage Malayalee entrepreneurs worldwide." }
+    ],
+    "motto": null,
+    "card": {
+      "presidentId": "t-n-krishnakumar",
+      "secretaryId": null,
+      "detail": { "en": "Dubai Province, Middle East" }
+    },
+    "activitiesTitle": { "en": "Activities", "ml": "പ്രവർത്തനങ്ങൾ" },
+    "activities": [
+      {
+        "text": {
+          "en": "WMCCI used the 14th Global Biennial Conference to build cross-border business and entrepreneurship networks"
+        },
+        "meta": { "en": "Aug 2024 · Trivandrum" }
+      },
+      {
+        "text": {
+          "en": "Global Business Summit (GIBS): Kerala’s development, business and information technology; launched investment projects worth about ₹500 crore for Kerala, with Jolly Thadathil as General Convener"
+        },
+        "meta": { "en": "2008 · Cologne, Germany" }
+      },
+      {
+        "text": {
+          "en": "Business Achievement Awards: recognising and encouraging Malayalee entrepreneurs worldwide"
+        },
+        "meta": { "en": "Global", "ml": "ആഗോളം" }
+      }
+    ],
+    "services": [],
+    "plans": [],
+    "regional": null,
+    "provincial": null
+  },
+  {
+    "slug": "tourism",
+    "legacyKey": "tourism",
+    "bodyId": "forum-tourism",
+    "name": { "en": "Tourism Forum", "ml": "ടൂറിസം ഫോറം" },
+    "short": { "en": "Forum", "ml": "ഫോറം" },
+    "core": false,
+    "purpose": {
+      "en": "International Tourism Forum: health and medical tourism for the diaspora, with the WMC Health Tourism One-Window System."
+    },
+    "about": {
+      "en": "The Tourism Forum (International Tourism Forum) is one of WMC’s specialised forums for the Malayalee diaspora. It works with the International Health and Medical Forum to make Kerala a global hub for health tourism."
+    },
+    "objectives": [
+      {
+        "en": "Make Kerala a global hub for health tourism, drawing on the expertise of overseas Malayalees."
+      },
+      {
+        "en": "Link hospitals, Ayurveda centres, resorts and the tourism industry for expatriate Malayalees."
+      },
+      { "en": "Work jointly with the International Health and Medical Forum." }
+    ],
+    "motto": null,
+    "card": { "presidentId": null, "secretaryId": null, "detail": null },
+    "activitiesTitle": { "en": "Activities", "ml": "പ്രവർത്തനങ്ങൾ" },
+    "activities": [
+      {
+        "text": {
+          "en": "Health and Medical Tourism Seminar, held jointly with the International Health and Medical Forum and inaugurated by WMC’s global leadership. Panel: E.M. Najeeb, Prasad Manjaly, T.N. Krishna Kumar, Swathi Laxmi A.P., Dr. Manoj Kaloor, M.A. Rasheed Muhamed, Prasad Kumar, Eng. Najeeb Kassim, Dr. M.K. Lukose Manniyottu, Eng. K. Sreekumar"
+        },
+        "meta": { "en": "With IHMF" }
+      },
+      {
+        "text": {
+          "en": "Health tourism at the Trivandrum conference: making Kerala a global hub for health tourism, drawing on the expertise of overseas Malayalees"
+        },
+        "meta": { "en": "2024 · Trivandrum" }
+      },
+      {
+        "text": {
+          "en": "WMC Health Tourism One-Window System (wmchealthtourism.org): links hospitals, Ayurveda centres, resorts and the tourism industry for expatriate Malayalees"
+        },
+        "meta": { "en": "Kerala · India" }
+      }
+    ],
+    "services": [],
+    "plans": [],
+    "regional": null,
+    "provincial": null
+  }
+]
