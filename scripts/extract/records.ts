@@ -29,6 +29,7 @@ import {
   isUnknown,
   knownOrNull,
   localized,
+  markContentText,
   nameCore,
   note,
   slugify,
@@ -51,22 +52,23 @@ const HISTORY = "WMC History.dc.html";
 const LP = "WMC Landing Page.dc.html";
 
 /** Text as displayed: cleaned, with Malayalam where the dictionary has it, inline unknowns tokenised. */
-function lt(en: string, where: string): LT {
+export function lt(en: string, where: string): LT {
   const v = localized(inlineNeedData(en, where), where);
   return v.ml ? { en: v.en, ml: inlineNeedData(v.ml, `${where} (ml)`) } : { en: v.en };
 }
 /** Like `lt`; an empty or wholly unknown value becomes null. */
-function ltOrNull(value: string | null | undefined, where: string): LT | null {
+export function ltOrNull(value: string | null | undefined, where: string): LT | null {
   const known = knownOrNull(value, where);
   return known === null ? null : lt(known, where);
 }
 /** English and Malayalam given side by side by the reference (home page string tables). */
 function pair(en: string, ml: string | undefined, where: string): LT {
   const e = cleanText(en, where);
+  if (ml) markContentText(en, e);
   return ml ? { en: e, ml: cleanText(ml, `${where} (ml)`) } : { en: e };
 }
 
-function assetExists(path: string, where: string): string {
+export function assetExists(path: string, where: string): string {
   if (!existsSync(join(REFERENCE, path))) throw new Error(`${where}: missing asset ${path}`);
   return path;
 }

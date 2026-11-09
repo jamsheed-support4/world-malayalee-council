@@ -1,0 +1,2476 @@
+{
+  "pdf": "assets/WMC-By-Laws.pdf",
+  "articles": [
+    {
+      "id": "art-i",
+      "num": "I",
+      "n": 1,
+      "title": { "en": "Name and address of the corporation" },
+      "sections": [
+        {
+          "id": "art-i-s-i",
+          "num": "I",
+          "title": { "en": "Name of the Organization" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The name of the organization shall be `WORLD MALAYALEE COUNCIL’, Inc (WMC)"
+            }
+          ]
+        },
+        {
+          "id": "art-i-s-ii",
+          "num": "II",
+          "title": { "en": "Address of the Organization" },
+          "empty": true,
+          "blocks": []
+        }
+      ]
+    },
+    {
+      "id": "art-ii",
+      "num": "II",
+      "n": 2,
+      "title": { "en": "Charter and Organization" },
+      "sections": [
+        {
+          "id": "art-ii-s-i",
+          "num": "I",
+          "title": { "en": "World Malayalee Council, Inc.: Charter" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Charter of the Corporation (WMC) shall be an integral part of these by-laws. The Charter of Incorporation and articles therein shall prevail over every article in the by-laws in case of disputes or controversies. See attached Charter."
+            }
+          ]
+        },
+        {
+          "id": "art-ii-s-ii",
+          "num": "II",
+          "title": { "en": "World Malayalee Council: Organization" },
+          "empty": false,
+          "blocks": [{ "kind": "p", "text": "See attached Organizational Structure." }]
+        },
+        {
+          "id": "art-ii-s-iii",
+          "num": "III",
+          "title": { "en": "World Malayalee Council, Inc.: Trustees" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "World Malayalee Council, Inc.’s Trustees shall be known in the Council and among its membership as Executive Council. Executive Council shall be the Board of Trustees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-iii",
+      "num": "III",
+      "n": 3,
+      "title": { "en": "Objectives", "ml": "ലക്ഷ്യങ്ങൾ" },
+      "sections": [
+        {
+          "id": "art-iii-intro",
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "As detailed in the charter of the corporation including the following:"
+            },
+            {
+              "kind": "mark",
+              "text": "To provide a meeting point for interested Malayalees all over the World to open up new possibilities for their economic, political and social growth and better understanding by extrapolating their inherited rich culture and economic, political and social values.",
+              "mark": "1."
+            },
+            {
+              "kind": "mark",
+              "text": "To facilitate a dynamic link between the Malayalee experience, expertise and entrepreneurship in the developing and the developed countries for the invigoration of the Malayalee Community at large, and the Kerala State in particular.",
+              "mark": "2."
+            },
+            {
+              "kind": "mark",
+              "text": "To seek out and recognize Malayalee Talents, Skills and Intelligence on a global level and mobilize them for the enhancement of Professional Development, Career Advancement, and Technological breakthrough.",
+              "mark": "3."
+            },
+            {
+              "kind": "mark",
+              "text": "To organize an international network of Malayalees of different age groups to constantly communicate, share and update their knowledge base.",
+              "mark": "4."
+            },
+            {
+              "kind": "mark",
+              "text": "To create a cultural awakening in the Malayalee Diaspora, scattered world-wide, and to instill in them the openness of culling out the cream of all cultures paving the way for a world harmony.",
+              "mark": "5."
+            },
+            {
+              "kind": "p",
+              "text": "Toward these goals, we strive to create co-operation in terms of Secularism and equal opportunity among the Malayalees abroad and among the people of Kerala. We will co-operate with organizations of the Malayalee community and other organizations in all countries and the Government of Kerala and other national governments to achieve these goals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-iv",
+      "num": "IV",
+      "n": 4,
+      "title": { "en": "General Council (GC) and Membership" },
+      "sections": [
+        {
+          "id": "art-iv-s-i",
+          "num": "I",
+          "title": { "en": "General Council", "ml": "ജനറൽ കൗൺസിൽ" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "General Council shall be the general body of the World Malayalee Council. All dues paying members listed in the official list are eligible to attend the Provincial, Regional and Global General Council meetings,"
+            }
+          ]
+        },
+        {
+          "id": "art-iv-s-ii",
+          "num": "II",
+          "title": { "en": "Membership" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Membership in WMC is only in the Provincial level. Individuals shall become members of a Province if they meet the membership eligibility requirements, accept the mission and goals of WMC and pay the prescribed membership dues."
+            }
+          ]
+        },
+        {
+          "id": "art-iv-s-iii",
+          "num": "III",
+          "title": { "en": "Membership eligibility" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Membership shall be open to the following categories of people"
+            },
+            {
+              "kind": "bullet",
+              "text": "Malayalee by birth (born to Malayalee parent or parents)"
+            },
+            { "kind": "bullet", "text": "Person, who has adopted Kerala, India as his/her state" },
+            { "kind": "bullet", "text": "Person born in Kerala" },
+            { "kind": "bullet", "text": "Person, who speaks the language Malayalam" },
+            { "kind": "bullet", "text": "Spouse of a Malayalee or Keralite" }
+          ]
+        },
+        {
+          "id": "art-iv-s-iv",
+          "num": "IV",
+          "title": { "en": "Membership dues" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "mark",
+              "text": "All members shall pay dues to the Provincial, Regional and Global Councils.",
+              "mark": "(a)"
+            },
+            {
+              "kind": "mark",
+              "text": "Provincial, Regional and Global Executive shall determine the biennial membership dues to the Provincial, Regional and Global Councils respectively.",
+              "mark": "(b)"
+            },
+            {
+              "kind": "mark",
+              "text": "Province shall collect the biennial membership dues, which shall include fees to Province, Region and Global council.",
+              "mark": "(c)"
+            },
+            {
+              "kind": "mark",
+              "text": "Province shall remit the biennial membership dues to the Regional and Global Councils together with a list of members before December 31, the year before the WMC global conference.",
+              "mark": "(d)"
+            },
+            {
+              "kind": "mark",
+              "text": "Only those who have paid their membership dues and listed in the member’s list of the province shall be eligible to attend the general council meetings and become candidates for election.",
+              "mark": "(e)"
+            }
+          ]
+        },
+        {
+          "id": "art-iv-s-v",
+          "num": "V",
+          "title": { "en": "WMC Forums" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "To be eligible to become a member of a WMC Forum, the person shall be listed as a member in a Province."
+            }
+          ]
+        },
+        {
+          "id": "art-iv-s-vi",
+          "num": "VI",
+          "title": { "en": "Voting Rights" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Each member has one vote each in the Provincial, Regional and Global General Council in person and there shall be no proxy vote."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-v",
+      "num": "V",
+      "n": 5,
+      "title": { "en": "Meetings" },
+      "sections": [
+        {
+          "id": "art-v-s-i",
+          "num": "I",
+          "title": { "en": "Annual Meetings" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "A meeting of the members of the General Council, commencing with the year 1995, shall be held bi-ennially at a place within or without the United States as may be fixed by resolution of the Executive Council (EC) and declared to the General Council (GC), for the purpose of ratifying the election of the Chairman, President, Vice President, General Secretary, Secretary, Treasurer, Other Officers of the Executive Council (EC) and for the transaction of such other business as may be brought before the meeting."
+            },
+            {
+              "kind": "p",
+              "text": "The place of the forthcoming meeting shall be determined at the meeting two years before. Example: the place of the 1997 meeting shall be determined and declared at the July 3, 1995 meeting of the General Council."
+            },
+            {
+              "kind": "p",
+              "text": "Written notice of the annual meeting shall be mailed at least 90 days prior to the meeting to each member of the World Malayalee Council of record at his/her address as the same appears on the Membership Register of the WMC. A failure to mail such notice or any irregularity in such notice shall not affect the validity of any annual meeting or any proceeding at such annual meeting if such notice is waived in accordance with Article XVI of these by-laws."
+            }
+          ]
+        },
+        {
+          "id": "art-v-s-ii",
+          "num": "II",
+          "title": { "en": "Special Meetings" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Special meetings of the General Council may be held whenever called in writing by the unanimous decision of the Executive Council, and may be held at such place either within or without the United States as may be fixed by resolution of the Executive Council. At least 90 days notice shall be given to the members which notice may be waived in accordance with Article XVI of these by-laws."
+            }
+          ]
+        },
+        {
+          "id": "art-v-s-iii",
+          "num": "III",
+          "title": { "en": "Adjournment" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "At any meeting of the General Council at which sufficient members are not present according to the opinion of the majority of the Executive Council, may adjourn the meeting to a future date."
+            }
+          ]
+        },
+        {
+          "id": "art-v-s-iv",
+          "num": "IV",
+          "title": { "en": "Written Consent in Lieu of Meeting" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Whenever members are required or permitted to take any action by vote, such action may be taken without a meeting by written consent, setting forth the action so taken and signed by the members of record entitled to vote thereon."
+            }
+          ]
+        },
+        {
+          "id": "art-v-s-v",
+          "num": "V",
+          "title": { "en": "Regional/Provincial Council By-Laws" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "text": "Regional WMC shall be free to adopt their own rules of operation consistent with the by-laws of the WMC. All such by-laws shall be submitted to the Executive Council for ratification. WMC by-laws shall prevail in case of controversies and disputes."
+            },
+            {
+              "kind": "bullet",
+              "text": "Provincial WMC shall be free to adopt their own rules of operation consistent with the by-laws of the WMC. All such by-laws shall be submitted to the Regional Executive Council for ratification. WMC by-laws shall prevail in case of controversies and disputes."
+            },
+            {
+              "kind": "bullet",
+              "text": "Regional by-laws shall be consistent with the existing laws of their respective countries."
+            }
+          ]
+        },
+        {
+          "id": "art-v-s-vi",
+          "num": "VI",
+          "title": { "en": "By-Laws of the International Forums" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "International forums may adopt their own by-laws. WMC by-laws shall prevail over any other by-laws in case of disputes or controversies. All such by-laws shall be submitted to Executive Council for ratification along with the membership application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-vi",
+      "num": "VI",
+      "n": 6,
+      "title": { "en": "Quorum and Notices" },
+      "sections": [
+        {
+          "id": "art-vi-intro",
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Quorum", "mark": "Clause (i)" },
+            { "kind": "mark", "text": "General Council – No quorum is required", "mark": "A." },
+            {
+              "kind": "mark",
+              "text": "Executive Council – One-fourth (1/4) of the total members shall constitute a quorum for regular meetings. For special meetings one-fifth (1/5) of the total members shall constitute a quorum. For meetings conducted through the Internet response from minimum one-third (1/3) of the members shall be received to make a decision",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Cabinet – One-third (1/3) of the total members shall constitute a quorum for regular meetings. For special meetings one-fourth (1/4) of the total members shall constitute a quorum. For meetings conducted through the Internet response from minimum one-half (1/2) of the members shall be received to make a decision.",
+              "mark": "C."
+            },
+            { "kind": "clause", "text": "Notices", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "General Council – Sixty (60) days from the date of the meeting",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Executive Council – For regular meetings, thirty (30) days from the date of the meeting. Minimum ten (10) days for special meetings.",
+              "mark": "B."
+            },
+            {
+              "kind": "p",
+              "text": "Provide minimum ten (10) days to respond for meeting conducted through the Internet."
+            },
+            {
+              "kind": "mark",
+              "text": "Cabinet – For regular meetings, fifteen (15) days from the date of the meetings. Minimum seven (7) days for special meetings. Provide minimum seven (7) days to respond for meetings conducted through the Internet.",
+              "mark": "C."
+            },
+            {
+              "kind": "clause",
+              "text": "Adjournment and Rescheduling of regular meetings",
+              "mark": "Clause (iii)"
+            },
+            {
+              "kind": "p",
+              "text": "At any regular meeting, if quorum is not present as defined in Clause (I), that meeting can be adjourned and rescheduled for a future date and or time at which time no quorum shall be required to conduct the meeting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-vii",
+      "num": "VII",
+      "n": 7,
+      "title": { "en": "Executive Council (EC) and The Cabinet" },
+      "sections": [
+        {
+          "id": "art-vii-s-i",
+          "num": "I",
+          "title": { "en": "Executive Council (EC)" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Members", "mark": "Clause (i)" },
+            { "kind": "mark", "text": "Global Executive Council shall consist of", "mark": "A." },
+            {
+              "kind": "bullet",
+              "text": "Global Chairperson, Three Vice Chairpersons, President, Two Vice- Presidents, General Secretary, Associate Secretary and Treasurer (10)"
+            },
+            {
+              "kind": "bullet",
+              "text": "Chairpersons of special global projects/programs appointed by the Global Executive Council (Maximum 10)"
+            },
+            { "kind": "bullet", "text": "President & Secretary of Global Women’s Forum (2)" },
+            { "kind": "bullet", "text": "President & Secretary of Global Youth Forum (2)" },
+            {
+              "kind": "bullet",
+              "text": "Regional Chairpersons, Presidents, Secretaries and Treasurers (6X4 = 24)"
+            },
+            { "kind": "bullet", "text": "Kerala Council President, Secretary and Chairperson:" },
+            { "kind": "p", "text": "Chairperson and Secretary of other Coordination Councils." },
+            {
+              "kind": "bullet",
+              "text": "Provincial Presidents or in the absence of the President, the Provincial Secretary or the Chairperson, with the written authorization of the President."
+            },
+            {
+              "kind": "bullet",
+              "text": "Chairperson, President and Secretary of Indian Worldwide Chamber of Commerce (3) shall be members without voting rights."
+            },
+            { "kind": "mark", "text": "Regional Executive Council shall consist of", "mark": "B." },
+            {
+              "kind": "bullet",
+              "text": "Regional Chairperson, Vice Chairpersons, President, Vice Presidents, Secretary, Joint Secretary and Treasurer"
+            },
+            {
+              "kind": "bullet",
+              "text": "Kerala Council President, Secretary and Chairperson in India Region: Secretary and Chairperson of Coordination Councils in other cases."
+            },
+            {
+              "kind": "bullet",
+              "text": "Chairpersons of special regional projects/programs appointed by the Regional Executive Council (Maximum 10)"
+            },
+            { "kind": "bullet", "text": "President and Secretary of Regional Women’s Forum" },
+            { "kind": "bullet", "text": "President and Secretary of Regional Youth Forum" },
+            {
+              "kind": "bullet",
+              "text": "Provincial Chairpersons, Presidents, Secretaries and Treasurers"
+            },
+            {
+              "kind": "bullet",
+              "text": "President and Secretary of affiliate member organizations shall be members without voting rights."
+            },
+            {
+              "kind": "mark",
+              "text": "Provincial Executive Council shall consist of",
+              "mark": "C."
+            },
+            {
+              "kind": "bullet",
+              "text": "Provincial Chairperson, Vice Chairpersons, President, Vice Presidents, Secretary, Joint Secretary and Treasurer"
+            },
+            {
+              "kind": "bullet",
+              "text": "Chairpersons of special provincial projects/programs appointed by the Provincial Executive Council (Maximum 10)"
+            },
+            {
+              "kind": "bullet",
+              "text": "Maximum 15 elected council members or the President, Vice President, Secretary, Joint Secretary and Treasurer of the Provincial units under the Province."
+            },
+            { "kind": "bullet", "text": "President and Secretary of Provincial Women’s Forum" },
+            { "kind": "bullet", "text": "President and Secretary of Provincial Youth Forum" },
+            {
+              "kind": "bullet",
+              "text": "Presidents and Secretaries of other Forums of the Province."
+            },
+            { "kind": "clause", "text": "Duties and Responsibilities", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "Executive Council shall be the Board of Trustees responsible for the Assets and Records.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Executive Council shall be the Electoral College responsible for electing/appointing officers.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Executive Council shall approve all the decisions of the cabinet before implementation.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "Each member of the EC shall have one vote in person and there shall be no proxy vote.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "Chairperson shall preside over the Executive Council Meetings",
+              "mark": "E."
+            },
+            { "kind": "clause", "text": "Meetings", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "Biennial Meeting:- The Biennial meeting shall be held during the biennial conference. The biennial meeting shall approve the biennial reports and accounts, adopt the budgets for various projects and programs, ratify any decisions taken by the cabinet on an emergency basis, appoint Chairpersons for special projects/programs and conduct the biennial election of officers for the next two year term.",
+              "mark": "A."
+            },
+            {
+              "kind": "p",
+              "text": "The EC shall adopt resolutions and approve proposals to amend the WMC bylaws. The EC shall set the agenda for the next two years."
+            },
+            {
+              "kind": "mark",
+              "text": "Special Meetings – Special meeting of the Executive Council shall be called by the Chairperson or when requested by one third of the total number of Executive Council Members. Special meetings of the EC shall be held to discuss and make decisions on matters of importance.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Regular meetings – Use of the Internet. Regular meetings of the EC shall be held at least once in three months to ratify the decisions taken by the cabinet and discuss other matters. Executive Council shall make decisions through the Internet provided all members are notified through their personal email addresses and sufficient time is given for members to make their points and counter points.",
+              "mark": "C."
+            },
+            {
+              "kind": "p",
+              "text": "Chairperson shall inform the members the final decision on the subject matter."
+            }
+          ]
+        },
+        {
+          "id": "art-vii-s-ii",
+          "num": "II",
+          "title": { "en": "Cabinet" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Members", "mark": "Clause (i)" },
+            { "kind": "mark", "text": "The Global Cabinet shall consist of", "mark": "A." },
+            {
+              "kind": "bullet",
+              "text": "Global President, Vice Presidents, General Secretary, Associate Secretary and Treasurer"
+            },
+            { "kind": "bullet", "text": "Regional Presidents, Secretaries and Treasurers." },
+            {
+              "kind": "bullet",
+              "text": "Kerala Council President: Coordination Council Secretary in other cases."
+            },
+            { "kind": "mark", "text": "The Regional Cabinet shall consist of", "mark": "B." },
+            {
+              "kind": "bullet",
+              "text": "Regional President, Vice Presidents, Secretary, Associate Secretary and Treasurer"
+            },
+            { "kind": "bullet", "text": "Provincial Presidents, Secretaries and Treasurers" },
+            {
+              "kind": "bullet",
+              "text": "Kerala Council President in India Region: Secretary of Coordination Councils in other cases."
+            },
+            { "kind": "mark", "text": "The Provincial Cabinet shall consist of", "mark": "C." },
+            {
+              "kind": "bullet",
+              "text": "Provincial President, Vice Presidents, Secretary, Joint Secretary and Treasurer"
+            },
+            { "kind": "bullet", "text": "President and Secretary of Provincial Units." },
+            { "kind": "clause", "text": "Duties and Responsibilities", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "The Cabinet shall be responsible for the day to day operation of the Council",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Cabinet shall perform as may from time to time be assigned by the Executive Council by duly appointed resolutions.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The cabinet shall make recommendations to the Executive Council on policies, projects and programs for approval and enforcement.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "Each member of the cabinet shall have one vote in person and there shall be no proxy vote.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The President shall preside over the cabinet meetings.",
+              "mark": "E."
+            },
+            { "kind": "clause", "text": "Meetings", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "Biennial Meetings – The Biennial meeting of the cabinet shall be held during the biennial conference. The biennial meeting shall review the activities of the Council for the previous two years, approve the biennial report and accounts, make recommendations to the Executive Council on projects, programs and activities to be taken up by the Council.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Regular Meetings – Use of the Internet – Regular meetings of the cabinet shall be held at least once in three months to discuss and take decisions on issues. Cabinet shall make decisions through the Internet provided all members are informed through their personal email addresses and sufficient time is given for members to make their points and counter points. The President and the General Secretary jointly, shall inform the members the final decision on the subject matter.",
+              "mark": "B."
+            }
+          ]
+        },
+        {
+          "id": "art-vii-s-iii",
+          "num": "III",
+          "title": { "en": "Filling-Up vacancies to the EC and the Cabinet" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "If any vacancy shall occur in the Executive Council or the Cabinet by death, resignation, termination or otherwise, it shall be filled by the Executive Council by affirmative vote of the majority. The new officer shall serve the un-expired term of the member, whose place has become vacant or until a successor is elected by the Executive Council for the un-expired term of the member."
+            }
+          ]
+        },
+        {
+          "id": "art-vii-s-iv",
+          "num": "IV",
+          "title": { "en": "Chairperson of special projects/programs" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Executive Council during the biennial meeting or special meeting shall by resolution passed by the majority of members present, designate a member to be the Chairperson of a special project or program. The special project/program Chairperson shall submit status report as and when requested and a biennial report to the global cabinet. During the biennial conference the Executive Council may renew the term of the special project/program chairperson for one or more, two year term or appoint a replacement."
+            }
+          ]
+        },
+        {
+          "id": "art-vii-s-v",
+          "num": "V",
+          "title": { "en": "Salaries, Expenses and Other Requirements" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "No salary shall be paid to the members of the Executive Council and/or the Cabinet. Their time and effort are free and voluntary. All out of pocket expenses approved by the cabinet shall be paid if proper voucher/receipts are presented."
+            }
+          ]
+        },
+        {
+          "id": "art-vii-s-vi",
+          "num": "VI",
+          "title": { "en": "Record keeping" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Records of all meetings, reports, accounts etc. shall be kept under the control of the General Secretary/Secretary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-viii",
+      "num": "VIII",
+      "n": 8,
+      "title": { "en": "Officers" },
+      "sections": [
+        {
+          "id": "art-viii-s-i",
+          "num": "I",
+          "title": { "en": "Officers" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Officers of the WMC shall be a Chairman, Vice Chairman, President, Vice President, General Secretary, Secretary, Treasurer and such other officers as shall from time to time be provided for by the EC, including, but not limited to, one or more Vice Chairmen, one or more Vice Presidents, Associate Secretaries and Associate Treasurers. The same person may fill the office of any two (2) offices unless such act is prohibited by New Jersey Statute or any State laws where WMC functions. Such Officers shall be elected at the first meeting of the Executive Council after the annual election of the Councillors. They shall hold office until the next annual meeting or until their term expires or until their respective successors shall have been duly elected and qualified."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-ii",
+          "num": "II",
+          "title": { "en": "Powers and Duties of the Chairman" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Chairman shall be The Presiding Officer of all Executive Council Meetings. He shall, from time to time make such reports of the affairs of the WMC as the Executive Council may require, and shall do and perform such other duties as may from time to time be assigned to him by the Executive Council."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-iii",
+          "num": "III",
+          "title": { "en": "Powers and Duties of the Vice Chairman" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Vice Chairman shall possess the powers and may perform the duties of the Chairman in his absence or disability. He shall do and perform such other duties as may from time to time be assigned to him by the General Council or Executive Council or by the Chairman. When WMC has more than one Vice Chairman, one Vice Chairman shall be in-charge of International Forums and one shall be in-charge of Regional Executive Council."
+            },
+            {
+              "kind": "p",
+              "text": "When the WMC has more than one Vice Chairman, Vice Chairman in-charge of Regional Executive Council shall act as Chairman in the absence or disability of the elected Chairman."
+            },
+            { "kind": "bullet", "text": "One Vice Chairman shall be a woman." }
+          ]
+        },
+        {
+          "id": "art-viii-s-iv",
+          "num": "IV",
+          "title": { "en": "Powers and Duties of the President" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The President shall be the Chief Executive Officer (CEO) and shall preside over the Cabinet. The President shall be responsible for the execution of the decisions, resolutions, plans and projects. The President shall be responsible to implement the directives of the Executive Council. The President shall preside over the Biennial General Council Meeting and report on the status of the council."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-v",
+          "num": "V",
+          "title": { "en": "Vice Presidents", "ml": "വൈസ് പ്രസിഡന്റുമാർ" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Vice President Administration", "mark": "Clause (i)" },
+            {
+              "kind": "p",
+              "text": "The Vice President Administration shall possess the powers and may perform the duties of the President in his absence or disability. He shall do and perform such other duties as may from time to time be assigned to him by the Executive Council. CAO and Managing Directors shall report to the Vice President Administration."
+            },
+            {
+              "kind": "clause",
+              "text": "Vice President Organizational Development",
+              "mark": "Clause (ii)"
+            },
+            {
+              "kind": "p",
+              "text": "The Vice President Organizational Development shall possess the powers and may perform the duties of the Vice President Administration in his absence or disability. He shall be fully responsible for development activities of the World Malayalee Council, Inc."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-vi",
+          "num": "VI",
+          "title": { "en": "General Secretary (Global) or Secretary (Regional & Provincial)" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The General Secretary/Secretary shall keep all the records and books. The General Secretary/Secretary shall record and maintain the Minutes of the General Council, Executive Council and the cabinet, be responsible to send timely notices of meetings and the agenda for all meetings. The General Secretary/Secretary under direction shall be responsible for transmitting all the official correspondences to the members as well as outside organizations, agencies, corporations etc."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-vii",
+          "num": "VII",
+          "title": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Treasurer shall have custody of all funds and securities of WMC which may come into his hands: when necessary or proper, he shall endorse on behalf of the WMC for collection cheques, notes and other obligations and shall deposit the same to the credit of the corporation in such bank or banks or depository institutions or financial intermediaries as the Executive Council may designate; he shall sign all receipts and vouchers for payments made to the WMC;"
+            },
+            {
+              "kind": "p",
+              "text": "whenever required by the Executive Council, he shall render a statement of his cash account; he shall enter regularly in the books of WMC, to be kept by him for that purpose, full and accurate accounts of all monies received and paid by him on account of WMC; he shall at all times exhibit his books and accounts at the office of the WMC during business hours; and he shall perform all acts incident to the position of Treasurer, subject to the control of the Executive Council."
+            },
+            {
+              "kind": "p",
+              "text": "He shall be responsible for implementation of Article XV, Section II and Article XXI, Section II."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-viii",
+          "num": "VIII",
+          "title": { "en": "Associate Secretary/Joint Secretary" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Associate Secretary/Joint Secretary shall have the powers and duties of the General Secretary/ Secretary in his/her absence or disability or when such functions as assigned by the Cabinet/Executive Council"
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-ix",
+          "num": "IX",
+          "title": { "en": "Other Officers" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Other Officers, if so elected by the Executive Council, shall have the powers and duties assigned to them by a resolution of the Executive Council"
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-x",
+          "num": "X",
+          "title": { "en": "Term of office" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "mark",
+              "text": "The term of office shall be two years from the day of the election or until the next biennial General Council Meeting.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The term shall be extended if there is a delay in the biennial election until such time the election is conducted.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "No officer shall be elected to the same office for more than two terms (four years)",
+              "mark": "C."
+            }
+          ]
+        },
+        {
+          "id": "art-viii-s-xi",
+          "num": "XI",
+          "title": { "en": "Appointed Officers" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "clause",
+              "text": "Chief Administrative Officer (CAO)",
+              "mark": "Clause (i)"
+            },
+            {
+              "kind": "p",
+              "text": "The Chief Administrative Officer (CAO) is an appointed position. WMC Executive Council shall appoint the CAO for a term of two years and extendible to a maximum of four years. Further extension shall not be permitted. The Executive Council will determine the duties and responsibilities of this position. The CAO shall report to the Vice President Administration."
+            },
+            { "kind": "clause", "text": "Remuneration", "mark": "Clause (ii)" },
+            {
+              "kind": "p",
+              "text": "The CAO shall be paid as the Executive Council determines. Guidelines shall include a direct relationship to the amount of funds the CAO generates/raises for WMC."
+            },
+            { "kind": "clause", "text": "All other Appointed Officers", "mark": "Clause (iii)" },
+            {
+              "kind": "p",
+              "text": "The Executive Council shall determine from time to time the need for appointed positions, their remuneration, their responsibilities will be laid down by the Executive Council. All appointed officers shall report to the CAO."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-ix",
+      "num": "IX",
+      "n": 9,
+      "title": { "en": "Nominations and Elections" },
+      "sections": [
+        {
+          "id": "art-ix-s-i",
+          "num": "I",
+          "title": { "en": "Nomination and Election Commission (NEC)" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Selection of NEC Members", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "Nomination and Election Commission shall consist of seven members, one representative from each of the six regions and a Chief NEC.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Each Regional Executive Council shall nominate a member. The Global General Council shall ratify the election of six regional nominees for the NEC in its meeting during the biennial conference.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Global Executive Council shall nominate the Chief NEC, which shall be ratified by the Global General Council during the biennial conference.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The members of the NEC shall be dues paying active members of WMC.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The members are elected for a two-year term until the next Biennial Global Conference.",
+              "mark": "E."
+            },
+            { "kind": "clause", "text": "Duties and Responsibilities", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "The NEC shall be responsible to conduct the Global, Regional and Provincial elections. The Chief NEC shall preside over the global elections. The NEC member representing each region shall preside over the Regional Election. The Regional NEC if unable to attend in person, shall in consultation with the Regional Cabinet appoint agents to conduct Provincial elections..",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC members and the agents appointed shall not be candidates for any position. In case a NEC member or agent is nominated for a position, the member/agent shall be disqualified from acting as NEC.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Chief NEC declares the results of the global elections. The Regional election shall be declared by the regional NEC. The provincial elections shall be declared by the regional member of NEC or the agent appointed to conduct the elections. In case of a dispute, the matter shall be refered to the Chief NEC and the Chief NEC shall declare the election after the dispute is resolved in 15 days. If the dispute cannot be resolved, the chief NEC shall order re-election. The officers shall take the office only after the disputes are resolved.",
+              "mark": "C."
+            }
+          ]
+        },
+        {
+          "id": "art-ix-s-ii",
+          "num": "II",
+          "title": { "en": "Nomination Process" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Nomination and Eligibility", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "The candidate shall be an active member listed in the roaster of a WMC Province.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Candidate shall submit his nomination in the prescribed form",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The candidate shall be nominated by a member of WMC and seconded by a member of the Executive Council, where the candidate has membership.",
+              "mark": "C."
+            },
+            { "kind": "bullet", "text": "14 –" },
+            {
+              "kind": "mark",
+              "text": "Provincial President or the Secretary, where the candidate is listed as a member, shall certify that the candidate is a qualified member of WMC.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "Candidates for Global Executive Council shall have served at least two years as a Regional Officer. Candidates for Regional Executive Council shall have served at least two years as a provincial officer.",
+              "mark": "E."
+            },
+            {
+              "kind": "mark",
+              "text": "Candidate for Chairperson, President and General Secretary or Secretary shall have served in the same Executive Council, for at least two years, for which the nomination is made.",
+              "mark": "F."
+            },
+            { "kind": "clause", "text": "Nomination form", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "The General Secretary or the Secretary shall provide the NEC blank nomination forms and make it available to the candidates.",
+              "mark": "A."
+            },
+            { "kind": "mark", "text": "The Nomination form shall include,", "mark": "B." },
+            {
+              "kind": "mark",
+              "text": "Personal data: provisions for the candidate’s name, address, email address, telephone number, name of the membership Province and the signature.",
+              "mark": "1."
+            },
+            {
+              "kind": "mark",
+              "text": "Space for certification as a dues paying member by the President or the Secretary of the province.",
+              "mark": "2."
+            },
+            {
+              "kind": "mark",
+              "text": "Candidate’s previous and current positions in WMC with years",
+              "mark": "3."
+            },
+            {
+              "kind": "mark",
+              "text": "The nomination form shall provide space for the candidate to briefly describe his/her vision for WMC.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The nomination form shall include a pledge to be signed by the candidate to respect and abide by the bylaws of WMC.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The nomination form shall provide space for certification by NEC as accepted or rejected and for the final action after the election.",
+              "mark": "E."
+            },
+            { "kind": "clause", "text": "Nomination Process", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "The NEC with the help of the General Secretary or the Secretary shall send notice of election with place, date and time together with the blank nomination forms, address where nomination to be sent, and other directives.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall send the notices at least sixty (60) days prior to the date of the election.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall specify a date, thirty (30) days prior to the election to receive the nominations.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall reject nominations received after the specified date.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall reject nominations, which are incomplete.",
+              "mark": "E."
+            },
+            {
+              "kind": "clause",
+              "text": "Review by Nomination and Election Commission",
+              "mark": "Clause (iv)"
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall review the nominations to ensure that the candidate meets the requirements set forth in Article IX, Section II, Clause (i).",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall reject the nominations of those who have not met the requirements. The NEC shall inform the candidate the reason(s) for the rejection of the candidacy.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall inform the candidate the status of the nomination at least twenty (20) days prior to the date of the election.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall submit the list of candidates to the General Secretary or the Secretary at least twenty (20) days prior to the date of election. The General Secretary/Secretary shall submit the list to the Executive Council at least fifteen (15) days prior to the date of the election. The list shall provide the following information.",
+              "mark": "D."
+            },
+            { "kind": "mark", "text": "Name of the candidate", "mark": "1." },
+            { "kind": "mark", "text": "Position for which nomination is submitted", "mark": "2." },
+            { "kind": "mark", "text": "Offices held or currently being held in WMC", "mark": "3." },
+            { "kind": "mark", "text": "Membership Province Name.", "mark": "4." }
+          ]
+        },
+        {
+          "id": "art-ix-s-iii",
+          "num": "III",
+          "title": { "en": "Election of officers" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "mark",
+              "text": "The election of officers for the global and regional councils shall be conducted by the Executive Council during the biennial meeting as the last item of the agenda. The election of officers for the provincial council shall be conducted by the biennial General Council of the members. Only those who are members minimum six months before the date of the general council shall be eligible to vote.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Chairperson shall hand over the meeting to NEC to conduct the election.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall read the names of the candidates for various positions.",
+              "mark": "C."
+            },
+            {
+              "kind": "p",
+              "text": "The NEC shall give opportunity for candidates to withdraw the nomination."
+            },
+            {
+              "kind": "mark",
+              "text": "The candidate for the position of Chairperson, President, General Secretary/ Secretary and Treasurer shall be present or else their names will be removed from the candidacy.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall read the list of final nominees and give each candidate two (2) minutes to speak. Candidates for Chairperson, President and General Secretary/Secretary shall have five (5) minutes to speak.",
+              "mark": "E."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall present the names of members of the Executive Council, who are eligible to vote.",
+              "mark": "F."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall declare the election of officers for positions for which only one candidate has given the nomination.",
+              "mark": "G."
+            },
+            {
+              "kind": "mark",
+              "text": "If there is no candidate for a particular position the NEC shall ask for nominations from the floor. Nominations shall be made by an Executive Council member and seconded by another member.",
+              "mark": "H."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall conduct elections through secret ballot for the positions for which there are more than one candidate.",
+              "mark": "I."
+            },
+            {
+              "kind": "mark",
+              "text": "During counting of the votes, the Executive Council meeting shall be in recess. Candidates shall nominate a representative each as an observer during counting of votes.",
+              "mark": "J."
+            },
+            {
+              "kind": "mark",
+              "text": "After the counting of the votes, the Executive Council shall be called back in session.",
+              "mark": "K."
+            },
+            {
+              "kind": "mark",
+              "text": "The NEC shall read the number of votes received by each candidate.",
+              "mark": "L."
+            },
+            {
+              "kind": "p",
+              "text": "M. The NEC shall declare the names of candidates elected for each position."
+            }
+          ]
+        },
+        {
+          "id": "art-ix-s-iv",
+          "num": "IV",
+          "title": { "en": "Ratification by the General Council and Oath of office" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "mark",
+              "text": "In the global and regional general council meetings, the NEC shall present the names of the newly elected Executive Council members for ratification. The general council meeting shall ratify the election by voice vote.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "In case of the provincial general council, the NEC shall present the names of the candidates and the election shall be conducted by majority vote.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Oath of office shall be administered to all the officers by the outgoing Chairperson or a Vice Chairperson. Once the oath is taken, they become the officers for the next two- year term.",
+              "mark": "C."
+            }
+          ]
+        },
+        {
+          "id": "art-ix-s-v",
+          "num": "V",
+          "title": { "en": "Solicitation by the Candidates" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "mark",
+              "text": "The Candidate shall solicit votes only after the NEC has officially accepted the candidacy or from fifteen days prior to the election.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The candidate shall solicit votes by personal email or other personal means of communication. Solicitation by way of mass media is strictly prohibited.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The candidate shall not engage in negative campaign or personal attacks on other candidates.",
+              "mark": "C."
+            }
+          ]
+        },
+        {
+          "id": "art-ix-s-vi",
+          "num": "VI",
+          "title": { "en": "Disqualification of Candidacy" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "mark",
+              "text": "Candidate, who have violated or acted against the provisions of WMC bylaws shall be disqualified from contesting the election by the NEC.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Candidate, who has violated the provisions of Section V given above shall be disqualified from contesting the election by the NEC.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Candidate, who is suspended or removed from a WMC position shall be disqualified from contesting the election by the NEC for one term.",
+              "mark": "C."
+            }
+          ]
+        },
+        {
+          "id": "art-ix-s-vii",
+          "num": "VII",
+          "title": { "en": "Disputes of the Election" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "In case of a dispute, conflict or any issue with regard to the nomination, election process or results of election, the decision of the NEC shall be binding on all parties concerned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-x",
+      "num": "X",
+      "n": 10,
+      "title": { "en": "Regions, Provinces and Provincial Units" },
+      "sections": [
+        {
+          "id": "art-x-s-i",
+          "num": "I",
+          "title": { "en": "Regions", "ml": "മേഖലകൾ" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "p",
+              "text": "World Malayalee Council shall establish Regional Councils under the Global Council for administrative oversight and coordination. Each Regional Council shall cover specified continent, countries or area in the World."
+            },
+            { "kind": "clause", "text": "Names and Territories Covered", "mark": "Clause (ii)" },
+            {
+              "kind": "p",
+              "text": "There shall be six regions with territories covered as given below."
+            },
+            {
+              "kind": "mark",
+              "text": "America – Continent of North and South America and Caribbean Islands",
+              "mark": "1."
+            },
+            { "kind": "mark", "text": "Europe – The continent of Europe", "mark": "2." },
+            { "kind": "mark", "text": "Africa – The continent of Africa", "mark": "3." },
+            {
+              "kind": "mark",
+              "text": "Middle East – All gulf countries, Israel, Lebanon, Syria, Iraq, Iran.",
+              "mark": "4."
+            },
+            {
+              "kind": "mark",
+              "text": "India – India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan.",
+              "mark": "5."
+            },
+            {
+              "kind": "mark",
+              "text": "Far East & Australia – Malaysia, Singapore, Indonesia, Australia, Philippines, New Zealand, Papua New Guinea, Thailand, Vietnam, Laos, Cambodia, China, Japan, Fiji Islands.",
+              "mark": "6."
+            },
+            { "kind": "clause", "text": "Additional Regions", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "The Global Executive Council shall establish additional regions as the need arises. Additional regions shall be established by the EC in its biennial meeting by a resolution duly approved by a majority vote of all members present.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Global Executive Council shall establish Coordination Councils in any geographically homogenous area within a Region of WMC as the need arises and shall be named after the respective geographical area name along with the suffix “Council”. Coordination Councils shall be established by the EC at its meeting by a resolution duly approved by a majority of votes of all the members present.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "A Coordination council shall have at least four provinces within its defined geographical area, and shall form additional provinces as the need arises.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "Article X Section 11 herein, with respect to the formation of Provinces shall be applicable to formation of new Province within the area of a Coordination Council.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "All the provisions in the byelaws that are applicable to the Provinces shall be applicable to a province within the geographical area of coordination Council.",
+              "mark": "E."
+            },
+            {
+              "kind": "mark",
+              "text": "Coordination Council committee shall consist of Chairperson, President, Secretary and Treasurer of its constituent provinces",
+              "mark": "F."
+            },
+            {
+              "kind": "mark",
+              "text": "Coordination Council Committee shall elect a chairperson and a secretary for two year term before the Global Biennial conference, which will coordinate the activities of the coordination Council.",
+              "mark": "G."
+            },
+            {
+              "kind": "p",
+              "text": "Chairperson and secretary should be active members of one of the provinces in the specified geographical area and should have served in the provincial executive council at least for a period of two years."
+            },
+            {
+              "kind": "mark",
+              "text": "Coordination Council Chairperson and Secretary shall be Regional and Global Executive Council members.",
+              "mark": "H."
+            },
+            {
+              "kind": "mark",
+              "text": "Coordination Council Secretary shall be member of Global and Regional Cabinet.",
+              "mark": "I."
+            },
+            { "kind": "clause", "text": "Kerala Council", "mark": "Clause (iv)" },
+            {
+              "kind": "mark",
+              "text": "The State of Kerala shall have a special status and shall be called Kerala Council.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Kerala Council shall have the powers that are vested under Article X Section 11 herein, with respect to the formation of new Provinces within its geographical area.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The formation of new Provinces within the area of Kerala Council requires the approval of the Global cabinet.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "All the provisions in the byelaws that are applicable to the Provinces shall be applicable to provinces within Kerala Council.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The Executive Council of Kerala Council shall consist of Chairperson, President, Secretary and Treasurer of all the constituent provinces.",
+              "mark": "E."
+            },
+            {
+              "kind": "mark",
+              "text": "Kerala Council shall elect a Chairperson, President, Secretary and Treasurer for two year term before the Biennial Global conference.",
+              "mark": "F."
+            },
+            {
+              "kind": "mark",
+              "text": "Kerala Council, if it so requires may elect all or any other officers or committees that are provided in the byelaws of WMC.",
+              "mark": "G."
+            },
+            {
+              "kind": "mark",
+              "text": "Chairperson, President, Secretary and Treasurer of Kerala Council should be active members of any of the provinces within its Geographical area and should have served in the respective Provincial executive council for a period of at least two years.",
+              "mark": "H."
+            },
+            {
+              "kind": "mark",
+              "text": "Kerala Council President shall be member of Global Cabinet and the respective Regional Cabinet.",
+              "mark": "I."
+            },
+            {
+              "kind": "mark",
+              "text": "Kerala Council Chairperson, President and Secretary shall be members of the Global Executive Council and the respective Regional Executive Council.",
+              "mark": "J."
+            }
+          ]
+        },
+        {
+          "id": "art-x-s-ii",
+          "num": "II",
+          "title": { "en": "Provinces", "ml": "പ്രവിശ്യകൾ" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "World Malayalee Council shall establish Provincial Councils under the jurisdiction of the Regional Council.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Provincial Councils shall be the Primary Organizational Unit of the World Malayalee Council.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Provinces shall be established as per criteria given in Clause (ii) and Procedure given in Clause (iii) below.",
+              "mark": "C."
+            },
+            { "kind": "clause", "text": "Criteria for forming Province", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "There shall be any number of Provinces under a Region, which shall be constituted on the basis of need and demand.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Provinces shall be formed in an area, a city or a country.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Regional Cabinet shall approve the area to be covered by the Province and the location before the formation. There shall only be one Province in a defined geographical area.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "There shall be minimum fifteen (15) members to form a Province.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "All members shall agree with the bylaws of the World Malayalee Council",
+              "mark": "E."
+            },
+            { "kind": "clause", "text": "Procedure to form a Province", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "A group consisting of minimum fifteen (15) persons qualified to become members shall submit a request to form a Province to the Regional President or Secretary.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Regional Cabinet shall inquire the viability of the proposal and approve the name, location and area to be covered by the new Province.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Once the members of the new Province are identified, the regional cabinet shall appoint an ad-hoc committee consisting of a President, a Secretary and a Treasurer.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The ad-hoc committee shall collect the membership fee and call up a meeting of the members to elect a permanent Executive Council.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The Secretary of the new Province shall submit the names of the new Provincial Executive Council and the members together with the membership dues to the Region.",
+              "mark": "E."
+            },
+            {
+              "kind": "mark",
+              "text": "The Regional Executive Council shall approve the formation of the new Province and send the recommendation to the Global Cabinet.",
+              "mark": "F."
+            },
+            {
+              "kind": "mark",
+              "text": "The Global Cabinet shall approve the formation of the new Province pending payment of the Global dues within three months.",
+              "mark": "G."
+            },
+            {
+              "kind": "mark",
+              "text": "The Global General Secretary shall inform the Global Executive Council and the members the formation of the new Province and the names of the officers.",
+              "mark": "H."
+            }
+          ]
+        },
+        {
+          "id": "art-x-s-iii",
+          "num": "III",
+          "title": { "en": "Provincial Units", "ml": "പ്രൊവിൻഷ്യൽ യൂണിറ്റുകൾ" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "Province covering a large area shall form Provincial Units for the purpose of administrative oversight and control",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Provincial Units shall function as part of the Province.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Members of the Province in a particular area, city or district shall establish a Provincial Unit with the approval of the Provincial Executive Council.",
+              "mark": "C."
+            },
+            {
+              "kind": "clause",
+              "text": "Criteria and procedure to form a Provincial Unit",
+              "mark": "Clause (ii)"
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial Executive Council shall discuss and approve the need and demand for Provincial Unit(s).",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial Council shall send the recommendation to form Provincial Unit(s) to the Regional cabinet for approval.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial Chairperson or the President shall call up a meeting of the members in the particular area, city or district and form a five member Provincial Unit committee consisting of a President, a Vice President, a Secretary, a Joint Secretary and a Treasurer.",
+              "mark": "C."
+            },
+            { "kind": "clause", "text": "Functions and Administration", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "The Provincial Unit shall function as the local administrative unit of the Province.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The decisions taken by the Provincial Cabinet and Executive Council shall be binding to the Provincial Unit.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The five-member committee shall be responsible for the day to day administration of the Provincial Unit.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial Unit meetings shall be presided over by the President or the Vice President in the absence of the President.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial Unit Secretary shall submit the Minutes of the Meetings to the Secretary of the Province under which it functions.",
+              "mark": "E."
+            },
+            {
+              "kind": "p",
+              "text": "In the absence of the Secretary, the Joint Secretary shall record the Minutes."
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial cabinet before execution shall approve all the decisions of the Provincial Unit.",
+              "mark": "F."
+            },
+            {
+              "kind": "mark",
+              "text": "The Provincial Unit shall not operate separate bank accounts. All fund transactions shall be through the province. The Provincial Unit Treasurer shall keep the records of all fund collections and disperses to the Province Treasurer.",
+              "mark": "G."
+            },
+            { "kind": "clause", "text": "Representation", "mark": "Clause (iv)" },
+            {
+              "kind": "mark",
+              "text": "Provincial Unit President, Vice President, Secretary, Joint Secretary and Treasurer shall be members of the Provincial Executive Council.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Provincial Unit President and Secretary shall be members of the Provincial Cabinet.",
+              "mark": "B."
+            },
+            { "kind": "clause", "text": "Election and Term of office", "mark": "Clause (v)" },
+            {
+              "kind": "mark",
+              "text": "The Provincial Chairperson or the President shall conduct the election of the Provincial Unit Committee.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The term of office shall be two years. There shall be no term limit for Provincial Unit committee members.",
+              "mark": "B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xi",
+      "num": "XI",
+      "n": 11,
+      "title": {
+        "en": "WMC Ambassadors, Youth & Women’s Forums, Other International Forums and IWCC"
+      },
+      "sections": [
+        {
+          "id": "art-xi-s-i",
+          "num": "I",
+          "title": { "en": "WMC Ambassadors" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition and Criteria", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "WMC Global Executive Council shall appoint Ambassadors in Countries, Cities and places where there are no Official Provinces.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "These Ambassadors shall propagate the mission and vision of World Malayalee Council among the Malayalees where they are appointed and eventually help form a WMC Province.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "To be appointed as an Ambassador, one should accept the mission of WMC, respect the WMC Bylaws and willing to work towards forming WMC Province in the area where he is appoints.",
+              "mark": "C."
+            },
+            {
+              "kind": "clause",
+              "text": "Procedure for appointing Ambassadors",
+              "mark": "Clause (ii)"
+            },
+            {
+              "kind": "mark",
+              "text": "WMC Executive Council through its Global Officers and Ambassador of Goodwill shall contact the prospective Ambassadors and review their willingness to work with WMC Global Council.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Once it is concluded that a person is willing and eligible to be a WMC Ambassador, the name shall be proposed to Global Cabinet for approval either through online or physical meeting.",
+              "mark": "B."
+            },
+            { "kind": "clause", "text": "WMC Ambassador’s activities", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "WMC Ambassador shall work under the direction of the Global Officers.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC Ambassador of Goodwill shall coordinate the activities of WMC Ambassadors.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC Ambassador shall represent WMC in the area where they are Located",
+              "mark": "C."
+            },
+            { "kind": "clause", "text": "Representation and voting rights", "mark": "Clause (iv)" },
+            {
+              "kind": "p",
+              "text": "A, WMC Ambassador shall attend the Global Executive Council meeting as observers without voting right"
+            },
+            {
+              "kind": "mark",
+              "text": "WMC Ambassador shall submit a report to Global Executive Council",
+              "mark": "B."
+            }
+          ]
+        },
+        {
+          "id": "art-xi-s-ii",
+          "num": "II",
+          "title": { "en": "Youth and Women’s Forums" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "Youth and Women members of WMC shall form Youth and Women’s forums respectively",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "There shall be Global, Regional and Provincial Youth and Women’s Forums affiliated to the respective councils.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "Only WMC members shall become members of Youth and Women’s Forums.",
+              "mark": "C."
+            },
+            {
+              "kind": "clause",
+              "text": "Organizational By Laws, Officers and Representation",
+              "mark": "Clause (ii)"
+            },
+            {
+              "kind": "mark",
+              "text": "The Youth and Women’s Forums shall develop separate Organizational Bylaws, based on the WMC Bylaws, which shall be approved by the Global Executive Council",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Youth and Women’s Forums shall have a President, one or more Vice Presidents, a Secretary, a Joint Secretary, a Treasurer and Committee Members not to exceed fifteen (15).",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Youth and Women’s Forums shall conduct separate meetings and sponsor separate projects.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The Accounts and Financial statements of the Youth and Women’s Forums shall be submitted to the respective executive councils during the Biennial Meetings.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The President and Secretary of the Youth and Women’s forums shall be members of the respective executive councils.",
+              "mark": "E."
+            }
+          ]
+        },
+        {
+          "id": "art-xi-s-iii",
+          "num": "III",
+          "title": { "en": "Other International Forums" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "WMC members shall form other International Forums like the ones mentioned below.",
+              "mark": "A."
+            },
+            { "kind": "mark", "text": "Academic Forum", "mark": "1." },
+            { "kind": "mark", "text": "Arts and Cultural Forum", "mark": "2." },
+            { "kind": "mark", "text": "Economic Forum", "mark": "3." },
+            { "kind": "mark", "text": "Engineering and Technology Forum", "mark": "4." },
+            { "kind": "mark", "text": "Environmental Forum", "mark": "5." },
+            { "kind": "mark", "text": "Information Technology (IT) Forum", "mark": "6." },
+            { "kind": "mark", "text": "Literary Forum", "mark": "7." },
+            { "kind": "mark", "text": "Political Forum", "mark": "8." },
+            {
+              "kind": "mark",
+              "text": "International Forums shall exist in the global level as caucuses to discuss issues of interest.",
+              "mark": "B."
+            },
+            { "kind": "p", "text": "Contd..22.." },
+            {
+              "kind": "clause",
+              "text": "Organizational Bylaws, Officers and Representation",
+              "mark": "Clause (ii)"
+            },
+            {
+              "kind": "mark",
+              "text": "The International Forums shall develop separate organizational bylaws, based on the WMC bylaws, which shall be approved by the Global Executive Council",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The International Forums shall have a President, one or more Vice Presidents, a Secretary, a Joint Secretary, a Treasurer and committee members not to exceed twenty-five (25).",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The International Forums shall conduct separate meetings and sponsor separate projects.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The Accounts and Financial statements of the International Forums shall be submitted to the Global Executive Council during the biennial meetings.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "The International Forums shall have no representation in the Global Executive Council.",
+              "mark": "E."
+            }
+          ]
+        },
+        {
+          "id": "art-xi-s-iv",
+          "num": "IV",
+          "title": {
+            "en": "Indian Worldwide Chamber of Commerce (IWCC)",
+            "ml": "ഇന്ത്യൻ വേൾഡ്‌വൈഡ് ചേംബർ ഓഫ് കൊമേഴ്സ് (IWCC)"
+          },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "The Indian Worldwide Chamber of Commerce (IWCC) shall function as an affiliate of the World Malayalee Council.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "IWCC shall function as an independent, non-profit, non-political organization",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "IWCC shall be registered in India under the Company’s Act.",
+              "mark": "C."
+            },
+            {
+              "kind": "clause",
+              "text": "Organizational Bylaws, Officers and Representation",
+              "mark": "Clause (ii)"
+            },
+            {
+              "kind": "mark",
+              "text": "IWCC shall operate under separate bylaws approved by the Government of India. IWCC shall have separate membership.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "IWCC shall elect a Board of Directors from the members. They also elect a Chairperson, Vice Chairperson, President, one or more Vice Presidents, a Secretary and a Treasurer. The WMC Global Chairperson, President and General Secretary shall be ex-officio members of IWCC Board.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The IWCC Chairperson, President and Secretary shall be members of the WMC Global Executive Council without voting rights.",
+              "mark": "C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xii",
+      "num": "XII",
+      "n": 12,
+      "title": { "en": "Code of Conduct, Disciplinary Action and Advisory Board" },
+      "sections": [
+        {
+          "id": "art-xii-intro",
+          "empty": false,
+          "blocks": [
+            { "kind": "p", "text": "All members shall endeavour to positively be" },
+            { "kind": "mark", "text": "Willing to help others", "mark": "1." },
+            { "kind": "mark", "text": "Concerned about the poor and the needy", "mark": "2." },
+            { "kind": "mark", "text": "Straightforward and trustworthy", "mark": "3." },
+            { "kind": "mark", "text": "Fair and impartial", "mark": "4." },
+            {
+              "kind": "mark",
+              "text": "Willing to build friendship and goodwill Contd. 23..",
+              "mark": "5."
+            }
+          ]
+        },
+        {
+          "id": "art-xii-s-i",
+          "num": "I",
+          "title": { "en": "Code of Conducts" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "WMC Officers", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "WMC officers shall abide by the bylaws in conducting the affairs of the organization",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC officers shall not make any public statements against the organization, its officers and members.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC officers shall not be engaged in any illegal activities and shall live as law-abiding citizens.",
+              "mark": "C."
+            },
+            { "kind": "clause", "text": "WMC members", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "WMC members shall respect the bylaws and act accordingly.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC members shall not make any public statements against the Organization, its Officers and Members.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC members shall NOT be engaged in any illegal activities and shall live as law-abiding citizens.",
+              "mark": "C."
+            }
+          ]
+        },
+        {
+          "id": "art-xii-s-ii",
+          "num": "II",
+          "title": { "en": "Disciplinary Action" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Reasons for Disciplinary Action", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "WMC Officers and Members, who violate the code of conducts, shall be subjected to disciplinary action.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC Officers and Members, who mishandle the funds of the Organization, shall be subjected to disciplinary action.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "WMC Officers and Members, who are punished by a court of law for criminal offenses, shall be subjected to disciplinary action.",
+              "mark": "C."
+            },
+            { "kind": "clause", "text": "Steps of Disciplinary Action", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "If a member of the global executive council is found to violate any of the above clauses, the General Secretary, and if a member of the regional or provincial executive council violate any of the above clauses, the secretary send a show cause notice to provide explanation. If the General Secretary or the secretary is found to violate any of the above clauses, the respective president shall send a Show Cause Notice to provide explanation.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The explanation will be sent to the respective Executive Council for review and recommend action. If the Executive Council find the Officer in violation of the clauses, the officer shall be asked to resign the position immediately. If the officer fails to resign, he or she shall be suspended, pending investigation and further action by the Disciplinary Action Committee.",
+              "mark": "B."
+            }
+          ]
+        },
+        {
+          "id": "art-xii-s-iii",
+          "num": "III",
+          "title": { "en": "Disciplinary Action Committee" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Committee members", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "The Chairperson and Vice Chairpersons of the respective Executive Council shall be members of the Disciplinary Action Committee. In case one of these Officers is the subject of disciplinary action, then the President shall replace that officer in the committee.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Executive Council shall appoint three additional members of the Council to the Disciplinary Action Committee.",
+              "mark": "B."
+            },
+            { "kind": "clause", "text": "Disciplinary Hearing", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "The Committee shall review the initial explanation submitted by the officer or member subjected to the disciplinary action.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Committee shall ask further explanation from the officer or member.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Committee shall ask the General Secretary/Secretary to submit all documents concerning the proposed action.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The Committee shall hear or request statements from the witnesses if any, mentioned in the documents.",
+              "mark": "D."
+            },
+            { "kind": "clause", "text": "Committee Recommendation", "mark": "Clause (iii)" },
+            {
+              "kind": "mark",
+              "text": "The Committee shall review the Explanations, Documents, Statements etc.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Committee shall discuss and take a vote on the proposal for disciplinary action.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The majority decision will be recommended to the Executive Council.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The Executive Council shall implement the Recommendation.",
+              "mark": "D."
+            },
+            {
+              "kind": "mark",
+              "text": "In the event of removal of a member, no amount paid to WMC by way of subscription or other shall be returned.",
+              "mark": "E."
+            }
+          ]
+        },
+        {
+          "id": "art-xii-s-iv",
+          "num": "IV",
+          "title": { "en": "Advisory Board", "ml": "ഉപദേശക സമിതി" },
+          "empty": false,
+          "blocks": [
+            { "kind": "clause", "text": "Definition", "mark": "Clause (i)" },
+            {
+              "kind": "mark",
+              "text": "Advisory Board shall function as a body of senior members of WMC, who have held positions like Chairperson, Vice Chairperson and President and also prominent members of the Malayalee community leaders in business, education, art, government and corporations.",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "Members of the Advisory Board shall be nominated by the Executive Council and approved by the Biennial General Council Meeting.",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "There shall be Provincial, Regional and Global Advisory Boards.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The outgoing Chairperson or if the Chairperson is re-elected, an outgoing Vice-Chairperson or President shall be the Chairperson of the Advisory Board.",
+              "mark": "D."
+            },
+            { "kind": "clause", "text": "Functions", "mark": "Clause (ii)" },
+            {
+              "kind": "mark",
+              "text": "The Advisory Board shall be asked to provide assistance and advice on various activities and programs of WMC",
+              "mark": "A."
+            },
+            {
+              "kind": "mark",
+              "text": "The Advisory Board members shall be requested to assist in conducting biennial elections, by the Nomination and Election Commission",
+              "mark": "B."
+            },
+            {
+              "kind": "mark",
+              "text": "The Advisory Board shall be asked to mediate when conflict occurs between the officers and or members.",
+              "mark": "C."
+            },
+            {
+              "kind": "mark",
+              "text": "The Advisory Board shall function as an Appellate Tribunal to resolve issues referred by the Executive Council, if there are any.",
+              "mark": "D."
+            },
+            {
+              "kind": "clause",
+              "text": "Number of members and Term of office",
+              "mark": "Clause (iii)"
+            },
+            {
+              "kind": "mark",
+              "text": "There shall be maximum fifteen (15) members in the Advisory Board.",
+              "mark": "A."
+            },
+            { "kind": "mark", "text": "The term of office is six (6)years.", "mark": "B." },
+            {
+              "kind": "mark",
+              "text": "One-third members of the Advisory Board shall retire every two years and the new members shall be elected during the Biennial General Council Meeting.",
+              "mark": "C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xiii",
+      "num": "XIII",
+      "n": 13,
+      "title": { "en": "Biennial Global Conference" },
+      "sections": [
+        {
+          "id": "art-xiii-s-i",
+          "num": "I",
+          "title": { "en": "Biennial Conference year and month" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The biennial global conference shall be held during the even years, e.g. 2006, 2008, 2010 preferably during the month of July or August"
+            }
+          ]
+        },
+        {
+          "id": "art-xiii-s-ii",
+          "num": "II",
+          "title": { "en": "Official Meetings and Election of Officers" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "During the biennial conference the final meetings of the Global Cabinet and the Executive Council and the Global General Council Meeting shall be held. Executive Council shall elect the officers for a new two-year term."
+            },
+            {
+              "kind": "p",
+              "text": "Agenda for the General Council Meeting shall be sent at least 30 days prior to the date of the meeting. Only members of the said bodies shall be allowed to attend these meetings."
+            }
+          ]
+        },
+        {
+          "id": "art-xiii-s-iii",
+          "num": "III",
+          "title": { "en": "Biennial meetings of Forums and IWCC" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "During the global conference biennial meetings of Global Womens’ Forum, Youth Forum, Other International Forums and IWCC shall be held."
+            },
+            { "kind": "p", "text": "They shall elect the new officers for the next two years." }
+          ]
+        },
+        {
+          "id": "art-xiii-s-iv",
+          "num": "IV",
+          "title": { "en": "Public Meetings" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "During the Biennial Conference there shall be public meetings, discussions and seminars in which delegates, who have paid the registration fee shall be allowed to attend."
+            }
+          ]
+        },
+        {
+          "id": "art-xiii-s-v",
+          "num": "V",
+          "title": { "en": "Conference Host" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "A Province or Region shall host the Biennial Global Conference."
+            }
+          ]
+        },
+        {
+          "id": "art-xiii-s-vi",
+          "num": "VI",
+          "title": { "en": "Committees" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The host Province or the Region shall form a Host Committee, which is responsible for Organizing the Conference. The Global Executive Council shall act as the overseeing body of the conference."
+            }
+          ]
+        },
+        {
+          "id": "art-xiii-s-vii",
+          "num": "VII",
+          "title": { "en": "Program" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The Global Executive Council shall approve the Programme, Budget and other details of the Biennial Global Conference."
+            }
+          ]
+        },
+        {
+          "id": "art-xiii-s-viii",
+          "num": "VIII",
+          "title": { "en": "Accounts" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The host committee shall submit an audited report of the Accounts of the Biennial Global Conference to the Global Cabinet within 90 days of the Conference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xiv",
+      "num": "XIV",
+      "n": 14,
+      "title": { "en": "World Malayalee Centre" },
+      "sections": [
+        {
+          "id": "art-xiv-intro",
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": " World Malayalee Centres shall be established by a resolution by the Executive Council and upon ratification by the General Council."
+            },
+            {
+              "kind": "p",
+              "text": " Regional/Provincial World Malayalee Centres shall be established by the Regional/Provincial Councils and upon ratification by WMC Executive Council."
+            },
+            {
+              "kind": "p",
+              "text": " Each World Malayalee Centre shall be managed by Managing Committee appointed by the Executive Council of WMC."
+            },
+            {
+              "kind": "p",
+              "text": " Each Regional/Provincial World Malayalee Centre shall be managed by similar committees appointed by respective Regions/Provinces."
+            },
+            {
+              "kind": "p",
+              "text": " An Executive Secretary shall manage the day to day affairs of the centre and shall be responsible for record keeping. This shall be a paid position."
+            }
+          ]
+        },
+        {
+          "id": "art-xiv-s-i",
+          "num": "I",
+          "title": { "en": "Managing Committee – World Malayalee Centre" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Managing Committee reports to the Vice President Administration."
+            },
+            { "kind": "p", "text": "The Managing Committee shall consist of:" },
+            {
+              "kind": "p",
+              "text": " Managing Director  Associate Director  Executive Secretary  Four members."
+            }
+          ]
+        },
+        {
+          "id": "art-xiv-s-ii",
+          "num": "II",
+          "title": { "en": "Rules of Operation" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Rules of Operation for the centre shall be promulgated by the Executive Council of the WMC."
+            },
+            {
+              "kind": "p",
+              "text": "This Article shall not be Amended, Repealed or Changed without a two-thirds majority vote of the Executive Council of World Malayalee Council."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xv",
+      "num": "XV",
+      "n": 15,
+      "title": { "en": "Legal Matters" },
+      "sections": [
+        {
+          "id": "art-xv-s-i",
+          "num": "I",
+          "title": { "en": "Signing of Contracts" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "All contracts for the sale or purchase of real property or other capital assets, and all deeds, leases, mortgages, releases and other instruments of conveyance relative to the sale, lease or mortgage of the property of the Corporation, shall be executed on behalf of the Corporation, by such Officer or Officers as may be provided by the EC of the WMC by a Resolution duly adopted."
+            }
+          ]
+        },
+        {
+          "id": "art-xv-s-ii",
+          "num": "II",
+          "title": { "en": "Financial Matters" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "clause",
+              "text": "All cheques or demands for monies and notes of the WMC shall",
+              "mark": "Clause (i)"
+            },
+            {
+              "kind": "p",
+              "text": "be signed by such Officer or Officers or such other person or persons as the Executive Council may from time to time designate, by an Executive Council Resolution duly adopted."
+            },
+            {
+              "kind": "clause",
+              "text": "Accounts: Accounting of WMC must comply with “Generally",
+              "mark": "Clause (ii)"
+            },
+            { "kind": "p", "text": "Accepted Accounting Principle” (GAAP)." }
+          ]
+        },
+        {
+          "id": "art-xv-s-iii",
+          "num": "III",
+          "title": { "en": "Insurance" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Executive Council may cause the WMC to purchase and maintain insurance on behalf of any person who is or was a Councillor or Officer of WMC, or is or was serving at the request of WMC as its representative against any liability asserted against such person and incurred in any such capacity or arising out of such status, whether or not the WMC would have the power to indemnify such person."
+            }
+          ]
+        },
+        {
+          "id": "art-xv-s-iv",
+          "num": "IV",
+          "title": { "en": "Indemnification" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Every person who was or is a party or is threatened to be made a party to or is involved in any action, suit or proceeding, whether Civil, Criminal, Administrative or Investigative, by reason of the fact that he or a person of whom he is the legal representative is or was a Councilor or Officer of WMC or as its representative shall be indemnified and held harmless to the fullest extent legally permissible under the Laws of the State of New Jersey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xvi",
+      "num": "XVI",
+      "n": 16,
+      "title": { "en": "Waiver" },
+      "sections": [
+        {
+          "id": "art-xvi-intro",
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Any notice required by these By Laws or the Act of the State of New Jersey may be waived in writing by any person entitled to the same."
+            },
+            {
+              "kind": "p",
+              "text": "Waiver or Waivers may be executed either before, at or after the meeting with respect to which notice is waived. Each Councilor or member attending a meeting without protesting the lack of proper notice, prior to the conclusion of the meeting, shall be deemed conclusively to have waived such notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xvii",
+      "num": "XVII",
+      "n": 17,
+      "title": { "en": "Approval of By-Laws" },
+      "sections": [
+        {
+          "id": "art-xvii-intro",
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "These by-laws as approved by the founding Executive Council of the World Malayalee Convention 1995 shall be the by-laws of the WMC."
+            },
+            {
+              "kind": "p",
+              "text": "All the rights to Alter, Amend or Repeal shall be transferred to WMC membership effective July 3, 1995."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xviii",
+      "num": "XVIII",
+      "n": 18,
+      "title": { "en": "Amendments", "ml": "ഭേദഗതികൾ" },
+      "sections": [
+        {
+          "id": "art-xviii-s-i",
+          "num": "I",
+          "title": { "en": "By –Laws Amendment and Notice Requirement" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The By-laws of the WMC may be Altered, Amended or Repealed at any Regular or Special Meeting of the members if notice of such Alteration, Amendment or Repeal be contained in the notice of such Regular or Special Meeting."
+            }
+          ]
+        },
+        {
+          "id": "art-xviii-s-ii",
+          "num": "II",
+          "title": { "en": "Amendments Of By-Laws" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "The By-laws of the WMC may be Altered, Amended or Repealed at any Regular or Special Meeting of the Executive Council if notice of such Alteration, Amendment or Repeal be contained in the notice of such Regular or Special Meeting. Exception: Article XIV, Section I and Section II; Article XV, Section II, (Clause ii); Article XXI, Section II;"
+            },
+            {
+              "kind": "p",
+              "text": "Article IX shall not be Amended, Repealed or Changed without a two-thirds majority vote of the Executive Council of WMC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xix",
+      "num": "XIX",
+      "n": 19,
+      "title": { "en": "Fiscal Year" },
+      "sections": [
+        {
+          "id": "art-xix-intro",
+          "empty": false,
+          "blocks": [
+            { "kind": "p", "text": "The Fiscal year of WMC shall be fixed as Calendar Year." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xx",
+      "num": "XX",
+      "n": 20,
+      "title": { "en": "Definitions and Corporate Seal" },
+      "sections": [
+        {
+          "id": "art-xx-s-i",
+          "num": "I",
+          "title": { "en": "Definitions" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Any office of WMC may be held by either a man or woman, and, whenever such office is held by a woman, the words “he” or “him” contained in these By-Laws or Charter of WMC shall be read as “she” or “her”."
+            },
+            {
+              "kind": "p",
+              "text": "Man or woman may hold the elected office of the Chairman. If a woman holds the chair she shall be addressed as Madam Chairman."
+            }
+          ]
+        },
+        {
+          "id": "art-xx-s-ii",
+          "num": "II",
+          "title": { "en": "Corporate Seal" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Corporate Seal shall have inscribed thereon the name of the Corporation, the year of its organization and the words “Corporate Seal, New Jersey”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xxi",
+      "num": "XXI",
+      "n": 21,
+      "title": { "en": "Auditors" },
+      "sections": [
+        {
+          "id": "art-xxi-s-i",
+          "num": "I",
+          "title": { "en": "Internal Auditors" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "Executive Council shall appoint two auditors from among the Councillors for a term of one year or less. Auditors shall perform necessary audits of the accounting books, membership registers, bank records, bank accounts and any and every document of the WMC. The Officers and Councillors shall provide them with all the documents demanded by the Auditors within seven calendar days."
+            }
+          ]
+        },
+        {
+          "id": "art-xxi-s-ii",
+          "num": "II",
+          "title": { "en": "External Auditors" },
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "All Accounts and Financial statements must be audited by external auditors and must comply with “Generally Accepted Auditing Standards” (GAAS) of the United States of America."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xxii",
+      "num": "XXII",
+      "n": 22,
+      "title": { "en": "Conflict Resolution" },
+      "sections": [
+        {
+          "id": "art-xxii-intro",
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "All Conflicts, Disputes, any and all such matters shall be referred to a special committee of the Cabinet. This committee may opt to bring in an outside Competent Professional to Assist them to Arbitrate and to Resolve the issues. The final decision shall be binding on both parties if Cabinet so decides."
+            },
+            {
+              "kind": "p",
+              "text": "Both parties shall attempt to settle the issues for the ultimate benefit of the World Malayalee Council."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xxiii",
+      "num": "XXIII",
+      "n": 23,
+      "title": { "en": "Special Article With Limited Life" },
+      "sections": [
+        {
+          "id": "art-xxiii-intro",
+          "empty": false,
+          "blocks": [
+            {
+              "kind": "p",
+              "text": "This article will cease to exist with the first election as mandated herein."
+            },
+            {
+              "kind": "p",
+              "text": "The Planning Committee of the World Malayalee Convention -1995 shall be the Founding General Council."
+            },
+            {
+              "kind": "p",
+              "text": "The Executive Committee of the World Malayalee Convention -1995, Chairmen of Committees and Co-Chairmen of Committees shall constitute the Founding Executive Council of the World Malayalee Council."
+            },
+            {
+              "kind": "p",
+              "text": "The Executive Committee of the World Malayalee Convention -1995 shall be the Founding Cabinet of the World Malayalee Council, Inc (WMC)."
+            },
+            {
+              "kind": "p",
+              "text": "The term of the above Founding General Council, Executive Council and Cabinet shall expire at midnight on July 3, 1995."
+            },
+            {
+              "kind": "p",
+              "text": "Qualifications and requirements for participation in the election."
+            },
+            {
+              "kind": "p",
+              "text": "Following shall be the qualifications and requirements for participation in the first election:"
+            },
+            {
+              "kind": "p",
+              "text": " A registered paid member of the World Malayalee Convention -1995."
+            },
+            { "kind": "p", "text": "(Required for all participants)." },
+            {
+              "kind": "p",
+              "text": " A member of the Planning Committee of the World Malayalee Convention -1995."
+            },
+            { "kind": "p", "text": "(Required to be in the Founding General Council)." },
+            {
+              "kind": "p",
+              "text": " A Chairman or Co-Chairman of World Malayalee Convention -1995 committee (Required to be in the Founding Executive Council)."
+            },
+            {
+              "kind": "p",
+              "text": " Completed application form of the World Malayalee Council, Inc.  Payment of membership fee or a resolution of waiver signed by all present and qualified."
+            },
+            { "kind": "p", "text": "The first Election:" },
+            {
+              "kind": "p",
+              "text": "The Founding Committees of the World Malayalee Convention - 1995 will elect the WMC Officers and EC for a term, which will expire in 1997. Regional members will elect their first Office Bearers and Councillors to the Executive Council and present them to the Executive Council of the WMC by November 15, 1995."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

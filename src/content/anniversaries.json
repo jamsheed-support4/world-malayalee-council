@@ -1,0 +1,46 @@
+[
+  {
+    "year": 2026,
+    "items": [
+      {
+        "kind": { "en": "WMC records" },
+        "title": {
+          "en": "15th Biennial Global Conference Souvenir, Dallas",
+          "ml": "15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളന സുവനീർ, ഡാളസ്"
+        },
+        "wording": {
+          "en": "Celebrating 31 Years of Community Service",
+          "ml": "സമൂഹസേവനത്തിന്റെ 31 വർഷങ്ങൾ ആഘോഷിക്കുന്നു"
+        },
+        "note": {
+          "en": "Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony"
+        }
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "items": [
+      {
+        "kind": { "en": "Commemorative material", "ml": "സ്മാരക സാമഗ്രി" },
+        "title": { "en": "Anniversary publication, 2025", "ml": "വാർഷിക പ്രസിദ്ധീകരണം, 2025" },
+        "wording": { "en": "30th anniversary", "ml": "30-ാം വാർഷികം" },
+        "note": { "en": "Wording as printed · publisher and copy: {needData}" }
+      }
+    ]
+  },
+  {
+    "year": 1995,
+    "items": [
+      {
+        "kind": { "en": "Convention programme", "ml": "കൺവെൻഷൻ പരിപാടിപ്പട്ടിക" },
+        "title": {
+          "en": "First World Malayalee Convention, New Jersey",
+          "ml": "ആദ്യ ലോക മലയാളി കൺവെൻഷൻ, ന്യൂജഴ്‌സി"
+        },
+        "wording": null,
+        "note": { "en": "{needData} from the founding records" }
+      }
+    ]
+  }
+]

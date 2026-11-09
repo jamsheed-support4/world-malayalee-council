@@ -7,4 +7,5 @@ export * from "./forums.ts";
 export * from "./content.ts";
 export * from "./organisation.ts";
 export * from "./records.ts";
+export * from "./resources.ts";
 export * from "./site.ts";

@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "about-wmc",
+    "title": { "en": "About WMC", "ml": "WMC-യെക്കുറിച്ച്" },
+    "items": [
+      {
+        "question": { "en": "What is the World Malayalee Council?" },
+        "answer": {
+          "en": "A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress."
+        },
+        "source": { "en": "By-Laws, Article III" }
+      },
+      {
+        "question": { "en": "When and where was WMC founded?" },
+        "answer": {
+          "en": "On 3 July 1995, on the final day of the first World Malayalee Convention in New Jersey, United States."
+        },
+        "source": {
+          "en": "By-Laws, Articles XVII and XXIII",
+          "ml": "ബൈലോ, ആർട്ടിക്കിൾ XVII, XXIII"
+        }
+      },
+      {
+        "question": { "en": "Is WMC political or religious?" },
+        "answer": {
+          "en": "No. The Council is non-sectarian and non-political, and does not support any party or religion."
+        },
+        "source": { "en": "By-Laws, Article III" }
+      }
+    ]
+  },
+  {
+    "slug": "membership",
+    "title": { "en": "Membership" },
+    "items": [
+      {
+        "question": { "en": "Who can become a member?" },
+        "answer": {
+          "en": "Malayalees and people with a connection to Kerala who accept the Council’s aims. The five eligibility categories are listed on the membership page."
+        },
+        "source": { "en": "By-Laws, Article IV §III" }
+      },
+      {
+        "question": { "en": "How do I join?" },
+        "answer": {
+          "en": "Membership is held through a province. Register your interest and your province will contact you to confirm membership and the biennial dues."
+        },
+        "source": { "en": "By-Laws, Article IV §II" }
+      },
+      {
+        "question": { "en": "Can I pay dues or donate on this website?" },
+        "answer": {
+          "en": "No. No payment is taken on this website. Your province or the project team will explain how to pay through official channels."
+        }
+      },
+      {
+        "question": { "en": "Can I vote in WMC elections?" },
+        "answer": {
+          "en": "Every listed, dues-paying member has one vote at each General Council, in person. There is no proxy vote."
+        },
+        "source": { "en": "By-Laws, Article IV §VI" }
+      }
+    ]
+  },
+  {
+    "slug": "provinces-and-regions",
+    "title": { "en": "Provinces and regions" },
+    "items": [
+      {
+        "question": { "en": "There is no province near me. What can I do?" },
+        "answer": {
+          "en": "You can start a province with at least 15 eligible members, or become a WMC Ambassador where no province exists yet."
+        },
+        "source": { "en": "By-Laws, Article XI" }
+      },
+      {
+        "question": { "en": "How is the Council organised?" },
+        "answer": {
+          "en": "In three tiers: the Global Council, six Regional Councils, and Provinces with their Units."
+        },
+        "source": { "en": "By-Laws, Article X" }
+      }
+    ]
+  },
+  {
+    "slug": "events-and-conferences",
+    "title": { "en": "Events and conferences" },
+    "items": [
+      {
+        "question": { "en": "How often is the Global Conference held?" },
+        "answer": {
+          "en": "Every two years, in even years. The 15th Biennial Global Conference was held in Dallas in 2026."
+        },
+        "source": { "en": "By-Laws, Article XIII §I" }
+      },
+      {
+        "question": { "en": "How do I register for an event?" },
+        "answer": {
+          "en": "Open the event page and use “Register interest”. The host confirms your place by email."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "projects-and-support",
+    "title": { "en": "Projects and support" },
+    "items": [
+      {
+        "question": { "en": "How can I support a project?" },
+        "answer": {
+          "en": "Choose “Support a project” under Get Involved. The project team will reply with how to help."
+        }
+      },
+      {
+        "question": { "en": "How are project outcomes reported?" },
+        "answer": {
+          "en": "Pledged, paid and delivered amounts are always shown separately, and only with a dated source."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "enquiries-and-this-website",
+    "title": { "en": "Enquiries and this website" },
+    "items": [
+      {
+        "question": { "en": "How long will a reply take?" },
+        "answer": {
+          "en": "Offices aim to reply within 5 working days. You can track progress with your reference number."
+        }
+      },
+      {
+        "question": { "en": "I lost my enquiry reference. What now?" },
+        "answer": {
+          "en": "It is in your confirmation email. If you can’t find it, send a new enquiry and mention the date you wrote."
+        }
+      },
+      {
+        "question": { "en": "How do I report an accessibility problem?" },
+        "answer": {
+          "en": "Send a Technical enquiry describing the page and the problem. We aim to fix barriers quickly."
+        }
+      }
+    ]
+  }
+]

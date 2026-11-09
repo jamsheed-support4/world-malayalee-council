@@ -2,7 +2,7 @@
 // fails on any em-dash in src/content/ or src/messages/ (content-inventory §4.6).
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { SiteContent, Stats } from "../src/lib/schemas/index.ts";
+import { findBannedText, SiteContent, Stats } from "../src/lib/schemas/index.ts";
 
 const SRC = join(import.meta.dirname, "..", "src");
 const read = (dir: string, file: string): unknown =>
@@ -32,6 +32,16 @@ const site = SiteContent.safeParse({
     history: content("history.json"),
     conferences: content("conferences.json"),
   },
+  resources: {
+    gallery: content("gallery.json"),
+    videos: content("videos.json"),
+    publications: content("publications.json"),
+    articles: content("articles.json"),
+    anniversaries: content("anniversaries.json"),
+    faq: content("faq.json"),
+    bylaws: content("bylaws.json"),
+    forms: content("forms.json"),
+  },
 });
 if (!site.success) {
   for (const i of site.error.issues) problems.push(`content ${i.path.join(".")}: ${i.message}`);
@@ -50,6 +60,33 @@ for (const dir of ["content", "messages"]) {
       });
   }
 }
+
+// Message files: the same content rules as data (no placeholders, citations or em-dashes),
+// and English and Malayalam must have the same keys.
+const flatten = (tree: unknown, prefix = ""): Map<string, string> => {
+  const out = new Map<string, string>();
+  for (const [k, v] of Object.entries(tree as Record<string, unknown>)) {
+    if (typeof v === "string") out.set(prefix + k, v);
+    else for (const [kk, vv] of flatten(v, `${prefix}${k}.`)) out.set(kk, vv);
+  }
+  return out;
+};
+const messages = {
+  en: flatten(read("messages", "en.json")),
+  ml: flatten(read("messages", "ml.json")),
+};
+for (const [locale, entries] of Object.entries(messages)) {
+  for (const [key, value] of entries) {
+    // The <NeedData /> label is the one message that says "Need data from WMC".
+    if (key === "Common.needData") continue;
+    const banned = findBannedText(value);
+    if (banned) problems.push(`src/messages/${locale}.json ${key}: banned text (${banned})`);
+  }
+}
+for (const key of messages.en.keys())
+  if (!messages.ml.has(key)) problems.push(`src/messages/ml.json: missing ${key}`);
+for (const key of messages.ml.keys())
+  if (!messages.en.has(key)) problems.push(`src/messages/en.json: missing ${key}`);
 
 if (problems.length) {
   console.error(problems.join("\n"));

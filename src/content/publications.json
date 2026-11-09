@@ -1,0 +1,398 @@
+{
+  "souvenir": {
+    "title": {
+      "en": "15th Biennial Global Conference Souvenir, Dallas 2026",
+      "ml": "15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളന സുവനീർ, ഡാളസ് 2026"
+    },
+    "edition": {
+      "en": "15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony",
+      "ml": "15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം · 228 പേജുകൾ · ചീഫ് എഡിറ്റർ പ്രൊഫ. സാം മണ്ണിക്കരോട്ട് · അസോസിയേറ്റ് എഡിറ്റർ മേഴ്സി തടത്തിൽ · എഡിറ്റോറിയൽ അംഗം സ്മിത സോണി"
+    },
+    "date": { "en": "August 2026", "ml": "2026 ഓഗസ്റ്റ്" },
+    "fileLine": { "en": "PDF · about 61 MB · WMC-Souvenir-2026.pdf" },
+    "file": "souvenir2026Pdf",
+    "cover": {
+      "src": "assets/x/souvenir-2026-cover.webp",
+      "alt": {
+        "en": "Cover of the 2026 Souvenir: 15th Biennial Global Conference, 21–24 August 2026, Wyndham DFW Airport, Dallas, Texas"
+      }
+    },
+    "summary": {
+      "en": "Published for WMC’s 30th anniversary and the 15th Biennial Global Conference, 21–24 August 2026, Wyndham DFW Airport, Dallas, Texas · 228 pages."
+    },
+    "contents": [
+      { "en": "Messages from the global leadership" },
+      { "en": "WMC history and the Global Biennial Report 2024–26" },
+      { "en": "Office bearers of the global, regional and province bodies" },
+      { "en": "Forum reports" },
+      { "en": "Regional and province activity reports" },
+      { "en": "The Trivandrum 2024 conference review" },
+      { "en": "Articles, stories and poems in English and Malayalam" }
+    ],
+    "editorialBoard": {
+      "en": "Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar Nair (Global Treasurer) and Johnson Thalachelloor (General Convener)"
+    },
+    "quote": {
+      "text": {
+        "en": "“Within these pages are stories of service, leadership, friendship, and hope. They capture moments that have shaped our organization, celebrate achievements that inspire us, and preserve memories that future generations will cherish.”"
+      },
+      "attribution": { "en": "From the editor’s desk" }
+    }
+  },
+  "biennialReport": {
+    "kicker": { "en": "Report · 2026" },
+    "title": { "en": "WMC Global Biennial Report 2024–2026" },
+    "presentedBy": { "en": "Presented by Christopher Varghese, Global General Secretary" },
+    "intro": {
+      "en": "The World Malayalee Council has served as a global canopy uniting and empowering the Malayalee diaspora since its founding in New Jersey in 1995. Working through regional councils and specialised forums, the council turns global empathy into local action. Now in its 31st year, WMC presents the milestones, humanitarian outreach, professional networks and cultural work of its global divisions during the 2024–2026 term."
+    },
+    "sections": [
+      {
+        "title": { "en": "Global Executive Committee 2024–2026" },
+        "open": true,
+        "rows": [
+          {
+            "text": { "en": "Chairman: Gopala Pillai" },
+            "meta": { "en": "America – North Texas", "ml": "അമേരിക്ക – നോർത്ത് ടെക്സസ്" }
+          },
+          {
+            "text": { "en": "President: John Mathai" },
+            "meta": { "en": "Middle East – Sharjah", "ml": "മിഡിൽ ഈസ്റ്റ് – ഷാർജ" }
+          },
+          {
+            "text": { "en": "General Secretary: Christopher Varghese" },
+            "meta": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" }
+          },
+          {
+            "text": { "en": "Treasurer: Sasikumar Nair" },
+            "meta": { "en": "India – South Kerala", "ml": "ഇന്ത്യ – ദക്ഷിണ കേരളം" }
+          },
+          {
+            "text": { "en": "Vice Chairperson: Mercy Thadathil" },
+            "meta": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" }
+          },
+          {
+            "text": { "en": "Vice Chairperson: Joseph Gregory Medayil" },
+            "meta": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" }
+          },
+          {
+            "text": { "en": "Vice Chairperson: George K John" },
+            "meta": { "en": "America – New York", "ml": "അമേരിക്ക – ന്യൂയോർക്ക്" }
+          },
+          {
+            "text": { "en": "Vice President Admin: Pinto Kannampally" },
+            "meta": { "en": "America – South Jersey", "ml": "അമേരിക്ക – സൗത്ത് ജഴ്‌സി" }
+          },
+          {
+            "text": { "en": "Vice President Org: Thomas Arambankudy" },
+            "meta": { "en": "Europe – Germany", "ml": "യൂറോപ്പ് – ജർമ്മനി" }
+          },
+          {
+            "text": { "en": "Vice President Org: Rajesh Pillai" },
+            "meta": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" }
+          },
+          {
+            "text": { "en": "Associate Secretary: Sindhu Harikrishnan" },
+            "meta": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" }
+          },
+          {
+            "text": { "en": "Associate Treasurer: Babu Thangalathil" },
+            "meta": { "en": "Middle East – Bahrain", "ml": "മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ" }
+          },
+          { "text": { "en": "Chief NEC: Philip Thomas" }, "meta": { "en": "America – Dallas" } },
+          {
+            "text": { "en": "Global Advisory Board Chairman: James John" },
+            "meta": { "en": "Middle East – Bahrain", "ml": "മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ" }
+          }
+        ]
+      },
+      {
+        "title": { "en": "America Region", "ml": "അമേരിക്ക മേഖല" },
+        "intro": { "en": "Chairman Chacko Koyikalethu; President Johnson Thalachelloor." },
+        "open": false,
+        "rows": [
+          {
+            "text": {
+              "en": "Attended the 14th Global Biennial Conference in Trivandrum (2024) and resolved to host the next conference in the United States"
+            }
+          },
+          {
+            "text": {
+              "en": "Sunnyvale Province inaugurated virtually; a press conference on 25 July 2025 affirmed WMC’s official status against unauthorised groups"
+            }
+          },
+          {
+            "text": {
+              "en": "North Texas Province won 3rd place in the Global Carol Singing Competition; Heera of New York Province won 1st in the Global Reel Competition"
+            }
+          },
+          {
+            "text": {
+              "en": "Virtual seminar on artificial intelligence, keynote by Kurian Anjilimoottil"
+            },
+            "meta": { "en": "9 Aug 2025" }
+          },
+          {
+            "text": {
+              "en": "America Region Women’s Forum (Alice Manchery, Dr. Susan Chandy): medical, education and marriage aid across Kerala"
+            },
+            "meta": { "en": "₹4.8 lakh" }
+          }
+        ]
+      },
+      {
+        "title": { "en": "India Region" },
+        "intro": {
+          "en": "The Global Executive Council restructured the region. A committee of Adv. K.V. Sabu, Adv. M.G. Sreejith and Christopher Varghese travelled across India to set up and revive provinces in Delhi, Mumbai, Dadra and Nagar Haveli and Daman and Diu, Bangalore, Mysore, Pollachi, Coimbatore and Pune. The Biennial Conference at Mercy Hotel, Kochi, was inaugurated by Christopher Varghese, with Dr. P.B. Boss, Raju Partekse from Sri Lanka and Adv. K.P. Sebastian."
+        },
+        "open": false,
+        "rows": [
+          { "text": { "en": "Chairman", "ml": "ചെയർമാൻ" }, "meta": { "en": "Adv. K.V. Sabu" } },
+          {
+            "text": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+            "meta": { "en": "Adv. M.G. Sreejith" }
+          },
+          {
+            "text": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+            "meta": { "en": "Dr. R.K. Nair (Dadra and Nagar Haveli and Daman and Diu)" }
+          },
+          {
+            "text": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+            "meta": { "en": "Ginnymon Thomas (Mumbai Province)" }
+          },
+          { "text": { "en": "Vice President (Org)" }, "meta": { "en": "P.R. Vijayalakshmi" } },
+          {
+            "text": { "en": "Associate Secretaries", "ml": "അസോസിയേറ്റ് സെക്രട്ടറിമാർ" },
+            "meta": { "en": "Adv. Charles T. David and K.V. Shaji" }
+          },
+          {
+            "text": { "en": "Women’s Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+            "meta": { "en": "Prof. Monamma Kokkatt" }
+          },
+          {
+            "text": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+            "meta": { "en": "Adv. Akhil Kattadi" }
+          },
+          {
+            "text": {
+              "en": "Six Executive Committee members elected from the floor; plans began for new provinces in Sri Lanka, Nepal, Bhutan and Myanmar"
+            }
+          }
+        ]
+      },
+      {
+        "title": { "en": "Kerala Council", "ml": "കേരള കൗൺസിൽ" },
+        "intro": {
+          "en": "Under Chairman Prasad Kuzhikkala, the Kerala Council is the hub of WMC’s ground work in India."
+        },
+        "open": false,
+        "rows": [
+          {
+            "text": {
+              "en": "Relief and charity: first responder in disasters such as the tsunami; housing reconstruction, marriages for underprivileged youth, and livelihood support such as sewing machines, goats and cows"
+            }
+          },
+          {
+            "text": {
+              "en": "Healthcare: upgraded Ranni Taluk, Thiruvalla Government and Punalur Government hospitals; with the India Region, heart surgeries for children from poor families"
+            }
+          },
+          {
+            "text": {
+              "en": "Leadership: national, regional and global summits at Shankhumukham (Trivandrum), Kumarakom and Wayanad"
+            }
+          }
+        ]
+      },
+      {
+        "title": { "en": "Middle East Region", "ml": "മിഡിൽ ഈസ്റ്റ് മേഖല" },
+        "intro": {
+          "en": "Chairman Radhakrishnan Theruvath; President Shine Chandrasenan; General Secretary Dr. Jero Varghese; Treasurer Manoj Mathew. Twelve provinces: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah, Oman, Bahrain, Riyadh, Dammam and Jeddah."
+        },
+        "open": false,
+        "rows": [
+          {
+            "text": {
+              "en": "Karunya Bhavanam: six complete houses for homeless families in Kerala; keys handed over by CM Pinarayi Vijayan at the Trivandrum conference"
+            }
+          },
+          {
+            "text": {
+              "en": "Mazhavillu cultural festival: Painting, Payasamalsaram, Group Song, Cinematic Dance, TikTok, Malayalee Manka and Purushakesari"
+            }
+          },
+          {
+            "text": {
+              "en": "Region-wide Onam, Christmas and New Year, and the Women’s Forum Kalikkalam family day"
+            }
+          }
+        ]
+      },
+      {
+        "title": { "en": "Europe Region", "ml": "യൂറോപ്പ് മേഖല" },
+        "intro": {
+          "en": "Chairman Jolly Thadathil; President Jolly M Padayattil. Germany was the home of WMC’s very first province."
+        },
+        "open": false,
+        "rows": [
+          {
+            "text": {
+              "en": "Nine provinces, with four new ones formed: Belfast, Cork, Sussex and Baden-Württemberg"
+            }
+          },
+          {
+            "text": {
+              "en": "Kala-Samskarika Vedi: a monthly virtual cultural forum that takes up NRI issues and nurtures young talent"
+            }
+          },
+          {
+            "text": {
+              "en": "At the Europe Regional Conference in Stone, UK: Social Media Award to S. Sreekumar (Asianet/Anand TV) and Social Commitment Award to Roy Joseph Manvettam"
+            }
+          }
+        ]
+      },
+      {
+        "title": { "en": "Specialised forums" },
+        "open": false,
+        "rows": [
+          {
+            "text": {
+              "en": "Global Women’s Forum (“Snehitha”): over ₹6 lakh from members’ contributions; mushroom farming in Ernakulam; therapy equipment for Sabarmati Special School, Haripad (cheque presented before 1,000+ people with Shri Ramesh Chennithala); Women’s Day webinars with Usha Uthup and High Court judges; the tribute show “Jayachandra Vasudevam” for P. Jayachandran; a documentary interview with P. Susheela"
+            },
+            "meta": { "en": "Prof. Dr. Lalitha Mathew · Sindhu Harikrishnan" }
+          },
+          {
+            "text": {
+              "en": "Youth Forum: Peace Day sessions, 95,000+ social media views, Ramadan kits, Al Rawabi trip; Sharjah’s first Chendamelam team and aid for 22 students"
+            },
+            "meta": { "en": "Krishnakiran Kishan · Jithin Aravindakshan" }
+          },
+          {
+            "text": {
+              "en": "Education Forum: supplies for orphans in Idukki; a global seminar with Divya S. Iyer and T.P. Sreenivasan for 200+ students on leadership and career paths; the Linguistic League Club, Bahrain (May 2026, 30+ student members)"
+            },
+            "meta": { "en": "Dr. Shemily P. John · Riya Koshy" }
+          },
+          {
+            "text": {
+              "en": "Health & Medical Forum: one-window health tourism, NIMS agreement, free medical camps, helplines, “Be Disaster Ready” (~950 pages)"
+            },
+            "meta": { "en": "Dr. Jimmy Lonappan Moyalan" }
+          },
+          {
+            "text": {
+              "en": "Arts & Cultural Forum: online assemblies, traditional dance, musical tributes and literary seminars"
+            },
+            "meta": { "en": "Sooraj Lal T.S. · Raju Kunnakattu" }
+          },
+          {
+            "text": {
+              "en": "Legal Forum: free legal help worldwide; employment and residence guidance in Europe; won the trademark cases in Ernakulam and Trivandrum"
+            },
+            "meta": { "en": "Adv. A.J. Antony" }
+          }
+        ]
+      },
+      {
+        "title": { "en": "Conference planning and roadmap" },
+        "intro": {
+          "en": "A leadership meeting on 17 January 2026, led by Conference Chairman Gopala Pillai and General Convener Johnson Thalachelloor, set the responsibilities for the 15th Global Biennial Conference in the USA."
+        },
+        "open": false,
+        "rows": [
+          {
+            "text": {
+              "en": "Full delegation support from all regions for the 15th Global Biennial Conference"
+            }
+          },
+          {
+            "text": {
+              "en": "Global Legal and Career Help Desks, round the clock, for new immigrants and students"
+            }
+          },
+          {
+            "text": {
+              "en": "A Kerala Knowledge and Development Network of NRI doctors, lawyers, chartered accountants, scientists, entrepreneurs and retired IAS/IPS officers"
+            }
+          },
+          {
+            "text": {
+              "en": "WMC units in all 941 grama panchayats, municipalities and corporations in Kerala"
+            }
+          },
+          { "text": { "en": "A disaster response volunteer network in every Kerala district" } }
+        ]
+      }
+    ],
+    "closingQuote": {
+      "en": "“Service is our organization’s strength; unity is our movement; the progress of Malayalees worldwide is our mission.”"
+    }
+  },
+  "groups": [
+    {
+      "title": { "en": "Earlier souvenirs", "ml": "മുൻ സുവനീറുകൾ" },
+      "items": [
+        {
+          "title": { "en": "Anniversary publication, 2025", "ml": "വാർഷിക പ്രസിദ്ധീകരണം, 2025" },
+          "meta": { "en": "Commemorative · 2025" },
+          "action": null
+        },
+        {
+          "title": { "en": "WMC Global Conference 2024, Trivandrum" },
+          "meta": {
+            "en": "No souvenir is recorded for 2024. Mrs. Bhava Rachel (Ajman Province) won the Best Cover Page Design Award at the conference."
+          },
+          "action": { "en": "For the record" }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Biennial reports", "ml": "ദ്വൈവാർഷിക റിപ്പോർട്ടുകൾ" },
+      "items": [
+        {
+          "title": { "en": "Global Biennial Report 2024–26" },
+          "meta": { "en": "Presented by Christopher Varghese" },
+          "action": { "en": "Read above" }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Approved documents", "ml": "അംഗീകൃത രേഖകൾ" },
+      "items": [
+        {
+          "title": {
+            "en": "By-Laws of the World Malayalee Council",
+            "ml": "വേൾഡ് മലയാളി കൗൺസിലിന്റെ ബൈലോ"
+          },
+          "meta": { "en": "Governance" },
+          "action": {
+            "en": "Read and download on the By-Laws page",
+            "ml": "ബൈലോ പേജിൽ വായിക്കുക, ഡൗൺലോഡ് ചെയ്യുക"
+          }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Other publications", "ml": "മറ്റ് പ്രസിദ്ധീകരണങ്ങൾ" },
+      "items": [
+        {
+          "title": { "en": "World Malayalee Journal", "ml": "വേൾഡ് മലയാളി ജേണൽ" },
+          "meta": {
+            "en": "Monthly, started in Germany under the Europe Region, before the internet and WhatsApp linked Malayalees worldwide: news, culture and experiences from every corner of the world. Chief Editor for many years: Jolly Thadathil, who calls it one of the proudest achievements of his life."
+          },
+          "action": { "en": "Copies: {needData}" }
+        },
+        {
+          "title": {
+            "en": "Be Disaster Ready: A Simple Guide to Preparedness, Survival, and Recovery for Everyone"
+          },
+          "meta": {
+            "en": "By Dr. Jimmy Lonappan Moyalan, orthopaedic surgeon (UK) and President, International Health & Medical Forum · about 950 pages · a public-information guide for everyone"
+          },
+          "action": { "en": "Available worldwide on Amazon: e-book, colour print and hardback" }
+        }
+      ]
+    }
+  ]
+}

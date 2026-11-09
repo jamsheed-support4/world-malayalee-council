@@ -1,10 +1,12 @@
 // Extracts content from reference/ (read-only) into typed, validated JSON in src/content/.
 // Batch 1: organisation data. Batch 2 (scripts/extract/records.ts): projects, events,
-// news, press coverage, milestones and conferences. Run with `pnpm extract`.
+// news, press coverage, milestones and conferences. Batch 3 (scripts/extract/resources.ts
+// and messages.ts): gallery, videos, publications, articles, anniversary archives, FAQ,
+// By-Laws, form reference data and the message files. Run with `pnpm extract`.
 //
 // The only changes made to the content are the ones in docs/content-inventory.md §4.
 // Each one is written to docs/extraction-log.md.
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { format, resolveConfig } from "prettier";
 import { join } from "node:path";
 import {
@@ -38,6 +40,8 @@ import {
 } from "./extract/clean.ts";
 import { type PhotoSlot, type Sighting, writePhotoCheck } from "./extract/photo-check.ts";
 import { extractRecords } from "./extract/records.ts";
+import { buildMessages, GENERATED_NAMESPACES } from "./extract/messages.ts";
+import { extractResources } from "./extract/resources.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -986,7 +990,9 @@ const organisation = parsed.data;
 
 // Batch 2, linked to the people above.
 const { records: rawRecords, links } = extractRecords(organisation.people);
-const site = SiteContent.safeParse({ organisation, records: rawRecords });
+// Batch 3.
+const { resources: rawResources, report: resourcesReport } = extractResources();
+const site = SiteContent.safeParse({ organisation, records: rawRecords, resources: rawResources });
 if (!site.success) {
   for (const issue of site.error.issues) console.error(`${issue.path.join(".")}: ${issue.message}`);
   throw new Error(
@@ -994,6 +1000,7 @@ if (!site.success) {
   );
 }
 const records = site.data.records;
+const resources = site.data.resources;
 
 mkdirSync(CONTENT, { recursive: true });
 const prettierConfig = (await resolveConfig(join(CONTENT, "people.json"))) ?? {};
@@ -1014,10 +1021,42 @@ const files: Record<string, unknown> = {
   "press.json": records.press,
   "history.json": records.history,
   "conferences.json": records.conferences,
+  "gallery.json": resources.gallery,
+  "videos.json": resources.videos,
+  "publications.json": resources.publications,
+  "articles.json": resources.articles,
+  "anniversaries.json": resources.anniversaries,
+  "faq.json": resources.faq,
+  "bylaws.json": resources.bylaws,
+  "forms.json": resources.forms,
 };
 for (const [file, data] of Object.entries(files)) {
   const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });
   writeFileSync(join(CONTENT, file), json);
+}
+
+// ---------------------------------------------------------------- Messages (batch 3)
+
+// Runs last: strings whose Malayalam is stored with the content above are left out.
+const messages = buildMessages();
+const MESSAGES = join(ROOT, "src", "messages");
+const generated = new Set<string>(GENERATED_NAMESPACES);
+for (const locale of ["en", "ml"] as const) {
+  const file = join(MESSAGES, `${locale}.json`);
+  const current = JSON.parse(readFileSync(file, "utf8")) as Record<string, unknown>;
+  // Hand-written namespaces (Metadata, NotFound, …) are kept; generated ones are replaced.
+  const kept = Object.fromEntries(Object.entries(current).filter(([ns]) => !generated.has(ns)));
+  const tree = messages[locale];
+  for (const ns of Object.keys(tree))
+    if (ns in kept) throw new Error(`Generated namespace ${ns} collides with a hand-written one`);
+  const ordered = Object.fromEntries(
+    GENERATED_NAMESPACES.filter((ns) => ns in tree).map((ns) => [ns, tree[ns]]),
+  );
+  const json = await format(JSON.stringify({ ...kept, ...ordered }), {
+    ...prettierConfig,
+    filepath: file,
+  });
+  writeFileSync(file, json);
 }
 
 // ---------------------------------------------------------------- Report
@@ -1119,6 +1158,81 @@ const table: Array<readonly [string, string, string, string]> = [
     "",
     "15",
   ],
+  ["Gallery albums", String(resources.gallery.length), "", "28"],
+  [
+    "Gallery photos",
+    String(resources.gallery.reduce((n, a) => n + a.photos.length, 0)),
+    "",
+    `${resourcesReport.referencePhotos} ("All albums (${resourcesReport.referencePhotos} photos)")`,
+  ],
+  [
+    "Gallery photos with Malayalam caption",
+    String(resources.gallery.flatMap((a) => a.photos).filter((p) => p.caption.ml).length),
+    "",
+    "",
+  ],
+  ["YouTube videos", String(resources.videos.length), "", "2 (+ 3 demo items, not used)"],
+  ["Souvenir 2026", "1", "", "1"],
+  [
+    "Biennial report sections",
+    String(resources.publications.biennialReport.sections.length),
+    "",
+    "8",
+  ],
+  [
+    "Publication list items",
+    String(resources.publications.groups.reduce((n, g) => n + g.items.length, 0)),
+    String(
+      resources.publications.groups
+        .flatMap((g) => g.items)
+        .filter((i) => i.action === null || i.action.en.includes("{needData}")).length,
+    ),
+    "6 in 4 groups",
+  ],
+  [
+    "Articles (English / Malayalam)",
+    `${resources.articles.length} (${resources.articles.filter((a) => a.lang === "en").length} / ${resources.articles.filter((a) => a.lang === "ml").length})`,
+    "",
+    "23 (8 / 15)",
+  ],
+  [
+    "Anniversary archive items",
+    String(resources.anniversaries.reduce((n, y) => n + y.items.length, 0)),
+    String(
+      resources.anniversaries
+        .flatMap((y) => y.items)
+        .reduce(
+          (n, i) => n + (i.wording === null ? 1 : 0) + (i.note?.en.includes("{needData}") ? 1 : 0),
+          0,
+        ),
+    ),
+    "3 (2026, 2025, 1995)",
+  ],
+  [
+    "FAQ (questions / groups)",
+    `${resources.faq.reduce((n, g) => n + g.items.length, 0)} / ${resources.faq.length}`,
+    "",
+    "16 / 6",
+  ],
+  [
+    "By-Laws (articles / sections / blocks)",
+    `${resources.bylaws.articles.length} / ${resources.bylaws.articles.reduce((n, a) => n + a.sections.length, 0)} / ${resources.bylaws.articles.reduce((n, a) => n + a.sections.reduce((m, x) => m + x.blocks.length, 0), 0)}`,
+    "",
+    "23 / 81 / 431",
+  ],
+  [
+    "Countries / dial codes / countries with states",
+    `${resources.forms.countries.length} / ${resources.forms.dialCodes.length} / ${Object.keys(resources.forms.states).length}`,
+    "",
+    "185 / 173 / 182",
+  ],
+  [
+    "Enquiry topics / contact categories / offices / routing owners",
+    `${resources.forms.enquiryTopics.length} / ${resources.forms.contactCategories.length} / ${resources.forms.offices.length} / ${resources.forms.routing.owners.length}`,
+    "",
+    "7 / 5 / 2 / 13",
+  ],
+  ["Messages (per language)", String(messages.report.written), "", ""],
   [
     "Person links in batch 2 records",
     String(new Set(links.links.map((l) => l.where + l.personId)).size),
@@ -1137,7 +1251,7 @@ for (const p of organisation.people) {
 }
 const nearDuplicates = [...byCore.values()].filter((names) => names.length > 1);
 
-const mlCount = JSON.stringify(organisation).match(/"ml":/g)?.length ?? 0;
+const mlCount = JSON.stringify([organisation, records, resources]).match(/"ml":/g)?.length ?? 0;
 const lines = [
   "# Extraction log",
   "",
@@ -1199,6 +1313,28 @@ if (nearDuplicates.length) {
     lines.push("");
   }
 }
+{
+  const r = messages.report;
+  lines.push(
+    "## Messages (src/messages, batch 3)",
+    "",
+    "The reference's Malayalam UI strings, keyed by message id. Strings whose Malayalam is stored",
+    "with the content in src/content are left out, so each translation lives in one place.",
+    "",
+    "| Source | Strings | Written |",
+    "|---|---|---|",
+    ...r.bySource.map((b) => `| ${b.source} | ${b.total} | ${b.written} |`),
+    "",
+    `Written: ${r.written} messages per language. Same English as an earlier message: ${r.duplicates}. Left out because the Malayalam is stored with the content: ${r.inContent.length}. Not used (placeholder, demo, citation, unknown or staff-only): ${r.dropped.length}, listed under "message not used" above.`,
+    "",
+    "<details><summary>English texts left out because they are stored with the content</summary>",
+    "",
+    ...r.inContent.map((t) => `- ${t.replace(/\|/g, "\\|")}`),
+    "",
+    "</details>",
+    "",
+  );
+}
 if (missingPhotos.size) {
   lines.push("## Photo paths that don't exist in reference/", "");
   for (const p of missingPhotos) lines.push(`- ${p}`);
@@ -1229,5 +1365,5 @@ console.log(
   `Photo check: ${photoCheck.newPhotos} new photos, ${photoCheck.differentFile} different files, ${photoCheck.merged} merged spellings.`,
 );
 console.log(
-  `Wrote ${Object.keys(files).length} files to src/content/, docs/extraction-log.md and docs/photo-check.md.`,
+  `Wrote ${Object.keys(files).length} files to src/content/, src/messages/{en,ml}.json, docs/extraction-log.md and docs/photo-check.md.`,
 );

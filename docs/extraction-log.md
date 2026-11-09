@@ -49,9 +49,23 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Milestone categories | 5 |  | 5 (+ All) |
 | Global conferences | 15 |  | 15 |
 | Conferences with landmark image | 15 |  | 15 |
+| Gallery albums | 28 |  | 28 |
+| Gallery photos | 143 |  | 143 ("All albums (143 photos)") |
+| Gallery photos with Malayalam caption | 46 |  |  |
+| YouTube videos | 2 |  | 2 (+ 3 demo items, not used) |
+| Souvenir 2026 | 1 |  | 1 |
+| Biennial report sections | 8 |  | 8 |
+| Publication list items | 6 | 2 | 6 in 4 groups |
+| Articles (English / Malayalam) | 23 (8 / 15) |  | 23 (8 / 15) |
+| Anniversary archive items | 3 | 3 | 3 (2026, 2025, 1995) |
+| FAQ (questions / groups) | 16 / 6 |  | 16 / 6 |
+| By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
+| Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
+| Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
+| Messages (per language) | 1359 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1129 text fields have Malayalam from the reference dictionary.
+Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (19)
 
@@ -77,7 +91,7 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | forum-women-2024-26 · Global President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Mannikarottu |
 
-## unknown value → <NeedData /> (6)
+## unknown value → <NeedData /> (7)
 
 | Where | Before | After |
 |---|---|---|
@@ -87,6 +101,7 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | project karunya timeline 4 precision | unknown | null |
 | project karunya timeline 5 precision | unknown | null |
 | project karunya timeline 5 | Need data from WMC | null |
+| publications Earlier souvenirs · Anniversary publication, 2025 action | Need data from WMC | null |
 
 ## poster note → <NeedData /> (2)
 
@@ -103,7 +118,7 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | region india territory | India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan. [“Mali” as printed in the By-Laws; probably Maldives.] | India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan. |
 | milestone founding | WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. (The Chairman’s letter on p17 says 5 July, treated as a typo.) | WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. |
 
-## remove Souvenir page citation (53)
+## remove Souvenir page citation (88)
 
 | Where | Before | After |
 |---|---|---|
@@ -160,8 +175,43 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | project harithajeevanam source | Source: WMC project detailsPDF p.31 | Source: WMC project details |
 | project diaspora source | Source: WMC project detailsPDF p.129, p.141, p.203, p.191 | Source: WMC project details |
 | project sharjah source | Source: WMC project detailsPDF p.49, p.220–221 | Source: WMC project details |
+| gallery tvm2024 p045_Biennial_01 | page 045 |  |
+| gallery tvm2024 p044_Biennial_01 | page 044 |  |
+| gallery tvm2024 p044_Biennial_04 | page 044 |  |
+| gallery tvm2024 p044_Biennial_02 | page 044 |  |
+| gallery tvm2024 p044_Biennial_03 | page 044 |  |
+| gallery tvm2024 p044_Biennial_05 | page 044 |  |
+| gallery tvm2024 p044_Biennial_06 | page 044 |  |
+| gallery tvm2024 p045_Biennial_02 | page 045 |  |
+| gallery tvm2024 p045_Biennial_03 | page 045 |  |
+| gallery tvm2024 p045_Biennial_04 | page 045 |  |
+| gallery tvm2024 p045_Biennial_05 | page 045 |  |
+| gallery tvm2024 p045_Biennial_06 | page 045 |  |
+| gallery tvm2024 p045_Biennial_07 | page 045 |  |
+| gallery tvm2024 p045_Biennial_08 | page 045 |  |
+| gallery tvm2024 p045_Biennial_09 | page 045 |  |
+| gallery tvm2024 p046_Biennial_01 | page 046 |  |
+| gallery tvm2024 p046_Biennial_02 | page 046 |  |
+| gallery tvm2024 p046_Biennial_03 | page 046 |  |
+| gallery tvm2024 p046_Biennial_04 | page 046 |  |
+| gallery tvm2024 p046_Biennial_05 | page 046 |  |
+| gallery tvm2024 p046_Biennial_06 | page 046 |  |
+| gallery tvm2024 p046_Biennial_07 | page 046 |  |
+| gallery tvm2024 p046_Biennial_08 | page 046 |  |
+| gallery tvm2024 p046_Biennial_09 | page 046 |  |
+| gallery tvm2024 p046_Biennial_10 | page 046 |  |
+| gallery tvm2024 p046_Biennial_11 | page 046 |  |
+| gallery tvm2024 p046_Biennial_12 | page 046 |  |
+| gallery tvm2024 p047_Biennial_01 | page 047 |  |
+| gallery tvm2024 p047_Biennial_03 | page 047 |  |
+| gallery tvm2024 p047_Biennial_04 | page 047 |  |
+| gallery tvm2024 p047_Biennial_05 | page 047 |  |
+| gallery tvm2024 p047_Biennial_06 | page 047 |  |
+| gallery tvm2024 p047_Biennial_07 | page 047 |  |
+| gallery tvm2024 p047_Biennial_08 | page 047 |  |
+| gallery tvm2024 p047_Biennial_02 | page 047 |  |
 
-## name in text: 2026–28 spelling (7)
+## name in text: 2026–28 spelling (11)
 
 | Where | Before | After |
 |---|---|---|
@@ -172,6 +222,10 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | project poonthura · History | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly M Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph |
 | event belfast-inauguration-2025 | Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. | Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. |
 | news 2025/belfast-province-officially-inaugurated | Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. | Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. |
+| publications souvenir editorial board | Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar R Nair (Global Treasurer) and Johnson Thalachelloor (General Convener) | Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar Nair (Global Treasurer) and Johnson Thalachelloor (General Convener) |
+| publications biennial report · Global Executive Committee 2024–2026 row 4 | Treasurer: Sasikumar R Nair | Treasurer: Sasikumar Nair |
+| publications biennial report · Kerala Council intro | Under Chairman Prasad Kuzhikala, the Kerala Council is the hub of WMC’s ground work in India. | Under Chairman Prasad Kuzhikkala, the Kerala Council is the hub of WMC’s ground work in India. |
+| publications biennial report · Europe Region intro | Chairman Jolly Thadathil; President Jolly M. Padayattil. Germany was the home of WMC’s very first province. | Chairman Jolly Thadathil; President Jolly M Padayattil. Germany was the home of WMC’s very first province. |
 
 ## map pin name matched to province (8)
 
@@ -207,13 +261,44 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | forum youth Middle East Youth Forum | (no term) | null |
 
-## unknown value in text → {needData} (3)
+## unknown value in text → {needData} (34)
 
 | Where | Before | After |
 |---|---|---|
 | project karunya timeline 4 | Date need data from WMC | Date {needData} |
 | project karunya · Contributions by provinces meta | Date need data from WMC | Date {needData} |
 | project wayanad | Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount need data from WMC. | Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount {needData}. |
+| publications Other publications · World Malayalee Journal action | Copies: Need data from WMC | Copies: {needData} |
+| anniversary 2025 · Anniversary publication, 2025 note | Wording as printed · publisher and copy: need data from WMC | Wording as printed · publisher and copy: {needData} |
+| anniversary 1995 · First World Malayalee Convention, New Jersey note | Need data from WMC from the founding records | {needData} from the founding records |
+| home t draftBadge | Draft, Need data from WMC | Draft, {needData} |
+| home L k5 | Source: WMC By-Laws Art. III. Vision statement Need data from WMC. | Source: WMC By-Laws Art. III. Vision statement {needData}. |
+| home L k116 | Need data from WMC | {needData} |
+| home L mem2 | Need data from WMC | {needData} |
+| home L mem2 (ml) | സ്ഥിരീകരണം നടക്കുന്നു | {needData} |
+| home DICT_ML "Source: WMC By-Laws Art. III. Vision statement Need data fro" | Source: WMC By-Laws Art. III. Vision statement Need data from WMC. | Source: WMC By-Laws Art. III. Vision statement {needData}. |
+| home DICT_ML "Figures behind each of these are with the General Secretaria" | Figures behind each of these are with the General Secretariat for authentication and are shown as verification in progress until confirmed. | Figures behind each of these are with the General Secretariat for authentication and are shown as {needData} until confirmed. |
+| home DICT_ML "Figures behind each of these are with the General Secretaria" (ml) | ഇവയ്ക്കു പിന്നിലെ കണക്കുകൾ ജനറൽ സെക്രട്ടേറിയറ്റ് സ്ഥിരീകരിച്ചുവരികയാണ്; സ്ഥിരീകരിക്കും വരെ അവ 'സ്ഥിരീകരണം നടക്കുന്നു' എന്ന് കാണിക്കുന്നു. | ഇവയ്ക്കു പിന്നിലെ കണക്കുകൾ ജനറൽ സെക്രട്ടേറിയറ്റ് സ്ഥിരീകരിച്ചുവരികയാണ്; സ്ഥിരീകരിക്കും വരെ അവ '{needData}' എന്ന് കാണിക്കുന്നു. |
+| home DICT_ML "Need data from WMC" | Need data from WMC | {needData} |
+| home DICT_ML "Need data from WMC" (ml) | WMC-യിൽ നിന്ന് വിവരം ആവശ്യമാണ് | {needData} |
+| home DICT_ML "Status Need data from WMC" | Status Need data from WMC | Status {needData} |
+| home DICT_ML "Amount raised and homes delivered: verification in progress" | Amount raised and homes delivered: verification in progress | Amount raised and homes delivered: {needData} |
+| home DICT_ML "Amount raised and homes delivered: verification in progress" (ml) | സമാഹരിച്ച തുകയും കൈമാറിയ വീടുകളും: സ്ഥിരീകരണം നടക്കുന്നു | സമാഹരിച്ച തുകയും കൈമാറിയ വീടുകളും: {needData} |
+| home DICT_ML "Cohort numbers: verification in progress" | Cohort numbers: verification in progress | Cohort numbers: {needData} |
+| home DICT_ML "Cohort numbers: verification in progress" (ml) | ബാച്ചുകളുടെ എണ്ണം: സ്ഥിരീകരണം നടക്കുന്നു | ബാച്ചുകളുടെ എണ്ണം: {needData} |
+| home DICT_ML "Villages adopted: verification in progress" | Villages adopted: verification in progress | Villages adopted: {needData} |
+| home DICT_ML "Villages adopted: verification in progress" (ml) | ദത്തെടുത്ത ഗ്രാമങ്ങൾ: സ്ഥിരീകരണം നടക്കുന്നു | ദത്തെടുത്ത ഗ്രാമങ്ങൾ: {needData} |
+| home DICT_ML "Households covered: verification in progress" | Households covered: verification in progress | Households covered: {needData} |
+| home DICT_ML "Households covered: verification in progress" (ml) | ഉൾപ്പെട്ട കുടുംബങ്ങൾ: സ്ഥിരീകരണം നടക്കുന്നു | ഉൾപ്പെട്ട കുടുംബങ്ങൾ: {needData} |
+| home DICT_ML "Surgeries and year: verification in progress" | Surgeries and year: verification in progress | Surgeries and year: {needData} |
+| home DICT_ML "Surgeries and year: verification in progress" (ml) | ശസ്ത്രക്രിയകളും വർഷവും: സ്ഥിരീകരണം നടക്കുന്നു | ശസ്ത്രക്രിയകളും വർഷവും: {needData} |
+| home DICT_ML "Named WMC forum · leadership Need data from WMC" | Named WMC forum · leadership Need data from WMC | Named WMC forum · leadership {needData} |
+| home DICT_ML "Status: pledged · amount: need data from WMC · Source: WMC r" | Status: pledged · amount: need data from WMC · Source: WMC records | Status: pledged · amount: {needData} · Source: WMC records |
+| home DICT_ML "Ongoing · cohort numbers: need data from WMC · Source: WMC r" | Ongoing · cohort numbers: need data from WMC · Source: WMC records | Ongoing · cohort numbers: {needData} · Source: WMC records |
+| wmc-ml-dict.js "Need data from WMC" | Need data from WMC | {needData} |
+| wmc-ml-dict.js "Need data from WMC" (ml) | WMC-യിൽ നിന്ന് വിവരം ആവശ്യമാണ് | {needData} |
+| wmc-ml-dict.js "Full text: Need data from WMC" | Full text: Need data from WMC | Full text: {needData} |
+| wmc-ml-dict.js "Full text: Need data from WMC" (ml) | പൂർണ്ണരൂപം: WMC-യിൽ നിന്ന് വിവരം ആവശ്യമാണ് | പൂർണ്ണരൂപം: {needData} |
 
 ## missing field → null in its own property (3)
 
@@ -249,6 +334,153 @@ Malayalam: 1129 text fields have Malayalam from the reference dictionary.
 | event trivandrum-2024 report | report identical to summary | null |
 | event me-oath-2024 report | report identical to summary | null |
 | event orlando-2024 report | report identical to summary | null |
+
+## demo text removed (3)
+
+| Where | Before | After |
+|---|---|---|
+| video library v1 | 15th Biennial Global Conference, opening session |  |
+| video library v2 | Youth Forum: ALTIUS information session |  |
+| video library v3 | Women’s Forum annual meeting, Europe |  |
+
+## large file → hosted URL (config) (1)
+
+| Where | Before | After |
+|---|---|---|
+| publications souvenir | WMC-Souvenir-2026.pdf | file: souvenir2026Pdf (src/lib/config/files.ts) |
+
+## replace em-dash (12)
+
+| Where | Before | After |
+|---|---|---|
+| article art-3 paragraph 5 | In his seminal theory of psychosocial development, Erik Erikson posited that human growth occurs across eight stages, each defined by a specific psychosocial tension. As individuals transition through adolescence and adulthood, their primary developmental tasks center on securing a cohesive identity, forging intimate connections, and achieving generativity—the drive to contribute meaningfully to future generations. Community groups, professional bodies, and volunteer networks provide the structural arenas necessary to resolve these tensions, granting individuals a sense of purpose and a recognized social identity. Conversely, a lack of institutional and communal scaffolding often culminates in alienation, role confusion, and fragmented psychological well-being. | In his seminal theory of psychosocial development, Erik Erikson posited that human growth occurs across eight stages, each defined by a specific psychosocial tension. As individuals transition through adolescence and adulthood, their primary developmental tasks center on securing a cohesive identity, forging intimate connections, and achieving generativity: the drive to contribute meaningfully to future generations. Community groups, professional bodies, and volunteer networks provide the structural arenas necessary to resolve these tensions, granting individuals a sense of purpose and a recognized social identity. Conversely, a lack of institutional and communal scaffolding often culminates in alienation, role confusion, and fragmented psychological well-being. |
+| article art-3 paragraph 13 | In educational and career-oriented contexts, formal organizations streamline networking, facilitate structured mentorship, and accelerate professional growth. This collaborative engagement generates what sociologists call social capital—the networks of trust and shared values that allow a society to function effectively. When individuals invest their time in organizations, they do not just advance their own interests; they strengthen the social fabric, making the broader community more adaptable, inclusive, and resilient. | In educational and career-oriented contexts, formal organizations streamline networking, facilitate structured mentorship, and accelerate professional growth. This collaborative engagement generates what sociologists call social capital: the networks of trust and shared values that allow a society to function effectively. When individuals invest their time in organizations, they do not just advance their own interests; they strengthen the social fabric, making the broader community more adaptable, inclusive, and resilient. |
+| article art-4 paragraph 6 | In closing, I extend my deepest thanks to every member for your encouragement. Together, we are strong, and together, we achieve lasting change. I wish everyone a highly productive 15th Biennial Global Conference 2026—may you have a wonderful time in Dallas, Texas. | In closing, I extend my deepest thanks to every member for your encouragement. Together, we are strong, and together, we achieve lasting change. I wish everyone a highly productive 15th Biennial Global Conference 2026; may you have a wonderful time in Dallas, Texas. |
+| article art-10 paragraph 2 | അതിരുകളില്ലാത്ത ലോകത്ത് അതിരുകളറിയാത്ത സ്നേഹവുമായി മലയാളി പടർന്നപ്പോൾ, ആ ചിതറിക്കിടക്കുന്ന മുത്തുകളെ ഒരൊറ്റ ചരടിൽ കോർത്ത സുവർണ്ണ നൂലാണ് വേൾഡ് മലയാളി കൗൺസിൽ (WMC). -1995ൽ അമേരിക്കയിലെ ന്യൂജേഴ്സിയിൽ മുളപൊട്ടിയ ഈ പ്രസ്ഥാനം, കടൽ കടന്നുവന്ന കസ്തൂരി ഗന്ധമായി ഇന്ന് ലോകമെമ്പാടും പടർന്നു പന്തലിച്ചിരിക്കുന്നു. അത് ഒരു ചിന്തയുടെ ഉദയം ആയിരുന്നു. ലോകമെമ്പാടുമുള്ള മലയാളികളെ ഒരൊറ്റ വേദിയിൽ കൊണ്ടുവരിക, അവരുടെ പ്രശ്നങ്ങൾക്കും പ്രതീക്ഷകൾക്കും ഒരു കൂട്ടായ ശബ്ദം നൽകുക — ഇതായിരുന്നു WMC യുടെ പ്രാഥമിക ലക്ഷ്യം. | അതിരുകളില്ലാത്ത ലോകത്ത് അതിരുകളറിയാത്ത സ്നേഹവുമായി മലയാളി പടർന്നപ്പോൾ, ആ ചിതറിക്കിടക്കുന്ന മുത്തുകളെ ഒരൊറ്റ ചരടിൽ കോർത്ത സുവർണ്ണ നൂലാണ് വേൾഡ് മലയാളി കൗൺസിൽ (WMC). -1995ൽ അമേരിക്കയിലെ ന്യൂജേഴ്സിയിൽ മുളപൊട്ടിയ ഈ പ്രസ്ഥാനം, കടൽ കടന്നുവന്ന കസ്തൂരി ഗന്ധമായി ഇന്ന് ലോകമെമ്പാടും പടർന്നു പന്തലിച്ചിരിക്കുന്നു. അത് ഒരു ചിന്തയുടെ ഉദയം ആയിരുന്നു. ലോകമെമ്പാടുമുള്ള മലയാളികളെ ഒരൊറ്റ വേദിയിൽ കൊണ്ടുവരിക, അവരുടെ പ്രശ്നങ്ങൾക്കും പ്രതീക്ഷകൾക്കും ഒരു കൂട്ടായ ശബ്ദം നൽകുക: ഇതായിരുന്നു WMC യുടെ പ്രാഥമിക ലക്ഷ്യം. |
+| article art-10 paragraph 6 | വേൾഡ് മലയാളി ജേർണൽ. ഇന്നത്തെ ഡിജിറ്റൽ ലോകം നമ്മെ അതിവേഗം ബന്ധിപ്പിച്ചിട്ടുണ്ടെങ്കിലും, ഒരിക്കൽ അങ്ങനെ ആയിരുന്നില്ല. ഇന്റർനെറ്റില്ലാത്ത കാലം, വാട്ടസ്ആപ്പില്ലാത്ത ദിനങ്ങൾ — അന്ന് ലോകമലയാളികളെ തമ്മിൽ ബന്ധിപ്പിച്ച ഏക പാലമായിരുന്നു WMC. അത്തരം സാഹചര്യത്തിൽ യൂറോപ്പ് മേഖലയുടെ നേതൃത്വത്തിൽ ജർമ്മനിയിൽ നിന്ന് ആരംഭിച്ച ‘വേൾഡ് മലയാളി ജേർണൽ’ ഒരു നിശബ്ദ വിപ്ലവമായിരുന്നു. അത് ഒരു മാസികയല്ല; ലോകത്തിന്റെ വിവിധ കോണുകളിൽ നിന്ന് വരുന്ന മലയാളികളുടെ ജീവിതസ്പന്ദനങ്ങൾ അടങ്ങിയ ഒരു ജീവൻമുഴക്കമായിരുന്നു. വാർത്തകളും, സംസ്കാരവും, അനുഭവങ്ങളും പങ്കുവെച്ച ആ ജേർണലിന്റെ ചീഫ് എഡിറ്ററായി ദീർഘകാലം സേവനം അനുഷ്ഠിക്കാൻ കഴിഞ്ഞത്, എന്റെ ജീവിതത്തിലെ ഒരു അഭിമാനഗാഥയായി ഞാൻ കരുതുന്നു. | വേൾഡ് മലയാളി ജേർണൽ. ഇന്നത്തെ ഡിജിറ്റൽ ലോകം നമ്മെ അതിവേഗം ബന്ധിപ്പിച്ചിട്ടുണ്ടെങ്കിലും, ഒരിക്കൽ അങ്ങനെ ആയിരുന്നില്ല. ഇന്റർനെറ്റില്ലാത്ത കാലം, വാട്ടസ്ആപ്പില്ലാത്ത ദിനങ്ങൾ, അന്ന് ലോകമലയാളികളെ തമ്മിൽ ബന്ധിപ്പിച്ച ഏക പാലമായിരുന്നു WMC. അത്തരം സാഹചര്യത്തിൽ യൂറോപ്പ് മേഖലയുടെ നേതൃത്വത്തിൽ ജർമ്മനിയിൽ നിന്ന് ആരംഭിച്ച ‘വേൾഡ് മലയാളി ജേർണൽ’ ഒരു നിശബ്ദ വിപ്ലവമായിരുന്നു. അത് ഒരു മാസികയല്ല; ലോകത്തിന്റെ വിവിധ കോണുകളിൽ നിന്ന് വരുന്ന മലയാളികളുടെ ജീവിതസ്പന്ദനങ്ങൾ അടങ്ങിയ ഒരു ജീവൻമുഴക്കമായിരുന്നു. വാർത്തകളും, സംസ്കാരവും, അനുഭവങ്ങളും പങ്കുവെച്ച ആ ജേർണലിന്റെ ചീഫ് എഡിറ്ററായി ദീർഘകാലം സേവനം അനുഷ്ഠിക്കാൻ കഴിഞ്ഞത്, എന്റെ ജീവിതത്തിലെ ഒരു അഭിമാനഗാഥയായി ഞാൻ കരുതുന്നു. |
+| home t focusSub (ml) | ക്ഷേമം, വിദ്യാഭ്യാസം മുതൽ സംസ്കാരം, സംരംഭകത്വം, സേവനം വരെ — ആഗോള മലയാളി സമൂഹത്തിന്റെ കരുത്ത് കൗൺസിലും പ്രവിശ്യകളും ഫോറങ്ങളും പ്രവർത്തനത്തിലേക്ക് എത്തിക്കുന്ന മേഖലകൾ. | ക്ഷേമം, വിദ്യാഭ്യാസം മുതൽ സംസ്കാരം, സംരംഭകത്വം, സേവനം വരെ: ആഗോള മലയാളി സമൂഹത്തിന്റെ കരുത്ത് കൗൺസിലും പ്രവിശ്യകളും ഫോറങ്ങളും പ്രവർത്തനത്തിലേക്ക് എത്തിക്കുന്ന മേഖലകൾ. |
+| home t projectsSub (ml) | ഭവനം, ആരോഗ്യം മുതൽ സ്ത്രീകളുടെ ഉപജീവനം, യുവനേതൃത്വം വരെ — WMC-യുടെ പ്രധാന പദ്ധതികൾ ആഗോള സുമനസ്സിനെ കേരളത്തിലും പുറത്തുമുള്ള സമൂഹങ്ങൾക്ക് നിലനിൽക്കുന്ന മാറ്റമാക്കുന്നു. | ഭവനം, ആരോഗ്യം മുതൽ സ്ത്രീകളുടെ ഉപജീവനം, യുവനേതൃത്വം വരെ: WMC-യുടെ പ്രധാന പദ്ധതികൾ ആഗോള സുമനസ്സിനെ കേരളത്തിലും പുറത്തുമുള്ള സമൂഹങ്ങൾക്ക് നിലനിൽക്കുന്ന മാറ്റമാക്കുന്നു. |
+| home t councilBody (ml) | ഡാളസിലെ 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനത്തിൽ തിരഞ്ഞെടുക്കപ്പെട്ട ഗ്ലോബൽ കൗൺസിൽ വേൾഡ് മലയാളി കൗൺസിലിനെ ലോകമെമ്പാടും നയിക്കുന്നു — ദിശ നിശ്ചയിച്ച്, ആറ് മേഖലകളെ ഒന്നിപ്പിച്ച്, എല്ലായിടത്തുമുള്ള മലയാളികളെ സേവിച്ച്. | ഡാളസിലെ 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനത്തിൽ തിരഞ്ഞെടുക്കപ്പെട്ട ഗ്ലോബൽ കൗൺസിൽ വേൾഡ് മലയാളി കൗൺസിലിനെ ലോകമെമ്പാടും നയിക്കുന്നു, ദിശ നിശ്ചയിച്ച്, ആറ് മേഖലകളെ ഒന്നിപ്പിച്ച്, എല്ലായിടത്തുമുള്ള മലയാളികളെ സേവിച്ച്. |
+| home L k23 (ml) | ആവശ്യക്കാർക്ക് വീടുകൾ, ആരോഗ്യവും വിദ്യാഭ്യാസവും, സ്ത്രീകൾക്ക് ഉപജീവനം, യുവനേതാക്കൾ — കേരളത്തിലും പ്രവാസലോകത്തും എല്ലാ മേഖലകളിലെയും ആയിരക്കണക്കിന് സന്നദ്ധപ്രവർത്തകർ ഒന്നിച്ച് നേടിയത്. | ആവശ്യക്കാർക്ക് വീടുകൾ, ആരോഗ്യവും വിദ്യാഭ്യാസവും, സ്ത്രീകൾക്ക് ഉപജീവനം, യുവനേതാക്കൾ, കേരളത്തിലും പ്രവാസലോകത്തും എല്ലാ മേഖലകളിലെയും ആയിരക്കണക്കിന് സന്നദ്ധപ്രവർത്തകർ ഒന്നിച്ച് നേടിയത്. |
+| get involved provinceHelp (ml) | ചേരാൻ ആഗ്രഹിക്കുന്ന പ്രവിശ്യ തിരഞ്ഞെടുക്കുക — അടുത്തുള്ളതോ സുഹൃത്തുക്കളും കുടുംബവും ഉള്ളതോ. | ചേരാൻ ആഗ്രഹിക്കുന്ന പ്രവിശ്യ തിരഞ്ഞെടുക്കുക, അടുത്തുള്ളതോ സുഹൃത്തുക്കളും കുടുംബവും ഉള്ളതോ. |
+| home DICT_ML "₹25 lakh in student scholarships, the Council’s largest educ" (ml) | വിദ്യാർത്ഥികൾക്ക് ₹25 ലക്ഷം സ്കോളർഷിപ്പ് — കൗൺസിലിന്റെ ഏറ്റവും വലിയ വിദ്യാഭ്യാസ സംരംഭം. | വിദ്യാർത്ഥികൾക്ക് ₹25 ലക്ഷം സ്കോളർഷിപ്പ്, കൗൺസിലിന്റെ ഏറ്റവും വലിയ വിദ്യാഭ്യാസ സംരംഭം. |
+| home DICT_ML "Free heart surgeries for children from poor families, by the" (ml) | ദരിദ്ര കുടുംബങ്ങളിലെ കുട്ടികൾക്ക് സൗജന്യ ഹൃദയ ശസ്ത്രക്രിയ — കേരള കൗൺസിലും ഇന്ത്യ മേഖലയും ചേർന്ന്; നൂറുകണക്കിന് കുട്ടികൾക്ക് സഹായം. | ദരിദ്ര കുടുംബങ്ങളിലെ കുട്ടികൾക്ക് സൗജന്യ ഹൃദയ ശസ്ത്രക്രിയ, കേരള കൗൺസിലും ഇന്ത്യ മേഖലയും ചേർന്ന്; നൂറുകണക്കിന് കുട്ടികൾക്ക് സഹായം. |
+
+## status note → <NeedData /> (1)
+
+| Where | Before | After |
+|---|---|---|
+| anniversary 1995 · First World Malayalee Convention, New Jersey wording | To be transcribed from the original | null |
+
+## staff tools and demo data left out (2)
+
+| Where | Before | After |
+|---|---|---|
+| wmc-store.js | seedDemo: 12 demo enquiries with example people |  |
+| wmc-store.js | browser-storage enquiry and newsletter logic |  |
+
+## message not used: placeholder, demo text or designer note ("pending") (18)
+
+| Where | Before | After |
+|---|---|---|
+| home L k36 | Name spelling pending verification |  |
+| home L k38 | portrait pending · originals requested |  |
+| home L k39 | Pending verification |  |
+| home DICT_ML "Name spelling pending verification" | Name spelling pending verification |  |
+| home DICT_ML "portrait pending · originals requested" | portrait pending · originals requested |  |
+| home DICT_ML "Pending verification" | Pending verification |  |
+| home DICT_ML "Residents at a WMC-supported home in Kerala. Project, locati" | Residents at a WMC-supported home in Kerala. Project, location and date pending verification; consent and ownership status to be recorded. |  |
+| wmc-ml-dict.js "Pending approval" | Pending approval |  |
+| wmc-ml-dict.js "Term: pending confirmation." | Term: pending confirmation. |  |
+| wmc-ml-dict.js "Pending from the Secretariat" | Pending from the Secretariat |  |
+| wmc-ml-dict.js "Pending confirmation" | Pending confirmation |  |
+| wmc-ml-dict.js "Pending confirmation, not on the official 2026–28 poster" | Pending confirmation, not on the official 2026–28 poster |  |
+| wmc-ml-dict.js "Term: pending confirmation" | Term: pending confirmation |  |
+| wmc-ml-dict.js "Chief NEC · pending confirmation" | Chief NEC · pending confirmation |  |
+| wmc-ml-dict.js "Regional Cabinet, pending approval" | Regional Cabinet, pending approval |  |
+| wmc-ml-dict.js "Evidence pending" | Evidence pending |  |
+| wmc-ml-dict.js "Pending from the General Convener" | Pending from the General Convener |  |
+| wmc-ml-dict.js "Pending verification" | Pending verification |  |
+
+## message not used: the whole value is unknown (the page renders <NeedData />) (4)
+
+| Where | Before | After |
+|---|---|---|
+| home L k116 | Need data from WMC |  |
+| home L mem2 | Need data from WMC |  |
+| home DICT_ML "Need data from WMC" | Need data from WMC |  |
+| wmc-ml-dict.js "Need data from WMC" | Need data from WMC |  |
+
+## message not used: placeholder, demo text or designer note (poster note) (3)
+
+| Where | Before | After |
+|---|---|---|
+| home L pc1 | Not on the official 2026–28 poster |  |
+| wmc-ml-dict.js "Gopala Pillai is not on the official 2026–28 poster; the Cha" | Gopala Pillai is not on the official 2026–28 poster; the Chairman will be shown as confirmed once the Secretariat approves. Previous term 2024–26: Chairman James John (Middle East – Bahrain). Jolly Thadathil is a former Advisory Board Chairman. Source: WMC records. |  |
+| wmc-ml-dict.js "Not on the official 2026–28 poster" | Not on the official 2026–28 poster |  |
+
+## message not used: not rendered (2)
+
+| Where | Before | After |
+|---|---|---|
+| home GLANCE_EN / GLANCE_ML | at-a-glance list |  |
+| global network ML | Malayalam page titles for the prototype's search index (search uses Pagefind) |  |
+
+## message not used: placeholder, demo text or designer note ("sample") (10)
+
+| Where | Before | After |
+|---|---|---|
+| home DICT_ML "Sample" | Sample |  |
+| wmc-ml-dict.js "Sample province" | Sample province |  |
+| wmc-ml-dict.js "Sample Province" | Sample Province |  |
+| wmc-ml-dict.js "Sample country" | Sample country |  |
+| wmc-ml-dict.js "Sample row for layout only" | Sample row for layout only |  |
+| wmc-ml-dict.js "Sample item" | Sample item |  |
+| wmc-ml-dict.js "Sample album photograph" | Sample album photograph |  |
+| wmc-ml-dict.js "Sample album" | Sample album |  |
+| wmc-ml-dict.js "Sample caption" | Sample caption |  |
+| wmc-ml-dict.js "Sample" | Sample |  |
+
+## message not used: Souvenir page citation (8)
+
+| Where | Before | After |
+|---|---|---|
+| home DICT_ML "Middle East Region · Ongoing · PDF p.35" | Middle East Region · Ongoing · PDF p.35 |  |
+| home DICT_ML "Global · Fund assurance · PDF p.47" | Global · Fund assurance · PDF p.47 |  |
+| home DICT_ML "Europe Region · Ongoing · PDF p.73" | Europe Region · Ongoing · PDF p.73 |  |
+| home DICT_ML "Global · Completed · PDF p.30" | Global · Completed · PDF p.30 |  |
+| home DICT_ML "India Region · Ongoing · PDF p.31, p.35" | India Region · Ongoing · PDF p.31, p.35 |  |
+| wmc-ml-dict.js "Source: WMC records. Dubai’s house is captioned Ranni on p20" | Source: WMC records. Dubai’s house is captioned Ranni on p204 but Nemmara, Palakkad in the report, to be confirmed. |  |
+| wmc-ml-dict.js "6 houses, p187" | 6 houses, p187 |  |
+| wmc-ml.js | Souvenir page-number rules (“Souvenir 2026 p…”) |  |
+
+## message not used: placeholder, demo text or designer note ("to be confirmed") (17)
+
+| Where | Before | After |
+|---|---|---|
+| wmc-ml-dict.js "To be confirmed by the Secretariat" | To be confirmed by the Secretariat |  |
+| wmc-ml-dict.js "To be confirmed" | To be confirmed |  |
+| wmc-ml-dict.js "Officers to be confirmed" | Officers to be confirmed |  |
+| wmc-ml-dict.js "President and Secretary to be confirmed" | President and Secretary to be confirmed |  |
+| wmc-ml-dict.js "Europe – London · 2026–28 to be confirmed" | Europe – London · 2026–28 to be confirmed |  |
+| wmc-ml-dict.js "General Secretary Riya Koshy · 2026–28 to be confirmed" | General Secretary Riya Koshy · 2026–28 to be confirmed |  |
+| wmc-ml-dict.js "Middle East – Dubai · Secretary Raju Kunnakkattu · 2026–28 t" | Middle East – Dubai · Secretary Raju Kunnakkattu · 2026–28 to be confirmed |  |
+| wmc-ml-dict.js "2026–28 to be confirmed" | 2026–28 to be confirmed |  |
+| wmc-ml-dict.js "Named WMC forum · leadership to be confirmed" | Named WMC forum · leadership to be confirmed |  |
+| wmc-ml-dict.js "Status to be confirmed" | Status to be confirmed |  |
+| wmc-ml-dict.js "No project matches. Statuses are being verified during migra" | No project matches. Statuses are being verified during migration, choose “Status to be confirmed” or clear the filters. |  |
+| wmc-ml-dict.js "Wording as printed · publisher and copy to be confirmed by t" | Wording as printed · publisher and copy to be confirmed by the Secretariat |  |
+| wmc-ml-dict.js "Date to be confirmed" | Date to be confirmed |  |
+| wmc-ml-dict.js "Venue to be confirmed, Dubai, United Arab Emirates" | Venue to be confirmed, Dubai, United Arab Emirates |  |
+| wmc-ml-dict.js "Venue to be confirmed, Frankfurt, Germany" | Venue to be confirmed, Frankfurt, Germany |  |
+| wmc-ml-dict.js "PDF · size to be confirmed on upload" | PDF · size to be confirmed on upload |  |
+| wmc-ml-dict.js "Governance · version to be confirmed" | Governance · version to be confirmed |  |
+
+## message not used: shown only in the staff tools (1)
+
+| Where | Before | After |
+|---|---|---|
+| wmc-ml-dict.js "By region" | By region |  |
 
 ## person link: exact name in text (batch 2)
 
@@ -320,3 +552,309 @@ People named in batch 2 records, linked to existing person records. Exact matche
 |---|---|---|
 | event ai-seminar-2025 | Kurian A | close spelling only, not exact |
 | news 2025/virtual-seminar-on-artificial-intelligence | Kurian A | close spelling only, not exact |
+
+## Messages (src/messages, batch 3)
+
+The reference's Malayalam UI strings, keyed by message id. Strings whose Malayalam is stored
+with the content in src/content are left out, so each translation lives in one place.
+
+| Source | Strings | Written |
+|---|---|---|
+| home t | 99 | 99 |
+| home L | 287 | 217 |
+| get involved | 61 | 61 |
+| wmc-ml-nav.js | 52 | 40 |
+| home DICT_ML | 436 | 214 |
+| wmc-ml-dict.js | 1048 | 705 |
+| wmc-ml.js rules | 23 | 23 |
+
+Written: 1359 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 284. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+
+<details><summary>English texts left out because they are stored with the content</summary>
+
+- Principal officers
+- Executive
+- Forum office bearers
+- United Arab Emirates
+- Saudi Arabia
+- Bahrain
+- Singapore
+- Sri Lanka
+- New Zealand
+- India
+- Europe
+- Middle East
+- Africa
+- America
+- Far East & Australia
+- Provinces
+- Youth Forum
+- New Jersey
+- Statue of Liberty from Liberty State Park, Jersey City
+- Founding convention
+- Kochi
+- Chinese fishing nets, Fort Kochi
+- Dallas
+- Reunion Tower
+- Dingden, Germany
+- Nordbrock tower windmill
+- Bab Al Bahrain, Manama
+- Mattancherry Palace
+- Merlion Park
+- Doha
+- Museum of Islamic Art, Corniche
+- Margaret Hunt Hill Bridge
+- Kumarakom
+- Houseboats on Vembanad Lake
+- Colombo, Sri Lanka
+- Old Parliament Building, Galle Face
+- Bonn, Germany
+- Old Town Hall
+- Bahrain World Trade Center
+- Thiruvananthapuram
+- New Global Office Bearers, 14th Global Biennial Conference
+- 15th Biennial Global Conference · 30th anniversary
+- 15th Biennial
+- Regions
+- Frankfurt Province
+- Dubai Province
+- 1st conference · July 1995
+- 2nd conference · January 1998
+- 3rd conference · 2000
+- 4th conference · 2002
+- 5th conference · 2004
+- 6th conference · 2006
+- 7th conference · 2008
+- 8th conference · 2010
+- 9th conference · 2012
+- 10th conference · 2014
+- 11th conference · 2016
+- 12th conference · August 2018
+- 13th conference · 2022
+- 14th conference · 2024 · Hyatt Regency
+- 15th conference · 21–24 Aug 2026 · Wyndham DFW Airport
+- About WMC
+- Leadership
+- Advisory Board
+- Chairman
+- President
+- General Secretary
+- Treasurer
+- Vice Chairman
+- Vice Chairperson
+- Vice President – Administration
+- Vice President – Organisation
+- Associate Secretary
+- Associate Treasurer
+- Auditor
+- Chief NEC
+- International Health & Medical Forum
+- Education Forum
+- NRK Forum
+- Chairman, Advisory Board
+- North and South America and the Caribbean
+- The continent of Europe
+- All Gulf countries, Israel, Lebanon, Syria, Iraq and Iran
+- India, Sri Lanka, Maldives, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan and Uzbekistan
+- Legal Forum
+- Tourism Forum
+- Global
+- Women's Forum President
+- Youth Forum President
+- Youth Forum Secretary
+- Middle East – Sharjah
+- Europe – Germany
+- Middle East – Umm Al Quwain
+- Europe – London, UK
+- India – Central Kerala
+- America – New York
+- India – South Kerala
+- Arts & Cultural Forum
+- Abu Dhabi Province elects its 2026–28 committee
+- Women's Forum Secretary
+- Vision
+- By-Laws, Articles XVII and XXIII
+- Global Council
+- Kerala Council
+- Provincial Units
+- By-Laws of the World Malayalee Council
+- Amendments
+- Dallas 2026 organising committee
+- Nomination and Election Commission
+- Ongoing
+- Completed
+- America – North Texas
+- Vice President – Admin
+- America – South Jersey
+- Vice President – Org
+- Middle East – Bahrain
+- Dallas / North Texas
+- First Global President, 1995
+- Global & Conference Chairman
+- Global President
+- Global General Secretary
+- Global Treasurer
+- Conference General Convener
+- Co-Convener & Sponsorship Committee Coordinator
+- Co-Convener & Souvenir Committee Coordinator
+- Co-Convener & Program Committee Coordinator
+- Cultural Committee Coordinator
+- Souvenir Committee Co-Coordinator
+- Cultural Committee Co-Coordinator
+- Reception Committee Coordinator
+- Registration Committee Coordinator
+- Program Committee Co-Coordinator
+- Reception Committee Co-Coordinator
+- Sponsorship Committee Co-Coordinator
+- Souvenir Chief Editor
+- Souvenir Associate Editor
+- Souvenir Editorial Member
+- Host Committee General Secretary, Treasurer, Hospitality/Venue
+- General Council
+- Regional member
+- Vice Presidents
+- Global Council 2024–26
+- Global Chairpersons since 1995
+- Global Presidents since 1995
+- Regional committee
+- Provincial committee
+- Europe Regional Council
+- Papua New Guinea
+- Other countries of North and South America and the Caribbean
+- Other countries of Europe
+- All countries of Africa
+- America Regional Council
+- The America Regional Council co-ordinates the provinces of the United States and Canada. Its 14th Regional Biennial Conference was held in Orlando, Florida, in April 2024.
+- The Europe Regional Council co-ordinates the provinces from Ireland and the United Kingdom to Germany, where WMC’s first province was formed in 1995.
+- Middle East Regional Council
+- The Middle East Regional Council spans 13 provinces across the UAE, Bahrain, Oman and Saudi Arabia, and initiated the Karunya Bhavanam housing programme.
+- India Regional Council, including the Kerala Council
+- Associate Secretaries
+- Women’s Forum President
+- Vice President
+- Affiliate organisation
+- Indian Worldwide Chamber of Commerce (IWCC)
+- An independent, non-profit, non-political affiliate of the Council, registered in India. It has its own by-laws, membership and Board of Directors, and is not a WMC forum.
+- By-Laws, Article XI §IV
+- Objectives
+- Secretary
+- Housing and Disaster Relief
+- Timeline
+- Lead organisation
+- Contributors (one record, all credited)
+- Location
+- Kerala, India
+- Community Welfare
+- Everyday support for Malayalee families and communities in need.
+- Homes, rebuilding and recovery after floods, landslides and other disasters.
+- Education and Youth
+- Scholarships, school support and leadership programmes for young people.
+- Women and Livelihoods
+- Skills, enterprise and community assistance led by and for women.
+- Health and Wellbeing
+- Medical camps, hospital support, surgery assistance and health education.
+- Culture and Heritage
+- Keeping Malayalam arts, language and traditions alive worldwide.
+- Environmental action and sustainable living in Kerala and beyond.
+- Professional Networks
+- Connecting professionals and growing the Council’s network of provinces.
+- Karunya Bhavanam Housing Programme
+- Wayanad Rehabilitation Support
+- Rehabilitation fund assurance
+- Children’s Heart Surgery Support
+- Education and Back to School Support
+- Malayalee Arts and Cultural Heritage
+- Homes handed over to families
+- Institutional growth
+- Council founded at the first World Malayalee Convention
+- First province formed in Germany, then Austria and London
+- Germany formed WMC’s first Province, followed by Austria and London.
+- “World Malayalee Journal” monthly started from Germany
+- Chief Editor Jolly Thadathil.
+- Global Conference at Dingden, Germany
+- Delegates came from Japan to America.
+- About ₹500 crore of investment projects for Kerala announced.
+- First three-day ALTIUS camp, Trivandrum
+- Launch of the youth leadership programme “Globally Competent and Socially Committed”.
+- A breakaway group formed using the WMC name
+- As described in the organisation’s own account.
+- General Council meeting, Trivandrum
+- International Health & Medical Forum became active
+- Expert database, health tourism portal and free medical camps followed.
+- Youth Forum revived through Sharjah Province
+- A bottom-up model, aligned to the UN Sustainable Development Goals.
+- WMC name and logo protected
+- 14th Global Biennial Conference, Trivandrum
+- At the Hyatt Regency with delegates from 45+ countries: 2024–26 office bearers ratified, Karunya Bhavanam keys handed over by CM Pinarayi Vijayan, Wayanad Rehabilitation Fund assurance presented.
+- WMC 30th anniversary
+- Marked with a mass wedding of 25 couples by the Philadelphia Province at Gandhi Bhavan, 2 October 2025.
+- India Region reorganised
+- 15th Biennial Global Conference, Dallas
+- Children’s Heart Surgery Support, Chennai Province
+- Navakerala village adoption, Chennilode and Vilanthara
+- Eye-donation pledge, Limca Book of Records
+- Health Education and Health Tourism portal, NIMS Hospital MoU
+- New Jersey, USA
+- 15th Biennial Global Conference Souvenir, Dallas
+- Celebrating 31 Years of Community Service
+- Commemorative material
+- Anniversary publication, 2025
+- 30th anniversary
+- Convention programme
+- First World Malayalee Convention, New Jersey
+- Forum
+- India Region Biennial Conference elects 2026–28 office bearers
+- Ontario Province elects its 2026–28 committee
+- Ras Al Khaimah Province inaugurated
+- Activities
+- Date
+- Cultural festival
+- Council meeting
+- Global conference
+- Co-Conveners Ninan Mathai, Jolly M Padayattil, Babu Thanglathil, Prof. Sam Mannikarottu, Adv. M.G. Sreejith, Anish James
+- Elect the Global Council 2026–28
+- Mark 30 years of the World Malayalee Council
+- Review the work of the 2024–26 term
+- Global Cabinet and Executive Council meetings
+- Global General Council and elections
+- Cultural, reception and registration programmes
+- Release of the 2026 Souvenir
+- Official poster
+- 15th Biennial Global Conference Souvenir, Dallas 2026
+- 15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony
+- August 2026
+- Conference cities, 1995–2014
+- Earlier souvenirs
+- Biennial reports
+- Approved documents
+- Read and download on the By-Laws page
+- Other publications
+- World Malayalee Journal
+- Middle East Region
+- Announcement
+- 14th Biennial Global Conference 2024
+- Address from the stage
+- Award presented by the Chief Minister
+- Award presentation on the main stage
+- Chief Minister Pinarayi Vijayan lights the lamp at the inauguration
+- Chief Minister Pinarayi Vijayan addresses the conference
+- Chief Minister Pinarayi Vijayan delivers the inaugural address
+- New office bearers take the oath at the valedictory function
+- Kerala dance performance at the cultural evening
+- Song at the cultural evening
+- Live music at the cultural evening
+- Classical dancer at the cultural evening
+- Bharatanatyam at the cultural evening
+- Lamp lighting at the valedictory function
+- Office bearers at the valedictory function
+- Address at the valedictory function
+- Live portrait painting on stage
+- Women’s Forum “Snehitha” session
+- 15th Biennial Global Conference 2026 · Messages and greetings
+- Message of greetings to the 15th Biennial Global Conference
+- Global Youth Forum
+- Mass wedding of 25 couples
+- America Region
+- Europe Region
+
+</details>

@@ -168,10 +168,25 @@ export function note(rule: string, where: string, before: string, after: string)
 
 // ---------------------------------------------------------------- Malayalam
 
+/**
+ * English texts whose Malayalam is stored with the content (src/content). The message
+ * files leave these out, so the same translation isn't kept in two places.
+ */
+export const contentTexts = new Set<string>();
+
+export function markContentText(...texts: string[]): void {
+  for (const t of texts) contentTexts.add(t.replace(/\s+/g, " ").trim());
+}
+
 let dictionary: Map<string, string> = new Map();
 
 export function setDictionary(entries: Map<string, string>): void {
   dictionary = entries;
+}
+
+/** The reference dictionary's Malayalam for an English text, without cleaning. */
+export function dictionaryLookup(en: string): string | undefined {
+  return dictionary.get(en.replace(/\s+/g, " ").trim());
 }
 
 /**
@@ -182,6 +197,7 @@ export function localized(en: string, where: string): { en: string; ml?: string 
   const text = cleanText(en, where);
   const ml = dictionary.get(en.trim()) ?? dictionary.get(text);
   if (!ml) return { en: text };
+  markContentText(en, text);
   const mlClean = cleanText(ml, `${where} (ml)`);
   return { en: text, ml: mlClean };
 }
@@ -193,6 +209,37 @@ export function localizedOrNull(
 ): { en: string; ml?: string } | null {
   const known = knownOrNull(value, where);
   return known === null ? null : localized(known, where);
+}
+
+// ---------------------------------------------------------------- Authored text
+
+/**
+ * Inventory §4.6: every em-dash in authors' articles, with its replacement. Each key is the
+ * text around the dash, so only that one place changes.
+ */
+const AUTHORED_DASH_FIXES: ReadonlyArray<readonly [string, string]> = [
+  ["generativity—the", "generativity: the"],
+  ["social capital—the", "social capital: the"],
+  ["Conference 2026—may", "Conference 2026; may"],
+  ["ശബ്ദം നൽകുക — ഇതായിരുന്നു", "ശബ്ദം നൽകുക: ഇതായിരുന്നു"],
+  ["ദിനങ്ങൾ — അന്ന്", "ദിനങ്ങൾ, അന്ന്"],
+];
+
+/** Letters and digits only: the words of a text, without punctuation or spacing. */
+const words = (s: string) => s.replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+
+/**
+ * Authors' and legal text (articles, By-Laws): only em-dashes change, never words or names.
+ * Fails if a dash has no listed replacement or if any word would change.
+ */
+export function cleanAuthored(text: string, where: string): string {
+  let out = text;
+  for (const [from, to] of AUTHORED_DASH_FIXES) out = out.split(from).join(to);
+  if (out.includes("—"))
+    throw new Error(`Em-dash without a listed replacement at ${where}: ${out}`);
+  if (words(out) !== words(text)) throw new Error(`Words changed at ${where}`);
+  record("replace em-dash", where, text, out);
+  return out;
 }
 
 // ---------------------------------------------------------------- Slugs

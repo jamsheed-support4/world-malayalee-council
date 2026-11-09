@@ -63,9 +63,53 @@ Added 9 November 2026 (batch 2). Status: **review.**
 
 Added 9 November 2026 (batch 2). Status: **decided: hide.**
 
-These are template text in the reference, not content, and were not extracted. Leave them out when building the pages: History "Report being collected", "Report and photographs being collected", "Photograph being collected" (shown even where a photo exists); Impact "Content owner (internal): Global Projects Office · verified by the editorial team".
+These are template text in the reference, not content, and were not extracted. Leave them out when building the pages: History "Report being collected", "Report and photographs being collected", "Photograph being collected" (shown even where a photo exists), and "Cover scan awaited" on every Anniversary Archives item; Impact "Content owner (internal): Global Projects Office · verified by the editorial team".
 
-Similar status notes to check at the same time: History "To be added from the authenticated archive", "Album being collected…", "To be added once a copy is received"; Impact "Projects marked Need data from WMC are being checked by the editorial team" and "No project matches. Statuses are being verified during migration."; Events "New events appear here once approved".
+Similar status notes to check at the same time: History "To be added from the authenticated archive", "Album being collected…", "To be added once a copy is received"; Impact "Projects marked Need data from WMC are being checked by the editorial team" and "No project matches. Statuses are being verified during migration."; Events "New events appear here once approved"; Home "Figures behind each of these are with the General Secretariat for authentication and are shown as {needData} until confirmed." (kept as message `Home.figuresBehindEachOfThese`); Resources "More videos are being added."
+
+## 8. Souvenir 2026 PDF: R2 URL needed
+
+Added 9 November 2026 (batch 3). Status: **needs the hosted URL.**
+
+- The Souvenir (about 61 MB) is not stored in the site. `publications.json` holds `file: "souvenir2026Pdf"`, and `src/lib/config/files.ts` maps it to `NEXT_PUBLIC_SOUVENIR_PDF_URL`. Upload `reference/WMC-Souvenir-2026.pdf` to Cloudflare R2 and set that variable in Cloudflare Pages. Until then `fileUrl()` returns null and the page should show no download link.
+
+## 9. Gallery: albums to check with WMC
+
+Added 9 November 2026 (batch 3). Status: **question for WMC; kept as displayed.**
+
+- **"RAK Onam 2026 celebration"** (`p-rak-onam-2026`, 25 photos): every photo in this album is from the 14th Biennial Global Conference 2024 in Trivandrum (the captions and file paths say so). Ask WMC for the Onam 2026 photos, or whether to rename or remove the album.
+- **"Conference cities, 1995–2014"** (`journey`, 10 photos): captions are generic ("Conference city 1, landmark") with credit "WMC archive". `conferences.json` already has a description of each landmark; ask WMC whether to use those as captions.
+- **Display rules, not data:** on the photo cards the reference shortens captions (it drops the "Houston Province · " part) and labels regions "Global Council" / "<Region> Region". The full caption is stored; apply these rules in the gallery component.
+
+## 10. Video library: 3 demo items left out
+
+Added 9 November 2026 (batch 3). Status: **project decision, 9 November 2026; question for WMC.**
+
+- The reference's "Video library" list (2026 opening session, ALTIUS information session, Women's Forum Europe) has no videos: a generic youtube.com link and an unknown speaker. It is prototype demo text and was not extracted. Only the 2 YouTube videos are in `videos.json`. Ask WMC for real conference and forum videos.
+
+## 11. FAQ: no Malayalam in the reference
+
+Added 9 November 2026 (batch 3). Status: **question for WMC.**
+
+- None of the 16 FAQ questions or answers has Malayalam in the reference, so `/ml/faq` would show English. Ask WMC for translations, or mark the English text `lang="en"` inside the Malayalam site.
+- Two answers mention tracking an enquiry with its reference number ("How long will a reply take?", "I lost my enquiry reference"), while Track my enquiry is hidden in Phase 1. Kept as displayed; review the wording with WMC when building the FAQ page.
+
+## 12. Anniversary archives and publications: unknown values
+
+Added 9 November 2026 (batch 3). Status: **question for WMC.**
+
+- 1995 convention programme: the reference says the wording is "To be transcribed from the original"; stored as `wording: null` (renders `<NeedData />`). Its note is stored as "{needData} from the founding records".
+- 2025 anniversary publication: note stored as "Wording as printed · publisher and copy: {needData}". These two notes have no Malayalam (the reference builds it by splitting at " · ").
+- Publications: the 2025 anniversary publication's action is `null`, and the World Malayalee Journal shows "Copies: {needData}".
+
+## 13. Message files: what was left out
+
+Added 9 November 2026 (batch 3). Status: **review when building pages.**
+
+- `src/messages/en.json` and `ml.json` hold 1,359 messages per language, generated by `pnpm extract` into namespaces by page (Common, Nav, Home, About, …). `Metadata` and `NotFound` are hand-written and kept. Don't edit generated namespaces by hand; the next `pnpm extract` overwrites them.
+- 284 English texts whose Malayalam is already stored with the content are not in the message files (listed in `docs/extraction-log.md`, "Messages"). When a page needs one as a label, read it from the content or add a hand-written message.
+- 60 strings were not used: placeholder labels ("Pending verification", "Sample album", "to be confirmed"), Souvenir page citations, values that are wholly unknown (the members figure: the page renders `<NeedData />`), and one string shown only in the staff tools. Each is listed under "message not used" in the log.
+- `Common.needData` is the label for `<NeedData />` ("Need data from WMC" and its Malayalam). It is the only message allowed to contain that text.
 
 ---
 

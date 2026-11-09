@@ -2,7 +2,7 @@
 
 What content the site has, where each piece comes from in the reference site, and the only changes the build makes to it.
 
-Last updated: 9 November 2026 (batch 2 counts: 25 news items, 15 events, 7 project detail pages; Dr. P.B. Boss linked). File paths are relative to `reference/` unless they start with `src/` or `docs/`.
+Last updated: 9 November 2026 (batch 3: gallery, videos, publications, articles, anniversary archives, FAQ, By-Laws, form data and message files; counts in section 3). File paths are relative to `reference/` unless they start with `src/` or `docs/`.
 
 **Approach:** the reference website is the source of truth. Content, names and figures follow the reference site exactly as it displays them. The only changes allowed are listed in section 4.
 
@@ -129,19 +129,19 @@ Background research on all of these (sources outside the reference site) is in [
 | Press coverage | 4 online, 5 social, 11 print clippings, 5 topics | `WMC News.dc.html` (`PRESS_ONLINE`, `PRESS_SOCIAL`, `PRESS_PRINT`, `PRESS_TOPICS`). `SAMPLE_PRESS` is demo text and isn't used. |
 | Milestone | 15 dated + 5 undated, 5 categories | `WMC History.dc.html` (`M`, `UNDATED`, `CATS`, `MPH`) |
 | Conference | 15 | `WMC History.dc.html` (`CONF`, `IMG`, `IMG2`); landmark alt text and journey card text from the home page journey section |
-| Anniversary archive | | `WMC History.dc.html` (`ANNIV`) |
+| Anniversary archive | 3 items (2026, 2025, 1995) | `WMC History.dc.html` (`ANNIV`) → `anniversaries.json` |
 | Event | 15, each with its own page | `WMC Events.dc.html` (`SAMPLES`) |
-| Gallery album / photo | as displayed | `WMC Resources.dc.html` (`ALBUMS`, `GX`), `assets/gallery/*` |
-| Video | 2 YouTube | `WMC Resources.dc.html` (`YT`) |
-| Publication | Souvenir 2026 + others | `WMC Resources.dc.html`; Souvenir PDF hosted on R2 |
-| Article | 23 (8 English, 15 Malayalam) | `assets/wmc-articles.js` |
-| By-Laws | 23 articles | `assets/bylaws-data.js`; PDF `assets/WMC-By-Laws.pdf` |
-| FAQ | 16 Q&A in 6 groups | `WMC Contact.dc.html` |
+| Gallery album / photo | 28 albums, 143 photos | `WMC Resources.dc.html` (`ALBUMS`, `GX`, `TVM24`, `JPH`), `assets/gallery/*`, `assets/x/gallery/*` → `gallery.json` |
+| Video | 2 YouTube | `WMC Resources.dc.html` (`YT`) → `videos.json`. The 3-item `VID` list is demo text and isn't used. |
+| Publication | Souvenir 2026; Biennial Report 2024–26 (8 sections); 6 list items in 4 groups | `WMC Resources.dc.html` (template, `BIENNIAL`, `pubGroups`) → `publications.json`. Souvenir PDF hosted on R2 (`src/lib/config/files.ts`). |
+| Article | 23 (8 English, 15 Malayalam) | `assets/wmc-articles.js` → `articles.json` |
+| By-Laws | 23 articles, 81 sections, 431 blocks | `assets/bylaws-data.js` → `bylaws.json`; PDF `assets/WMC-By-Laws.pdf` |
+| FAQ | 16 Q&A in 6 groups | `WMC Contact.dc.html` (`FAQ`) → `faq.json` |
 | Legal page text | 4 policies | `WMC Legal.dc.html` (as displayed) |
 | Stats | 8 figures | `src/content/stats.json` (section 1) |
-| Form reference data | countries, dial codes, states | `assets/wmc-geo.js`, `assets/wmc-geo-states.js` |
-| Enquiry topics and office routing | 7 topics, 13 offices | `assets/wmc-store.js` (`TOPICS`, `OWNERS`, `officeFor`). Only the data is ported, not the browser-storage logic. |
-| UI strings (Malayalam) | about 1,050 | `assets/wmc-ml-dict.js`, `assets/wmc-ml-nav.js` → `src/messages/ml.json` |
+| Form reference data | 185 countries, 173 dial codes, states for 182 countries | `assets/wmc-geo.js`, `assets/wmc-geo-states.js` → `forms.json` |
+| Enquiry topics and office routing | 7 topics, 13 offices; 5 contact categories, 2 designation emails | `assets/wmc-store.js` (`TOPICS`, `OWNERS`, `OFFICES`, `TOPIC_OFFICE`), `WMC Contact.dc.html` (`CATS`, `REGIONS`, `OFFICES`) → `forms.json`. Only the data is ported, not the browser-storage logic. |
+| UI strings (Malayalam) | 1,359 messages per language | `assets/wmc-ml-dict.js`, `assets/wmc-ml-nav.js`, home page `EN`/`ML`, `L_EN`/`L_ML`, `DICT_ML`, Get Involved `EN`/`ML`, `assets/wmc-ml.js` rules → `src/messages/en.json` and `ml.json`, keyed by message id. Strings already stored with the content are left out. |
 
 ---
 
@@ -182,6 +182,8 @@ The build should fail if any `—` remains in `src/content/` or `src/messages/`.
    - **Region territory (India):** `assets/wmc-network.js` adds `[“Mali” as printed in the By-Laws; probably Maldives.]` after the territory list. The bracketed note is removed and only the confirmed territory is shown, as the By-Laws print it: "India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan."
    - **No-results page:** the reference fills in the demo term "karunya 1994" (`WMC Legal.dc.html`). The site shows the visitor's actual search term from `/search?q=`.
    - **SEO descriptions:** "more than 50 countries" becomes "30+ countries" in the home and Global Network descriptions (meta description, Open Graph, Twitter), matching the figure the pages show.
+
+Authors' articles and the By-Laws are checked with their own rule (`AuthoredText` in `src/lib/schemas/resources.ts`): em-dashes, page citations and "Need data from WMC" are refused, but not the placeholder words, because the By-Laws' own text says "pending payment of the Global dues". The extractor also checks that no word in them changes.
 
 Everything else (wording, figures in page text) stays exactly as the reference displays it.
 
