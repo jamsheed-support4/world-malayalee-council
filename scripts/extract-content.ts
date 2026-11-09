@@ -14,6 +14,7 @@ import {
   type Body,
   type BodyType,
   type Forum,
+  HomeContent,
   type ForumRegionalWing,
   type LocalizedText,
   Organisation,
@@ -42,6 +43,7 @@ import { type PhotoSlot, type Sighting, writePhotoCheck } from "./extract/photo-
 import { extractRecords } from "./extract/records.ts";
 import { buildMessages, GENERATED_NAMESPACES } from "./extract/messages.ts";
 import { extractResources } from "./extract/resources.ts";
+import { extractHome } from "./extract/home.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -1001,6 +1003,8 @@ if (!site.success) {
 }
 const records = site.data.records;
 const resources = site.data.resources;
+// Home-page-only data (map, flagship project).
+const home = HomeContent.parse(extractHome(records.projects));
 
 mkdirSync(CONTENT, { recursive: true });
 const prettierConfig = (await resolveConfig(join(CONTENT, "people.json"))) ?? {};
@@ -1029,6 +1033,7 @@ const files: Record<string, unknown> = {
   "faq.json": resources.faq,
   "bylaws.json": resources.bylaws,
   "forms.json": resources.forms,
+  "home.json": home,
 };
 for (const [file, data] of Object.entries(files)) {
   const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });

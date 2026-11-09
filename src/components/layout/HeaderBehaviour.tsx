@@ -51,6 +51,8 @@ export function HeaderBehaviour({ slimLabel, showMenuLabel, wrapNav = false, chi
       const h = `${header.offsetHeight}px`;
       header.style.setProperty("--head-h", h);
       root.style.setProperty("--hh", h);
+      // Utility bar + header: the home hero fills the rest of the first screen.
+      root.style.setProperty("--hero-top", `${header.offsetTop + header.offsetHeight}px`);
     };
 
     const shrink = () => {

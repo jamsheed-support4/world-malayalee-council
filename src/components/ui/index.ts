@@ -7,3 +7,5 @@ export { KasavuDivider } from "./KasavuDivider";
 export { NeedData } from "./NeedData";
 export { SectionHeading } from "./SectionHeading";
 export { Watermark } from "./Watermark";
+export { Img } from "./Img";
+export { LocalText } from "./LocalText";

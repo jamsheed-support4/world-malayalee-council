@@ -11,3 +11,5 @@ export * from "./news.ts";
 export * from "./history.ts";
 export * from "./resources.ts";
 export * from "./site.ts";
+export * from "./images.ts";
+export * from "./home.ts";

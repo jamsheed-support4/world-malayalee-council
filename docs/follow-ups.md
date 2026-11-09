@@ -126,6 +126,7 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
   - Projects and support: How can I support a project? · How are project outcomes reported?
   - Enquiries and this website: How long will a reply take? · I lost my enquiry reference. What now? · How do I report an accessibility problem?
   - Translate the two tracking answers from the reworded text (item 11), not the reference wording.
+- **Home page labels** (`HomePage` namespace in `src/messages/ml.json`, added 9 November 2026): every key except `heroEyebrow` shows in English on the Malayalam home page (the reference has no Malayalam for them either): Global Council groups (tab list name), swipe hint, map description, the province finder texts, Previous/Next conferences, the newsletter errors and confirmation, Loading.
 - **Site shell labels** (`Shell` namespace in `src/messages/ml.json`, added 9 November 2026): these show in English on Malayalam pages until WMC supplies Malayalam: Skip to content, Main (menu name for screen readers), Open menu, Close menu, Show menu, Unsubscribe, WMC on social media, WMC on Facebook / Instagram / YouTube / LinkedIn. "Language" (ഭാഷ) and "Newsletter" (വാർത്താക്കുറിപ്പ്) were taken from longer reference strings; confirm them.
 
 ## 15. Site shell (header and footer)
@@ -138,7 +139,17 @@ Added 9 November 2026 (branch `ui/shell`). Status: **check with WMC / review whe
 - **Malayalam menu on its own row:** the Malayalam labels don't fit in the logo row, and the reference overflows sideways at 1440px (its Join button is cut off). The Malayalam header uses the reference's 901–1179px layout (menu on a second row) at every desktop width.
 - **Utility bar on phones (480px and below):** the reference hides FAQ and Contact there and keeps only the Member login icon. Member login is left out, so Contact stays visible.
 - **`404.html`** (`src/app/not-found.tsx`) is English only and has no header or footer. It is replaced by the `#lg-404` page later.
-- **Logo images** are copied from `reference/assets/` into `public/images/`. Move them into the `scripts/optimize-images` pipeline when it exists.
+
+## 16. Home page (branch `page/home`)
+
+Added 9 November 2026. Status: **check with WMC / do with later pages.**
+
+- **Enquiry dialog not built yet:** old hashes `#enquiry`, `#enquiry-general` and `#enquiry-event` go to `/contact?topic=general` / `?topic=event` (`src/lib/legacy-hash-map.ts`). Build the dialog with the Contact page and switch these back to "open the dialog on `/`" as the route map says.
+- **Form service URL needed:** `src/lib/forms/submit.ts` posts to `NEXT_PUBLIC_FORM_ENDPOINT`. Until it is set in Cloudflare Pages, the newsletter form says the service is unavailable and gives the helpdesk email.
+- **Headquarters conflict:** the home map and pill say "Headquarters: New Jersey, United States"; the footer says "Head Office: 3915 Furneaux Lane, Carrollton, Texas". Both are shown as the reference shows them. Ask WMC which is right.
+- **Wayanad project note:** the reference's note says "Global · Fund assurance"; the page builds the note from the project data, which says "Rehabilitation fund assurance".
+- **Province names in the region cards** come from `provinces.json`: "German" (reference card: "German Province") and "Dadra and Nagar Haveli & Daman and Diu" (reference card: "Dadra & Nagar Haveli and Daman & Diu").
+- **Leader names on the Malayalam page** stay in English (CLAUDE.md: never translate names); the reference shows them transliterated.
 
 ---
 
@@ -146,3 +157,4 @@ Added 9 November 2026 (branch `ui/shell`). Status: **check with WMC / review whe
 
 - **Route map and inventory updated to the batch 2 data** (9 November 2026): 25 news items with the old n1 … n15 hash mapping (route-map table F, inventory §3); 15 event pages (route-map table I); 7 project detail pages including `global-womens-forum-aid` (route-map table E).
 - **Dr. P.B. Boss linked** (9 November 2026): "Dr. P.B. Boss" in text differs from "Dr. P. B. Boss" only in spacing, so the Kochi 2026 event, the India Region news item and press clippings p05 and p07 now link to `p-b-boss`. The text keeps its own spelling (`TEXT_ALIASES` in `scripts/extract/records.ts`).
+- **Logo images in the image pipeline** (9 November 2026, follow-up 15): the header and footer logos now come from `pnpm images` (`public/images/logos/`); the hand-copied files were removed.
