@@ -9,6 +9,45 @@
 /history/office-bearers     /governance/past-leadership       301
 /ml/history/office-bearers  /ml/governance/past-leadership    301
 
+# Global Network (Kerala Council has no page of its own: it is a box on the India page)
+/global-network/directory                                   /global-network                             301
+/ml/global-network/directory                                /ml/global-network                          301
+/global-network/province                                    /global-network/provinces                   301
+/ml/global-network/province                                 /ml/global-network/provinces                301
+/global-network/india/kerala-council                        /global-network/india#kerala-council        301
+/ml/global-network/india/kerala-council                     /ml/global-network/india#kerala-council     301
+
 # Old site URLs
 /wmc/index.php/about-wmc/   /about/our-story                  301
 /wmc/index.php/teams/       /governance/leadership            301
+/wmc/index.php/regions/                                     /global-network                             301
+/wmc/index.php/regions/america-region/                      /global-network/america                     301
+/wmc/index.php/regions/america-region/philadelphia/         /global-network/america/philadelphia        301
+/wmc/index.php/regions/america-region/florida/              /global-network/america/florida             301
+/wmc/index.php/regions/america-region/houston/              /global-network/america/houston             301
+/wmc/index.php/north-texas-province/                        /global-network/america/north-texas         301
+/wmc/index.php/regions/europe-region/                       /global-network/europe                      301
+/wmc/index.php/regions/middle-east/                         /global-network/middle-east                 301
+/wmc/index.php/regions/middle-east/ajman-province/          /global-network/middle-east/ajman           301
+/wmc/index.php/regions/middle-east/sharjah-province/        /global-network/middle-east/sharjah         301
+/wmc/index.php/regions/middle-east/damam/                   /global-network/middle-east/dammam          301
+/wmc/index.php/regions/middle-east/riyadh/                  /global-network/middle-east/riyadh          301
+/wmc/index.php/regions/middle-east/bahrain/                 /global-network/middle-east/bahrain         301
+/wmc/index.php/regions/middle-east/dubai/                   /global-network/middle-east/dubai           301
+/wmc/index.php/regions/middle-east/ras-al-khaimah/          /global-network/middle-east/ras-al-khaimah  301
+/wmc/index.php/regions/middle-east/jeddah/                  /global-network/middle-east/jeddah          301
+/wmc/index.php/regions/middle-east/umm-al-quwain/           /global-network/middle-east/umm-al-quwain   301
+/wmc/index.php/regions/middle-east/abu-dhabi/               /global-network/middle-east/abu-dhabi       301
+/wmc/index.php/regions/middle-east/oman/                    /global-network/middle-east/oman            301
+/wmc/index.php/regions/middle-east/al-ain/                  /global-network/middle-east/al-ain          301
+/wmc/index.php/regions/far-east-australia/                  /global-network/far-east-australia          301
+/wmc/index.php/regions/india/                               /global-network/india                       301
+/wmc/index.php/regions/kerala-council/                      /global-network/india#kerala-council        301
+/wmc/index.php/forums/                                      /forums                                     301
+/wmc/index.php/wmc-tourism-forum/                           /forums/tourism                             301
+/wmc/index.php/wmc-legal-forum/                             /forums/legal                               301
+/wmc/index.php/international-business-forum/                /forums/business                            301
+/wmc/index.php/educational-forum/                           /forums/education                           301
+/wmc/index.php/wmc-nrk-forum/                               /forums/nrk                                 301
+/wmc/index.php/wmc-international-arts-culture/              /forums/art-culture                         301
+/wmc/index.php/wmc-international-health-and-medicine/       /forums/health-medical                      301

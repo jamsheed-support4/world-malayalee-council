@@ -101,6 +101,8 @@ export const AboutContent = z
       .min(1),
     tiers: z.array(TitledText).length(3),
     rules: z.array(Sourced).min(1),
+    /** The Council's approved vision statement. null: not approved yet (<NeedData />). */
+    vision: LocalizedText.nullable(),
   })
   .strict();
 export type AboutContent = z.infer<typeof AboutContent>;
@@ -186,6 +188,30 @@ export const GovernanceContent = z
           .strict(),
       )
       .length(4),
+    /** By-Laws versions page: the amendments list and the archived copies. */
+    byLaws: z
+      .object({
+        /** null: the list is not published yet (<NeedData />). */
+        amendments: z
+          .array(
+            z
+              .object({ date: LocalizedText, articles: LocalizedText, text: LocalizedText })
+              .strict(),
+          )
+          .nullable(),
+        archive: z
+          .array(
+            z
+              .object({
+                title: LocalizedText,
+                /** Link to a copy. null: no copy yet (<NeedData />). */
+                file: z.string().min(1).nullable(),
+              })
+              .strict(),
+          )
+          .min(1),
+      })
+      .strict(),
   })
   .strict();
 export type GovernanceContent = z.infer<typeof GovernanceContent>;

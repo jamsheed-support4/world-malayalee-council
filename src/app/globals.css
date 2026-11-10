@@ -105,6 +105,16 @@
   --color-status-proposed: #0b4f7a;
   --color-status-proposed-bg: #e3eef6;
 
+  /* Province pages and picker (WMC Global Network.dc.html) */
+  --color-chip-count: #d6c892; /* region counts on the picker chips */
+  --color-chip-line: rgb(250 244 226 / 0.45); /* picker chip border */
+  --color-hero-help: #b9ccc2; /* "Viewing …" line in the hero */
+  --color-pick-hover: #f6efdd; /* province row hover in the picker */
+  --color-pick-meta: #7a877f; /* country under a province name */
+  --color-kerala-bg: #fffcf3; /* Kerala Council box */
+  --color-badge-bg: #fbefd2; /* province name badge */
+  --color-badge-line: #ead39a;
+
   /* Breakpoints (mobile first). Below "tablet" is the phone layout. */
   --breakpoint-*: initial;
   --breakpoint-xs: 25.0625rem; /* 401px */

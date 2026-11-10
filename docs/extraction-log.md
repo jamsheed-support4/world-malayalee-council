@@ -62,7 +62,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
 | Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
 | Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
-| Messages (per language) | 1298 |  |  |
+| Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
 Malayalam: 1517 text fields have Malayalam from the reference dictionary.
@@ -231,10 +231,11 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" (ml) | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, 15+ യൂണിറ്റുകൾ | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |
 | wmc-ml-dict.js "Kerala Council: four Kerala provinces and 15+ units." | Kerala Council: four Kerala provinces and 15+ units. | Kerala Council: four Kerala provinces and {unitsInKerala} units. |
 
-## name in text: 2026–28 spelling (11)
+## name in text: 2026–28 spelling (12)
 
 | Where | Before | After |
 |---|---|---|
+| region india report | Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above. | Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above. |
 | region india activity 2 | Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin. | Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin. |
 | province belfast activity 2 | Province officially inaugurated by Jolly Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). | Province officially inaugurated by Jolly M Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). |
 | province umm-al-quwain activity 1 | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindhakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). |
@@ -635,10 +636,10 @@ with the content in src/content are left out, so each translation lives in one p
 | get involved | 61 | 61 |
 | wmc-ml-nav.js | 52 | 40 |
 | home DICT_ML | 436 | 214 |
-| wmc-ml-dict.js | 1048 | 644 |
+| wmc-ml-dict.js | 1048 | 642 |
 | wmc-ml.js rules | 23 | 23 |
 
-Written: 1298 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 345. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+Written: 1296 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 347. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
 
 <details><summary>English texts left out because they are stored with the content</summary>
 
@@ -777,6 +778,8 @@ Written: 1298 messages per language. Same English as an earlier message: 201. Le
 - Provincial Units
 - By-Laws of the World Malayalee Council
 - Amendments
+- Founding By-Laws, 1995
+- Earlier amended versions
 - Dallas 2026 organising committee
 - Nomination and Election Commission
 - Ongoing

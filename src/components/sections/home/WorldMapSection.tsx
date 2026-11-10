@@ -3,6 +3,7 @@ import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { Container, Img, LocalText, NeedData } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
+import { norm } from "@/lib/finder";
 import { pickText } from "@/lib/localized";
 import type { HomeContent, ImageInfo, MapPoint, Province, Region } from "@/lib/schemas/index.ts";
 import { Decor } from "./Decor";
@@ -59,15 +60,6 @@ const at = (p: MapPoint, delay?: number): CSSProperties =>
     "--y": `${p.y}%`,
     ...(delay !== undefined ? { "--d": `${delay}s` } : {}),
   }) as CSSProperties;
-
-const norm = (s: string) =>
-  s
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[^a-z0-9 ]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
 
 type WorldMapProps = {
   map: HomeContent["map"];

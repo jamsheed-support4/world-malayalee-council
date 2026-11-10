@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useId, useMemo, useState } from "react";
 import { Link } from "@/i18n/navigation";
+import { hit, norm } from "@/lib/finder";
 import { KasavuPin } from "./icons";
 
 export type FinderProvince = {
@@ -14,19 +15,6 @@ export type FinderProvince = {
   terms: string[];
 };
 export type FinderTerritory = { region: string; terms: string[] };
-
-const norm = (s: string) =>
-  s
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .replace(/[^a-z0-9 ]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-
-/** Same matching as the reference: whole term, prefix, or (4+ letters) anywhere in a term. */
-const hit = (terms: string[], q: string) =>
-  terms.some((t) => t === q || t.startsWith(q) || (q.length > 3 && t.includes(q)));
 
 const ACTION =
   "inline-block rounded-[5px] bg-action px-[18px] py-3 text-sm leading-none font-semibold text-white no-underline hover:bg-forest";

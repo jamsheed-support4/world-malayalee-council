@@ -71,6 +71,7 @@ reference/                original mockup export (read-only)
 - Membership form is "registration of interest", not membership approval. No payment fields.
 - Leadership groupings follow the official 2026–28 poster only.
 - Small requests: change only the requested element. Do not redesign.
+- Match the reference page layout and behaviour exactly. Do not replace or simplify reference features (pickers, search, filters, tabs, carousels). The only allowed differences are the agreed ones in CLAUDE.md and docs/follow-ups.md. If a reference feature should change, ask first.
 
 ## Design system
 - Greens: `#043D32` (primary dark), `#0F3B2E` (utility bar), `#0B624A` (action), `#0F5C43`, `#1F5B34`.

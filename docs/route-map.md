@@ -2,7 +2,7 @@
 
 Each page has exactly one canonical URL. Everything else that pointed at a page redirects to that URL: old mockup hashes, old-site URLs from `reference/assets/seo/_redirects`, and paths from `reference/assets/seo/pages.js`.
 
-Last updated: 9 November 2026 (batch 2: news, events and project detail pages follow the extracted data). Source: [audit.md](audit.md) part (a), plus the decisions recorded there.
+Last updated: 10 November 2026 (Kerala Council is a box on the India page, not its own page). Earlier: 9 November 2026 (batch 2: news, events and project detail pages follow the extracted data). Source: [audit.md](audit.md) part (a), plus the decisions recorded there.
 
 ## How to read this
 
@@ -32,8 +32,9 @@ Last updated: 9 November 2026 (batch 2: news, events and project detail pages fo
 | `/governance/by-laws` | By-Laws reader | Article and section anchors `#art-i`, `#art-iv-s-ii` |
 | `/governance/by-laws-versions` | By-Laws version, download and archive tab | A separate page from the reader (as in the mockup) |
 | `/global-network` | Directory of regions and provinces | |
+| `/global-network/provinces` | All provinces | The reference's province view before a province is chosen: hero picker and one column per region (added 10 November 2026) |
 | `/global-network/[region]` | Region page | 6 regions, see table A |
-| `/global-network/india/kerala-council` | Kerala Council | |
+| `/global-network/india#kerala-council` | Kerala Council | A box on the India page, not its own page (decided 10 November 2026). `/global-network/india/kerala-council` redirects here (§3a). |
 | `/global-network/[region]/[province]` | Province page | 46 provinces, see table B |
 | `/find` | Find your community | |
 | `/forums` | Forums index | |
@@ -138,7 +139,7 @@ Match only Roman numerals here (`^art-[IVXL]+(-s-[IVXL]+)?$`). Article ids such 
 | `#net-directory` | `/global-network` |
 |---|---|
 | `#net-region` | `/global-network/america` (the mockup's default region is America: `rgn: 'America'` in `WMC Global Network.dc.html`; `pages.js` used Europe as its example) |
-| `#net-province` | `/global-network` (the hash doesn't carry which province was picked) |
+| `#net-province` | `/global-network/provinces` (the hash doesn't carry which province was picked, so it opens the All provinces view) |
 | `#net-find` | `/find` |
 
 ### Forums
@@ -220,7 +221,8 @@ Match only Roman numerals here (`^art-[IVXL]+(-s-[IVXL]+)?$`). Article ids such 
 | `/about` | `/about/our-story` | `pages.js` listed both |
 | `/governance` | `/governance/leadership` | `pages.js` listed both; leadership is first in the menu |
 | `/global-network/directory` | `/global-network` | Decision 2 |
-| `/global-network/province` | `/global-network` | `pages.js` template path |
+| `/global-network/province` | `/global-network/provinces` | `pages.js` template path |
+| `/global-network/india/kerala-council` | `/global-network/india#kerala-council` | Kerala Council is a box on the India page (decided 10 November 2026) |
 | `/projects` | `/impact` | Decision 2; `/projects` was in `sitemap.xml` |
 | `/resources` | `/resources/photos` | No index page in the mockup |
 | `/contact/track` | `/contact` | Hidden in Phase 1 (remove this redirect when Phase 2 adds the page) |
@@ -266,7 +268,7 @@ Each of these is repeated with the `/ml` prefix (for example `/ml/projects → /
 | `/wmc/index.php/regions/middle-east/al-ain/` | `/global-network/middle-east/al-ain` | |
 | `/wmc/index.php/regions/far-east-australia/` | `/global-network/far-east-australia` | |
 | `/wmc/index.php/regions/india/` | `/global-network/india` | |
-| `/wmc/index.php/regions/kerala-council/` | `/global-network/india/kerala-council` | |
+| `/wmc/index.php/regions/kerala-council/` | `/global-network/india#kerala-council` | Changed (Kerala Council is a box on the India page) |
 | `/wmc/index.php/services/` | `/get-involved` | |
 | `/wmc/index.php/events/` | `/events` | |
 | `/wmc/index.php/forums/` | `/forums` | |

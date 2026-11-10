@@ -35,6 +35,9 @@ const STATS = JSON.parse(
 const PAGE_ANCHORS: Record<string, string> = {
   // The story's "Germany, then Austria and London" source links to the founders roll.
   "#founders": "/about/founders",
+  // The "Forums" card under "Alongside the Council" pointed at the home section; the
+  // Forums pages now exist (follow-up 17, 10 November 2026).
+  "#forums": "/forums",
 };
 
 const NO_DATA: LegacyData = {
@@ -305,6 +308,8 @@ export function extractAbout(
     pillars,
     tiers,
     rules,
+    // Not approved yet: the page shows <NeedData /> until WMC supplies the wording.
+    vision: null,
   };
 }
 
@@ -488,5 +493,13 @@ export function extractGovernance(): GovernanceContent {
     electionRules,
     necPrevious: { en: necPrevious },
     provisions,
+    // The amendments list and the archived copies are not published yet (<NeedData />).
+    byLaws: {
+      amendments: null,
+      archive: ["Founding By-Laws, 1995", "Earlier amended versions"].map((title) => {
+        if (!html.includes(title)) throw new Error(`Governance: archive row changed: ${title}`);
+        return { title: lt(title, "governance by-laws archive"), file: null };
+      }),
+    },
   };
 }

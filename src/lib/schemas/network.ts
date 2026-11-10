@@ -21,12 +21,19 @@ export const Region = z
     intro: LocalizedText.nullable(),
     /** Countries in the territory, used for growth targets. */
     countries: z.array(LocalizedText),
+    /** Places (countries and cities, lower case) the community finder matches to this region. */
+    places: z.array(SafeText),
     /** Region marker on the Global Network map. */
     mapPosition: MapPoint,
     /** Councils and named units within the region, as the region page lists them. */
     councils: LocalizedText.nullable(),
     /** Where and when the current committee was elected, when the reference says. */
     committeeElected: LocalizedText.nullable(),
+    /** Report of the conference that elected the current committee, under the committee. */
+    report: z
+      .object({ label: LocalizedText, title: LocalizedText, text: LocalizedText })
+      .strict()
+      .nullable(),
     activities: z.array(Activity),
   })
   .strict();
@@ -55,6 +62,11 @@ export const Province = z
     units: z.array(SafeText),
     /** Formed in March–May 2026: its first committee is its current one. */
     formedIn2026: z.boolean(),
+    /**
+     * Where the 2026–28 committee list comes from: the full committee as supplied by the
+     * Global Secretariat, the first committee of a province formed in 2026, or the president only.
+     */
+    committeeSource: z.enum(["supplied", "first", "presidents"]),
     /** Date the 2026–28 committee was elected, when the reference gives it. */
     electedOn: PartialDate.nullable(),
     /** Pin on the Global Network map; null where the reference has none. */

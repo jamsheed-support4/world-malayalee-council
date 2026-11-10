@@ -1,4 +1,5 @@
-import type { Province, Region } from "@/lib/schemas/index.ts";
+import type { ImageInfo, Province, Region } from "@/lib/schemas/index.ts";
+import { getImage } from "./images.ts";
 import { getRoleLists, type RoleList } from "./leadership.ts";
 import { index, organisation } from "./load.ts";
 
@@ -48,4 +49,18 @@ export async function getKeralaCouncil(term: string): Promise<RoleList[]> {
   return lists.filter(
     (l) => l.entries.length > 0 && l.entries.every((e) => e.bodyId === "kerala-council"),
   );
+}
+
+/** A leadership line with its photo resolved, for the photo cards. */
+export type PictureRole = RoleList["entries"][number] & { image: ImageInfo | null };
+export type PictureList = Omit<RoleList, "entries"> & { entries: PictureRole[] };
+
+/** Resolves the photo of every person in a list. */
+export async function withImages(list: RoleList): Promise<PictureList> {
+  return {
+    ...list,
+    entries: await Promise.all(
+      list.entries.map(async (e) => ({ ...e, image: await getImage(e.photo) })),
+    ),
+  };
 }

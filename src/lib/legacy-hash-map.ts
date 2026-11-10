@@ -78,7 +78,7 @@ const EXACT: Record<string, string> = {
   "gov-bylaws": "/governance/by-laws-versions",
   "net-directory": "/global-network",
   "net-region": "/global-network/america",
-  "net-province": "/global-network",
+  "net-province": "/global-network/provinces",
   "net-find": "/find",
   "forum-index": "/forums",
   "impact-index": "/impact",

@@ -96,7 +96,7 @@
           "ml": "എല്ലാ തലങ്ങളിലും വനിതാ, യൂത്ത് ഫോറങ്ങൾ; കൂടാതെ ആരോഗ്യം, വിദ്യാഭ്യാസം, കല തുടങ്ങിയ അന്താരാഷ്ട്ര ഫോറങ്ങൾ."
         },
         "source": { "en": "Article XI §II–III", "ml": "ആർട്ടിക്കിൾ XI §II–III" },
-        "href": "/#forums"
+        "href": "/forums"
       },
       {
         "title": { "en": "Advisory Board", "ml": "ഉപദേശക സമിതി" },
@@ -475,5 +475,12 @@
       },
       "href": "/governance/by-laws#art-ii-s-iii"
     }
-  ]
+  ],
+  "byLaws": {
+    "amendments": null,
+    "archive": [
+      { "title": { "en": "Founding By-Laws, 1995", "ml": "സ്ഥാപക ബൈലോ, 1995" }, "file": null },
+      { "title": { "en": "Earlier amended versions", "ml": "മുൻ ഭേദഗതി പതിപ്പുകൾ" }, "file": null }
+    ]
+  }
 }
