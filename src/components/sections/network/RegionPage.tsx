@@ -48,9 +48,7 @@ export function RegionPage({
     </>
   ) : committee ? (
     `${t("committeeSupplied")} ${t("contactNote")}`
-  ) : (
-    t("committeeNotSupplied")
-  );
+  ) : null;
 
   return (
     <>
@@ -85,7 +83,9 @@ export function RegionPage({
               {term}
             </span>
           </h2>
-          <p className="m-0 max-w-[300px] text-[13px] leading-normal text-muted">{note}</p>
+          {note ? (
+            <p className="m-0 max-w-[300px] text-[13px] leading-normal text-muted">{note}</p>
+          ) : null}
         </div>
         {committee ? (
           <CommitteeCards entries={committee.entries} />

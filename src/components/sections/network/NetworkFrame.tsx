@@ -45,14 +45,16 @@ export function NetworkFrame({
   const t = useTranslations();
   return (
     <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
-      <section className="relative overflow-hidden bg-forest text-pale-gold">
-        <span
-          aria-hidden="true"
-          lang="ml"
-          className="pointer-events-none absolute -top-2 -right-[2%] font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
-        >
-          {watermark}
-        </span>
+      {/* Only the watermark layer clips, so the province picker can drop below the hero. */}
+      <section className="relative z-[5] bg-forest text-pale-gold">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+          <span
+            lang="ml"
+            className="absolute -top-2 -right-[2%] font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
+          >
+            {watermark}
+          </span>
+        </div>
         <Container className="relative pt-[50px] pb-[38px]">
           <Kicker className="mb-3 text-xs font-semibold tracking-[0.2em] text-gold-light">
             {eyebrow ?? t("Common.globalNetwork")}

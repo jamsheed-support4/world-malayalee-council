@@ -102,6 +102,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 24.78, "y": 35.83 },
     "homePin": { "x": 24.78, "y": 35.83 }
@@ -137,6 +138,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 24.83, "y": 36.09 },
     "homePin": { "x": 24.83, "y": 36.09 }
@@ -188,6 +190,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 28.49, "y": 39.17 },
     "homePin": { "x": 28.49, "y": 39.17 }
@@ -245,6 +248,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 31.35, "y": 30.94 },
     "homePin": { "x": 31.35, "y": 30.94 }
@@ -274,6 +278,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 24.95, "y": 38.06 },
     "homePin": { "x": 24.95, "y": 38.06 }
@@ -329,6 +334,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 30.98, "y": 31.39 },
     "homePin": { "x": 30.98, "y": 31.39 }
@@ -357,6 +363,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 19.4, "y": 33.47 },
     "homePin": { "x": 19.4, "y": 33.47 }
@@ -373,6 +380,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 31.03, "y": 31.65 },
     "homePin": { "x": 31.03, "y": 31.65 }
@@ -418,6 +426,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 31.31, "y": 30.81 },
     "homePin": { "x": 31.31, "y": 30.81 }
@@ -457,6 +466,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 18.81, "y": 33.08 },
     "homePin": { "x": 18.81, "y": 33.08 }
@@ -528,6 +538,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 22.82, "y": 24.66 },
     "homePin": { "x": 22.82, "y": 24.66 }
@@ -593,6 +604,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 30.27, "y": 29 },
     "homePin": { "x": 30.27, "y": 29 }
@@ -652,6 +664,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 52.48, "y": 24.23 },
     "homePin": { "x": 52.48, "y": 24.23 }
@@ -668,6 +681,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 52.09, "y": 24.92 },
     "homePin": { "x": 52.09, "y": 24.92 }
@@ -739,6 +753,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 52.18, "y": 25.8 },
     "homePin": { "x": 52.18, "y": 25.8 }
@@ -786,6 +801,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 49.65, "y": 23.41 },
     "homePin": { "x": 49.65, "y": 23.41 }
@@ -821,6 +837,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 49.39, "y": 22.61 },
     "homePin": { "x": 49.39, "y": 22.61 }
@@ -854,6 +871,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 48.62, "y": 22.12 },
     "homePin": { "x": 48.62, "y": 22.12 }
@@ -913,6 +931,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 48.19, "y": 22.98 },
     "homePin": { "x": 48.19, "y": 22.98 }
@@ -968,6 +987,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "supplied",
     "electedOn": null,
     "networkPin": { "x": 47.98, "y": 23.79 },
     "homePin": { "x": 47.98, "y": 23.79 }
@@ -984,6 +1004,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": null,
     "homePin": { "x": 49.93, "y": 24.41 }
@@ -1037,6 +1058,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "supplied",
     "electedOn": "2026-02-27",
     "networkPin": { "x": 64.49, "y": 41.53 },
     "homePin": { "x": 64.49, "y": 41.53 }
@@ -1100,6 +1122,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 64.71, "y": 41.07 },
     "homePin": { "x": 64.71, "y": 41.07 }
@@ -1175,6 +1198,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 64.73, "y": 40.97 },
     "homePin": { "x": 64.73, "y": 40.97 }
@@ -1246,6 +1270,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 64.75, "y": 40.94 },
     "homePin": { "x": 64.75, "y": 40.94 }
@@ -1303,6 +1328,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 64.77, "y": 40.84 },
     "homePin": { "x": 64.77, "y": 40.84 }
@@ -1360,6 +1386,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 64.98, "y": 41.13 },
     "homePin": { "x": 64.98, "y": 41.13 }
@@ -1399,6 +1426,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 64.84, "y": 40.68 },
     "homePin": { "x": 64.84, "y": 40.68 }
@@ -1415,6 +1443,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": null,
     "homePin": { "x": 64.86, "y": 41.72 }
@@ -1476,6 +1505,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 63.42, "y": 40.41 },
     "homePin": { "x": 63.42, "y": 40.41 }
@@ -1517,6 +1547,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 62.43, "y": 41.4 },
     "homePin": { "x": 62.43, "y": 41.4 }
@@ -1556,6 +1587,7 @@
     ],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 60.51, "y": 43.49 },
     "homePin": { "x": 60.51, "y": 43.49 }
@@ -1572,6 +1604,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 65.59, "y": 42.12 },
     "homePin": { "x": 65.59, "y": 42.12 }
@@ -1588,6 +1621,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 63.28, "y": 40.28 },
     "homePin": { "x": 63.28, "y": 40.28 }
@@ -1648,6 +1682,7 @@
       "Pathanamthitta"
     ],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 71.01, "y": 51.84 },
     "homePin": { "x": 71.01, "y": 51.84 }
@@ -1701,6 +1736,7 @@
       "Alappuzha"
     ],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 70.82, "y": 51 },
     "homePin": { "x": 70.82, "y": 51 }
@@ -1752,6 +1788,7 @@
     ],
     "units": ["Palakkad", "Malappuram"],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 70.78, "y": 50.48 },
     "homePin": { "x": 70.78, "y": 50.48 }
@@ -1803,6 +1840,7 @@
     ],
     "units": ["Kasaragod", "Kanhangad", "Taliparamba", "Wayanad", "Kozhikode"],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 70.64, "y": 49.82 },
     "homePin": { "x": 70.64, "y": 49.82 }
@@ -1819,6 +1857,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": true,
+    "committeeSource": "first",
     "electedOn": null,
     "networkPin": { "x": 70.34, "y": 38.84 },
     "homePin": { "x": 70.34, "y": 38.84 }
@@ -1835,6 +1874,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": true,
+    "committeeSource": "first",
     "electedOn": null,
     "networkPin": { "x": 71.11, "y": 49.04 },
     "homePin": { "x": 71.11, "y": 49.04 }
@@ -1851,6 +1891,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": true,
+    "committeeSource": "first",
     "electedOn": null,
     "networkPin": { "x": 69.64, "y": 45.06 },
     "homePin": { "x": 69.64, "y": 45.06 }
@@ -1867,6 +1908,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": true,
+    "committeeSource": "first",
     "electedOn": null,
     "networkPin": { "x": 70.85, "y": 49.5 },
     "homePin": { "x": 70.85, "y": 49.5 }
@@ -1883,6 +1925,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": true,
+    "committeeSource": "first",
     "electedOn": null,
     "networkPin": { "x": 70.98, "y": 50.33 },
     "homePin": { "x": 70.98, "y": 50.33 }
@@ -1899,6 +1942,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": true,
+    "committeeSource": "supplied",
     "electedOn": null,
     "networkPin": { "x": 69.63, "y": 44.3 },
     "homePin": { "x": 69.63, "y": 44.3 }
@@ -1915,6 +1959,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": { "x": 71, "y": 50.54 },
     "homePin": { "x": 71, "y": 50.54 }
@@ -1931,6 +1976,7 @@
     "activities": [],
     "units": [],
     "formedIn2026": false,
+    "committeeSource": "presidents",
     "electedOn": null,
     "networkPin": null,
     "homePin": { "x": 69.92, "y": 45.44 }

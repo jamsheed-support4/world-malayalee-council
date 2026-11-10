@@ -879,6 +879,7 @@ const provinces: Province[] = NET.provinces.map((p) => {
     activities: activities(p.acts, where),
     units: KERALA_UNITS.get(p.short) ?? [],
     formedIn2026: isNew,
+    committeeSource: full ? "supplied" : isNew ? "first" : "presidents",
     electedOn:
       full && p.short === "Abu Dhabi" ? `2026-02-${abuDhabiElected.padStart(2, "0")}` : null,
     networkPin: coords[p.short] ? { x: coords[p.short]![0], y: coords[p.short]![1] } : null,

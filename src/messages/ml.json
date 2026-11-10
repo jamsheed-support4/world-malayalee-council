@@ -39,7 +39,10 @@
     "forumsTitle": "Forums",
     "forumsDescription": "Where members come together around a shared purpose, women, youth, health, education, culture and returning Keralites."
   },
-  "NotFound": { "kicker": "Page not found", "title": "We can’t find that page" },
+  "NotFound": {
+    "kicker": "Page not found",
+    "title": "We can’t find that page"
+  },
   "HomePage": {
     "heroEyebrow": "നമ്മുടെ പൈതൃകം. നമ്മുടെ ജനത. നമ്മുടെ ഭാവി.",
     "councilTabs": "Global Council groups",
@@ -176,7 +179,6 @@
     "regionalCommittee": "Regional committee",
     "committeeSupplied": "Regional office bearers 2026–28, as supplied by the Global Secretariat.",
     "contactNote": "Contact them through the helpdesk, personal phone numbers and emails are not published.",
-    "committeeNotSupplied": "The 2026–28 regional office bearers have not been supplied yet.",
     "keralaNote": "The Kerala Council has special status within the India Region (By-Laws, Art. X §I) and covers the four Kerala provinces.",
     "provinces": "Provinces",
     "activities2024": "Activities 2024–26",
@@ -194,8 +196,7 @@
     "presidentIntro": "Provincial President 2026–28: {name}.",
     "activitiesCover": "Activities listed below cover the previous term, 2024–26.",
     "provincialCommittee": "Provincial committee",
-    "fullCommitteeSource": "Source: 2026–28 committee as supplied by the Global Secretariat",
-    "electedOn": "(elected {date})",
+    "fullCommitteeSource": "Source: 2026–28 committee as supplied by the Global Secretariat.",
     "firstCommittee": "First committee: this province was formed in March–May 2026, so this is its current committee.",
     "presidentsSource": "Source: 2026–28 presidents as supplied by the Global Secretariat; previous term 2024–26.",
     "leadsCommittee": "Leads the provincial committee",
@@ -208,7 +209,19 @@
     "suggestions": "Suggestions",
     "noProvinceIn": "No province in {place} yet, but you are not alone.",
     "coveredBy": "This area is covered by the {region} Regional Council, which can help you connect with Malayalees nearby.",
-    "provincialUnits": "{count, plural, one {# Provincial Unit} other {# Provincial Units}}"
+    "provincialUnits": "{count, plural, one {# Provincial Unit} other {# Provincial Units}}",
+    "pickerLabel": "Browse provinces by region",
+    "pickerAll": "All",
+    "searchProvinces": "Search provinces",
+    "viewing": "Viewing {name}",
+    "allProvincesPanel": "All provinces",
+    "searchResults": "Search results",
+    "openRegionPage": "Open {region} region page →",
+    "specialStatusCount": "Special status · {count} provinces",
+    "otherRegionProvinces": "Other {region} provinces",
+    "noPickerMatch": "No province matches “{query}”. Try a country or city, or <link>find your community</link>.",
+    "previousTermLine": "Previous term 2024–26: {list}.",
+    "fullCommitteeSourceElected": "Source: 2026–28 committee as supplied by the Global Secretariat (elected {date})."
   },
   "ForumsPage": {
     "membershipOpen": "Forum membership is open to WMC members of any province.",
@@ -1564,5 +1577,7 @@
       "noneTextNoRegion": "നിങ്ങളുടെ താൽപ്പര്യം രേഖപ്പെടുത്തും; പ്രവിശ്യ രൂപീകരിക്കുമ്പോൾ അറിയിക്കും."
     }
   },
-  "Legal": { "version": "പതിപ്പ്" }
+  "Legal": {
+    "version": "പതിപ്പ്"
+  }
 }

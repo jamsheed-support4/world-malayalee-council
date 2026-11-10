@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { LocalText } from "@/components/ui";
-import { Link } from "@/i18n/navigation";
 import { NetworkFrame } from "@/components/sections/network/NetworkFrame";
+import { ProvincePicker, type PickerRegion } from "@/components/sections/network/ProvincePicker";
 import { ProvincePage } from "@/components/sections/network/ProvincePage";
 import {
   getCurrentTerm,
+  getPerson,
   getProvince,
   getProvinceCommittee,
   getProvinces,
   getRegion,
+  getRegions,
   getSiteContact,
   withImages,
 } from "@/lib/data";
@@ -54,9 +56,11 @@ export default async function Page({ params }: Props) {
   const locale = await pageLocale(params);
   setRequestLocale(locale);
   const { province, region } = await load(params);
-  const [term, contact, t, tg] = await Promise.all([
+  const [term, contact, regions, provinces, t, tg] = await Promise.all([
     getCurrentTerm(),
     getSiteContact(),
+    getRegions(),
+    getProvinces(),
     getTranslations("NetworkPage"),
     getTranslations("GovernancePage"),
   ]);
@@ -75,30 +79,42 @@ export default async function Page({ params }: Props) {
     .filter(Boolean)
     .join(" · ");
 
+  // The intro names the president as the person record does ("A.M. Shareef"), like the reference.
+  const presidentRole = current?.entries.find((e) => /^president$/i.test(e.position.en.trim()));
+  const president = presidentRole?.personId ? await getPerson(presidentRole.personId) : null;
+
+  // The hero picker: regions that have provinces, in the reference's order.
+  const picker: PickerRegion[] = regions
+    .map((r) => ({
+      key: r.slug,
+      name: r.name,
+      href: `/global-network/${r.slug}`,
+      provinces: provinces
+        .filter((p) => p.regionSlug === r.slug)
+        .map((p) => ({
+          slug: p.slug,
+          href: `/global-network/${r.slug}/${p.slug}`,
+          short: p.short,
+          country: p.country,
+          kerala: p.councilId === "kerala-council",
+          search: [p.short.en, p.country.en, r.name.en, ...p.aliases].join(" ").toLowerCase(),
+        })),
+    }))
+    .filter((r) => r.provinces.length);
+
   return (
     <NetworkFrame
       tab="province"
       title={<LocalText text={province.name} />}
       lede={<p className="m-0">{countryRegion}</p>}
-      chips={
-        <p className="-mt-1 mb-[18px] flex flex-wrap gap-x-4 gap-y-1 text-[13px] leading-[1.4] font-semibold">
-          <Link href="/global-network#provinces" className="text-gold-light hover:text-white">
-            {t("allProvinces")}
-          </Link>
-          <Link
-            href={`/global-network/${region.slug}`}
-            className="text-gold-light hover:text-white"
-          >
-            {t("regionalCouncil", { region: pickText(region.name, locale) })} →
-          </Link>
-        </p>
-      }
+      chips={<ProvincePicker regions={picker} current={province.name} />}
     >
       <ProvincePage
         province={province}
         countryRegion={countryRegion}
         committee={current ? await withImages(current) : null}
         previous={previous}
+        presidentName={president?.name ?? null}
         term={term.label}
         helpdesk={contact.emails.helpdesk}
       />

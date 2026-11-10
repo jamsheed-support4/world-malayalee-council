@@ -1,7 +1,11 @@
 // Screenshots of the reference mockup and the new site, side by side.
 //
-//   pnpm build          (the new site is read from out/)
-//   pnpm screenshots    (writes screenshots/, then open screenshots/index.html)
+//   pnpm build                        (the new site is read from out/)
+//   pnpm screenshots                  (all pages; then open screenshots/index.html)
+//   pnpm screenshots home provinces   (only pages whose name starts with one of these)
+//
+// Pages run in small batches with a fresh browser each; a page that fails is logged and
+// skipped, and the run goes on. The index lists every page that has shots on disk.
 //
 // Serves reference/ and out/ on two local ports, opens each page pair in Chromium at
 // 320, 768, 1024 and 1440px, and saves a full-page shot of each, plus the open menu
@@ -10,7 +14,7 @@ import { existsSync, mkdirSync, rmSync, statSync, writeFileSync } from "node:fs"
 import { readFile } from "node:fs/promises";
 import { createServer, type Server } from "node:http";
 import { extname, join, normalize, resolve, sep } from "node:path";
-import { chromium, type Page } from "playwright";
+import { chromium, type Browser, type Page } from "playwright";
 
 type PagePair = {
   /** Folder name under screenshots/. */
@@ -20,6 +24,39 @@ type PagePair = {
   /** Path on the new site. */
   site: string;
   lang: "en" | "ml";
+  /** Steps on the reference before the shots (for example, choosing a province in its picker). */
+  prepareReference?: (page: Page) => Promise<void>;
+  /** An extra shot with an interactive part open (the province picker): one step per side. */
+  open?: {
+    label: string;
+    reference: (page: Page) => Promise<void>;
+    site: (page: Page) => Promise<void>;
+  };
+};
+
+/** A button whose accessible name starts with this text (a picker chip such as "Middle East 13"). */
+const startsWith = (text: string) => new RegExp(`^${text}(\\s|$)`);
+
+/**
+ * Chooses a province in the reference's hero picker: hover the region to open it (a click
+ * right after the hover would toggle it shut again), then click the province.
+ */
+const pickReferenceProvince = (region: string, province: string) => async (page: Page) => {
+  await page
+    .getByRole("button", { name: startsWith(region) })
+    .first()
+    .hover();
+  await page.locator('[role="dialog"] button', { hasText: province }).first().click();
+  await page.waitForTimeout(500);
+};
+
+/** Opens a region of the province picker by hovering its chip (reference and new site). */
+const hoverRegion = (region: string) => async (page: Page) => {
+  await page
+    .getByRole("button", { name: startsWith(region) })
+    .first()
+    .hover();
+  await page.waitForTimeout(400);
 };
 
 const PAGES: PagePair[] = [
@@ -133,17 +170,41 @@ const PAGES: PagePair[] = [
     site: "/global-network/europe",
     lang: "en",
   },
+  // Province pages: the reference opens North Texas by default; others are chosen in its picker.
   {
-    name: "net-province-abu-dhabi",
-    reference: "/WMC Global Network.dc.html#net-province",
-    site: "/global-network/middle-east/abu-dhabi",
-    lang: "en",
-  },
-  {
-    name: "net-province-north-texas",
+    name: "provinces-north-texas",
     reference: "/WMC Global Network.dc.html#net-province",
     site: "/global-network/america/north-texas",
     lang: "en",
+    open: {
+      label: "picker open (America)",
+      reference: hoverRegion("America"),
+      site: hoverRegion("America"),
+    },
+  },
+  {
+    name: "provinces-abu-dhabi",
+    reference: "/WMC Global Network.dc.html#net-province",
+    site: "/global-network/middle-east/abu-dhabi",
+    lang: "en",
+    prepareReference: pickReferenceProvince("Middle East", "Abu Dhabi"),
+    open: {
+      label: "picker open (India)",
+      reference: hoverRegion("India"),
+      site: hoverRegion("India"),
+    },
+  },
+  {
+    name: "provinces-dubai",
+    reference: "/WMC Global Network.dc.html#net-province",
+    site: "/global-network/middle-east/dubai",
+    lang: "en",
+    prepareReference: pickReferenceProvince("Middle East", "Dubai"),
+    open: {
+      label: "picker open (Middle East)",
+      reference: hoverRegion("Middle East"),
+      site: hoverRegion("Middle East"),
+    },
   },
   {
     name: "net-find",
@@ -237,79 +298,144 @@ async function openMenu(page: Page, kind: "reference" | "new", width: number) {
   await page.waitForTimeout(400);
 }
 
+const BATCH = 3;
+const TIMEOUT = 90_000;
+
+type Kind = "reference" | "new";
+type View = "full" | "menu" | "open";
+
+const shotFile = (pair: PagePair, width: number, view: View, kind: Kind) =>
+  `${pair.name}/${width}${view === "full" ? "" : `-${view}`}-${kind}.png`;
+const shotPath = (pair: PagePair, width: number, view: View, kind: Kind) =>
+  join(OUT_DIR, shotFile(pair, width, view, kind));
+
+/** Shots of one page pair at every width. Throws if the page cannot be shot. */
+async function shoot(browser: Browser, pair: PagePair) {
+  rmSync(join(OUT_DIR, pair.name), { recursive: true, force: true });
+  mkdirSync(join(OUT_DIR, pair.name), { recursive: true });
+  for (const width of WIDTHS) {
+    for (const kind of ["reference", "new"] as const) {
+      const context = await browser.newContext({
+        viewport: { width, height: HEIGHT },
+        reducedMotion: "reduce",
+      });
+      context.setDefaultTimeout(TIMEOUT);
+      // The reference keeps its language in localStorage.
+      if (kind === "reference")
+        await context.addInitScript((lang) => {
+          try {
+            localStorage.setItem("wmc.lang", lang);
+          } catch {
+            // Storage blocked: the reference shows English.
+          }
+        }, pair.lang);
+      try {
+        const page = await context.newPage();
+        const url =
+          kind === "reference"
+            ? `http://127.0.0.1:${REFERENCE_PORT}${encodeURI(pair.reference)}`
+            : `http://127.0.0.1:${SITE_PORT}${pair.site}`;
+        const load = async () => {
+          await page.goto(url, { waitUntil: "load", timeout: TIMEOUT });
+          await settle(page);
+          if (kind === "reference" && pair.prepareReference) {
+            await pair.prepareReference(page);
+            await settle(page);
+          }
+        };
+        await load();
+        await page.screenshot({ path: shotPath(pair, width, "full", kind), fullPage: true });
+
+        if (pair.open) {
+          await page.evaluate(() => window.scrollTo(0, 0));
+          const step = kind === "reference" ? pair.open.reference : pair.open.site;
+          await step(page).catch((error: unknown) =>
+            console.warn(`screenshots: ${pair.name} ${width}px ${kind}: ${String(error)}`),
+          );
+          await page.screenshot({ path: shotPath(pair, width, "open", kind) });
+          await load();
+        }
+
+        await page.evaluate(() => window.scrollTo(0, 0));
+        await openMenu(page, kind, width).catch(() => undefined);
+        await page.screenshot({ path: shotPath(pair, width, "menu", kind) });
+      } finally {
+        await context.close();
+      }
+      console.log(`screenshots: ${pair.name} ${width}px ${kind}`);
+    }
+  }
+}
+
+/** Index rows for every page that has shots on disk, and the pages that failed. */
+function indexRows(failed: Map<string, string>): string[] {
+  const rows: string[] = [];
+  for (const pair of PAGES) {
+    const error = failed.get(pair.name);
+    if (error) rows.push(`<section><h2>${pair.name}: failed</h2><pre>${error}</pre></section>`);
+    const views: Array<[View, string]> = [["full", ""]];
+    if (pair.open) views.push(["open", `, ${pair.open.label}`]);
+    views.push(["menu", ", menu open"]);
+    for (const width of WIDTHS)
+      for (const [view, label] of views) {
+        const reference = shotFile(pair, width, view, "reference");
+        const site = shotFile(pair, width, view, "new");
+        if (existsSync(join(OUT_DIR, reference)) || existsSync(join(OUT_DIR, site)))
+          rows.push(row(`${pair.name}, ${width}px${label}`, reference, site));
+      }
+  }
+  return rows;
+}
+
 async function main() {
   if (!existsSync(join(ROOT, "out", "index.html"))) {
     console.error("screenshots: out/index.html not found. Run `pnpm build` first.");
     process.exit(1);
   }
 
-  rmSync(OUT_DIR, { recursive: true, force: true });
+  // Page names from the command line (or SHOTS=a,b): pages whose name starts with one of them.
+  const only = [...process.argv.slice(2), ...(process.env.SHOTS?.split(",") ?? [])].filter(Boolean);
+  const pairs = only.length ? PAGES.filter((p) => only.some((o) => p.name.startsWith(o))) : PAGES;
+  if (!pairs.length) {
+    console.error(`screenshots: no page matches ${only.join(", ")}`);
+    process.exit(1);
+  }
+  // A full run starts clean; a partial run keeps the other pages' shots.
+  if (!only.length) rmSync(OUT_DIR, { recursive: true, force: true });
   mkdirSync(OUT_DIR, { recursive: true });
 
   const servers = await Promise.all([
     serve(join(ROOT, "reference"), REFERENCE_PORT),
     serve(join(ROOT, "out"), SITE_PORT),
   ]);
-  const browser = await chromium.launch();
-  const rows: string[] = [];
-
+  const failed = new Map<string, string>();
   try {
-    // SHOTS=about-story,bylaws limits the run to pages whose name starts with one of these.
-    const only = process.env.SHOTS?.split(",").filter(Boolean);
-    const pairs = only ? PAGES.filter((p) => only.some((o) => p.name.startsWith(o))) : PAGES;
-    for (const pair of pairs) {
-      mkdirSync(join(OUT_DIR, pair.name), { recursive: true });
-      for (const width of WIDTHS) {
-        const shots: Record<string, string> = {};
-        for (const kind of ["reference", "new"] as const) {
-          const context = await browser.newContext({
-            viewport: { width, height: HEIGHT },
-            reducedMotion: "reduce",
-          });
-          // The reference keeps its language in localStorage.
-          if (kind === "reference")
-            await context.addInitScript((lang) => {
-              try {
-                localStorage.setItem("wmc.lang", lang);
-              } catch {
-                // Storage blocked: the reference shows English.
-              }
-            }, pair.lang);
-
-          const page = await context.newPage();
-          const url =
-            kind === "reference"
-              ? `http://127.0.0.1:${REFERENCE_PORT}${encodeURI(pair.reference)}`
-              : `http://127.0.0.1:${SITE_PORT}${pair.site}`;
-          await page.goto(url, { waitUntil: "load" });
-          await settle(page);
-
-          const full = `${pair.name}/${width}-${kind}.png`;
-          await page.screenshot({ path: join(OUT_DIR, full), fullPage: true });
-          shots[`full-${kind}`] = full;
-
-          await page.evaluate(() => window.scrollTo(0, 0));
-          await openMenu(page, kind, width).catch(() => undefined);
-          const menu = `${pair.name}/${width}-menu-${kind}.png`;
-          await page.screenshot({ path: join(OUT_DIR, menu) });
-          shots[`menu-${kind}`] = menu;
-
-          await context.close();
-          console.log(`screenshots: ${pair.name} ${width}px ${kind}`);
+    // Small batches, each with a fresh browser, so one long run doesn't build up memory.
+    for (let i = 0; i < pairs.length; i += BATCH) {
+      const browser = await chromium.launch();
+      try {
+        for (const pair of pairs.slice(i, i + BATCH)) {
+          try {
+            await shoot(browser, pair);
+          } catch (error) {
+            failed.set(pair.name, String(error));
+            console.error(`screenshots: ${pair.name} failed, continuing: ${String(error)}`);
+          }
         }
-        rows.push(row(`${pair.name}, ${width}px`, shots["full-reference"], shots["full-new"]));
-        rows.push(
-          row(`${pair.name}, ${width}px, menu open`, shots["menu-reference"], shots["menu-new"]),
-        );
+      } finally {
+        await browser.close();
       }
     }
   } finally {
-    await browser.close();
     for (const s of servers) s.close();
   }
 
-  writeFileSync(join(OUT_DIR, "index.html"), page(rows));
+  writeFileSync(join(OUT_DIR, "index.html"), page(indexRows(failed)));
   console.log(`screenshots: done. Open ${join(OUT_DIR, "index.html")}`);
+  if (failed.size) {
+    console.error(`screenshots: ${failed.size} page(s) failed: ${[...failed.keys()].join(", ")}`);
+    process.exitCode = 1;
+  }
 }
 
 const row = (title: string, reference?: string, site?: string) => `
