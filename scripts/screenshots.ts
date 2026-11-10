@@ -1,16 +1,27 @@
 // Screenshots of the reference mockup and the new site, side by side.
 //
-//   pnpm build                        (the new site is read from out/)
-//   pnpm screenshots                  (all pages; then open screenshots/index.html)
-//   pnpm screenshots home provinces   (only pages whose name starts with one of these)
+//   pnpm build                          (the new site is read from out/)
+//   pnpm screenshots                    (all pages, all widths; then open screenshots/index.html)
+//   pnpm screenshots home provinces     (only pages whose name starts with one of these)
+//   pnpm screenshots --quick provinces  (work in progress: English only, 375 and 1440px, no menus)
+//   pnpm screenshots --refresh-reference  (retake the cached reference shots)
 //
-// Pages run in small batches with a fresh browser each; a page that fails is logged and
-// skipped, and the run goes on. The index lists every page that has shots on disk.
-//
-// Serves reference/ and out/ on two local ports, opens each page pair in Chromium at
-// 320, 768, 1024 and 1440px, and saves a full-page shot of each, plus the open menu
-// (hamburger at 320 and 768, first mega-menu at 1024 and 1440). Add pages to PAGES.
-import { existsSync, mkdirSync, rmSync, statSync, writeFileSync } from "node:fs";
+// The reference never changes, so its shots are taken once and kept in
+// screenshots/reference-cache/ (one folder per page, keyed by how the page is reached);
+// later runs copy them instead of opening the mockup again. Pages run in batches of 3,
+// in parallel, with a fresh browser per batch; a page that fails is logged and skipped.
+// The index lists every page that has shots on disk.
+import { createHash } from "node:crypto";
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
 import { readFile } from "node:fs/promises";
 import { createServer, type Server } from "node:http";
 import { extname, join, normalize, resolve, sep } from "node:path";
@@ -241,6 +252,7 @@ const WIDTHS = [320, 768, 1024, 1440];
 const HEIGHT = 900;
 const ROOT = resolve(import.meta.dirname, "..");
 const OUT_DIR = join(ROOT, "screenshots");
+const CACHE_DIR = join(OUT_DIR, "reference-cache");
 const REFERENCE_PORT = Number(process.env.REFERENCE_PORT ?? 4100);
 const SITE_PORT = Number(process.env.SITE_PORT ?? 4200);
 
@@ -315,83 +327,155 @@ async function openMenu(page: Page, kind: "reference" | "new", width: number) {
 
 const BATCH = 3;
 const TIMEOUT = 90_000;
+const QUICK_WIDTHS = [375, 1440];
 
 type Kind = "reference" | "new";
 type View = "full" | "menu" | "open";
+type Options = { widths: number[]; menus: boolean; refreshReference: boolean };
 
+const shotName = (width: number, view: View) => `${width}${view === "full" ? "" : `-${view}`}`;
 const shotFile = (pair: PagePair, width: number, view: View, kind: Kind) =>
-  `${pair.name}/${width}${view === "full" ? "" : `-${view}`}-${kind}.png`;
+  `${pair.name}/${shotName(width, view)}-${kind}.png`;
 const shotPath = (pair: PagePair, width: number, view: View, kind: Kind) =>
   join(OUT_DIR, shotFile(pair, width, view, kind));
 
+/**
+ * Where a page's cached reference shots live. The key covers everything that decides what the
+ * reference shows (URL, language, the steps that choose a province or open the picker), so a
+ * change to any of them retakes the shots.
+ */
+function referenceCache(pair: PagePair): string {
+  const key = createHash("sha1")
+    .update(
+      JSON.stringify([
+        pair.reference,
+        pair.lang,
+        pair.prepareReference?.toString() ?? "",
+        pair.open?.reference.toString() ?? "",
+        HEIGHT,
+      ]),
+    )
+    .digest("hex")
+    .slice(0, 12);
+  const dir = join(CACHE_DIR, pair.name);
+  const keyFile = join(dir, "key.txt");
+  if (existsSync(dir) && (!existsSync(keyFile) || readFileSync(keyFile, "utf8") !== key))
+    rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(keyFile, key);
+  return dir;
+}
+
+/** The views taken at a width: the full page, the picker (if any) and the menu (unless --quick). */
+const viewsFor = (pair: PagePair, options: Options): View[] => [
+  "full",
+  ...(pair.open ? (["open"] as const) : []),
+  ...(options.menus ? (["menu"] as const) : []),
+];
+
+/** One side of a page pair at one width: loads the page and saves each view to `paths`. */
+async function shootSide(
+  browser: Browser,
+  pair: PagePair,
+  kind: Kind,
+  width: number,
+  paths: Partial<Record<View, string>>,
+) {
+  const context = await browser.newContext({
+    viewport: { width, height: HEIGHT },
+    reducedMotion: "reduce",
+  });
+  context.setDefaultTimeout(TIMEOUT);
+  // The reference keeps its language in localStorage.
+  if (kind === "reference")
+    await context.addInitScript((lang) => {
+      try {
+        localStorage.setItem("wmc.lang", lang);
+      } catch {
+        // Storage blocked: the reference shows English.
+      }
+    }, pair.lang);
+  try {
+    const page = await context.newPage();
+    const url =
+      kind === "reference"
+        ? `http://127.0.0.1:${REFERENCE_PORT}${encodeURI(pair.reference)}`
+        : `http://127.0.0.1:${SITE_PORT}${pair.site}`;
+    const load = async () => {
+      await page.goto(url, { waitUntil: "load", timeout: TIMEOUT });
+      await settle(page);
+      if (kind === "reference" && pair.prepareReference) {
+        await pair.prepareReference(page);
+        await settle(page);
+      }
+    };
+    await load();
+    if (paths.full) await page.screenshot({ path: paths.full, fullPage: true });
+
+    if (paths.open && pair.open) {
+      await page.evaluate(() => window.scrollTo(0, 0));
+      const step = kind === "reference" ? pair.open.reference : pair.open.site;
+      await step(page).catch((error: unknown) =>
+        console.warn(`screenshots: ${pair.name} ${width}px ${kind}: ${String(error)}`),
+      );
+      await page.screenshot({ path: paths.open });
+      await load();
+    }
+
+    if (paths.menu) {
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await openMenu(page, kind, width).catch(() => undefined);
+      await page.screenshot({ path: paths.menu });
+    }
+  } finally {
+    await context.close();
+  }
+}
+
 /** Shots of one page pair at every width. Throws if the page cannot be shot. */
-async function shoot(browser: Browser, pair: PagePair) {
+async function shoot(browser: Browser, pair: PagePair, options: Options) {
   rmSync(join(OUT_DIR, pair.name), { recursive: true, force: true });
   mkdirSync(join(OUT_DIR, pair.name), { recursive: true });
-  for (const width of WIDTHS) {
-    for (const kind of ["reference", "new"] as const) {
-      const context = await browser.newContext({
-        viewport: { width, height: HEIGHT },
-        reducedMotion: "reduce",
-      });
-      context.setDefaultTimeout(TIMEOUT);
-      // The reference keeps its language in localStorage.
-      if (kind === "reference")
-        await context.addInitScript((lang) => {
-          try {
-            localStorage.setItem("wmc.lang", lang);
-          } catch {
-            // Storage blocked: the reference shows English.
-          }
-        }, pair.lang);
-      try {
-        const page = await context.newPage();
-        const url =
-          kind === "reference"
-            ? `http://127.0.0.1:${REFERENCE_PORT}${encodeURI(pair.reference)}`
-            : `http://127.0.0.1:${SITE_PORT}${pair.site}`;
-        const load = async () => {
-          await page.goto(url, { waitUntil: "load", timeout: TIMEOUT });
-          await settle(page);
-          if (kind === "reference" && pair.prepareReference) {
-            await pair.prepareReference(page);
-            await settle(page);
-          }
-        };
-        await load();
-        await page.screenshot({ path: shotPath(pair, width, "full", kind), fullPage: true });
-
-        if (pair.open) {
-          await page.evaluate(() => window.scrollTo(0, 0));
-          const step = kind === "reference" ? pair.open.reference : pair.open.site;
-          await step(page).catch((error: unknown) =>
-            console.warn(`screenshots: ${pair.name} ${width}px ${kind}: ${String(error)}`),
-          );
-          await page.screenshot({ path: shotPath(pair, width, "open", kind) });
-          await load();
-        }
-
-        await page.evaluate(() => window.scrollTo(0, 0));
-        await openMenu(page, kind, width).catch(() => undefined);
-        await page.screenshot({ path: shotPath(pair, width, "menu", kind) });
-      } finally {
-        await context.close();
-      }
-      console.log(`screenshots: ${pair.name} ${width}px ${kind}`);
+  const cache = referenceCache(pair);
+  const views = viewsFor(pair, options);
+  for (const width of options.widths) {
+    // Reference: take only the views not cached yet (all of them with --refresh-reference).
+    const cached = (view: View) => join(cache, `${shotName(width, view)}.png`);
+    const missing = views.filter((v) => options.refreshReference || !existsSync(cached(v)));
+    if (missing.length) {
+      await shootSide(
+        browser,
+        pair,
+        "reference",
+        width,
+        Object.fromEntries(missing.map((v) => [v, cached(v)])),
+      );
+      console.log(`screenshots: ${pair.name} ${width}px reference (cached)`);
     }
+    for (const v of views) copyFileSync(cached(v), shotPath(pair, width, v, "reference"));
+
+    await shootSide(
+      browser,
+      pair,
+      "new",
+      width,
+      Object.fromEntries(views.map((v) => [v, shotPath(pair, width, v, "new")])),
+    );
+    console.log(`screenshots: ${pair.name} ${width}px new`);
   }
 }
 
 /** Index rows for every page that has shots on disk, and the pages that failed. */
 function indexRows(failed: Map<string, string>): string[] {
   const rows: string[] = [];
+  const widths = [...new Set([...WIDTHS, ...QUICK_WIDTHS])].sort((a, b) => a - b);
   for (const pair of PAGES) {
     const error = failed.get(pair.name);
     if (error) rows.push(`<section><h2>${pair.name}: failed</h2><pre>${error}</pre></section>`);
     const views: Array<[View, string]> = [["full", ""]];
     if (pair.open) views.push(["open", `, ${pair.open.label}`]);
     views.push(["menu", ", menu open"]);
-    for (const width of WIDTHS)
+    for (const width of widths)
       for (const [view, label] of views) {
         const reference = shotFile(pair, width, view, "reference");
         const site = shotFile(pair, width, view, "new");
@@ -408,16 +492,38 @@ async function main() {
     process.exit(1);
   }
 
+  const args = process.argv.slice(2);
+  const flags = new Set(args.filter((a) => a.startsWith("--")));
+  for (const flag of flags)
+    if (flag !== "--quick" && flag !== "--refresh-reference") {
+      console.error(`screenshots: unknown option ${flag} (use --quick or --refresh-reference)`);
+      process.exit(1);
+    }
+  const quick = flags.has("--quick");
+  const options: Options = {
+    widths: quick ? QUICK_WIDTHS : WIDTHS,
+    menus: !quick,
+    refreshReference: flags.has("--refresh-reference"),
+  };
+
   // Page names from the command line (or SHOTS=a,b): pages whose name starts with one of them.
-  const only = [...process.argv.slice(2), ...(process.env.SHOTS?.split(",") ?? [])].filter(Boolean);
-  const pairs = only.length ? PAGES.filter((p) => only.some((o) => p.name.startsWith(o))) : PAGES;
+  const only = [
+    ...args.filter((a) => !a.startsWith("--")),
+    ...(process.env.SHOTS?.split(",") ?? []),
+  ].filter(Boolean);
+  const pairs = PAGES.filter(
+    (p) => (!only.length || only.some((o) => p.name.startsWith(o))) && (!quick || p.lang === "en"),
+  );
   if (!pairs.length) {
-    console.error(`screenshots: no page matches ${only.join(", ")}`);
+    console.error(`screenshots: no page matches ${only.join(", ") || "(all)"}`);
     process.exit(1);
   }
-  // A full run starts clean; a partial run keeps the other pages' shots.
-  if (!only.length) rmSync(OUT_DIR, { recursive: true, force: true });
+  // A full run starts clean (keeping the reference cache); a partial run keeps other pages' shots.
   mkdirSync(OUT_DIR, { recursive: true });
+  if (!only.length)
+    for (const entry of readdirSync(OUT_DIR))
+      if (entry !== "reference-cache")
+        rmSync(join(OUT_DIR, entry), { recursive: true, force: true });
 
   const servers = await Promise.all([
     serve(join(ROOT, "reference"), REFERENCE_PORT),
@@ -425,18 +531,21 @@ async function main() {
   ]);
   const failed = new Map<string, string>();
   try {
-    // Small batches, each with a fresh browser, so one long run doesn't build up memory.
+    // Batches of up to 3 pages, shot in parallel, each batch with a fresh browser so a long
+    // run doesn't build up memory.
     for (let i = 0; i < pairs.length; i += BATCH) {
       const browser = await chromium.launch();
       try {
-        for (const pair of pairs.slice(i, i + BATCH)) {
-          try {
-            await shoot(browser, pair);
-          } catch (error) {
-            failed.set(pair.name, String(error));
-            console.error(`screenshots: ${pair.name} failed, continuing: ${String(error)}`);
-          }
-        }
+        await Promise.all(
+          pairs.slice(i, i + BATCH).map(async (pair) => {
+            try {
+              await shoot(browser, pair, options);
+            } catch (error) {
+              failed.set(pair.name, String(error));
+              console.error(`screenshots: ${pair.name} failed, continuing: ${String(error)}`);
+            }
+          }),
+        );
       } finally {
         await browser.close();
       }
