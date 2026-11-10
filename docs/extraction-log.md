@@ -62,7 +62,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
 | Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
 | Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
-| Messages (per language) | 1298 |  |  |
+| Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
 Malayalam: 1517 text fields have Malayalam from the reference dictionary.
@@ -635,10 +635,10 @@ with the content in src/content are left out, so each translation lives in one p
 | get involved | 61 | 61 |
 | wmc-ml-nav.js | 52 | 40 |
 | home DICT_ML | 436 | 214 |
-| wmc-ml-dict.js | 1048 | 644 |
+| wmc-ml-dict.js | 1048 | 642 |
 | wmc-ml.js rules | 23 | 23 |
 
-Written: 1298 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 345. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+Written: 1296 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 347. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
 
 <details><summary>English texts left out because they are stored with the content</summary>
 
@@ -777,6 +777,8 @@ Written: 1298 messages per language. Same English as an earlier message: 201. Le
 - Provincial Units
 - By-Laws of the World Malayalee Council
 - Amendments
+- Founding By-Laws, 1995
+- Earlier amended versions
 - Dallas 2026 organising committee
 - Nomination and Election Commission
 - Ongoing

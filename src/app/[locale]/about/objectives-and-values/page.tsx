@@ -14,7 +14,7 @@ export default async function Page({ params }: PageProps<"/[locale]/about/object
 
   return (
     <AboutFrame page="objectives">
-      <ObjectivesPage objectives={about.objectives} values={about.values} />
+      <ObjectivesPage objectives={about.objectives} values={about.values} vision={about.vision} />
     </AboutFrame>
   );
 }

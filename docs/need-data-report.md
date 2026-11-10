@@ -358,8 +358,8 @@ Where: `/governance/advisory-board`
 Where: `/governance/by-laws-versions`
 
 - The list of By-Laws amendments, with dates and the articles changed.
-- A copy of the founding By-Laws, 1995.
-- Copies of the earlier amended By-Laws.
+- Founding By-Laws, 1995: a copy of this version.
+- Earlier amended versions: a copy of this version.
 
 ### Governance: Dallas 2026 committee
 

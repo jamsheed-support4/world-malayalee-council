@@ -3,3497 +3,1771 @@
     "base": "/images/gallery/2024/p044-biennial-01",
     "width": 1600,
     "height": 492,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p044_Biennial_02.jpg": {
     "base": "/images/gallery/2024/p044-biennial-02",
     "width": 1600,
     "height": 432,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p044_Biennial_03.jpg": {
     "base": "/images/gallery/2024/p044-biennial-03",
     "width": 399,
     "height": 311,
-    "widths": [
-      399
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [399],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p044_Biennial_04.jpg": {
     "base": "/images/gallery/2024/p044-biennial-04",
     "width": 399,
     "height": 311,
-    "widths": [
-      399
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [399],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p044_Biennial_05.jpg": {
     "base": "/images/gallery/2024/p044-biennial-05",
     "width": 398,
     "height": 311,
-    "widths": [
-      398
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [398],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p044_Biennial_06.jpg": {
     "base": "/images/gallery/2024/p044-biennial-06",
     "width": 399,
     "height": 311,
-    "widths": [
-      399
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [399],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_01.jpg": {
     "base": "/images/gallery/2024/p045-biennial-01",
     "width": 1600,
     "height": 930,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_02.jpg": {
     "base": "/images/gallery/2024/p045-biennial-02",
     "width": 379,
     "height": 428,
-    "widths": [
-      379
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [379],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_03.jpg": {
     "base": "/images/gallery/2024/p045-biennial-03",
     "width": 360,
     "height": 408,
-    "widths": [
-      360
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [360],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_04.jpg": {
     "base": "/images/gallery/2024/p045-biennial-04",
     "width": 379,
     "height": 428,
-    "widths": [
-      379
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [379],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_05.jpg": {
     "base": "/images/gallery/2024/p045-biennial-05",
     "width": 522,
     "height": 424,
-    "widths": [
-      480,
-      522
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 522],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_06.jpg": {
     "base": "/images/gallery/2024/p045-biennial-06",
     "width": 766,
     "height": 422,
-    "widths": [
-      480,
-      766
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 766],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_07.jpg": {
     "base": "/images/gallery/2024/p045-biennial-07",
     "width": 408,
     "height": 423,
-    "widths": [
-      408
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [408],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_08.jpg": {
     "base": "/images/gallery/2024/p045-biennial-08",
     "width": 537,
     "height": 428,
-    "widths": [
-      480,
-      537
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 537],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p045_Biennial_09.jpg": {
     "base": "/images/gallery/2024/p045-biennial-09",
     "width": 741,
     "height": 436,
-    "widths": [
-      480,
-      741
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 741],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_01.jpg": {
     "base": "/images/gallery/2024/p046-biennial-01",
     "width": 1127,
     "height": 750,
-    "widths": [
-      480,
-      960,
-      1127
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1127],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_02.jpg": {
     "base": "/images/gallery/2024/p046-biennial-02",
     "width": 800,
     "height": 348,
-    "widths": [
-      480,
-      800
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 800],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_03.jpg": {
     "base": "/images/gallery/2024/p046-biennial-03",
     "width": 321,
     "height": 328,
-    "widths": [
-      321
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [321],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_04.jpg": {
     "base": "/images/gallery/2024/p046-biennial-04",
     "width": 800,
     "height": 348,
-    "widths": [
-      480,
-      800
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 800],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_05.jpg": {
     "base": "/images/gallery/2024/p046-biennial-05",
     "width": 321,
     "height": 332,
-    "widths": [
-      321
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [321],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_06.jpg": {
     "base": "/images/gallery/2024/p046-biennial-06",
     "width": 749,
     "height": 345,
-    "widths": [
-      480,
-      749
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 749],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_07.jpg": {
     "base": "/images/gallery/2024/p046-biennial-07",
     "width": 929,
     "height": 359,
-    "widths": [
-      480,
-      929
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 929],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_08.jpg": {
     "base": "/images/gallery/2024/p046-biennial-08",
     "width": 617,
     "height": 359,
-    "widths": [
-      480,
-      617
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 617],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_09.jpg": {
     "base": "/images/gallery/2024/p046-biennial-09",
     "width": 796,
     "height": 345,
-    "widths": [
-      480,
-      796
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 796],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_10.jpg": {
     "base": "/images/gallery/2024/p046-biennial-10",
     "width": 383,
     "height": 396,
-    "widths": [
-      383
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [383],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_11.jpg": {
     "base": "/images/gallery/2024/p046-biennial-11",
     "width": 383,
     "height": 330,
-    "widths": [
-      383
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [383],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p046_Biennial_12.jpg": {
     "base": "/images/gallery/2024/p046-biennial-12",
     "width": 1552,
     "height": 327,
-    "widths": [
-      480,
-      960,
-      1552
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1552],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_01.jpg": {
     "base": "/images/gallery/2024/p047-biennial-01",
     "width": 1600,
     "height": 481,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_02.jpg": {
     "base": "/images/gallery/2024/p047-biennial-02",
     "width": 1600,
     "height": 930,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_03.jpg": {
     "base": "/images/gallery/2024/p047-biennial-03",
     "width": 389,
     "height": 454,
-    "widths": [
-      389
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [389],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_04.jpg": {
     "base": "/images/gallery/2024/p047-biennial-04",
     "width": 802,
     "height": 402,
-    "widths": [
-      480,
-      802
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 802],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_05.jpg": {
     "base": "/images/gallery/2024/p047-biennial-05",
     "width": 399,
     "height": 215,
-    "widths": [
-      399
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [399],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_06.jpg": {
     "base": "/images/gallery/2024/p047-biennial-06",
     "width": 399,
     "height": 235,
-    "widths": [
-      399
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [399],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_07.jpg": {
     "base": "/images/gallery/2024/p047-biennial-07",
     "width": 389,
     "height": 284,
-    "widths": [
-      389
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [389],
+    "formats": ["avif", "webp"]
   },
   "assets/gallery/2024/p047_Biennial_08.jpg": {
     "base": "/images/gallery/2024/p047-biennial-08",
     "width": 442,
     "height": 284,
-    "widths": [
-      442
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [442],
+    "formats": ["avif", "webp"]
   },
   "assets/hero-kerala-mobile.jpg": {
     "base": "/images/hero/kerala-mobile",
     "width": 1080,
     "height": 1350,
-    "widths": [
-      640,
-      1080
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [640, 1080],
+    "formats": ["avif", "webp"]
   },
   "assets/hero-kerala.jpg": {
     "base": "/images/hero/kerala",
     "width": 1600,
     "height": 533,
-    "widths": [
-      640,
-      1080,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [640, 1080, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/1995-liberty.webp": {
     "base": "/images/journey/1995-liberty",
     "width": 480,
     "height": 595,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/1998-kochi-nets.webp": {
     "base": "/images/journey/1998-kochi-nets",
     "width": 480,
     "height": 298,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2000-reunion-tower.webp": {
     "base": "/images/journey/2000-reunion-tower",
     "width": 480,
     "height": 298,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2002-dingden-windmill.webp": {
     "base": "/images/journey/2002-dingden-windmill",
     "width": 480,
     "height": 315,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2004-bab-al-bahrain.webp": {
     "base": "/images/journey/2004-bab-al-bahrain",
     "width": 480,
     "height": 325,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2006-mattancherry.webp": {
     "base": "/images/journey/2006-mattancherry",
     "width": 480,
     "height": 278,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2008-merlion.webp": {
     "base": "/images/journey/2008-merlion",
     "width": 480,
     "height": 640,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2010-doha-mia.webp": {
     "base": "/images/journey/2010-doha-mia",
     "width": 480,
     "height": 269,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2012-hunt-hill-bridge.webp": {
     "base": "/images/journey/2012-hunt-hill-bridge",
     "width": 480,
     "height": 576,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/journey/2014-vembanad-houseboat.webp": {
     "base": "/images/journey/2014-vembanad-houseboat",
     "width": 480,
     "height": 276,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/leaders/andrew-pappachen.webp": {
     "base": "/images/people/andrew-pappachen",
     "width": 640,
     "height": 640,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/leaders/gopala-pillai.webp": {
     "base": "/images/people/gopala-pillai",
     "width": 640,
     "height": 640,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/leaders/james-john.webp": {
     "base": "/images/people/james-john",
     "width": 640,
     "height": 640,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/leaders/sooraj-lal.webp": {
     "base": "/images/people/sooraj-lal-t-s",
     "width": 640,
     "height": 640,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/a-m-shareef.jpg": {
     "base": "/images/people/a-m-shareef",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/ancy-thalachalloor.jpg": {
     "base": "/images/people/ancy-thalachalloor",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/anil-placheril.jpg": {
     "base": "/images/people/anil-placheril",
     "width": 640,
     "height": 960,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/anish-james.jpg": {
     "base": "/images/people/anish-james",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/babu-thomas-thottapillil.jpg": {
     "base": "/images/people/babu-thomas-thottapillil",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/benoy-kurien-joseph.jpg": {
     "base": "/images/people/benoy-kurien-joseph",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/casius-c-issac.jpg": {
     "base": "/images/people/casius-c-issac",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/daies-idiculla.jpg": {
     "base": "/images/people/daies-idiculla",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/davis-fernandez.jpg": {
     "base": "/images/people/davis-fernandez",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/denson.jpg": {
     "base": "/images/people/denson",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/dhanesh-krishna.jpg": {
     "base": "/images/people/dhanesh-krishna",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/dolamma-panicker.jpg": {
     "base": "/images/people/dolamma-panicker",
     "width": 640,
     "height": 854,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/ganesh.jpg": {
     "base": "/images/people/ganesh",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/ginnymon-thomas.jpg": {
     "base": "/images/people/ginnymon-thomas",
     "width": 640,
     "height": 853,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/harikrishnan.jpg": {
     "base": "/images/people/harikrishnan",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jacob-ephrem.jpg": {
     "base": "/images/people/jacob-ephrem",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jayakumar-balakrishna.jpg": {
     "base": "/images/people/jayakumar-balakrishna",
     "width": 640,
     "height": 854,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jc-menon.jpg": {
     "base": "/images/people/jc-menon",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jeeja-kishan.jpg": {
     "base": "/images/people/jeeja-kishan",
     "width": 640,
     "height": 853,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jinu-jacob.jpg": {
     "base": "/images/people/jinu-jacob",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/john-samson.jpg": {
     "base": "/images/people/john-samson",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/johnson-baby.jpg": {
     "base": "/images/people/johnson-baby",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/johny-kunnumpuram.jpg": {
     "base": "/images/people/johny-kunnumpuram",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jolly-padayattil.jpg": {
     "base": "/images/people/jolly-m-padayattil",
     "width": 640,
     "height": 954,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/jose-kumbiluvelil.jpg": {
     "base": "/images/people/jose-kumbiluvelil",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/k-a-varghese.jpg": {
     "base": "/images/people/k-a-varghese",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/k-n-sasikumar.jpg": {
     "base": "/images/people/k-n-sasikumar",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/k-v-shaji.jpg": {
     "base": "/images/people/k-v-shaji",
     "width": 480,
     "height": 640,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/ka-paulson.jpg": {
     "base": "/images/people/paulson-antony",
     "width": 640,
     "height": 823,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/kesavan-v.jpg": {
     "base": "/images/people/kesavan-v",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/kv-sabu.jpg": {
     "base": "/images/people/k-v-sabu",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/libin-karuvallil.jpg": {
     "base": "/images/people/libin-karuvallil",
     "width": 592,
     "height": 789,
-    "widths": [
-      160,
-      320,
-      480,
-      592
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 592],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/lidheshraj-thomas.jpg": {
     "base": "/images/people/lidheshraj-thomas",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/lijo-joseph.jpg": {
     "base": "/images/people/lijo-joseph",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/manu-danny.jpg": {
     "base": "/images/people/manu-danny",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/mercy-thadathil.jpg": {
     "base": "/images/people/mercy-thadathil",
     "width": 640,
     "height": 853,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/mg-sreejith.jpg": {
     "base": "/images/people/m-g-sreejith",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/moby-k-babu.jpg": {
     "base": "/images/people/moby-k-babu",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/ninan-mathai.jpg": {
     "base": "/images/people/ninan-mathai",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/nivin-wilfred.jpg": {
     "base": "/images/people/nivin-wilfred",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/pinto-kannampally.jpg": {
     "base": "/images/people/pinto-kannampally",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/pradeep-joseph.jpg": {
     "base": "/images/people/pradeep-joseph",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/prasad-kuzhikkala.jpg": {
     "base": "/images/people/prasad-kuzhikkala",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/prince-samuel.jpg": {
     "base": "/images/people/prince-samuel",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/reshma-puthen.jpg": {
     "base": "/images/people/reshma-puthen",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/saji-b-pulimoottil.jpg": {
     "base": "/images/people/saji-b-pulimoottil",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/sam-david-mathew.jpg": {
     "base": "/images/people/sam-david-mathew",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/sankar-iyer.jpg": {
     "base": "/images/people/sankar-iyer",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/shybu-joseph.jpg": {
     "base": "/images/people/shybu-joseph",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/swapnalekha.jpg": {
     "base": "/images/people/swapnalekha",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/thomas-oommen.jpg": {
     "base": "/images/people/thomas-oommen",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/thulaseedharan-pillai.jpg": {
     "base": "/images/people/thulaseedharan-pillai",
     "width": 640,
     "height": 854,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/members/zareena.jpg": {
     "base": "/images/people/zareena",
     "width": 480,
     "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/project-mangalyam.png": {
     "base": "/images/projects/mangalyam",
     "width": 873,
     "height": 383,
-    "widths": [
-      480,
-      873
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 873],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/wmc-logo.webp": {
     "base": "/images/logos/wmc-logo",
     "width": 520,
     "height": 252,
-    "widths": [
-      128,
-      260,
-      520
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [128, 260, 520],
+    "formats": ["avif", "webp"]
   },
   "assets/opt/world-map-gold.webp": {
     "base": "/images/map/world-map-gold",
     "width": 2000,
     "height": 975,
-    "widths": [
-      960,
-      1600,
-      2000
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [960, 1600, 2000],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p01.jpg": {
     "base": "/images/press/p01",
     "width": 1318,
     "height": 697,
-    "widths": [
-      480,
-      960,
-      1318
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1318],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p02.jpg": {
     "base": "/images/press/p02",
     "width": 708,
     "height": 976,
-    "widths": [
-      480,
-      708
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 708],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p03.jpg": {
     "base": "/images/press/p03",
     "width": 938,
     "height": 882,
-    "widths": [
-      480,
-      938
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 938],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p05.jpg": {
     "base": "/images/press/p05",
     "width": 462,
     "height": 480,
-    "widths": [
-      462
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [462],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p06.jpg": {
     "base": "/images/press/p06",
     "width": 924,
     "height": 832,
-    "widths": [
-      480,
-      924
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 924],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p07.jpg": {
     "base": "/images/press/p07",
     "width": 730,
     "height": 1280,
-    "widths": [
-      480,
-      730
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 730],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p08.jpg": {
     "base": "/images/press/p08",
     "width": 1024,
     "height": 1536,
-    "widths": [
-      480,
-      960,
-      1024
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1024],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p09.jpg": {
     "base": "/images/press/p09",
     "width": 960,
     "height": 1280,
-    "widths": [
-      480,
-      960
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p10.jpg": {
     "base": "/images/press/p10",
     "width": 948,
     "height": 774,
-    "widths": [
-      480,
-      948
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 948],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p11.jpg": {
     "base": "/images/press/p11",
     "width": 819,
     "height": 1280,
-    "widths": [
-      480,
-      819
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 819],
+    "formats": ["avif", "webp"]
   },
   "assets/press/p12.jpg": {
     "base": "/images/press/p12",
     "width": 983,
     "height": 1280,
-    "widths": [
-      480,
-      960,
-      983
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 983],
+    "formats": ["avif", "webp"]
   },
   "assets/wmc-logo-icon.png": {
     "base": "/images/logos/wmc-logo-icon",
     "width": 273,
     "height": 229,
-    "widths": [
-      128,
-      260,
-      273
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [128, 260, 273],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2016/general-council-trivandrum.webp": {
     "base": "/images/gallery/2016/general-council-trivandrum",
     "width": 988,
     "height": 736,
-    "widths": [
-      480,
-      960,
-      988
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 988],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2018/bonn-conference.webp": {
     "base": "/images/gallery/2018/bonn-conference",
     "width": 1600,
     "height": 799,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-1.webp": {
     "base": "/images/gallery/2024/award-1",
     "width": 831,
     "height": 375,
-    "widths": [
-      480,
-      831
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 831],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-2.webp": {
     "base": "/images/gallery/2024/award-2",
     "width": 874,
     "height": 375,
-    "widths": [
-      480,
-      874
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 874],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-3.webp": {
     "base": "/images/gallery/2024/award-3",
     "width": 1027,
     "height": 388,
-    "widths": [
-      480,
-      960,
-      1027
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1027],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-4.webp": {
     "base": "/images/gallery/2024/award-4",
     "width": 673,
     "height": 388,
-    "widths": [
-      480,
-      673
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 673],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-5.webp": {
     "base": "/images/gallery/2024/award-5",
     "width": 880,
     "height": 379,
-    "widths": [
-      480,
-      880
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 880],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-6.webp": {
     "base": "/images/gallery/2024/award-6",
     "width": 870,
     "height": 376,
-    "widths": [
-      480,
-      870
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 870],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/award-7.webp": {
     "base": "/images/gallery/2024/award-7",
     "width": 1600,
     "height": 893,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/office-bearers-2024-26.webp": {
     "base": "/images/gallery/2024/office-bearers-2024-26",
     "width": 1600,
     "height": 475,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/val-1.webp": {
     "base": "/images/gallery/2024/val-1",
     "width": 1600,
     "height": 893,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/val-2.webp": {
     "base": "/images/gallery/2024/val-2",
     "width": 765,
     "height": 489,
-    "widths": [
-      480,
-      765
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 765],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/val-3.webp": {
     "base": "/images/gallery/2024/val-3",
     "width": 673,
     "height": 486,
-    "widths": [
-      480,
-      673
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 673],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/val-5.webp": {
     "base": "/images/gallery/2024/val-5",
     "width": 570,
     "height": 328,
-    "widths": [
-      480,
-      570
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 570],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/val-6.webp": {
     "base": "/images/gallery/2024/val-6",
     "width": 559,
     "height": 297,
-    "widths": [
-      480,
-      559
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 559],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2024/val-7.webp": {
     "base": "/images/gallery/2024/val-7",
     "width": 547,
     "height": 646,
-    "widths": [
-      480,
-      547
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 547],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-01.webp": {
     "base": "/images/gallery/2026/wish-01",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-02.webp": {
     "base": "/images/gallery/2026/wish-02",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-03.webp": {
     "base": "/images/gallery/2026/wish-03",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-04.webp": {
     "base": "/images/gallery/2026/wish-04",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-05.webp": {
     "base": "/images/gallery/2026/wish-05",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-06.webp": {
     "base": "/images/gallery/2026/wish-06",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-07-v2.webp": {
     "base": "/images/gallery/2026/wish-07-v2",
     "width": 1030,
     "height": 1190,
-    "widths": [
-      480,
-      960,
-      1030
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1030],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-08.webp": {
     "base": "/images/gallery/2026/wish-08",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-09.webp": {
     "base": "/images/gallery/2026/wish-09",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-10.webp": {
     "base": "/images/gallery/2026/wish-10",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/2026/wish-11.webp": {
     "base": "/images/gallery/2026/wish-11",
     "width": 1190,
     "height": 1683,
-    "widths": [
-      480,
-      960,
-      1190
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1190],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/01.webp": {
     "base": "/images/gallery/dallas-2026/01",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/02.webp": {
     "base": "/images/gallery/dallas-2026/02",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/03.webp": {
     "base": "/images/gallery/dallas-2026/03",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/04.webp": {
     "base": "/images/gallery/dallas-2026/04",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/05.webp": {
     "base": "/images/gallery/dallas-2026/05",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/06.webp": {
     "base": "/images/gallery/dallas-2026/06",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/07.webp": {
     "base": "/images/gallery/dallas-2026/07",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/08.webp": {
     "base": "/images/gallery/dallas-2026/08",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/09.webp": {
     "base": "/images/gallery/dallas-2026/09",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/10.webp": {
     "base": "/images/gallery/dallas-2026/10",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/11.webp": {
     "base": "/images/gallery/dallas-2026/11",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/12.webp": {
     "base": "/images/gallery/dallas-2026/12",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/13.webp": {
     "base": "/images/gallery/dallas-2026/13",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/14.webp": {
     "base": "/images/gallery/dallas-2026/14",
     "width": 960,
     "height": 1280,
-    "widths": [
-      480,
-      960
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/15.webp": {
     "base": "/images/gallery/dallas-2026/15",
     "width": 960,
     "height": 1280,
-    "widths": [
-      480,
-      960
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/16.webp": {
     "base": "/images/gallery/dallas-2026/16",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/17.webp": {
     "base": "/images/gallery/dallas-2026/17",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/dallas-2026/18.webp": {
     "base": "/images/gallery/dallas-2026/18",
     "width": 1280,
     "height": 960,
-    "widths": [
-      480,
-      960,
-      1280
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1280],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/01.webp": {
     "base": "/images/gallery/rak-onam-2026/01",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/02.webp": {
     "base": "/images/gallery/rak-onam-2026/02",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/03.webp": {
     "base": "/images/gallery/rak-onam-2026/03",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/04.webp": {
     "base": "/images/gallery/rak-onam-2026/04",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/05.webp": {
     "base": "/images/gallery/rak-onam-2026/05",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/06.webp": {
     "base": "/images/gallery/rak-onam-2026/06",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/07.webp": {
     "base": "/images/gallery/rak-onam-2026/07",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/08.webp": {
     "base": "/images/gallery/rak-onam-2026/08",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/09.webp": {
     "base": "/images/gallery/rak-onam-2026/09",
     "width": 1600,
     "height": 900,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/10.webp": {
     "base": "/images/gallery/rak-onam-2026/10",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/rak-onam-2026/11.webp": {
     "base": "/images/gallery/rak-onam-2026/11",
     "width": 1200,
     "height": 1600,
-    "widths": [
-      480,
-      960,
-      1200
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1200],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/ajman.webp": {
     "base": "/images/gallery/regions/ajman",
     "width": 1600,
     "height": 693,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/alberta-1.webp": {
     "base": "/images/gallery/regions/alberta-1",
     "width": 772,
     "height": 642,
-    "widths": [
-      480,
-      772
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 772],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/alberta-2.webp": {
     "base": "/images/gallery/regions/alberta-2",
     "width": 1191,
     "height": 327,
-    "widths": [
-      480,
-      960,
-      1191
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1191],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/america-region.webp": {
     "base": "/images/gallery/regions/america-region",
     "width": 825,
     "height": 651,
-    "widths": [
-      480,
-      825
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 825],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/baden-wurttemberg.webp": {
     "base": "/images/gallery/regions/baden-wurttemberg",
     "width": 1168,
     "height": 362,
-    "widths": [
-      480,
-      960,
-      1168
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1168],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/bahrain-1.webp": {
     "base": "/images/gallery/regions/bahrain-1",
     "width": 637,
     "height": 359,
-    "widths": [
-      480,
-      637
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 637],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/bahrain-2.webp": {
     "base": "/images/gallery/regions/bahrain-2",
     "width": 662,
     "height": 381,
-    "widths": [
-      480,
-      662
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 662],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/bahrain-3.webp": {
     "base": "/images/gallery/regions/bahrain-3",
     "width": 936,
     "height": 526,
-    "widths": [
-      480,
-      936
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 936],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/bahrain-4.webp": {
     "base": "/images/gallery/regions/bahrain-4",
     "width": 929,
     "height": 424,
-    "widths": [
-      480,
-      929
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 929],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/bahrain-5.webp": {
     "base": "/images/gallery/regions/bahrain-5",
     "width": 827,
     "height": 518,
-    "widths": [
-      480,
-      827
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 827],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/belfast-1.webp": {
     "base": "/images/gallery/regions/belfast-1",
     "width": 1248,
     "height": 533,
-    "widths": [
-      480,
-      960,
-      1248
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1248],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/belfast-2.webp": {
     "base": "/images/gallery/regions/belfast-2",
     "width": 1344,
     "height": 555,
-    "widths": [
-      480,
-      960,
-      1344
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1344],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/dubai-1.webp": {
     "base": "/images/gallery/regions/dubai-1",
     "width": 1261,
     "height": 309,
-    "widths": [
-      480,
-      960,
-      1261
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1261],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/dubai-2.webp": {
     "base": "/images/gallery/regions/dubai-2",
     "width": 887,
     "height": 253,
-    "widths": [
-      480,
-      887
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 887],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/dubai-3.webp": {
     "base": "/images/gallery/regions/dubai-3",
     "width": 947,
     "height": 580,
-    "widths": [
-      480,
-      947
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 947],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/dubai-4.webp": {
     "base": "/images/gallery/regions/dubai-4",
     "width": 428,
     "height": 586,
-    "widths": [
-      428
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [428],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/europe-region-1.webp": {
     "base": "/images/gallery/regions/europe-region-1",
     "width": 1084,
     "height": 776,
-    "widths": [
-      480,
-      960,
-      1084
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1084],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/europe-region-2.webp": {
     "base": "/images/gallery/regions/europe-region-2",
     "width": 1050,
     "height": 403,
-    "widths": [
-      480,
-      960,
-      1050
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1050],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/europe-region-3.webp": {
     "base": "/images/gallery/regions/europe-region-3",
     "width": 1273,
     "height": 508,
-    "widths": [
-      480,
-      960,
-      1273
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1273],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/florida-1.webp": {
     "base": "/images/gallery/regions/florida-1",
     "width": 312,
     "height": 191,
-    "widths": [
-      312
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [312],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/florida-2.webp": {
     "base": "/images/gallery/regions/florida-2",
     "width": 995,
     "height": 606,
-    "widths": [
-      480,
-      960,
-      995
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 995],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/german.webp": {
     "base": "/images/gallery/regions/german",
     "width": 1346,
     "height": 619,
-    "widths": [
-      480,
-      960,
-      1346
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1346],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/global-youth.webp": {
     "base": "/images/gallery/regions/global-youth",
     "width": 1175,
     "height": 821,
-    "widths": [
-      480,
-      960,
-      1175
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1175],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/houston.webp": {
     "base": "/images/gallery/regions/houston",
     "width": 1039,
     "height": 882,
-    "widths": [
-      480,
-      960,
-      1039
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1039],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/jeddah-1.webp": {
     "base": "/images/gallery/regions/jeddah-1",
     "width": 1140,
     "height": 525,
-    "widths": [
-      480,
-      960,
-      1140
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1140],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/jeddah-2.webp": {
     "base": "/images/gallery/regions/jeddah-2",
     "width": 1081,
     "height": 506,
-    "widths": [
-      480,
-      960,
-      1081
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1081],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/me-region-1.webp": {
     "base": "/images/gallery/regions/me-region-1",
     "width": 1075,
     "height": 662,
-    "widths": [
-      480,
-      960,
-      1075
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1075],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/me-region-2.webp": {
     "base": "/images/gallery/regions/me-region-2",
     "width": 1239,
     "height": 491,
-    "widths": [
-      480,
-      960,
-      1239
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1239],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/me-region-3.webp": {
     "base": "/images/gallery/regions/me-region-3",
     "width": 1600,
     "height": 494,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/me-region-4.webp": {
     "base": "/images/gallery/regions/me-region-4",
     "width": 1160,
     "height": 446,
-    "widths": [
-      480,
-      960,
-      1160
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1160],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/me-women.webp": {
     "base": "/images/gallery/regions/me-women",
     "width": 1577,
     "height": 705,
-    "widths": [
-      480,
-      960,
-      1577
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1577],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/new-york.webp": {
     "base": "/images/gallery/regions/new-york",
     "width": 925,
     "height": 602,
-    "widths": [
-      480,
-      925
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 925],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/north-texas.webp": {
     "base": "/images/gallery/regions/north-texas",
     "width": 1179,
     "height": 728,
-    "widths": [
-      480,
-      960,
-      1179
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1179],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/philadelphia-wedding-p114.webp": {
     "base": "/images/gallery/regions/philadelphia-wedding-p114",
     "width": 873,
     "height": 1234,
-    "widths": [
-      480,
-      873
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 873],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/philadelphia-wedding-p115.webp": {
     "base": "/images/gallery/regions/philadelphia-wedding-p115",
     "width": 873,
     "height": 1234,
-    "widths": [
-      480,
-      873
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 873],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/philadelphia.webp": {
     "base": "/images/gallery/regions/philadelphia",
     "width": 1498,
     "height": 494,
-    "widths": [
-      480,
-      960,
-      1498
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1498],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/rak-1.webp": {
     "base": "/images/gallery/regions/rak-1",
     "width": 1342,
     "height": 575,
-    "widths": [
-      480,
-      960,
-      1342
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1342],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/rak-2.webp": {
     "base": "/images/gallery/regions/rak-2",
     "width": 1295,
     "height": 509,
-    "widths": [
-      480,
-      960,
-      1295
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1295],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/riyadh-1.webp": {
     "base": "/images/gallery/regions/riyadh-1",
     "width": 1563,
     "height": 669,
-    "widths": [
-      480,
-      960,
-      1563
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1563],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/riyadh-2.webp": {
     "base": "/images/gallery/regions/riyadh-2",
     "width": 1600,
     "height": 469,
-    "widths": [
-      480,
-      960,
-      1600
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 960, 1600],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/sharjah-1.webp": {
     "base": "/images/gallery/regions/sharjah-1",
     "width": 718,
     "height": 1031,
-    "widths": [
-      480,
-      718
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 718],
+    "formats": ["avif", "webp"]
   },
   "assets/x/gallery/regions/sharjah-2.webp": {
     "base": "/images/gallery/regions/sharjah-2",
     "width": 772,
     "height": 385,
-    "widths": [
-      480,
-      772
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 772],
+    "formats": ["avif", "webp"]
   },
   "assets/x/journey/2016-colombo-parliament.webp": {
     "base": "/images/journey/2016-colombo-parliament",
     "width": 480,
     "height": 480,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/x/journey/2018-bonn-town-hall.webp": {
     "base": "/images/journey/2018-bonn-town-hall",
     "width": 480,
     "height": 480,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/x/journey/2022-bahrain-wtc.webp": {
     "base": "/images/journey/2022-bahrain-wtc",
     "width": 480,
     "height": 480,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/x/journey/2024-napier-museum.webp": {
     "base": "/images/journey/2024-napier-museum",
     "width": 480,
     "height": 480,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/x/journey/2026-wyndham-dfw.webp": {
     "base": "/images/journey/2026-wyndham-dfw",
     "width": 480,
     "height": 480,
-    "widths": [
-      240,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [240, 480],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/christopher-varghese-v2.webp": {
     "base": "/images/people/christopher-varghese",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/gregory-medayil-v2.webp": {
     "base": "/images/people/gregory-medayil",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/jero-varghese-v2.webp": {
     "base": "/images/people/jero-varghese",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/jimmy-moyalan-v2.webp": {
     "base": "/images/people/jimmy-lonappan-moyalan",
     "width": 640,
     "height": 861,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/jithin-aravindakshan.webp": {
     "base": "/images/people/jithin-aravindakshan",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/john-mathai-v3.webp": {
     "base": "/images/people/john-mathai",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/johnson-thalachelloor-v2.webp": {
     "base": "/images/people/johnson-thalachelloor",
     "width": 640,
     "height": 858,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/jolly-thadathil-v3.webp": {
     "base": "/images/people/jolly-thadathil",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/krishnakiran-kishan-v2.webp": {
     "base": "/images/people/krishnakiran-kishan",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/lalitha-mathew-v2.webp": {
     "base": "/images/people/lalitha-mathew",
     "width": 640,
     "height": 860,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/pb-boss-v2.webp": {
     "base": "/images/people/p-b-boss",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/rajesh-pillai-v2.webp": {
     "base": "/images/people/rajesh-pillai",
     "width": 640,
     "height": 853,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/salini-binoy.webp": {
     "base": "/images/people/salini-binoy",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/sam-mannikarottu-v2.webp": {
     "base": "/images/people/sam-mannikarottu",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/sasikumar-nair-v2.webp": {
     "base": "/images/people/sasikumar-nair",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/sindhu-harikrishnan-v3.webp": {
     "base": "/images/people/sindhu-harikrishnan",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/leaders/smitha-sony-v2.webp": {
     "base": "/images/people/smitha-sony",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/asha-paul.webp": {
     "base": "/images/people/asha-paul",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/babu-thangalathil-v3.jpg": {
     "base": "/images/people/babu-thangalathil",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/benesh-joseph-v2.webp": {
     "base": "/images/people/benesh-joseph",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/ea-hakkim-v3.jpg": {
     "base": "/images/people/e-a-hakkim",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/ignatius-ambrose-v3.jpg": {
     "base": "/images/people/ignatius-ambrose",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/joel-george-joseph-v3.jpg": {
     "base": "/images/people/joel-george-joseph",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/mohan-ks-v3.jpg": {
     "base": "/images/people/mohan-ks",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/muralidhar-nair-v3.jpg": {
     "base": "/images/people/muralidhar-nair",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/r-k-nair-v2.webp": {
     "base": "/images/people/r-k-nair",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/sajeev-c-nair.webp": {
     "base": "/images/people/sajeev-c-nair",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/shibu-ebrahim-v3.jpg": {
     "base": "/images/people/shibu-ebrahim",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/shine-chandrasenan.webp": {
     "base": "/images/people/shine-chandrasenan",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/opt/members/sibin-abraham-v3.jpg": {
     "base": "/images/people/sibin-abraham",
     "width": 640,
     "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [160, 320, 480, 640],
+    "formats": ["avif", "webp"]
   },
   "assets/x/souvenir-2026-cover.webp": {
     "base": "/images/misc/souvenir-2026-cover",
     "width": 557,
     "height": 786,
-    "widths": [
-      480,
-      557
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
+    "widths": [480, 557],
+    "formats": ["avif", "webp"]
   }
 }

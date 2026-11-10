@@ -25,9 +25,9 @@ const VALUE_ICONS: string[][] = [
 const H2 = "m-0 mb-2 font-display text-[38px] leading-[1.08] font-semibold text-forest";
 const KICKER = "mb-2 text-xs font-semibold tracking-[0.16em] text-gold-muted";
 
-type ObjectivesProps = Pick<AboutContent, "objectives" | "values">;
+type ObjectivesProps = Pick<AboutContent, "objectives" | "values" | "vision">;
 
-export function ObjectivesPage({ objectives, values }: ObjectivesProps) {
+export function ObjectivesPage({ objectives, values, vision }: ObjectivesProps) {
   const t = useTranslations("About");
   const th = useTranslations("Home");
   const tp = useTranslations("AboutPage");
@@ -111,9 +111,11 @@ export function ObjectivesPage({ objectives, values }: ObjectivesProps) {
         aria-labelledby="vision-h"
         className="border-2 border-dashed border-rule bg-[repeating-linear-gradient(135deg,var(--color-cream)_0_14px,var(--color-stripe)_14px_28px)] px-7 py-[34px] text-center"
       >
-        <span className="mb-3 inline-block rounded-full border border-chip-forming-line bg-white px-3 py-1.5 text-[11.5px] leading-none">
-          <NeedData />
-        </span>
+        {vision === null && (
+          <span className="mb-3 inline-block rounded-full border border-chip-forming-line bg-white px-3 py-1.5 text-[11.5px] leading-none">
+            <NeedData />
+          </span>
+        )}
         <h2
           id="vision-h"
           className="m-0 mb-2 font-display text-[34px] leading-[1.1] font-semibold text-gold-pale"
@@ -121,7 +123,7 @@ export function ObjectivesPage({ objectives, values }: ObjectivesProps) {
           {tp("vision")}
         </h2>
         <p className="m-0 mx-auto max-w-[56ch] text-[14.5px] leading-[1.6] text-gold-faint">
-          {t("thisSpaceIsReservedFor")}
+          {vision ? <LocalText text={vision} /> : t("thisSpaceIsReservedFor")}
         </p>
         <p className="m-0 mt-3.5 border border-dashed border-chip-forming-line bg-white px-4 py-3.5 font-serif text-[17px] leading-[1.6] text-body italic">
           {t("interimGuidingPhilosophyFromThe")}

@@ -142,27 +142,30 @@ for (const f of about.founders) {
     );
 }
 
-// Placeholders written in the page components, not in the content files.
-add(
-  "/about/objectives-and-values",
-  "About: Objectives and values",
-  "The Council's approved vision statement.",
-);
-add(
-  "/governance/by-laws-versions",
-  "Governance: By-Laws overview",
-  "The list of By-Laws amendments, with dates and the articles changed.",
-);
-add(
-  "/governance/by-laws-versions",
-  "Governance: By-Laws overview",
-  "A copy of the founding By-Laws, 1995.",
-);
-add(
-  "/governance/by-laws-versions",
-  "Governance: By-Laws overview",
-  "Copies of the earlier amended By-Laws.",
-);
+const aboutPage = read<{ vision: LT | null }>("about.json");
+if (aboutPage.vision === null)
+  add(
+    "/about/objectives-and-values",
+    "About: Objectives and values",
+    "The Council's approved vision statement.",
+  );
+
+const byLaws = read<{
+  byLaws: { amendments: unknown[] | null; archive: Array<{ title: LT; file: string | null }> };
+}>("governance.json").byLaws;
+if (byLaws.amendments === null)
+  add(
+    "/governance/by-laws-versions",
+    "Governance: By-Laws overview",
+    "The list of By-Laws amendments, with dates and the articles changed.",
+  );
+for (const item of byLaws.archive)
+  if (item.file === null)
+    add(
+      "/governance/by-laws-versions",
+      "Governance: By-Laws overview",
+      `${item.title.en}: a copy of this version.`,
+    );
 
 // ---------------------------------------------------------------- Figures and site details
 

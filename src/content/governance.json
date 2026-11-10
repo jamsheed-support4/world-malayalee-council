@@ -475,5 +475,12 @@
       },
       "href": "/governance/by-laws#art-ii-s-iii"
     }
-  ]
+  ],
+  "byLaws": {
+    "amendments": null,
+    "archive": [
+      { "title": { "en": "Founding By-Laws, 1995", "ml": "സ്ഥാപക ബൈലോ, 1995" }, "file": null },
+      { "title": { "en": "Earlier amended versions", "ml": "മുൻ ഭേദഗതി പതിപ്പുകൾ" }, "file": null }
+    ]
+  }
 }

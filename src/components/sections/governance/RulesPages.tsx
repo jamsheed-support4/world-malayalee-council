@@ -50,14 +50,18 @@ export function ElectionsPage({ steps, electionRules }: ElectionsProps) {
 
 // ---------------------------------------------------------------- By-Laws overview
 
-type ByLawsVersionsProps = { articles: number; pdf: string };
+type ByLawsVersionsProps = {
+  articles: number;
+  pdf: string;
+  byLaws: GovernanceContent["byLaws"];
+};
 
 const PANEL = "flex min-w-0 flex-col p-6";
 const KICKER = "mb-1.5 text-[11px] font-bold tracking-[0.1em] text-moss";
 const H2 = "m-0 mb-4 font-display text-[26px] leading-[1.15] font-semibold text-forest";
 const ROW = "flex justify-between gap-2.5 border-b border-rule-faint py-2.5";
 
-export function ByLawsVersionsPage({ articles, pdf }: ByLawsVersionsProps) {
+export function ByLawsVersionsPage({ articles, pdf, byLaws }: ByLawsVersionsProps) {
   const t = useTranslations("Governance");
   const tg = useTranslations("GovernancePage");
   const tc = useTranslations("Common");
@@ -91,9 +95,24 @@ export function ByLawsVersionsPage({ articles, pdf }: ByLawsVersionsProps) {
       <Card as="section" top={4} className={PANEL}>
         <Kicker className={KICKER}>{tg("changes")}</Kicker>
         <h2 className={H2}>{tg("amendments")}</h2>
-        <p className="m-0 mb-3 border border-dashed border-rule bg-note-bg px-3.5 py-3 text-sm leading-normal font-medium">
-          <NeedData />
-        </p>
+        {byLaws.amendments === null ? (
+          <p className="m-0 mb-3 border border-dashed border-rule bg-note-bg px-3.5 py-3 text-sm leading-normal font-medium">
+            <NeedData />
+          </p>
+        ) : (
+          <ul className="m-0 mb-3 list-none p-0">
+            {byLaws.amendments.map((a) => (
+              <li key={`${a.date.en} ${a.articles.en}`} className={ROW}>
+                <span className="text-sm leading-[1.3]">
+                  <span className="block font-semibold">
+                    <LocalText text={a.date} />, <LocalText text={a.articles} />
+                  </span>
+                  <LocalText text={a.text} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
         <p className="m-0 text-sm leading-[1.6] text-muted">{t("byLawsMayBeAltered")}</p>
         <SourceLine className="mt-auto pt-3" href="/governance/by-laws#art-xviii">
           {t("byLawsArticleXviii")}
@@ -103,20 +122,16 @@ export function ByLawsVersionsPage({ articles, pdf }: ByLawsVersionsProps) {
         <Kicker className={KICKER}>{tg("archive")}</Kicker>
         <h2 className={H2}>{t("archivedVersions")}</h2>
         <ul className="m-0 list-none p-0">
-          <li className={ROW}>
-            <span className="text-sm leading-[1.3] font-semibold">{t("foundingByLaws1995")}</span>
-            <span className="text-[13px] leading-[1.3] font-medium italic">
-              <NeedData />
-            </span>
-          </li>
-          <li className={ROW}>
-            <span className="text-sm leading-[1.3] font-semibold">
-              {t("earlierAmendedVersions")}
-            </span>
-            <span className="text-[13px] leading-[1.3] font-medium italic">
-              <NeedData />
-            </span>
-          </li>
+          {byLaws.archive.map((item) => (
+            <li key={item.title.en} className={ROW}>
+              <span className="text-sm leading-[1.3] font-semibold">
+                <LocalText text={item.title} />
+              </span>
+              <span className="text-[13px] leading-[1.3] font-medium italic">
+                {item.file ? <a href={item.file}>{tc("downloadPdf")}</a> : <NeedData />}
+              </span>
+            </li>
+          ))}
         </ul>
         <p className="m-0 mt-auto pt-3 text-[13px] leading-[1.55] text-muted">
           {t("archivedVersionsAreKeptFor")}
