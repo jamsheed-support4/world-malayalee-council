@@ -37,7 +37,9 @@
     "findTitle": "Find your community",
     "findDescription": "Find the province nearest to you by country, city or province, or learn how to start one.",
     "forumsTitle": "Forums",
-    "forumsDescription": "Where members come together around a shared purpose, women, youth, health, education, culture and returning Keralites."
+    "forumsDescription": "Where members come together around a shared purpose, women, youth, health, education, culture and returning Keralites.",
+    "provincesTitle": "All provinces",
+    "provincesDescription": "Every WMC province, by Regional Council. Choose one to see its committee, units and activities."
   },
   "NotFound": {
     "kicker": "Page not found",
@@ -221,7 +223,9 @@
     "otherRegionProvinces": "Other {region} provinces",
     "noPickerMatch": "No province matches “{query}”. Try a country or city, or <link>find your community</link>.",
     "previousTermLine": "Previous term 2024–26: {list}.",
-    "fullCommitteeSourceElected": "Source: 2026–28 committee as supplied by the Global Secretariat (elected {date})."
+    "fullCommitteeSourceElected": "Source: 2026–28 committee as supplied by the Global Secretariat (elected {date}).",
+    "pickerHelp": "Hover a region to browse its provinces, or search by name",
+    "allProvincesLede": "{provinces} provinces across {regions} Regional Councils. Choose one to see its committee, units and activities."
   },
   "ForumsPage": {
     "membershipOpen": "Forum membership is open to WMC members of any province.",

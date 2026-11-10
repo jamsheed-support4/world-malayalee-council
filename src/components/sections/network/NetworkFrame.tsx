@@ -1,10 +1,12 @@
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
-import { Container } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import { KasavuRule } from "../shared/PageHero";
 import { Kicker } from "../shared/Text";
+
+/** The reference's page width for these pages: 1240px, 32px gutters (18px on phones). */
+const WRAP = "mx-auto w-full max-w-[1240px] px-8 max-[620px]:px-[18px]";
 
 export type NetworkTab = "directory" | "region" | "province" | "find";
 
@@ -12,7 +14,7 @@ const TABS: Array<{ key: NetworkTab; href: string; label: string }> = [
   { key: "directory", href: "/global-network", label: "Nav.directory" },
   // The reference's default region page is America.
   { key: "region", href: "/global-network/america", label: "Shell.regions" },
-  { key: "province", href: "/global-network#provinces", label: "Shell.provinces" },
+  { key: "province", href: "/global-network/provinces", label: "Shell.provinces" },
   { key: "find", href: "/find", label: "GlobalNetwork.findAndSearch" },
 ];
 
@@ -55,7 +57,7 @@ export function NetworkFrame({
             {watermark}
           </span>
         </div>
-        <Container className="relative pt-[50px] pb-[38px]">
+        <div className={`${WRAP} relative pt-[50px] pb-[38px]`}>
           <Kicker className="mb-3 text-xs font-semibold tracking-[0.2em] text-gold-light">
             {eyebrow ?? t("Common.globalNetwork")}
           </Kicker>
@@ -91,10 +93,10 @@ export function NetworkFrame({
           <div className="m-0 max-w-[64ch] font-serif text-lg leading-[1.6] text-foot-mail">
             {lede}
           </div>
-        </Container>
+        </div>
         <KasavuRule />
       </section>
-      <Container className="pt-[34px] pb-16">{children}</Container>
+      <div className={`${WRAP} pt-[34px] pb-16`}>{children}</div>
     </div>
   );
 }

@@ -12,8 +12,8 @@
 # Global Network (Kerala Council has no page of its own: it is a box on the India page)
 /global-network/directory                                   /global-network                             301
 /ml/global-network/directory                                /ml/global-network                          301
-/global-network/province                                    /global-network                             301
-/ml/global-network/province                                 /ml/global-network                          301
+/global-network/province                                    /global-network/provinces                   301
+/ml/global-network/province                                 /ml/global-network/provinces                301
 /global-network/india/kerala-council                        /global-network/india#kerala-council        301
 /ml/global-network/india/kerala-council                     /ml/global-network/india#kerala-council     301
 

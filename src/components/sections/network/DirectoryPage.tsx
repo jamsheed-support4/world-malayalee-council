@@ -135,10 +135,6 @@ export function DirectoryPage({ regions, provinces, stats, helpdesk }: Directory
     </div>
   );
 
-  const withProvinces = regions
-    .map((r) => ({ region: r, items: provinces.filter((p) => p.regionSlug === r.slug) }))
-    .filter((r) => r.items.length);
-
   return (
     <>
       <ul className="m-0 mb-2 grid list-none grid-cols-2 gap-2.5 p-0 min-[901px]:grid-cols-4">
@@ -167,58 +163,6 @@ export function DirectoryPage({ regions, provinces, stats, helpdesk }: Directory
           { id: "target", label: tg("expansionTarget"), content: target },
         ]}
       />
-
-      <section id="provinces" aria-labelledby="provinces-h" className="mt-12 scroll-mt-24">
-        <h2
-          id="provinces-h"
-          className="m-0 font-display text-[34px] leading-[1.1] font-semibold text-forest"
-        >
-          {t("chooseProvince")}{" "}
-          <span className="font-sans text-sm leading-none font-semibold text-gold-text">
-            {t("provincesInRegions", {
-              provinces: provinces.length,
-              regions: withProvinces.length,
-            })}
-          </span>
-        </h2>
-        <p className="m-0 mt-2 mb-5 text-[14.5px] leading-normal text-muted">
-          {t("selectProvince")}
-        </p>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(220px,100%),1fr))] gap-4">
-          {withProvinces.map(({ region, items }) => (
-            <div key={region.slug} className="min-w-0 border border-gold-border bg-white">
-              <p className="m-0 flex items-center justify-between gap-2 border-b border-rule-soft px-3 py-2.5 text-[11px] leading-none font-bold tracking-[0.16em] text-gold-text uppercase">
-                <span>
-                  <LocalText text={region.name} /> · {t("provinceCount", { count: items.length })}
-                </span>
-                <Link
-                  href={`/global-network/${region.slug}`}
-                  className="tracking-normal normal-case text-action hover:text-gold-text"
-                >
-                  {t("regionLink")}
-                </Link>
-              </p>
-              <ul className="m-0 list-none p-1">
-                {items.map((p) => (
-                  <li key={p.slug}>
-                    <Link
-                      href={`/global-network/${p.regionSlug}/${p.slug}`}
-                      className="block rounded-md px-3 py-2 no-underline hover:bg-note-bg"
-                    >
-                      <span className="block text-[14.5px] leading-[1.3] font-semibold text-ink">
-                        <LocalText text={p.short} />
-                      </span>
-                      <span className="block text-[12.5px] leading-[1.3] text-desc">
-                        <LocalText text={p.country} />
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
     </>
   );
 }

@@ -3,7 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { LocalText } from "@/components/ui";
 import { NetworkFrame } from "@/components/sections/network/NetworkFrame";
-import { ProvincePicker, type PickerRegion } from "@/components/sections/network/ProvincePicker";
+import { pickerRegions } from "@/components/sections/network/picker";
+import { ProvincePicker } from "@/components/sections/network/ProvincePicker";
 import { ProvincePage } from "@/components/sections/network/ProvincePage";
 import {
   getCurrentTerm,
@@ -83,24 +84,7 @@ export default async function Page({ params }: Props) {
   const presidentRole = current?.entries.find((e) => /^president$/i.test(e.position.en.trim()));
   const president = presidentRole?.personId ? await getPerson(presidentRole.personId) : null;
 
-  // The hero picker: regions that have provinces, in the reference's order.
-  const picker: PickerRegion[] = regions
-    .map((r) => ({
-      key: r.slug,
-      name: r.name,
-      href: `/global-network/${r.slug}`,
-      provinces: provinces
-        .filter((p) => p.regionSlug === r.slug)
-        .map((p) => ({
-          slug: p.slug,
-          href: `/global-network/${r.slug}/${p.slug}`,
-          short: p.short,
-          country: p.country,
-          kerala: p.councilId === "kerala-council",
-          search: [p.short.en, p.country.en, r.name.en, ...p.aliases].join(" ").toLowerCase(),
-        })),
-    }))
-    .filter((r) => r.provinces.length);
+  const picker = pickerRegions(regions, provinces);
 
   return (
     <NetworkFrame

@@ -1,9 +1,16 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+} from "react";
 import { LocalText } from "@/components/ui";
-import { Link, useRouter } from "@/i18n/navigation";
+import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import { pickText } from "@/lib/localized";
 import type { LocalizedText } from "@/lib/schemas/index.ts";
@@ -40,18 +47,17 @@ export function ProvincePicker({
   current,
 }: {
   regions: PickerRegion[];
-  /** The province this page shows ("North Texas Province"). */
-  current: LocalizedText;
+  /** The province this page shows ("North Texas Province"); absent on the All provinces page. */
+  current?: LocalizedText;
 }) {
   const t = useTranslations("NetworkPage");
   const tg = useTranslations("GlobalNetwork");
   const th = useTranslations("GovernancePage");
   const locale = useLocale();
-  const router = useRouter();
   const id = useId();
   const panelId = `${id}-panel`;
   const rootRef = useRef<HTMLDivElement>(null);
-  const chipRefs = useRef(new Map<string, HTMLButtonElement>());
+  const chipRefs = useRef(new Map<string, HTMLElement>());
   const inputRef = useRef<HTMLInputElement>(null);
   /** Set on pointer down, so a click's focus doesn't also open the panel (keyboard focus does). */
   const pointing = useRef(false);
@@ -142,37 +148,30 @@ export function ProvincePicker({
         >
           {chips.map((c) => {
             const on = open === c.key;
-            return (
-              <button
-                key={c.key}
-                ref={(el) => {
-                  if (el) chipRefs.current.set(c.key, el);
-                  else chipRefs.current.delete(c.key);
-                }}
-                type="button"
-                aria-expanded={on}
-                aria-controls={on ? panelId : undefined}
-                onPointerEnter={(e) => {
-                  if (e.pointerType === "mouse") setOpen(c.key);
-                }}
-                onPointerDown={() => {
-                  pointing.current = true;
-                }}
-                onFocus={() => {
-                  if (!pointing.current) setOpen(c.key);
-                  pointing.current = false;
-                }}
-                onClick={() => {
-                  if (c.key === "all") {
-                    setOpen("");
-                    router.push("/global-network#provinces");
-                  } else setOpen(on ? "" : c.key);
-                }}
-                className={cx(
-                  "flex flex-none cursor-pointer items-center gap-[7px] rounded-full border px-3.5 py-2 text-[13px] leading-none font-semibold whitespace-nowrap text-white",
-                  on ? "border-kasavu bg-white/14" : "border-chip-line bg-transparent",
-                )}
-              >
+            const props = {
+              ref: (el: HTMLElement | null) => {
+                if (el) chipRefs.current.set(c.key, el);
+                else chipRefs.current.delete(c.key);
+              },
+              "aria-expanded": on,
+              "aria-controls": on ? panelId : undefined,
+              onPointerEnter: (e: ReactPointerEvent<HTMLElement>) => {
+                if (e.pointerType === "mouse") setOpen(c.key);
+              },
+              onPointerDown: () => {
+                pointing.current = true;
+              },
+              onFocus: () => {
+                if (!pointing.current) setOpen(c.key);
+                pointing.current = false;
+              },
+              className: cx(
+                "flex flex-none cursor-pointer items-center gap-[7px] rounded-full border px-3.5 py-2 text-[13px] leading-none font-semibold whitespace-nowrap text-white no-underline hover:text-white",
+                on ? "border-kasavu bg-white/14" : "border-chip-line bg-transparent",
+              ),
+            };
+            const content = (
+              <>
                 {c.label} <span className="font-medium text-chip-count">{c.count}</span>
                 <svg
                   aria-hidden="true"
@@ -187,6 +186,21 @@ export function ProvincePicker({
                     strokeLinecap="round"
                   />
                 </svg>
+              </>
+            );
+            // "All" is a link to the All provinces page; hover or keyboard focus opens its list.
+            return c.key === "all" ? (
+              <Link
+                key={c.key}
+                href="/global-network/provinces"
+                {...props}
+                onClick={() => setOpen("")}
+              >
+                {content}
+              </Link>
+            ) : (
+              <button key={c.key} type="button" {...props} onClick={() => setOpen(on ? "" : c.key)}>
+                {content}
               </button>
             );
           })}
@@ -335,13 +349,19 @@ export function ProvincePicker({
         </label>
       </div>
       <p className="m-0 mt-2.5 text-[13px] leading-[1.4] text-hero-help">
-        {t("viewing", { name: pickText(current, locale) })} ·{" "}
-        <Link
-          href="/global-network#provinces"
-          className="font-semibold text-gold-light underline hover:text-white"
-        >
-          {t("allProvinces")}
-        </Link>
+        {current ? (
+          <>
+            {t("viewing", { name: pickText(current, locale) })} ·{" "}
+            <Link
+              href="/global-network/provinces"
+              className="font-semibold text-gold-light underline hover:text-white"
+            >
+              {t("allProvinces")}
+            </Link>
+          </>
+        ) : (
+          t("pickerHelp")
+        )}
       </p>
     </div>
   );

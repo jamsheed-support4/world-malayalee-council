@@ -170,6 +170,21 @@ const PAGES: PagePair[] = [
     site: "/global-network/europe",
     lang: "en",
   },
+  // All provinces: the reference opens North Texas, so click "All" to get its list view.
+  {
+    name: "net-provinces",
+    reference: "/WMC Global Network.dc.html#net-province",
+    site: "/global-network/provinces",
+    lang: "en",
+    prepareReference: async (page) => {
+      await page
+        .getByRole("button", { name: startsWith("All") })
+        .first()
+        .click();
+      await page.mouse.move(0, 0);
+      await page.waitForTimeout(500);
+    },
+  },
   // Province pages: the reference opens North Texas by default; others are chosen in its picker.
   {
     name: "provinces-north-texas",
