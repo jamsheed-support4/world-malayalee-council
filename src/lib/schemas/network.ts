@@ -51,6 +51,8 @@ export const Province = z
     /** Search terms (cities, districts) used by the finder; the first five are shown as the area. */
     aliases: z.array(SafeText),
     activities: z.array(Activity),
+    /** Named Provincial Units (Kerala Council provinces); the units count is computed from these. */
+    units: z.array(SafeText),
     /** Formed in March–May 2026: its first committee is its current one. */
     formedIn2026: z.boolean(),
     /** Date the 2026–28 committee was elected, when the reference gives it. */

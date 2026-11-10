@@ -604,6 +604,27 @@ const indiaElected = gnScript.match(
 )?.[1];
 if (!keralaUnits || !indiaElected) throw new Error("India region text not found");
 
+// Kerala Council Provincial Units, listed by province in the India region text
+// ("South Kerala (6): Thiruvananthapuram, …."). The units count is computed from these
+// records (project decision, 10 November 2026), not taken from a fixed figure.
+const KERALA_UNITS = new Map<string, string[]>();
+for (const m of keralaUnits.matchAll(/([A-Z][A-Za-z ]*?Kerala) \((\d+)\): ([^.]+)\./g)) {
+  const units = m[3]!.split(/,\s*/).map((u) => u.trim());
+  if (units.length !== Number(m[2]))
+    throw new Error(`${m[1]}: ${m[2]} units listed as ${units.length}`);
+  KERALA_UNITS.set(m[1]!, units);
+}
+const keralaUnitCount = [...KERALA_UNITS.values()].reduce((n, u) => n + u.length, 0);
+const statedUnits = /(\d+) named units/.exec(keralaUnits)?.[1];
+if (KERALA_UNITS.size !== 4 || Number(statedUnits) !== keralaUnitCount)
+  throw new Error(`Kerala units: text says ${statedUnits}, records give ${keralaUnitCount}`);
+/** "20 named units" → "{unitsInKerala} named units": the page fills in the computed count. */
+const unitsToken = (text: string, where: string) => {
+  const out = text.replace(`${keralaUnitCount} named units`, "{unitsInKerala} named units");
+  note("figure computed from the unit records", where, text, out);
+  return out;
+};
+
 const activities = (acts: string[][] | undefined, where: string) =>
   (acts ?? []).map((a, i) => ({
     text: localized(a[0]!, `${where} activity ${i + 1}`),
@@ -627,7 +648,7 @@ const regions: Region[] = NET.regions.map((r) => {
     intro: rg ? localized(rg[2], where) : null,
     countries: (TERR[r.name] ?? []).map((c) => localized(c, where)),
     mapPosition: { x: xy[0], y: xy[1] },
-    councils: slug === "india" ? localized(keralaUnits, where) : null,
+    councils: slug === "india" ? { en: unitsToken(keralaUnits, `${where} councils`) } : null,
     committeeElected: slug === "india" ? localized(indiaElected, where) : null,
     activities: activities(REGION_UNIT[r.name] ? UNITS[REGION_UNIT[r.name]!]?.acts : [], where),
   };
@@ -759,6 +780,10 @@ const abuDhabiElected = gnScript.match(
 )?.[1];
 if (!abuDhabiElected) throw new Error("Abu Dhabi election date not found");
 
+for (const name of KERALA_UNITS.keys())
+  if (!NET.provinces.some((p) => p.short === name))
+    throw new Error(`Kerala units: no province "${name}"`);
+
 const provinces: Province[] = NET.provinces.map((p) => {
   const slug = slugify(p.short);
   const rSlug = regionSlug(p.region);
@@ -832,6 +857,7 @@ const provinces: Province[] = NET.provinces.map((p) => {
       .map((a) => a.trim())
       .filter(Boolean),
     activities: activities(p.acts, where),
+    units: KERALA_UNITS.get(p.short) ?? [],
     formedIn2026: isNew,
     electedOn:
       full && p.short === "Abu Dhabi" ? `2026-02-${abuDhabiElected.padStart(2, "0")}` : null,
@@ -1013,6 +1039,7 @@ const about = AboutContent.parse(
   extractAbout(
     organisation.people,
     records.conferences.map((c) => c.year),
+    keralaUnitCount,
   ),
 );
 const governance = GovernanceContent.parse(extractGovernance());

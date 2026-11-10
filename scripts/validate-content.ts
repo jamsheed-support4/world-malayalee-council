@@ -8,7 +8,7 @@ import {
   ImageManifest,
   SiteContact,
   SiteContent,
-  Stats,
+  StoredStats,
 } from "../src/lib/schemas/index.ts";
 
 const SRC = join(import.meta.dirname, "..", "src");
@@ -54,14 +54,13 @@ if (!site.success) {
   for (const i of site.error.issues) problems.push(`content ${i.path.join(".")}: ${i.message}`);
 }
 
-const stats = Stats.safeParse(read("content", "stats.json"));
+const stats = StoredStats.safeParse(read("content", "stats.json"));
 if (!stats.success)
   for (const i of stats.error.issues) problems.push(`stats ${i.path.join(".")}: ${i.message}`);
 
 const siteContact = SiteContact.safeParse(read("content", "site.json"));
 if (!siteContact.success)
-  for (const i of siteContact.error.issues)
-    problems.push(`site ${i.path.join(".")}: ${i.message}`);
+  for (const i of siteContact.error.issues) problems.push(`site ${i.path.join(".")}: ${i.message}`);
 
 const home = HomeContent.safeParse(read("content", "home.json"));
 if (!home.success)

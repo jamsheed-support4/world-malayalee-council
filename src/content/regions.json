@@ -288,7 +288,7 @@
     ],
     "mapPosition": { "x": 70.9, "y": 43.2 },
     "councils": {
-      "en": "Kerala Council: four provinces and 20 named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode."
+      "en": "Kerala Council: four provinces and {unitsInKerala} named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode."
     },
     "committeeElected": {
       "en": "Elected at the India Region Biennial Conference, Mercy Hotel, Kochi, 14 May 2026."

@@ -14,7 +14,8 @@
     "extract": "node scripts/extract-content.ts",
     "validate": "node scripts/validate-content.ts",
     "screenshots": "node scripts/screenshots.ts",
-    "images": "node scripts/optimize-images.ts"
+    "images": "node scripts/optimize-images.ts",
+    "need-data": "node scripts/need-data.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.3",

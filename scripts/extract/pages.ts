@@ -13,7 +13,7 @@ import type {
   Person,
   RoleDuty,
   StatKey,
-  Stats,
+  StoredStats,
 } from "../../src/lib/schemas/index.ts";
 import { type LegacyData, resolveLegacyHash } from "../../src/lib/legacy-hash-map.ts";
 import { cleanText, dictionaryLookup, knownOrNull, localized, note } from "./clean.ts";
@@ -29,7 +29,7 @@ const UV = "Need data from WMC";
 
 const STATS = JSON.parse(
   readFileSync(join(import.meta.dirname, "..", "..", "src", "content", "stats.json"), "utf8"),
-) as Stats;
+) as StoredStats;
 
 /** Hashes on these pages that are not old page links: where they point on the new site. */
 const PAGE_ANCHORS: Record<string, string> = {
@@ -113,10 +113,20 @@ const ABOUT_PATHS: Record<string, string> = {
   identity: "/about/who-we-are",
 };
 
+/**
+ * Founder names that match a person record but may be a different person (decided
+ * 10 November 2026): shown as plain text until WMC confirms (docs/follow-ups.md item 17).
+ */
+const NOT_LINKED = new Set(["Joseph Mathew", "Antony Thevarpadam"]);
+
 /** Words the About page uses for a figure ("Six" Regional Councils). */
 const NUMBER_WORDS: Record<string, string> = { "6": "Six" };
 
-export function extractAbout(people: Person[], conferenceYears: number[]): AboutContent {
+export function extractAbout(
+  people: Person[],
+  conferenceYears: number[],
+  keralaUnitCount: number,
+): AboutContent {
   const scope = { BL, SV, UV, icon: () => null };
   const lit = <T>(marker: string) => pageLiteral<T>(AB, marker, scope);
   const byName = new Map(people.map((p) => [p.name, p.id]));
@@ -159,8 +169,11 @@ export function extractAbout(people: Person[], conferenceYears: number[]): About
     const provinces = STATS.provinces.value;
     if (!provinces) throw new Error("stats.json: provinces has no value");
     // The provinces figure comes from stats.json.
-    const tokened = t.replace(`${provinces} provinces`, "{provinces} provinces");
-    if (tokened !== t) note("figure from stats.json", where, t, tokened);
+    // Kerala units: computed from the unit records (provinces.json `units`).
+    const tokened = t
+      .replace(`${provinces} provinces`, "{provinces} provinces")
+      .replace(`${keralaUnitCount} named units`, "{unitsInKerala} named units");
+    if (tokened !== t) note("figure from stats.json or computed", where, t, tokened);
     return { en: tokened };
   });
   const whoWeAre = {
@@ -178,7 +191,7 @@ export function extractAbout(people: Person[], conferenceYears: number[]): About
 
   const first = Math.min(...conferenceYears);
   const last = Math.max(...conferenceYears);
-  const FACT_STAT: Record<string, { stat: StatKey; format: GlanceFact["format"] }> = {
+  const FACT_STAT: Record<string, { stat: keyof StoredStats; format: GlanceFact["format"] }> = {
     Founded: { stat: "founded", format: null },
     "Regional Councils": { stat: "regionalCouncils", format: "words" },
     "Global conferences": { stat: "globalConferences", format: "withYears" },
@@ -229,7 +242,12 @@ export function extractAbout(people: Person[], conferenceYears: number[]): About
       known === null
         ? null
         : known.split(/,\s*/).map((name) => {
-            const personId = byName.get(name) ?? null;
+            const match = byName.get(name) ?? null;
+            if (match && NOT_LINKED.has(name)) {
+              note("founder not linked (same person not confirmed)", where, name, "plain text");
+              return { name, personId: null };
+            }
+            const personId = match;
             if (personId) note("founder linked to person", where, name, personId);
             return { name, personId };
           });

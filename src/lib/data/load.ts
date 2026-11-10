@@ -39,6 +39,7 @@ import {
   SiteContact,
   SiteContent,
   Stats,
+  StoredStats,
 } from "@/lib/schemas/index.ts";
 
 const site = SiteContent.parse({
@@ -61,7 +62,15 @@ export const organisation = site.organisation;
 export const records = site.records;
 export const resources = site.resources;
 
-export const statistics: Stats = Stats.parse(stats);
+/** Named Provincial Units of the Kerala Council provinces: the "Units in Kerala" figure. */
+const keralaUnits = organisation.provinces
+  .filter((p) => p.councilId === "kerala-council")
+  .reduce((n, p) => n + p.units.length, 0);
+
+export const statistics: Stats = {
+  ...StoredStats.parse(stats),
+  unitsInKerala: { value: String(keralaUnits), source: null },
+};
 
 export const contact: SiteContact = SiteContact.parse(siteContact);
 

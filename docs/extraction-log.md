@@ -222,6 +222,15 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | gallery tvm2024 p047_Biennial_08 | page 047 |  |
 | gallery tvm2024 p047_Biennial_02 | page 047 |  |
 
+## figure computed from the unit records (4)
+
+| Where | Before | After |
+|---|---|---|
+| region india councils | Kerala Council: four provinces and 20 named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode. | Kerala Council: four provinces and {unitsInKerala} named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode. |
+| home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" | 9 provinces · Kerala Council: 4 provinces, 15+ units | 9 provinces · Kerala Council: 4 provinces, {unitsInKerala} units |
+| home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" (ml) | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, 15+ യൂണിറ്റുകൾ | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |
+| wmc-ml-dict.js "Kerala Council: four Kerala provinces and 15+ units." | Kerala Council: four Kerala provinces and 15+ units. | Kerala Council: four Kerala provinces and {unitsInKerala} units. |
+
 ## name in text: 2026–28 spelling (11)
 
 | Where | Before | After |
@@ -406,13 +415,14 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | home map headquarters | Headquarters at New Jersey (31.2%, 31.26%) | Headquarters at Carrollton, Texas (24.8%, 35.9%); New Jersey shown as "Founded 1995" |
 
-## figure from stats.json (1)
+## figure from stats.json or computed (2)
 
 | Where | Before | After |
 |---|---|---|
 | about who we are organised 3 | Provincial Councils: 46 provinces worldwide | Provincial Councils: {provinces} provinces worldwide |
+| about who we are organised 4 | The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and 20 named units across Kerala | The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and {unitsInKerala} named units across Kerala |
 
-## founder linked to person (8)
+## founder linked to person (6)
 
 | Where | Before | After |
 |---|---|---|
@@ -421,9 +431,14 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | about founder First Global Vice President – Administration | Andrew Pappachen | andrew-pappachen |
 | about founder Germany Province pioneers | Thomas Arambankudy | thomas-arambankudy |
 | about founder Germany Province pioneers | Jolly Thadathil | jolly-thadathil |
-| about founder Germany Province pioneers | Joseph Mathew | joseph-mathew |
-| about founder Germany Province pioneers | Antony Thevarpadam | antony-thevarpadam |
 | about founder Germany Province pioneers | Mercy Thadathil | mercy-thadathil |
+
+## founder not linked (same person not confirmed) (2)
+
+| Where | Before | After |
+|---|---|---|
+| about founder Germany Province pioneers | Joseph Mathew | plain text |
+| about founder Germany Province pioneers | Antony Thevarpadam | plain text |
 
 ## status note removed (4)
 

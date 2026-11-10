@@ -115,7 +115,13 @@ export function StoryPage({ story, stats, years }: StoryProps) {
           <ul className="m-0 mb-1.5 list-disc pl-[18px] font-serif text-[15px] leading-[1.7] text-body">
             {w.organised.map((item, i) => (
               <li key={i}>
-                <TokenText text={item} values={{ provinces: stats.provinces.value }} />
+                <TokenText
+                  text={item}
+                  values={{
+                    provinces: stats.provinces.value,
+                    unitsInKerala: stats.unitsInKerala.value,
+                  }}
+                />
               </li>
             ))}
           </ul>

@@ -159,7 +159,7 @@
         },
         { "en": "Provincial Councils: {provinces} provinces worldwide" },
         {
-          "en": "The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and 20 named units across Kerala"
+          "en": "The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and {unitsInKerala} named units across Kerala"
         }
       ],
       "forumsTitle": { "en": "Forums and partners" },
@@ -419,11 +419,11 @@
         { "name": "Thomas Kannenkeril", "personId": null },
         { "name": "Thomas Arambankudy", "personId": "thomas-arambankudy" },
         { "name": "Jolly Thadathil", "personId": "jolly-thadathil" },
-        { "name": "Joseph Mathew", "personId": "joseph-mathew" },
+        { "name": "Joseph Mathew", "personId": null },
         { "name": "Rajan Maymadam", "personId": null },
         { "name": "Soman Mullassery", "personId": null },
         { "name": "Jose Puthussery", "personId": null },
-        { "name": "Antony Thevarpadam", "personId": "antony-thevarpadam" },
+        { "name": "Antony Thevarpadam", "personId": null },
         { "name": "George Choorapoykayil", "personId": null },
         { "name": "Mercy Thadathil", "personId": "mercy-thadathil" }
       ],

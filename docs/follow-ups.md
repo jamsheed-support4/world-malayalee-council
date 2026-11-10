@@ -162,17 +162,18 @@ Added 9 November 2026. Status: **check with WMC / do with later pages.**
 
 Added 9 November 2026. Status: **check with WMC / do with later pages.**
 
-- **"20 named units across Kerala"** (About, Our story, "Who we are" card) is kept as the reference displays it, but `stats.json` `unitsInKerala` (shown on the home page and Global Network) is "15+". Ask WMC which figure is right; then move this one to `stats.json` too.
-- **Malayalam running text transliterates names**: the reference's Malayalam for the story timeline (for example the Germany pioneers sentence) writes the names in Malayalam script. It is used as the reference shows it; names in name fields stay English. Ask WMC whether running text should keep names in English.
 - **Links to pages not built yet**: "Share a record", the enquiry-form links (Current leadership, Election Commission) go to `/contact?topic=general`; the Alongside the Council "Forums" card goes to `/#forums`, and "See the full timeline" / "See all 15 Global Conferences" / "See the conference in the timeline" go to `/#journey`, as in the reference. Switch to `/forums` and `/history/conferences` once those pages exist if WMC prefers.
 - **By-Laws PDF** (2 MB) ships with the site at `/files/WMC-By-Laws.pdf` (`LOCAL_FILES` in `src/lib/config/files.ts`, copied by `pnpm images`).
 - **Path redirects**: `public/_redirects` now has the About and Governance rows from route-map §3 (`/about`, `/governance`, `/history/office-bearers`, the two old-site URLs). Add the other rows with their pages.
 - **Sitemap and robots** are not generated yet (CLAUDE.md quality bar). Add them once more sections exist.
-- **Founders roll links**: names that match a person exactly are linked to `people.json` (K.P.P. Nambiar, Andrew Pappachen, Dr. T.N. Seshan IAS, Thomas Arambankudy, Jolly Thadathil, Joseph Mathew, Antony Thevarpadam, Mercy Thadathil). The link is data only; nothing on the page changes. Confirm the two Germany pioneers "Joseph Mathew" and "Antony Thevarpadam" are the same people as the province committee members of those names.
+- **Founders roll links (question for WMC):** names that match a person exactly are linked to `people.json` (K.P.P. Nambiar, Andrew Pappachen, Dr. T.N. Seshan IAS, Thomas Arambankudy, Jolly Thadathil, Mercy Thadathil). The Germany pioneers "Joseph Mathew" and "Antony Thevarpadam" are shown as plain text, not linked (decided 10 November 2026; `NOT_LINKED` in `scripts/extract/pages.ts`). Ask WMC: "Are the Germany pioneers Joseph Mathew and Antony Thevarpadam the same people as the German Province Vice Chairman Joseph Mathew and the Frankfurt Province executive member Antony Thevarpadam?" If yes, remove them from `NOT_LINKED` and run `pnpm extract`.
 
 ---
 
 ## Done
+
+- **Kerala units figure** (10 November 2026, follow-up 17): computed from the unit records (20). The India region text's named units are stored as `units` on the four Kerala provinces; the data layer counts them for "Units in Kerala" (home) and the About "Who we are" card, replacing "15+". `unitsInKerala` is no longer in `stats.json`. The Global Network messages that said "15+ units" now take `{unitsInKerala}`. Logged in `docs/extraction-log.md`.
+- **Names in Malayalam prose** (10 November 2026, follow-up 17): Malayalam-script names inside Malayalam sentences are allowed; names on cards, lists and labels stay English. Added to CLAUDE.md.
 
 - **Route map and inventory updated to the batch 2 data** (9 November 2026): 25 news items with the old n1 … n15 hash mapping (route-map table F, inventory §3); 15 event pages (route-map table I); 7 project detail pages including `global-womens-forum-aid` (route-map table E).
 - **Dr. P.B. Boss linked** (9 November 2026): "Dr. P.B. Boss" in text differs from "Dr. P. B. Boss" only in spacing, so the Kochi 2026 event, the India Region news item and press clippings p05 and p07 now link to `p-b-boss`. The text keeps its own spelling (`TEXT_ALIASES` in `scripts/extract/records.ts`).
