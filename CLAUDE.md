@@ -56,12 +56,14 @@ reference/                original mockup export (read-only)
 - Content, names and figures follow the reference site exactly as it displays them.
 - If the same person is spelled differently in two places on the reference site, use the spelling from the 2026–28 leadership section. The cases are listed in `docs/content-inventory.md`.
 - Never translate names.
+- Names on cards, lists and labels stay in English on Malayalam pages too (mark them `lang="en"`). Inside Malayalam prose (sentences and paragraphs), names written in Malayalam script, as the reference shows them, are allowed.
 - Only these changes to the reference content are allowed:
   - remove em-dashes;
   - remove Souvenir page citations;
   - replace "TBC", "verification in progress" (English and Malayalam) and "Not on the official 2026–28 poster" with `<NeedData />`;
   - leave out the staff tools (Enquiry Desk, Content Studio, Launch Readiness) and all test logins;
   - compute the projects count from the data (28); the reference's hard-coded "19" label is not used;
+  - compute the Kerala units count from the unit records (20, the named Provincial Units of the four Kerala provinces); the reference's "15+" is not used;
   - remove designer notes, guesses and demo text left over from the prototype. SEO text must match what the page shows.
 - Every other figure (provinces, regions, countries, conferences, years, units, members) is shown exactly as the reference site displays it. These figures live in `src/content/stats.json`, each with the value as displayed and a `source` field (`null` value renders `<NeedData />`). Components read them through the data layer (`src/lib/data/`), never by importing the file. The `source` field is never shown with a Souvenir page number.
 - `docs/name-conflicts.md` and `docs/questions-for-wmc.md` are parked and not used for the build.
@@ -94,3 +96,4 @@ reference/                original mockup export (read-only)
 - Ask before adding any new dependency not listed above.
 - Don't leave a dev server running after a task. Use pnpm build to verify; I run pnpm dev myself.
 - Record anything to fix later in docs/follow-ups.md.
+- After content or follow-up changes, run `pnpm need-data` to refresh docs/need-data-report.md (everything still needed from WMC, by page).

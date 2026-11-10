@@ -75,6 +75,23 @@
   --color-pin-glow: #f26722; /* kasavu pin glow */
   --color-link: #1e63b0; /* small text links ("All news", "Open") */
 
+  /* About, Governance and By-Laws pages */
+  --color-gold-faint: #8a7a4e; /* source labels under figures and cards */
+  --color-gold-pale: #9a8b62; /* past and placeholder names, initials */
+  --color-note-bg: #fbf4e1; /* "How we source this page", notices */
+  --color-note-text: #7c5a00; /* note headings */
+  --color-notice-line: #e8d39a; /* past-leadership notice border */
+  --color-notice-text: #5a4a1c;
+  --color-ink-soft: #4a5751; /* By-Laws and note body text */
+  --color-ink-body: #26332e; /* long reading text */
+  --color-portrait-bg: #f6f1e3; /* portrait placeholder */
+  --color-dash-line: #b7a67a; /* dashed groupings, By-Laws contents numbers */
+  --color-toggle-bg: #f3eee0; /* pill toggle track */
+  --color-row-line: #f3efe4; /* list row dividers */
+  --color-blank-text: #8c8163; /* "Left blank in the adopted text" */
+  --color-stripe: #fbf7ec; /* Vision placeholder stripes */
+  --color-sage-muted: #9fb8ac; /* source labels on dark green */
+
   /* Shadows */
   --shadow-mega: 0 18px 40px rgb(4 61 50 / 0.14);
   --shadow-dropdown: 0 12px 30px rgb(4 61 50 / 0.14);

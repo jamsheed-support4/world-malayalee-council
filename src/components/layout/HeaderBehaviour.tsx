@@ -152,6 +152,11 @@ export function HeaderBehaviour({ slimLabel, showMenuLabel, wrapNav = false, chi
     };
   }, []);
 
+  // Height of the header as it shows now (full, or the 30px slim bar): sticky page tabs sit below it.
+  useEffect(() => {
+    document.documentElement.style.setProperty("--head-now", scrolled ? "30px" : "var(--hh)");
+  }, [scrolled]);
+
   return (
     <header
       ref={headerRef}

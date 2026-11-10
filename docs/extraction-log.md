@@ -62,7 +62,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
 | Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
 | Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
-| Messages (per language) | 1359 |  |  |
+| Messages (per language) | 1298 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
 Malayalam: 1517 text fields have Malayalam from the reference dictionary.
@@ -91,7 +91,7 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | forum-women-2024-26 · Global President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Mannikarottu |
 
-## unknown value → <NeedData /> (7)
+## unknown value → <NeedData /> (17)
 
 | Where | Before | After |
 |---|---|---|
@@ -102,6 +102,16 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | project karunya timeline 5 precision | unknown | null |
 | project karunya timeline 5 | Need data from WMC | null |
 | publications Earlier souvenirs · Anniversary publication, 2025 action | Need data from WMC | null |
+| about founder Chairman, World Malayalee Convention 1995 | Need data from WMC | null |
+| about founder Chairman, World Malayalee Convention 1995 source | Need data from WMC | null |
+| about founder Chairman, World Malayalee Convention 1995 note | Need data from WMC | null |
+| about founder Chair, Convention Planning Committee | Need data from WMC | null |
+| about founder First General Secretary | Need data from WMC | null |
+| about founder First General Secretary source | Need data from WMC | null |
+| about founder First General Secretary note | Need data from WMC | null |
+| about founder First Treasurer | Need data from WMC | null |
+| about founder First Treasurer source | Need data from WMC | null |
+| about founder First Treasurer note | Need data from WMC | null |
 
 ## poster note → <NeedData /> (2)
 
@@ -110,13 +120,14 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | election-commission · Chief NEC | Not on the official 2026–28 poster | null |
 | advisory-board · Chairman | Gopala Pillai is not on the official 2026–28 poster; | null |
 
-## designer note removed (3)
+## designer note removed (4)
 
 | Where | Before | After |
 |---|---|---|
 | advisory-board · Chairman | the Chairman will be shown as confirmed once the Secretariat approves. |  |
 | region india territory | India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan. [“Mali” as printed in the By-Laws; probably Maldives.] | India, Srilanka, Mali, Bangladesh, Myanmar, Nepal, Pakistan, Afghanistan, Uzbekistan. |
 | milestone founding | WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. (The Chairman’s letter on p17 says 5 July, treated as a typo.) | WMC was founded on the final day of the first World Malayalee Convention, New Jersey; the first by-laws were adopted by the founding members. |
+| about founder Chair, Convention Planning Committee | By-Laws, Article XXIII; name pending | By-Laws, Article XXIII |
 
 ## remove Souvenir page citation (88)
 
@@ -210,6 +221,15 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | gallery tvm2024 p047_Biennial_07 | page 047 |  |
 | gallery tvm2024 p047_Biennial_08 | page 047 |  |
 | gallery tvm2024 p047_Biennial_02 | page 047 |  |
+
+## figure computed from the unit records (4)
+
+| Where | Before | After |
+|---|---|---|
+| region india councils | Kerala Council: four provinces and 20 named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode. | Kerala Council: four provinces and {unitsInKerala} named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode. |
+| home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" | 9 provinces · Kerala Council: 4 provinces, 15+ units | 9 provinces · Kerala Council: 4 provinces, {unitsInKerala} units |
+| home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" (ml) | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, 15+ യൂണിറ്റുകൾ | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |
+| wmc-ml-dict.js "Kerala Council: four Kerala provinces and 15+ units." | Kerala Council: four Kerala provinces and 15+ units. | Kerala Council: four Kerala provinces and {unitsInKerala} units. |
 
 ## name in text: 2026–28 spelling (11)
 
@@ -394,6 +414,40 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | Where | Before | After |
 |---|---|---|
 | home map headquarters | Headquarters at New Jersey (31.2%, 31.26%) | Headquarters at Carrollton, Texas (24.8%, 35.9%); New Jersey shown as "Founded 1995" |
+
+## figure from stats.json or computed (2)
+
+| Where | Before | After |
+|---|---|---|
+| about who we are organised 3 | Provincial Councils: 46 provinces worldwide | Provincial Councils: {provinces} provinces worldwide |
+| about who we are organised 4 | The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and 20 named units across Kerala | The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and {unitsInKerala} named units across Kerala |
+
+## founder linked to person (6)
+
+| Where | Before | After |
+|---|---|---|
+| about founder First Global Chairman | Dr. T.N. Seshan IAS | t-n-seshan-ias |
+| about founder First Global President | K.P.P. Nambiar | k-p-p-nambiar |
+| about founder First Global Vice President – Administration | Andrew Pappachen | andrew-pappachen |
+| about founder Germany Province pioneers | Thomas Arambankudy | thomas-arambankudy |
+| about founder Germany Province pioneers | Jolly Thadathil | jolly-thadathil |
+| about founder Germany Province pioneers | Mercy Thadathil | mercy-thadathil |
+
+## founder not linked (same person not confirmed) (2)
+
+| Where | Before | After |
+|---|---|---|
+| about founder Germany Province pioneers | Joseph Mathew | plain text |
+| about founder Germany Province pioneers | Antony Thevarpadam | plain text |
+
+## status note removed (4)
+
+| Where | Before | After |
+|---|---|---|
+| about vision | Pending approval |  |
+| governance nec previous term | Previous term 2024–26: Chief NEC Philip Thomas (America – Dallas); Middle East Region NEC Ganesh Naik; America Region NEC Cherian Alexander. Source: WMC records. 2026–28 members are not published until authenticated. | Previous term 2024–26: Chief NEC Philip Thomas (America – Dallas); Middle East Region NEC Ganesh Naik; America Region NEC Cherian Alexander. Source: WMC records. |
+| governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
+| governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
 ## message not used: placeholder, demo text or designer note ("pending") (18)
 
@@ -581,10 +635,10 @@ with the content in src/content are left out, so each translation lives in one p
 | get involved | 61 | 61 |
 | wmc-ml-nav.js | 52 | 40 |
 | home DICT_ML | 436 | 214 |
-| wmc-ml-dict.js | 1048 | 705 |
+| wmc-ml-dict.js | 1048 | 644 |
 | wmc-ml.js rules | 23 | 23 |
 
-Written: 1359 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 284. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+Written: 1298 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 345. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
 
 <details><summary>English texts left out because they are stored with the content</summary>
 
@@ -689,8 +743,36 @@ Written: 1359 messages per language. Same English as an earlier message: 201. Le
 - Abu Dhabi Province elects its 2026–28 committee
 - Women's Forum Secretary
 - Vision
+- The World Malayalee Council was formed as the first World Malayalee Convention closed. The convention’s own planning and executive committees became the Council’s founding bodies, and their founding term ended at midnight that day.
+- The by-laws approved by the founding Executive Council of the World Malayalee Convention 1995 became the By-Laws of the Council. From 3 July 1995 the right to alter, amend or repeal them passed to the membership.
+- The founding committees elected the first officers and Executive Council for a term ending in 1997. Regional members were to elect their first office bearers and present them to the Executive Council by 15 November 1995.
+- Germany formed the first Province, followed by Austria and London. Germany’s pioneers included Thomas Kannenkeril, Thomas Arambankudy, Jolly Thadathil, Joseph Mathew and Mercy Thadathil.
+- The Council organised its members into six Regional Councils, America, Europe, Africa, the Middle East, India, and the Far East and Australia, each covering a defined territory, with Provinces as the primary unit beneath them.
+- A stipulated judgement in Texas confirmed WMC’s ownership of its name and logo, and trademarks were registered in the USA, Europe, UK, Russia, Oman, UAE, Singapore, Canada, Australia, India, Africa and the Philippines. The Legal Forum won unauthorised-use cases in Ernakulam and Trivandrum.
 - By-Laws, Articles XVII and XXIII
+- To give Malayalees everywhere a place to meet and open new possibilities for their economic, political and social growth, drawing on their inherited culture and values.
+- To connect the experience, expertise and enterprise of Malayalees in developing and developed countries, for the good of the whole community and of Kerala in particular.
+- To find and recognise Malayalee talent, skills and intelligence around the world, and mobilise them for professional development, career advancement and technological progress.
+- To build an international network of Malayalees of every age group who communicate constantly and keep sharing and updating their knowledge.
+- To bring a cultural awakening to the Malayalee diaspora, and an openness to the best of every culture, paving the way for world harmony.
+- Offer time and skill to those who ask.
+- Put the welfare of the vulnerable first.
+- Say what we mean and keep our word.
+- Treat every member and every view alike.
+- Build bridges across communities.
+- Former Mayor of Teaneck, New Jersey.
+- The Planning Committee became the Founding General Council.
+- Founders of the first WMC Province.
+- The Planning Committee of the World Malayalee Convention 1995.
+- The convention’s Executive Committee with the Chairmen and Co-Chairmen of its committees.
+- The Executive Committee of the World Malayalee Convention 1995.
+- The Council is open to Malayalees of every faith and none. It works through secularism and equal opportunity among Malayalees abroad and the people of Kerala.
+- The Council supports no party and takes no party-political positions. It co-operates with community organisations, the Government of Kerala and national governments to achieve its objectives.
 - Global Council
+- The primary unit of the Council. Membership is held at the Province, which may form Provincial Units for a city or district.
+- Each member has one vote at Provincial, Regional and Global General Councils, in person. There is no proxy vote.
+- Regions, Provinces and Forums may adopt their own rules, but the WMC By-Laws prevail in any dispute.
+- Where there is no Province, the Council may appoint Ambassadors to help form one.
 - Kerala Council
 - Provincial Units
 - By-Laws of the World Malayalee Council
@@ -726,12 +808,45 @@ Written: 1359 messages per language. Same English as an earlier message: 201. Le
 - Souvenir Associate Editor
 - Souvenir Editorial Member
 - Host Committee General Secretary, Treasurer, Hospitality/Venue
+- Presides over all Executive Council meetings and reports on the affairs of the Council as the Executive Council requires.
+- The Council’s Chief Executive Officer. Presides over the Cabinet, carries out the decisions of the Executive Council and presides over the Biennial General Council.
+- Acts for the President in their absence. The Chief Administrative Officer and managing directors report to this office.
+- Responsible for the development activities of the Council, and acts for the Vice President – Administration when needed.
+- Holds the powers and duties of the General Secretary in their absence, or as the Cabinet or Executive Council assigns.
+- Has custody of all funds and securities of the Council, deposits them in the designated banks and signs receipts for money received.
+- Supports the Treasurer with the duties assigned by resolution of the Executive Council.
+- By-Laws, Article VIII §IX
+- Leads the Nomination and Election Commission, which reviews nominations and conducts the Council’s elections.
+- Leads the forum under its own by-laws, based on the WMC By-Laws. Youth and Women’s Forum presidents sit on the Global Executive Council.
+- Chairs the Advisory Board, which advises the Council, helps conduct elections, mediates disputes and hears appeals.
+- Represents the Council’s mission and goodwill, as appointed by the Global Executive Council.
+- Duties as assigned by the Executive Council.
 - General Council
 - Regional member
 - Vice Presidents
+- Women’s and Youth Forums at every level, plus international forums such as Health, Education and Arts.
+- Senior members who advise, mediate and hear appeals.
+- Seven members who review nominations and run elections.
+- Indian Worldwide Chamber of Commerce, an independent, non-profit affiliate with its own by-laws and membership.
+- All dues-paying members. Meets every two years to ratify elections and hear the President’s report.
+- The Board of Trustees: global officers, regional leaders and forum heads. Sets direction and elects officers.
+- The President’s team with regional presidents, secretaries and treasurers. Carries out the Executive Council’s decisions.
+- Members of the Provinces in the region. Ratifies the election of the Regional Executive Council.
+- Regional officers and provincial leaders. Oversees and co-ordinates the Provinces of the region.
+- Regional President, officers and provincial heads. Runs the region’s programmes day to day.
+- All members of the Province. Elects the provincial officers by majority vote.
+- Provincial officers and unit leaders. Approves Provincial Units and plans the Province’s work.
+- Provincial President and officers. Delivers activities, membership and dues collection.
 - Global Council 2024–26
 - Global Chairpersons since 1995
 - Global Presidents since 1995
+- The Election Commission checks every nomination and rejects incomplete or ineligible ones, giving reasons.
+- The Executive Council elects the global and regional officers at the Biennial Conference, as the last item of its agenda.
+- The NEC presents the elected officers to the General Council, which ratifies them by voice vote.
+- The outgoing Chairperson or a Vice Chairperson administers the oath. The new officers then serve their two-year term.
+- Officers serve from one Biennial Conference to the next.
+- Only those who have been members for at least six months before the General Council.
+- No canvassing before the NEC accepts a candidacy, no mass-media campaigns and no personal attacks.
 - Regional committee
 - Provincial committee
 - Europe Regional Council

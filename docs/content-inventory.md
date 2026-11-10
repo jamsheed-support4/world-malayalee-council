@@ -10,7 +10,7 @@ Last updated: 9 November 2026 (batch 3: gallery, videos, publications, articles,
 
 ## 1. Figures
 
-Every figure is shown exactly as the reference site displays it, except the projects count, which is computed from the data.
+Every figure is shown exactly as the reference site displays it, except the projects count and the Kerala units count, which are computed from the data.
 
 ### Figures in `src/content/stats.json`
 These are the values the reference displays in the home page's numbers band and the About page's "at a glance" box. The `source` is the source label the reference shows next to the figure (About page), or `null` where it shows none.
@@ -22,7 +22,7 @@ These are the values the reference displays in the home page's numbers band and 
 | `regionalCouncils` | 6 | By-Laws, Article X §I | Home; About shows it as "Six" |
 | `provinces` | 46 | 45 provinces plus Al Ain | Home, About, Global Network summary |
 | `countries` | 30+ | WMC records | Home, About, Global Network summary |
-| `unitsInKerala` | 15+ | none | Home ("Units in Kerala") |
+| `unitsInKerala` | 20, computed | none | Home ("Units in Kerala"), About ("20 named units"). Not stored in `stats.json`: the data layer counts `units` on the Kerala provinces. The reference's "15+" is not used (decided 10 November 2026). |
 | `members` | `null` → "Need data from WMC" | none | Home, Global Network summary. The Malayalam home page shows "സ്ഥിരീകരണം നടക്കുന്നു" ("verification in progress") here, which becomes `<NeedData />` (section 4). |
 | `globalConferences` | 15 | WMC records | Home; About shows it as "15 (1995–2026)" |
 
@@ -156,7 +156,7 @@ The script copies content out of `reference/` and makes only these changes. `ref
    - "need data from WMC" inside a longer sentence: stored as a `{needData}` token in the text (for example "Amount {needData}."). Where it stands for a missing field value (a project amount, a date), that field is also stored as `null` in its own property;
    - "Not on the official 2026–28 poster": the note on the Chief NEC card (`WMC Governance.dc.html`). The card itself stays as the reference shows it.
 3. **Leave out the staff tools and test logins:** Enquiry Desk, Content Studio, Launch Readiness, the Member login placeholder, staff links in the top bar and footer, the test accounts, and the demo users in `assets/wmc-store.js`.
-4. **Compute the projects count** from the data (28). The hard-coded "19" isn't used.
+4. **Compute the projects count** from the data (28). The hard-coded "19" isn't used. **Compute the Kerala units count** from the unit records (20): the India region text lists each Kerala province's named units; they are stored as `units` on the province and counted. The "15+" figure isn't used.
 5. **Align spellings of the same person** to the 2026–28 leadership section (section 2A).
 6. **Replace em-dashes (—).** Only punctuation changes; the words stay. En-dashes in ranges (2026–28, 21–24 August) are not em-dashes and stay. Every em-dash in the reference's text:
 

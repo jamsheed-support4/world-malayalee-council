@@ -130,6 +130,13 @@ export function buildMessages(): { en: Tree; ml: Tree; report: MessagesReport } 
     if (e2 !== e) note("unknown value in text → {needData}", where, e, e2);
     if (m2 !== m) note("unknown value in text → {needData}", `${where} (ml)`, m, m2);
     [e, m] = [e2, m2];
+    // The Kerala units figure is computed from the unit records (decided 10 November 2026):
+    // the page passes it as {unitsInKerala}.
+    const e3 = e.replace(/\b15\+ units\b/, "{unitsInKerala} units");
+    const m3 = m.replace("15+ യൂണിറ്റുകൾ", "{unitsInKerala} യൂണിറ്റുകൾ");
+    if (e3 !== e) note("figure computed from the unit records", where, e, e3);
+    if (m3 !== m) note("figure computed from the unit records", `${where} (ml)`, m, m3);
+    [e, m] = [e3, m3];
     if (/^\{needData\}$/.test(e) || /^\{needData\}$/.test(m)) {
       drop(where, pair.en, "the whole value is unknown (the page renders <NeedData />)");
       return null;

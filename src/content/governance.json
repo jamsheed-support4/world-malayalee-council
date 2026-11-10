@@ -1,0 +1,479 @@
+{
+  "pages": [
+    {
+      "key": "chart",
+      "path": "/governance/structure",
+      "label": { "en": "Organisation chart", "ml": "സംഘടനാ ചാർട്ട്" },
+      "title": { "en": "How the Council is organised", "ml": "കൗൺസിൽ സംഘടിപ്പിച്ചിരിക്കുന്ന വിധം" },
+      "lede": {
+        "en": "Three tiers, Global, Regional and Provincial, with the same decision-making bodies at every level, as set out in the By-Laws.",
+        "ml": "മൂന്ന് തട്ടുകൾ, ആഗോള, മേഖലാ, പ്രൊവിൻഷ്യൽ, ഓരോ തലത്തിലും ബൈലോയിൽ പറയുന്ന അതേ തീരുമാന സമിതികൾ."
+      }
+    },
+    {
+      "key": "leaders",
+      "path": "/governance/leadership",
+      "label": { "en": "Current leadership", "ml": "നിലവിലെ നേതൃത്വം" },
+      "title": { "en": "Global Council 2026–28", "ml": "ഗ്ലോബൽ കൗൺസിൽ 2026–28" },
+      "lede": {
+        "en": "The officers and executive elected for the current two-year term.",
+        "ml": "നിലവിലെ രണ്ടു വർഷ കാലാവധിക്കായി തിരഞ്ഞെടുത്ത ഭാരവാഹികളും എക്സിക്യൂട്ടീവും."
+      }
+    },
+    {
+      "key": "past",
+      "path": "/governance/past-leadership",
+      "label": { "en": "Past leadership", "ml": "മുൻ നേതൃത്വം" },
+      "title": { "en": "Past leadership", "ml": "മുൻ നേതൃത്വം" },
+      "lede": {
+        "en": "Office bearers of earlier terms, kept as a historical record.",
+        "ml": "മുൻ കാലാവധികളിലെ ഭാരവാഹികൾ, ചരിത്രരേഖയായി."
+      }
+    },
+    {
+      "key": "dallas",
+      "path": "/governance/dallas-2026-committee",
+      "label": { "en": "Dallas 2026 committee" },
+      "title": { "en": "Dallas 2026 organising committee", "ml": "ഡാളസ് 2026 സംഘാടക സമിതി" },
+      "lede": {
+        "en": "The Host Committee of the 15th Biennial Global Conference.",
+        "ml": "15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനത്തിന്റെ ആതിഥേയ സമിതി."
+      }
+    },
+    {
+      "key": "elections",
+      "path": "/governance/elections",
+      "label": { "en": "How leaders are chosen", "ml": "നേതാക്കളെ തിരഞ്ഞെടുക്കുന്ന വിധം" },
+      "title": { "en": "How leaders are chosen", "ml": "നേതാക്കളെ തിരഞ്ഞെടുക്കുന്ന വിധം" },
+      "lede": {
+        "en": "From nomination to oath of office, every two years at the Biennial Global Conference.",
+        "ml": "നാമനിർദ്ദേശം മുതൽ സത്യപ്രതിജ്ഞ വരെ, രണ്ടു വർഷത്തിലൊരിക്കൽ ദ്വൈവാർഷിക ആഗോള സമ്മേളനത്തിൽ."
+      }
+    },
+    {
+      "key": "nec",
+      "path": "/governance/election-commission",
+      "label": { "en": "Election Commission", "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ" },
+      "title": {
+        "en": "Nomination and Election Commission",
+        "ml": "നാമനിർദ്ദേശ-തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+      },
+      "lede": {
+        "en": "The independent body that runs every election of the Council.",
+        "ml": "കൗൺസിലിന്റെ എല്ലാ തിരഞ്ഞെടുപ്പുകളും നടത്തുന്ന സ്വതന്ത്ര സമിതി."
+      }
+    },
+    {
+      "key": "advisory",
+      "path": "/governance/advisory-board",
+      "label": { "en": "Advisory Board", "ml": "ഉപദേശക സമിതി" },
+      "title": { "en": "Advisory Board", "ml": "ഉപദേശക സമിതി" },
+      "lede": {
+        "en": "Senior members who advise the Council and resolve disputes.",
+        "ml": "കൗൺസിലിനെ ഉപദേശിക്കുകയും തർക്കങ്ങൾ പരിഹരിക്കുകയും ചെയ്യുന്ന മുതിർന്ന അംഗങ്ങൾ."
+      }
+    },
+    {
+      "key": "bylaws",
+      "path": "/governance/by-laws-versions",
+      "label": { "en": "By-Laws" },
+      "title": { "en": "By-Laws" },
+      "lede": {
+        "en": "The rules the Council is governed by, current version, amendments and archive.",
+        "ml": "കൗൺസിലിനെ നിയന്ത്രിക്കുന്ന ചട്ടങ്ങൾ, നിലവിലെ പതിപ്പ്, ഭേദഗതികൾ, ആർക്കൈവ്."
+      }
+    }
+  ],
+  "chart": {
+    "regionSlugs": ["america", "europe", "middle-east", "india", "far-east-australia", "africa"],
+    "alongside": [
+      {
+        "title": { "en": "Forums", "ml": "ഫോറങ്ങൾ" },
+        "tag": { "en": "Global", "ml": "ആഗോളം" },
+        "affiliate": false,
+        "text": {
+          "en": "Women’s and Youth Forums at every level, plus international forums such as Health, Education and Arts.",
+          "ml": "എല്ലാ തലങ്ങളിലും വനിതാ, യൂത്ത് ഫോറങ്ങൾ; കൂടാതെ ആരോഗ്യം, വിദ്യാഭ്യാസം, കല തുടങ്ങിയ അന്താരാഷ്ട്ര ഫോറങ്ങൾ."
+        },
+        "source": { "en": "Article XI §II–III", "ml": "ആർട്ടിക്കിൾ XI §II–III" },
+        "href": "/#forums"
+      },
+      {
+        "title": { "en": "Advisory Board", "ml": "ഉപദേശക സമിതി" },
+        "tag": { "en": "Global", "ml": "ആഗോളം" },
+        "affiliate": false,
+        "text": {
+          "en": "Senior members who advise, mediate and hear appeals.",
+          "ml": "ഉപദേശിക്കുകയും മധ്യസ്ഥത വഹിക്കുകയും അപ്പീലുകൾ കേൾക്കുകയും ചെയ്യുന്ന മുതിർന്ന അംഗങ്ങൾ."
+        },
+        "source": { "en": "Article XII §IV", "ml": "ആർട്ടിക്കിൾ XII §IV" },
+        "href": "/governance/advisory-board"
+      },
+      {
+        "title": { "en": "Election Commission (NEC)" },
+        "tag": { "en": "Independent" },
+        "affiliate": false,
+        "text": {
+          "en": "Seven members who review nominations and run elections.",
+          "ml": "നാമനിർദ്ദേശങ്ങൾ പരിശോധിക്കുകയും തിരഞ്ഞെടുപ്പ് നടത്തുകയും ചെയ്യുന്ന ഏഴ് അംഗങ്ങൾ."
+        },
+        "source": { "en": "Article IX §I", "ml": "ആർട്ടിക്കിൾ IX §I" },
+        "href": "/governance/election-commission"
+      },
+      {
+        "title": { "en": "IWCC" },
+        "tag": { "en": "Affiliate" },
+        "affiliate": true,
+        "text": {
+          "en": "Indian Worldwide Chamber of Commerce, an independent, non-profit affiliate with its own by-laws and membership.",
+          "ml": "ഇന്ത്യൻ വേൾഡ്‌വൈഡ് ചേംബർ ഓഫ് കൊമേഴ്സ്, സ്വന്തം ചട്ടങ്ങളും അംഗത്വവുമുള്ള സ്വതന്ത്ര, ലാഭേച്ഛയില്ലാത്ത അനുബന്ധ സംഘടന."
+        },
+        "source": { "en": "Article XI §IV", "ml": "ആർട്ടിക്കിൾ XI §IV" },
+        "href": "/governance/by-laws#art-xi"
+      }
+    ],
+    "levels": [
+      {
+        "level": { "en": "Global", "ml": "ആഗോളം" },
+        "bodies": [
+          {
+            "name": { "en": "General Council", "ml": "ജനറൽ കൗൺസിൽ" },
+            "text": {
+              "en": "All dues-paying members. Meets every two years to ratify elections and hear the President’s report.",
+              "ml": "വരിസംഖ്യ അടയ്ക്കുന്ന എല്ലാ അംഗങ്ങളും. രണ്ടു വർഷത്തിലൊരിക്കൽ ചേർന്ന് തിരഞ്ഞെടുപ്പ് അംഗീകരിക്കുകയും പ്രസിഡന്റിന്റെ റിപ്പോർട്ട് കേൾക്കുകയും ചെയ്യുന്നു."
+            }
+          },
+          {
+            "name": { "en": "Executive Council", "ml": "എക്സിക്യൂട്ടീവ് കൗൺസിൽ" },
+            "text": {
+              "en": "The Board of Trustees: global officers, regional leaders and forum heads. Sets direction and elects officers.",
+              "ml": "ബോർഡ് ഓഫ് ട്രസ്റ്റീസ്: ആഗോള ഭാരവാഹികൾ, മേഖലാ നേതാക്കൾ, ഫോറം മേധാവികൾ. ദിശ നിശ്ചയിക്കുകയും ഭാരവാഹികളെ തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നു."
+            }
+          },
+          {
+            "name": { "en": "Cabinet" },
+            "text": {
+              "en": "The President’s team with regional presidents, secretaries and treasurers. Carries out the Executive Council’s decisions.",
+              "ml": "മേഖലാ പ്രസിഡന്റുമാർ, സെക്രട്ടറിമാർ, ട്രഷറർമാർ എന്നിവരടങ്ങിയ പ്രസിഡന്റിന്റെ സംഘം. എക്സിക്യൂട്ടീവ് കൗൺസിലിന്റെ തീരുമാനങ്ങൾ നടപ്പാക്കുന്നു."
+            }
+          }
+        ]
+      },
+      {
+        "level": { "en": "Regional", "ml": "മേഖല" },
+        "bodies": [
+          {
+            "name": { "en": "General Council", "ml": "ജനറൽ കൗൺസിൽ" },
+            "text": {
+              "en": "Members of the Provinces in the region. Ratifies the election of the Regional Executive Council.",
+              "ml": "മേഖലയിലെ പ്രവിശ്യകളിലെ അംഗങ്ങൾ. മേഖലാ എക്സിക്യൂട്ടീവ് കൗൺസിലിന്റെ തിരഞ്ഞെടുപ്പ് അംഗീകരിക്കുന്നു."
+            }
+          },
+          {
+            "name": { "en": "Executive Council", "ml": "എക്സിക്യൂട്ടീവ് കൗൺസിൽ" },
+            "text": {
+              "en": "Regional officers and provincial leaders. Oversees and co-ordinates the Provinces of the region.",
+              "ml": "മേഖലാ ഭാരവാഹികളും പ്രൊവിൻഷ്യൽ നേതാക്കളും. മേഖലയിലെ പ്രവിശ്യകളെ മേൽനോട്ടം ചെയ്ത് ഏകോപിപ്പിക്കുന്നു."
+            }
+          },
+          {
+            "name": { "en": "Cabinet" },
+            "text": {
+              "en": "Regional President, officers and provincial heads. Runs the region’s programmes day to day.",
+              "ml": "മേഖലാ പ്രസിഡന്റ്, ഭാരവാഹികൾ, പ്രൊവിൻഷ്യൽ മേധാവികൾ. മേഖലയുടെ പരിപാടികൾ ദിനംപ്രതി നടത്തുന്നു."
+            }
+          }
+        ]
+      },
+      {
+        "level": { "en": "Provincial", "ml": "പ്രൊവിൻഷ്യൽ" },
+        "bodies": [
+          {
+            "name": { "en": "General Council", "ml": "ജനറൽ കൗൺസിൽ" },
+            "text": {
+              "en": "All members of the Province. Elects the provincial officers by majority vote.",
+              "ml": "പ്രവിശ്യയിലെ എല്ലാ അംഗങ്ങളും. ഭൂരിപക്ഷ വോട്ടിലൂടെ പ്രൊവിൻഷ്യൽ ഭാരവാഹികളെ തിരഞ്ഞെടുക്കുന്നു."
+            }
+          },
+          {
+            "name": { "en": "Executive Council", "ml": "എക്സിക്യൂട്ടീവ് കൗൺസിൽ" },
+            "text": {
+              "en": "Provincial officers and unit leaders. Approves Provincial Units and plans the Province’s work.",
+              "ml": "പ്രൊവിൻഷ്യൽ ഭാരവാഹികളും യൂണിറ്റ് നേതാക്കളും. പ്രൊവിൻഷ്യൽ യൂണിറ്റുകൾ അംഗീകരിക്കുകയും പ്രവിശ്യയുടെ പ്രവർത്തനം ആസൂത്രണം ചെയ്യുകയും ചെയ്യുന്നു."
+            }
+          },
+          {
+            "name": { "en": "Cabinet" },
+            "text": {
+              "en": "Provincial President and officers. Delivers activities, membership and dues collection.",
+              "ml": "പ്രൊവിൻഷ്യൽ പ്രസിഡന്റും ഭാരവാഹികളും. പ്രവർത്തനങ്ങൾ, അംഗത്വം, വരിസംഖ്യ ശേഖരണം എന്നിവ നടത്തുന്നു."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "duties": [
+    {
+      "pattern": "^chairman$",
+      "text": {
+        "en": "Presides over all Executive Council meetings and reports on the affairs of the Council as the Executive Council requires.",
+        "ml": "എല്ലാ എക്സിക്യൂട്ടീവ് കൗൺസിൽ യോഗങ്ങളിലും അധ്യക്ഷത വഹിക്കുകയും എക്സിക്യൂട്ടീവ് കൗൺസിൽ ആവശ്യപ്പെടുന്നപോലെ കൗൺസിലിന്റെ കാര്യങ്ങൾ റിപ്പോർട്ട് ചെയ്യുകയും ചെയ്യുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §II", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §II" }
+    },
+    {
+      "pattern": "vice chair",
+      "text": {
+        "en": "Acts for the Chairman in their absence. One Vice Chairperson oversees the International Forums and one the Regional Executive Councils; one must be a woman."
+      },
+      "source": { "en": "By-Laws, Article VIII §III", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §III" }
+    },
+    {
+      "pattern": "^president$",
+      "text": {
+        "en": "The Council’s Chief Executive Officer. Presides over the Cabinet, carries out the decisions of the Executive Council and presides over the Biennial General Council.",
+        "ml": "കൗൺസിലിന്റെ ചീഫ് എക്സിക്യൂട്ടീവ് ഓഫീസർ. കാബിനറ്റിൽ അധ്യക്ഷത വഹിക്കുന്നു, എക്സിക്യൂട്ടീവ് കൗൺസിലിന്റെ തീരുമാനങ്ങൾ നടപ്പാക്കുന്നു, ദ്വൈവാർഷിക ജനറൽ കൗൺസിലിൽ അധ്യക്ഷത വഹിക്കുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §IV", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §IV" }
+    },
+    {
+      "pattern": "administration",
+      "text": {
+        "en": "Acts for the President in their absence. The Chief Administrative Officer and managing directors report to this office.",
+        "ml": "പ്രസിഡന്റിന്റെ അഭാവത്തിൽ ചുമതല വഹിക്കുന്നു. ചീഫ് അഡ്മിനിസ്ട്രേറ്റീവ് ഓഫീസറും മാനേജിംഗ് ഡയറക്ടർമാരും ഈ ഓഫീസിന് റിപ്പോർട്ട് ചെയ്യുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §V", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §V" }
+    },
+    {
+      "pattern": "organisation|organization",
+      "text": {
+        "en": "Responsible for the development activities of the Council, and acts for the Vice President – Administration when needed.",
+        "ml": "കൗൺസിലിന്റെ വികസന പ്രവർത്തനങ്ങളുടെ ചുമതല; ആവശ്യമുള്ളപ്പോൾ വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷന്റെ ചുമതല വഹിക്കുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §V", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §V" }
+    },
+    {
+      "pattern": "^general secretary$",
+      "text": {
+        "en": "Keeps the records and books, and the minutes of the General Council, Executive Council and Cabinet; sends notices and agendas for every meeting."
+      },
+      "source": { "en": "By-Laws, Article VIII §VI", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §VI" }
+    },
+    {
+      "pattern": "associate secretary",
+      "text": {
+        "en": "Holds the powers and duties of the General Secretary in their absence, or as the Cabinet or Executive Council assigns.",
+        "ml": "ജനറൽ സെക്രട്ടറിയുടെ അഭാവത്തിലോ കാബിനറ്റ് / എക്സിക്യൂട്ടീവ് കൗൺസിൽ ഏൽപ്പിക്കുമ്പോഴോ അവരുടെ അധികാരങ്ങളും ചുമതലകളും വഹിക്കുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §VIII", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §VIII" }
+    },
+    {
+      "pattern": "^treasurer$",
+      "text": {
+        "en": "Has custody of all funds and securities of the Council, deposits them in the designated banks and signs receipts for money received.",
+        "ml": "കൗൺസിലിന്റെ എല്ലാ ഫണ്ടുകളുടെയും സെക്യൂരിറ്റികളുടെയും സൂക്ഷിപ്പുകാരൻ; നിശ്ചിത ബാങ്കുകളിൽ നിക്ഷേപിക്കുകയും ലഭിക്കുന്ന പണത്തിന് രസീത് ഒപ്പിടുകയും ചെയ്യുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §VII", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §VII" }
+    },
+    {
+      "pattern": "associate treasurer",
+      "text": {
+        "en": "Supports the Treasurer with the duties assigned by resolution of the Executive Council.",
+        "ml": "എക്സിക്യൂട്ടീവ് കൗൺസിൽ പ്രമേയം വഴി ഏൽപ്പിക്കുന്ന ചുമതലകളിൽ ട്രഷററെ സഹായിക്കുന്നു."
+      },
+      "source": { "en": "By-Laws, Article VIII §IX", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §IX" }
+    },
+    {
+      "pattern": "auditor",
+      "text": {
+        "en": "Audits the accounting books, membership registers and bank records of the Council; officers must provide any document within seven days."
+      },
+      "source": { "en": "By-Laws, Article XXI §I", "ml": "ബൈലോ, ആർട്ടിക്കിൾ XXI §I" }
+    },
+    {
+      "pattern": "chief nec",
+      "text": {
+        "en": "Leads the Nomination and Election Commission, which reviews nominations and conducts the Council’s elections.",
+        "ml": "നാമനിർദ്ദേശങ്ങൾ പരിശോധിക്കുകയും കൗൺസിലിന്റെ തിരഞ്ഞെടുപ്പുകൾ നടത്തുകയും ചെയ്യുന്ന നാമനിർദ്ദേശ-തിരഞ്ഞെടുപ്പ് കമ്മീഷനെ നയിക്കുന്നു."
+      },
+      "source": { "en": "By-Laws, Article IX §I", "ml": "ബൈലോ, ആർട്ടിക്കിൾ IX §I" }
+    },
+    {
+      "pattern": "forum",
+      "text": {
+        "en": "Leads the forum under its own by-laws, based on the WMC By-Laws. Youth and Women’s Forum presidents sit on the Global Executive Council.",
+        "ml": "WMC ബൈലോയെ അടിസ്ഥാനമാക്കിയ സ്വന്തം ചട്ടങ്ങൾ പ്രകാരം ഫോറത്തെ നയിക്കുന്നു. യൂത്ത്, വനിതാ ഫോറം പ്രസിഡന്റുമാർ ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിലിൽ അംഗങ്ങളാണ്."
+      },
+      "source": { "en": "By-Laws, Article XI §II–III; Article VII §I" }
+    },
+    {
+      "pattern": "advisory",
+      "text": {
+        "en": "Chairs the Advisory Board, which advises the Council, helps conduct elections, mediates disputes and hears appeals.",
+        "ml": "കൗൺസിലിനെ ഉപദേശിക്കുകയും തിരഞ്ഞെടുപ്പ് നടത്താൻ സഹായിക്കുകയും തർക്കങ്ങളിൽ മധ്യസ്ഥത വഹിക്കുകയും അപ്പീലുകൾ കേൾക്കുകയും ചെയ്യുന്ന ഉപദേശക സമിതിയുടെ അധ്യക്ഷൻ."
+      },
+      "source": { "en": "By-Laws, Article XII §IV", "ml": "ബൈലോ, ആർട്ടിക്കിൾ XII §IV" }
+    },
+    {
+      "pattern": "ambassador",
+      "text": {
+        "en": "Represents the Council’s mission and goodwill, as appointed by the Global Executive Council.",
+        "ml": "ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിൽ നിയമിച്ചതുപ്രകാരം കൗൺസിലിന്റെ ദൗത്യത്തെയും സൗമനസ്യത്തെയും പ്രതിനിധീകരിക്കുന്നു."
+      },
+      "source": {
+        "en": "Appointment by the Global Executive Council",
+        "ml": "ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിലിന്റെ നിയമനം"
+      }
+    }
+  ],
+  "dutyFallback": {
+    "text": {
+      "en": "Duties as assigned by the Executive Council.",
+      "ml": "എക്സിക്യൂട്ടീവ് കൗൺസിൽ ഏൽപ്പിക്കുന്ന ചുമതലകൾ."
+    },
+    "source": { "en": "By-Laws, Article VIII §IX", "ml": "ബൈലോ, ആർട്ടിക്കിൾ VIII §IX" }
+  },
+  "pastTerms": [
+    {
+      "groupId": "global-council-2024-26",
+      "ended": { "en": "Trivandrum 2024 → Dallas, August 2026" },
+      "source": { "en": "Global Biennial Report 2024–2026." }
+    },
+    {
+      "groupId": "global-chairpersons",
+      "ended": { "en": "in the order printed", "ml": "അച്ചടിച്ച ക്രമത്തിൽ" },
+      "source": {
+        "en": "In the order printed. The first Chairman was India’s then Chief Election Commissioner."
+      }
+    },
+    {
+      "groupId": "global-presidents",
+      "ended": { "en": "in the order printed", "ml": "അച്ചടിച്ച ക്രമത്തിൽ" },
+      "source": { "en": "WMC records.", "ml": "WMC രേഖകൾ." }
+    }
+  ],
+  "dallas": {
+    "when": { "en": "21–24 August 2026" },
+    "venue": { "en": "Wyndham DFW Airport, 4440 W Airport Fwy, Irving, TX 75062, USA" },
+    "source": { "en": "WMC records" }
+  },
+  "steps": [
+    {
+      "title": { "en": "Nomination" },
+      "text": {
+        "en": "A listed, active member is nominated by a member and seconded by an Executive Council member of their Province; the Province certifies their membership."
+      },
+      "source": { "en": "Article IX §II", "ml": "ആർട്ടിക്കിൾ IX §II" }
+    },
+    {
+      "title": { "en": "NEC review", "ml": "NEC പരിശോധന" },
+      "text": {
+        "en": "The Election Commission checks every nomination and rejects incomplete or ineligible ones, giving reasons.",
+        "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ എല്ലാ നാമനിർദ്ദേശങ്ങളും പരിശോധിച്ച് അപൂർണ്ണമോ യോഗ്യതയില്ലാത്തതോ ആയവ കാരണം കാണിച്ച് തള്ളുന്നു."
+      },
+      "source": { "en": "Article IX §II", "ml": "ആർട്ടിക്കിൾ IX §II" }
+    },
+    {
+      "title": { "en": "Election" },
+      "text": {
+        "en": "The Executive Council elects the global and regional officers at the Biennial Conference, as the last item of its agenda.",
+        "ml": "ദ്വൈവാർഷിക സമ്മേളനത്തിൽ, അജണ്ടയിലെ അവസാന ഇനമായി, എക്സിക്യൂട്ടീവ് കൗൺസിൽ ആഗോള-മേഖലാ ഭാരവാഹികളെ തിരഞ്ഞെടുക്കുന്നു."
+      },
+      "source": { "en": "Article IX §III; Article XIII §II" }
+    },
+    {
+      "title": { "en": "Ratification" },
+      "text": {
+        "en": "The NEC presents the elected officers to the General Council, which ratifies them by voice vote.",
+        "ml": "NEC തിരഞ്ഞെടുക്കപ്പെട്ട ഭാരവാഹികളെ ജനറൽ കൗൺസിലിൽ അവതരിപ്പിക്കുന്നു; ശബ്ദവോട്ടിലൂടെ അംഗീകരിക്കുന്നു."
+      },
+      "source": { "en": "Article IX §IV", "ml": "ആർട്ടിക്കിൾ IX §IV" }
+    },
+    {
+      "title": { "en": "Oath of office", "ml": "സത്യപ്രതിജ്ഞ" },
+      "text": {
+        "en": "The outgoing Chairperson or a Vice Chairperson administers the oath. The new officers then serve their two-year term.",
+        "ml": "സ്ഥാനമൊഴിയുന്ന ചെയർപേഴ്സണോ വൈസ് ചെയർപേഴ്സണോ സത്യപ്രതിജ്ഞ ചൊല്ലിക്കൊടുക്കുന്നു. തുടർന്ന് പുതിയ ഭാരവാഹികൾ രണ്ടു വർഷം സേവിക്കുന്നു."
+      },
+      "source": { "en": "Article IX §IV", "ml": "ആർട്ടിക്കിൾ IX §IV" }
+    }
+  ],
+  "electionRules": [
+    {
+      "title": { "en": "Two-year terms", "ml": "രണ്ടു വർഷ കാലാവധി" },
+      "text": {
+        "en": "Officers serve from one Biennial Conference to the next.",
+        "ml": "ഒരു ദ്വൈവാർഷിക സമ്മേളനം മുതൽ അടുത്തതു വരെ ഭാരവാഹികൾ സേവിക്കുന്നു."
+      },
+      "source": { "en": "Article IX §IV", "ml": "ആർട്ടിക്കിൾ IX §IV" }
+    },
+    {
+      "title": { "en": "At most two terms", "ml": "പരമാവധി രണ്ട് കാലാവധി" },
+      "text": {
+        "en": "No officer may be elected to the same office for more than two terms (four years)."
+      },
+      "source": { "en": "Article VIII §X", "ml": "ആർട്ടിക്കിൾ VIII §X" }
+    },
+    {
+      "title": { "en": "Unpaid" },
+      "text": {
+        "en": "Executive Council and Cabinet members receive no salary; only approved expenses are reimbursed."
+      },
+      "source": { "en": "Article VII §V", "ml": "ആർട്ടിക്കിൾ VII §V" }
+    },
+    {
+      "title": { "en": "Who may vote", "ml": "ആർക്ക് വോട്ട് ചെയ്യാം" },
+      "text": {
+        "en": "Only those who have been members for at least six months before the General Council.",
+        "ml": "ജനറൽ കൗൺസിലിന് കുറഞ്ഞത് ആറുമാസം മുമ്പേ അംഗങ്ങളായവർക്ക് മാത്രം."
+      },
+      "source": { "en": "Article IX §III", "ml": "ആർട്ടിക്കിൾ IX §III" }
+    },
+    {
+      "title": { "en": "Fair campaigning", "ml": "നീതിയുക്തമായ പ്രചാരണം" },
+      "text": {
+        "en": "No canvassing before the NEC accepts a candidacy, no mass-media campaigns and no personal attacks.",
+        "ml": "NEC സ്ഥാനാർത്ഥിത്വം അംഗീകരിക്കുംമുമ്പ് വോട്ടുപിടിത്തമില്ല, ബഹുജന മാധ്യമ പ്രചാരണമില്ല, വ്യക്തിപരമായ ആക്രമണമില്ല."
+      },
+      "source": { "en": "Article IX §V", "ml": "ആർട്ടിക്കിൾ IX §V" }
+    }
+  ],
+  "necPrevious": {
+    "en": "Previous term 2024–26: Chief NEC Philip Thomas (America – Dallas); Middle East Region NEC Ganesh Naik; America Region NEC Cherian Alexander. Source: WMC records."
+  },
+  "provisions": [
+    {
+      "label": { "en": "ARTICLE IV · §II" },
+      "title": { "en": "Membership is held at the province" },
+      "text": {
+        "en": "You join WMC through a Province, which collects dues for the Region and the Global Council."
+      },
+      "href": "/governance/by-laws#art-iv-s-ii"
+    },
+    {
+      "label": { "en": "ARTICLE IV · §VI" },
+      "title": { "en": "One member, one vote" },
+      "text": {
+        "en": "Every member votes in person at each General Council. There is no proxy vote."
+      },
+      "href": "/governance/by-laws#art-iv-s-vi"
+    },
+    {
+      "label": { "en": "ARTICLE XIII · §I" },
+      "title": { "en": "A global conference every even year" },
+      "text": {
+        "en": "The Biennial Global Conference is where officers are elected and ratified."
+      },
+      "href": "/governance/by-laws#art-xiii-s-i"
+    },
+    {
+      "label": { "en": "ARTICLE II · §III" },
+      "title": { "en": "The Executive Council is the Board" },
+      "text": {
+        "en": "WMC's Trustees are known as the Executive Council, which serves as the Board of Trustees."
+      },
+      "href": "/governance/by-laws#art-ii-s-iii"
+    }
+  ]
+}

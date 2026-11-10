@@ -11,3 +11,4 @@ export * from "./resources.ts";
 export * from "./site.ts";
 export * from "./images.ts";
 export * from "./home.ts";
+export * from "./pages.ts";
