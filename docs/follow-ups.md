@@ -136,6 +136,10 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
   - 113 texts in `src/content/about.json` and `governance.json` have no Malayalam in the reference (they render in English with `lang="en"`), for example the "Who we are" card and its 17 charitable highlights, the Global Council 2024–26 and Chairpersons source lines, the Dallas venue line and the "Four provisions to know" band.
   - The NEC previous-term line is stored in English only: the reference's Malayalam transliterates the names.
   - The By-Laws text is English only ("The By-Laws are published in English only"); it is marked `lang="en"`.
+- **Global Network and Forums pages** (added 10 November 2026, branch `page/network-forums`):
+  - Hand-written namespaces `NetworkPage` (60 labels) and `ForumsPage` (21 labels) in `src/messages/ml.json` are English: for example "Our global network", "Regional committee", "Provincial committee", "Former committees · 2024–26", "Activities 2024–26", "Choose a province", the directory result count, the Find page's "No province in … yet" and the forum level tabs and section titles.
+  - The 9 new `Metadata` titles and descriptions are English on `/ml`; region, province and forum page titles use the content's Malayalam where it exists.
+  - Most province names, the region intros, province activities and forum texts have no Malayalam in the reference; they render in English with `lang="en"`.
 
 ## 15. Site shell (header and footer)
 
@@ -162,11 +166,24 @@ Added 9 November 2026. Status: **check with WMC / do with later pages.**
 
 Added 9 November 2026. Status: **check with WMC / do with later pages.**
 
-- **Links to pages not built yet**: "Share a record", the enquiry-form links (Current leadership, Election Commission) go to `/contact?topic=general`; the Alongside the Council "Forums" card goes to `/#forums`, and "See the full timeline" / "See all 15 Global Conferences" / "See the conference in the timeline" go to `/#journey`, as in the reference. Switch to `/forums` and `/history/conferences` once those pages exist if WMC prefers.
+- **Links to pages not built yet**: "Share a record", the enquiry-form links (Current leadership, Election Commission) go to `/contact?topic=general`; the Alongside the Council "Forums" card now goes to `/forums` (done 10 November 2026, `PAGE_ANCHORS` in `scripts/extract/pages.ts`), and "See the full timeline" / "See all 15 Global Conferences" / "See the conference in the timeline" go to `/#journey`, as in the reference. Switch to `/forums` and `/history/conferences` once those pages exist if WMC prefers.
 - **By-Laws PDF** (2 MB) ships with the site at `/files/WMC-By-Laws.pdf` (`LOCAL_FILES` in `src/lib/config/files.ts`, copied by `pnpm images`).
-- **Path redirects**: `public/_redirects` now has the About and Governance rows from route-map §3 (`/about`, `/governance`, `/history/office-bearers`, the two old-site URLs). Add the other rows with their pages.
+- **Path redirects**: `public/_redirects` now has the About, Governance, Global Network and Forums rows from route-map §3. Add the other rows with their pages.
 - **Sitemap and robots** are not generated yet (CLAUDE.md quality bar). Add them once more sections exist.
 - **Founders roll links (question for WMC):** names that match a person exactly are linked to `people.json` (K.P.P. Nambiar, Andrew Pappachen, Dr. T.N. Seshan IAS, Thomas Arambankudy, Jolly Thadathil, Mercy Thadathil). The Germany pioneers "Joseph Mathew" and "Antony Thevarpadam" are shown as plain text, not linked (decided 10 November 2026; `NOT_LINKED` in `scripts/extract/pages.ts`). Ask WMC: "Are the Germany pioneers Joseph Mathew and Antony Thevarpadam the same people as the German Province Vice Chairman Joseph Mathew and the Frankfurt Province executive member Antony Thevarpadam?" If yes, remove them from `NOT_LINKED` and run `pnpm extract`.
+
+## 18. Global Network and Forums pages (branch `page/network-forums`)
+
+Added 10 November 2026. Status: **check with WMC / do with later pages.**
+
+- **Directory map left out (decided 10 November 2026):** the reference's "Map (preview)" toggle carried the note "Preview only, the map goes live after every location and status is verified". The directory shows the list only. Add the map (province pins are in `provinces.json` as `networkPin`) once WMC confirms the locations and statuses.
+- **Kerala Council (decided 10 November 2026):** a box on the India page (`/global-network/india#kerala-council`), not a page of its own. The route map and `_redirects` were updated.
+- **Membership form must read the province link:** "Register your interest in this province" goes to `/get-involved/membership?region=<region>&province=<province>`. When the membership form is built, pre-select region and province from these parameters.
+- **Ambassadors:** the reference's ambassador list is empty, so the directory and Find page never show an ambassador. Ask WMC whether there are WMC Ambassadors to list by country.
+- **Hidden status notes:** "Earlier committees will be added from the authenticated archive." (regions with no 2024–26 committee: the box is left out), "the Secretariat is reconciling the two figures", "final baseline to be fixed by the Secretariat", "statement to be linked once published", "Content owner (internal): …" and the province "Awaiting confirmation by the Regional Secretary" are left out, as with follow-up 7.
+- **Regions without a 2026–28 committee** (Africa, Far East & Australia): the reference shows four cards (Chairperson, President, Secretary, Treasurer) each with "Need data from WMC". The new page shows the note "The 2026–28 regional office bearers have not been supplied yet." and one `<NeedData />`, because these posts have no records in the data. Question for WMC: who are the 2026–28 regional office bearers for Africa and Far East & Australia, if any?
+- **Province status source:** the reference shows "WMC records" for provinces that have a unit report and "Official WMC province list, 2026" otherwise. The new page uses "WMC records" when the province has activities (the unit reports), which gives the same result.
+- **Find page:** "Search the whole site" is a link to `/search` (built later with Pagefind).
 
 ---
 

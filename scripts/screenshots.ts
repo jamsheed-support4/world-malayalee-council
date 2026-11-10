@@ -119,6 +119,46 @@ const PAGES: PagePair[] = [
     site: "/ml/governance/by-laws",
     lang: "ml",
   },
+  // Global Network (the reference picks the view from the hash; its province view starts on
+  // the list of provinces, so both province shots compare against that list)
+  {
+    name: "net-directory",
+    reference: "/WMC Global Network.dc.html#net-directory",
+    site: "/global-network",
+    lang: "en",
+  },
+  {
+    name: "net-region-europe",
+    reference: "/WMC Global Network.dc.html#net-region",
+    site: "/global-network/europe",
+    lang: "en",
+  },
+  {
+    name: "net-province-abu-dhabi",
+    reference: "/WMC Global Network.dc.html#net-province",
+    site: "/global-network/middle-east/abu-dhabi",
+    lang: "en",
+  },
+  {
+    name: "net-province-north-texas",
+    reference: "/WMC Global Network.dc.html#net-province",
+    site: "/global-network/america/north-texas",
+    lang: "en",
+  },
+  {
+    name: "net-find",
+    reference: "/WMC Global Network.dc.html#net-find",
+    site: "/find",
+    lang: "en",
+  },
+  // Forums
+  { name: "forums", reference: "/WMC Forums.dc.html#forum-index", site: "/forums", lang: "en" },
+  {
+    name: "forum-women",
+    reference: "/WMC Forums.dc.html#forum-women",
+    site: "/forums/women",
+    lang: "en",
+  },
 ];
 
 const WIDTHS = [320, 768, 1024, 1440];

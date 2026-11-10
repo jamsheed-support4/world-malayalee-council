@@ -77,8 +77,8 @@ function pageOf(bodyId: string, termId: string | null): [string, string] {
     return ["/governance/advisory-board", "Governance: Advisory Board"];
   if (bodyId === "dallas-2026-committee")
     return ["/governance/dallas-2026-committee", "Governance: Dallas 2026 committee"];
-  if (bodyId === "kerala-council")
-    return ["/global-network/india/kerala-council", "Global Network: Kerala Council"];
+  // The Kerala Council is a box on the India region page (no page of its own).
+  if (bodyId === "kerala-council") return ["/global-network/india", "Global Network: India Region"];
   const body = bodies.get(bodyId);
   if (!body) throw new Error(`Unknown body ${bodyId}`);
   if (body.type === "province" && body.provinceSlug) {
@@ -117,6 +117,31 @@ for (const group of read<RoleGroup[]>("role-groups.json")) {
       );
   }
 }
+
+// Regions with no 2026–28 regional committee in the data: the page shows <NeedData />.
+const listed = read<RoleGroup[]>("role-groups.json");
+for (const region of regions.values())
+  if (!listed.some((g) => g.id === `region-${region.slug}-${current}`))
+    add(
+      `/global-network/${region.slug}`,
+      `Global Network: ${region.name.en} Region`,
+      `Regional committee ${termLabel(current ?? null)}: the regional office bearers.`,
+    );
+
+// Forum regional wings with no office bearers, text or items: the card shows <NeedData />.
+type Wing = { name: LT; bodyId: string | null; text: LT | null; items: unknown[] };
+for (const forum of read<Array<Forum & { regional: Wing[] | null }>>("forums.json"))
+  for (const wing of forum.regional ?? [])
+    if (
+      !wing.text &&
+      !wing.items.length &&
+      !listed.some((g) => g.entries.some((e) => roles.get(e.roleId)?.bodyId === wing.bodyId))
+    )
+      add(
+        `/forums/${forum.slug}`,
+        `Forums: ${forum.name.en}`,
+        `${wing.name.en}: its office bearers or activities.`,
+      );
 
 // ---------------------------------------------------------------- About
 
@@ -332,7 +357,7 @@ const lines = [
   "## By page",
   "",
 ];
-const BUILT = /^\/$|^\/about\/|^\/governance\/|^\(every page\)$/;
+const BUILT = /^\/$|^\/about\/|^\/governance\/|^\/global-network|^\/forums|^\(every page\)$/;
 for (const [path, page] of ordered) {
   const built = BUILT.test(path) ? "" : " (not built yet)";
   lines.push(`### ${page.title}`, "", `Where: \`${path}\`${built}`, "");

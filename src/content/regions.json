@@ -18,9 +18,29 @@
         "ml": "വടക്കേ-തെക്കേ അമേരിക്കയിലെയും കരീബിയനിലെയും മറ്റ് രാജ്യങ്ങൾ"
       }
     ],
+    "places": [
+      "united states",
+      "usa",
+      "us",
+      "canada",
+      "mexico",
+      "brazil",
+      "argentina",
+      "chile",
+      "colombia",
+      "peru",
+      "panama",
+      "jamaica",
+      "costa rica",
+      "trinidad",
+      "caribbean",
+      "venezuela",
+      "ecuador"
+    ],
     "mapPosition": { "x": 25.6, "y": 32 },
     "councils": null,
     "committeeElected": null,
+    "report": null,
     "activities": [
       {
         "text": {
@@ -83,9 +103,36 @@
       "ml": "അയർലൻഡ്, യു.കെ. മുതൽ ജർമ്മനി വരെയുള്ള പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് ജർമ്മനിയിലാണ്."
     },
     "countries": [{ "en": "Other countries of Europe", "ml": "യൂറോപ്പിലെ മറ്റ് രാജ്യങ്ങൾ" }],
+    "places": [
+      "united kingdom",
+      "uk",
+      "ireland",
+      "germany",
+      "france",
+      "netherlands",
+      "belgium",
+      "switzerland",
+      "italy",
+      "spain",
+      "portugal",
+      "sweden",
+      "norway",
+      "denmark",
+      "finland",
+      "austria",
+      "poland",
+      "czech",
+      "greece",
+      "hungary",
+      "romania",
+      "luxembourg",
+      "malta",
+      "cyprus"
+    ],
     "mapPosition": { "x": 52.9, "y": 25 },
     "councils": null,
     "committeeElected": null,
+    "report": null,
     "activities": [
       {
         "text": {
@@ -175,9 +222,29 @@
     "territoryShort": null,
     "intro": null,
     "countries": [{ "en": "All countries of Africa", "ml": "ആഫ്രിക്കയിലെ എല്ലാ രാജ്യങ്ങളും" }],
+    "places": [
+      "africa",
+      "south africa",
+      "johannesburg",
+      "kenya",
+      "nairobi",
+      "tanzania",
+      "uganda",
+      "nigeria",
+      "lagos",
+      "ghana",
+      "egypt",
+      "cairo",
+      "mauritius",
+      "morocco",
+      "ethiopia",
+      "zambia",
+      "botswana"
+    ],
     "mapPosition": { "x": 55.5, "y": 56.2 },
     "councils": null,
     "committeeElected": null,
+    "report": null,
     "activities": []
   },
   {
@@ -206,9 +273,25 @@
       { "en": "Iraq" },
       { "en": "Iran" }
     ],
+    "places": [
+      "uae",
+      "united arab emirates",
+      "saudi arabia",
+      "qatar",
+      "doha",
+      "kuwait",
+      "oman",
+      "bahrain",
+      "israel",
+      "lebanon",
+      "syria",
+      "iraq",
+      "iran"
+    ],
     "mapPosition": { "x": 63.3, "y": 41.2 },
     "councils": null,
     "committeeElected": null,
+    "report": null,
     "activities": [
       {
         "text": {
@@ -286,12 +369,37 @@
       { "en": "Afghanistan" },
       { "en": "Uzbekistan" }
     ],
+    "places": [
+      "india",
+      "sri lanka",
+      "colombo",
+      "maldives",
+      "bangladesh",
+      "myanmar",
+      "nepal",
+      "pakistan",
+      "afghanistan",
+      "uzbekistan",
+      "chennai",
+      "hyderabad",
+      "kolkata",
+      "pune",
+      "goa",
+      "ahmedabad"
+    ],
     "mapPosition": { "x": 70.9, "y": 43.2 },
     "councils": {
       "en": "Kerala Council: four provinces and {unitsInKerala} named units. South Kerala (6): Thiruvananthapuram, Varkala, Kollam, Kottarakkara, Punalur, Pathanamthitta. Central Kerala (7): Kumily, Thodupuzha, Ramakkalmedu, Kottayam, Ernakulam, Kayamkulam, Alappuzha. North Central Kerala (2): Palakkad, Malappuram. North Kerala (5): Kasaragod, Kanhangad, Taliparamba, Wayanad, Kozhikode."
     },
     "committeeElected": {
       "en": "Elected at the India Region Biennial Conference, Mercy Hotel, Kochi, 14 May 2026."
+    },
+    "report": {
+      "label": { "en": "14 May 2026 · Mercy Hotel, Kochi" },
+      "title": { "en": "India Region Biennial Conference and election of office bearers 2026–28" },
+      "text": {
+        "en": "Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above."
+      }
     },
     "activities": [
       {
@@ -339,9 +447,37 @@
       { "en": "Japan" },
       { "en": "Fiji" }
     ],
+    "places": [
+      "malaysia",
+      "kuala lumpur",
+      "singapore",
+      "indonesia",
+      "jakarta",
+      "australia",
+      "sydney",
+      "melbourne",
+      "brisbane",
+      "perth",
+      "philippines",
+      "manila",
+      "new zealand",
+      "auckland",
+      "papua new guinea",
+      "thailand",
+      "bangkok",
+      "vietnam",
+      "laos",
+      "cambodia",
+      "china",
+      "hong kong",
+      "japan",
+      "tokyo",
+      "fiji"
+    ],
     "mapPosition": { "x": 86.5, "y": 73.8 },
     "councils": null,
     "committeeElected": null,
+    "report": null,
     "activities": []
   }
 ]

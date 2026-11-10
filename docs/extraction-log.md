@@ -231,10 +231,11 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" (ml) | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, 15+ യൂണിറ്റുകൾ | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |
 | wmc-ml-dict.js "Kerala Council: four Kerala provinces and 15+ units." | Kerala Council: four Kerala provinces and 15+ units. | Kerala Council: four Kerala provinces and {unitsInKerala} units. |
 
-## name in text: 2026–28 spelling (11)
+## name in text: 2026–28 spelling (12)
 
 | Where | Before | After |
 |---|---|---|
+| region india report | Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above. | Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above. |
 | region india activity 2 | Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin. | Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin. |
 | province belfast activity 2 | Province officially inaugurated by Jolly Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). | Province officially inaugurated by Jolly M Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). |
 | province umm-al-quwain activity 1 | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindhakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). |

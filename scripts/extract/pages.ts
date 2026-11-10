@@ -35,6 +35,9 @@ const STATS = JSON.parse(
 const PAGE_ANCHORS: Record<string, string> = {
   // The story's "Germany, then Austria and London" source links to the founders roll.
   "#founders": "/about/founders",
+  // The "Forums" card under "Alongside the Council" pointed at the home section; the
+  // Forums pages now exist (follow-up 17, 10 November 2026).
+  "#forums": "/forums",
 };
 
 const NO_DATA: LegacyData = {

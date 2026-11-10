@@ -88,6 +88,7 @@ const network = runAssets([
   "assets/wmc-network.js",
 ]) as {
   WMC_UNITS: Record<string, Unit>;
+  WMC_FINDER: { territory: Record<string, string> };
   WMC_NETWORK: {
     regions: Array<{ key: string; name: string; territory: string }>;
     provinces: NetProvince[];
@@ -604,6 +605,13 @@ const indiaElected = gnScript.match(
 )?.[1];
 if (!keralaUnits || !indiaElected) throw new Error("India region text not found");
 
+// The India page's report of the conference that elected the 2026–28 committee.
+const indiaReport =
+  /<article[^>]*><p[^>]*>([^<]+)<\/p><h3[^>]*>([^<]+)<\/h3><p[^>]*>([^<]+)<\/p><\/article>/.exec(
+    readReference(GN).replace(/>\s+</g, "><"),
+  );
+if (!indiaReport) throw new Error("India region conference report not found");
+
 // Kerala Council Provincial Units, listed by province in the India region text
 // ("South Kerala (6): Thiruvananthapuram, …."). The units count is computed from these
 // records (project decision, 10 November 2026), not taken from a fixed figure.
@@ -647,9 +655,21 @@ const regions: Region[] = NET.regions.map((r) => {
     territoryShort: rg ? localized(rg[1], where) : null,
     intro: rg ? localized(rg[2], where) : null,
     countries: (TERR[r.name] ?? []).map((c) => localized(c, where)),
+    places: (network.WMC_FINDER.territory[r.name] ?? "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean),
     mapPosition: { x: xy[0], y: xy[1] },
     councils: slug === "india" ? { en: unitsToken(keralaUnits, `${where} councils`) } : null,
     committeeElected: slug === "india" ? localized(indiaElected, where) : null,
+    report:
+      slug === "india"
+        ? {
+            label: localized(indiaReport[1]!, `${where} report`),
+            title: localized(indiaReport[2]!, `${where} report`),
+            text: localized(indiaReport[3]!, `${where} report`),
+          }
+        : null,
     activities: activities(REGION_UNIT[r.name] ? UNITS[REGION_UNIT[r.name]!]?.acts : [], where),
   };
 });
