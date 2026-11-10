@@ -25,6 +25,100 @@ type PagePair = {
 const PAGES: PagePair[] = [
   { name: "home", reference: "/WMC Landing Page.dc.html", site: "/", lang: "en" },
   { name: "home-ml", reference: "/WMC Landing Page.dc.html", site: "/ml", lang: "ml" },
+  // About (the reference picks the tab from the hash)
+  {
+    name: "about-story",
+    reference: "/WMC About.dc.html#about-story",
+    site: "/about/our-story",
+    lang: "en",
+  },
+  {
+    name: "about-story-ml",
+    reference: "/WMC About.dc.html#about-story",
+    site: "/ml/about/our-story",
+    lang: "ml",
+  },
+  {
+    name: "about-objectives",
+    reference: "/WMC About.dc.html#about-objectives",
+    site: "/about/objectives-and-values",
+    lang: "en",
+  },
+  {
+    name: "about-founders",
+    reference: "/WMC About.dc.html#about-founders",
+    site: "/about/founders",
+    lang: "en",
+  },
+  {
+    name: "about-identity",
+    reference: "/WMC About.dc.html#about-identity",
+    site: "/about/who-we-are",
+    lang: "en",
+  },
+  // Governance
+  {
+    name: "gov-structure",
+    reference: "/WMC Governance.dc.html#gov-chart",
+    site: "/governance/structure",
+    lang: "en",
+  },
+  {
+    name: "gov-leadership",
+    reference: "/WMC Governance.dc.html#gov-leaders",
+    site: "/governance/leadership",
+    lang: "en",
+  },
+  {
+    name: "gov-leadership-ml",
+    reference: "/WMC Governance.dc.html#gov-leaders",
+    site: "/ml/governance/leadership",
+    lang: "ml",
+  },
+  {
+    name: "gov-past",
+    reference: "/WMC Governance.dc.html#gov-past",
+    site: "/governance/past-leadership",
+    lang: "en",
+  },
+  {
+    name: "gov-dallas",
+    reference: "/WMC Governance.dc.html#gov-dallas",
+    site: "/governance/dallas-2026-committee",
+    lang: "en",
+  },
+  {
+    name: "gov-elections",
+    reference: "/WMC Governance.dc.html#gov-elections",
+    site: "/governance/elections",
+    lang: "en",
+  },
+  {
+    name: "gov-nec",
+    reference: "/WMC Governance.dc.html#gov-nec",
+    site: "/governance/election-commission",
+    lang: "en",
+  },
+  {
+    name: "gov-advisory",
+    reference: "/WMC Governance.dc.html#gov-advisory",
+    site: "/governance/advisory-board",
+    lang: "en",
+  },
+  {
+    name: "gov-bylaws-versions",
+    reference: "/WMC Governance.dc.html#gov-bylaws",
+    site: "/governance/by-laws-versions",
+    lang: "en",
+  },
+  // By-Laws reader
+  { name: "bylaws", reference: "/WMC By-Laws.dc.html", site: "/governance/by-laws", lang: "en" },
+  {
+    name: "bylaws-ml",
+    reference: "/WMC By-Laws.dc.html",
+    site: "/ml/governance/by-laws",
+    lang: "ml",
+  },
 ];
 
 const WIDTHS = [320, 768, 1024, 1440];
@@ -120,7 +214,10 @@ async function main() {
   const rows: string[] = [];
 
   try {
-    for (const pair of PAGES) {
+    // SHOTS=about-story,bylaws limits the run to pages whose name starts with one of these.
+    const only = process.env.SHOTS?.split(",").filter(Boolean);
+    const pairs = only ? PAGES.filter((p) => only.some((o) => p.name.startsWith(o))) : PAGES;
+    for (const pair of pairs) {
       mkdirSync(join(OUT_DIR, pair.name), { recursive: true });
       for (const width of WIDTHS) {
         const shots: Record<string, string> = {};

@@ -12,3 +12,18 @@ export function fileUrl(key: FileKey): string | null {
   const url = FILE_URLS[key]?.trim();
   return url ? url : null;
 }
+
+/**
+ * Files small enough to ship with the site: reference asset → public path.
+ * `pnpm images` copies them into public/.
+ */
+export const LOCAL_FILES: Readonly<Record<string, string>> = {
+  "assets/WMC-By-Laws.pdf": "/files/WMC-By-Laws.pdf",
+};
+
+/** The public URL of a file shipped with the site. */
+export function localFileUrl(asset: string): string {
+  const url = LOCAL_FILES[asset];
+  if (!url) throw new Error(`${asset} is not in LOCAL_FILES`);
+  return url;
+}

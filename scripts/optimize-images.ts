@@ -20,6 +20,7 @@ import {
 } from "node:fs";
 import { basename, dirname, extname, join } from "node:path";
 import sharp from "sharp";
+import { LOCAL_FILES } from "../src/lib/config/files.ts";
 import { ImageManifest, type ImageInfo } from "../src/lib/schemas/index.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -45,6 +46,8 @@ const FIXED: Record<string, string> = {
 const COPIES: Record<string, string> = {
   "assets/wmc-marker-kasavu-pin.svg": "images/map/kasavu-pin.svg",
   "assets/seo/share-1200x630.jpg": "images/og/share-1200x630.jpg",
+  // Downloads (the By-Laws PDF), at the paths the data layer links to.
+  ...Object.fromEntries(Object.entries(LOCAL_FILES).map(([from, to]) => [from, to.slice(1)])),
 };
 
 /** Widths per output group. A width larger than the original is never made. */

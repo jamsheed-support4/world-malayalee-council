@@ -9,3 +9,4 @@ export { SectionHeading } from "./SectionHeading";
 export { Watermark } from "./Watermark";
 export { Img } from "./Img";
 export { LocalText } from "./LocalText";
+export { Portrait, initials } from "./Portrait";

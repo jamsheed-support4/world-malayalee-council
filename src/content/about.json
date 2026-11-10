@@ -1,0 +1,533 @@
+{
+  "pages": [
+    {
+      "key": "story",
+      "path": "/about/our-story",
+      "label": { "en": "Our story", "ml": "ഞങ്ങളുടെ കഥ" },
+      "title": { "en": "Our story", "ml": "ഞങ്ങളുടെ കഥ" },
+      "lede": {
+        "en": "Founded in New Jersey in 1995 by the organisers of the first World Malayalee Convention, the Council has grown into six Regional Councils serving Malayalees worldwide.",
+        "ml": "ആദ്യ ലോക മലയാളി കൺവെൻഷന്റെ സംഘാടകർ 1995-ൽ ന്യൂജഴ്‌സിയിൽ സ്ഥാപിച്ച കൗൺസിൽ, ലോകമെമ്പാടുമുള്ള മലയാളികളെ സേവിക്കുന്ന ആറ് മേഖലാ കൗൺസിലുകളായി വളർന്നു."
+      }
+    },
+    {
+      "key": "objectives",
+      "path": "/about/objectives-and-values",
+      "label": { "en": "Objectives and values", "ml": "ലക്ഷ്യങ്ങളും മൂല്യങ്ങളും" },
+      "title": { "en": "Objectives and values", "ml": "ലക്ഷ്യങ്ങളും മൂല്യങ്ങളും" },
+      "lede": {
+        "en": "What the Council exists to do, as written in its By-Laws, and what it asks of every member.",
+        "ml": "ബൈലോയിൽ എഴുതിയിരിക്കുന്നപോലെ കൗൺസിൽ നിലകൊള്ളുന്നതെന്തിന്, ഓരോ അംഗത്തോടും അത് ആവശ്യപ്പെടുന്നതെന്ത്."
+      }
+    },
+    {
+      "key": "founders",
+      "path": "/about/founders",
+      "label": { "en": "Founders and pioneers", "ml": "സ്ഥാപകരും മുൻഗാമികളും" },
+      "title": { "en": "Founders and pioneers", "ml": "സ്ഥാപകരും മുൻഗാമികളും" },
+      "lede": {
+        "en": "The people and bodies who brought the Council into being in 1995, recorded only as far as the founding records confirm.",
+        "ml": "1995-ൽ കൗൺസിലിന് രൂപം നൽകിയ വ്യക്തികളും സമിതികളും, സ്ഥാപക രേഖകൾ സ്ഥിരീകരിക്കുന്നിടത്തോളം മാത്രം."
+      }
+    },
+    {
+      "key": "identity",
+      "path": "/about/who-we-are",
+      "label": { "en": "Organisational identity", "ml": "സംഘടനാ സ്വത്വം" },
+      "title": { "en": "Who we are as an organisation", "ml": "ഒരു സംഘടനയെന്ന നിലയിൽ ഞങ്ങൾ ആര്" },
+      "lede": {
+        "en": "Non-sectarian and non-political, organised in three tiers, with a special place for Kerala and a leadership that serves without pay.",
+        "ml": "സാമുദായികേതരം, രാഷ്ട്രീയേതരം; മൂന്ന് തട്ടുകളായി സംഘടിപ്പിച്ചത്; കേരളത്തിന് പ്രത്യേക സ്ഥാനം; പ്രതിഫലമില്ലാതെ സേവിക്കുന്ന നേതൃത്വം."
+      }
+    }
+  ],
+  "story": {
+    "timeline": [
+      {
+        "when": {
+          "en": "3 July 1995 · New Jersey, USA",
+          "ml": "1995 ജൂലൈ 3 · ന്യൂജഴ്‌സി, യു.എസ്.എ"
+        },
+        "title": {
+          "en": "Founded on the final day of the first World Malayalee Convention",
+          "ml": "ആദ്യ ലോക മലയാളി കൺവെൻഷന്റെ അവസാന ദിവസം സ്ഥാപിതം"
+        },
+        "body": {
+          "en": "The World Malayalee Council was formed as the first World Malayalee Convention closed. The convention’s own planning and executive committees became the Council’s founding bodies, and their founding term ended at midnight that day.",
+          "ml": "ആദ്യ ലോക മലയാളി കൺവെൻഷൻ സമാപിക്കുമ്പോഴാണ് വേൾഡ് മലയാളി കൗൺസിൽ രൂപീകരിച്ചത്. കൺവെൻഷന്റെ ആസൂത്രണ-എക്സിക്യൂട്ടീവ് സമിതികൾ കൗൺസിലിന്റെ സ്ഥാപക സമിതികളായി; അവരുടെ സ്ഥാപക കാലാവധി അന്ന് അർദ്ധരാത്രി അവസാനിച്ചു."
+        },
+        "source": { "en": "By-Laws, Article XXIII (founding bodies) and Article XVII" },
+        "href": "/governance/by-laws#art-xxiii"
+      },
+      {
+        "when": { "en": "1995" },
+        "title": {
+          "en": "By-Laws adopted by the founding Executive Council",
+          "ml": "സ്ഥാപക എക്സിക്യൂട്ടീവ് കൗൺസിൽ ബൈലോ അംഗീകരിച്ചു"
+        },
+        "body": {
+          "en": "The by-laws approved by the founding Executive Council of the World Malayalee Convention 1995 became the By-Laws of the Council. From 3 July 1995 the right to alter, amend or repeal them passed to the membership.",
+          "ml": "1995 ലോക മലയാളി കൺവെൻഷന്റെ സ്ഥാപക എക്സിക്യൂട്ടീവ് കൗൺസിൽ അംഗീകരിച്ച ബൈലോ കൗൺസിലിന്റെ ബൈലോ ആയി. 1995 ജൂലൈ 3 മുതൽ അതിൽ മാറ്റം വരുത്താനും ഭേദഗതി ചെയ്യാനും റദ്ദാക്കാനുമുള്ള അവകാശം അംഗങ്ങൾക്കായി."
+        },
+        "source": { "en": "By-Laws, Article XVII, Approval of By-Laws" },
+        "href": "/governance/by-laws#art-xvii"
+      },
+      {
+        "when": { "en": "1995 – 1997" },
+        "title": {
+          "en": "The first officers and Executive Council",
+          "ml": "ആദ്യ ഭാരവാഹികളും എക്സിക്യൂട്ടീവ് കൗൺസിലും"
+        },
+        "body": {
+          "en": "The founding committees elected the first officers and Executive Council for a term ending in 1997. Regional members were to elect their first office bearers and present them to the Executive Council by 15 November 1995.",
+          "ml": "സ്ഥാപക സമിതികൾ 1997-ൽ അവസാനിക്കുന്ന കാലാവധിക്കായി ആദ്യ ഭാരവാഹികളെയും എക്സിക്യൂട്ടീവ് കൗൺസിലിനെയും തിരഞ്ഞെടുത്തു. 1995 നവംബർ 15-നകം മേഖലകൾ തങ്ങളുടെ ആദ്യ ഭാരവാഹികളെ തിരഞ്ഞെടുത്ത് എക്സിക്യൂട്ടീവ് കൗൺസിലിന് മുന്നിൽ അവതരിപ്പിക്കണമായിരുന്നു."
+        },
+        "source": { "en": "By-Laws, Article XXIII, The first election" },
+        "href": "/governance/by-laws#art-xxiii"
+      },
+      {
+        "when": { "en": "1995" },
+        "title": {
+          "en": "The first provinces: Germany, then Austria and London",
+          "ml": "ആദ്യ പ്രവിശ്യകൾ: ജർമ്മനി, തുടർന്ന് ഓസ്ട്രിയ, ലണ്ടൻ"
+        },
+        "body": {
+          "en": "Germany formed the first Province, followed by Austria and London. Germany’s pioneers included Thomas Kannenkeril, Thomas Arambankudy, Jolly Thadathil, Joseph Mathew and Mercy Thadathil.",
+          "ml": "ജർമ്മനി ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചു; തുടർന്ന് ഓസ്ട്രിയയും ലണ്ടനും. തോമസ് കണ്ണങ്കേരിൽ, തോമസ് അരമ്പൻകുടി, ജോളി തടത്തിൽ, ജോസഫ് മാത്യു, മേഴ്സി തടത്തിൽ എന്നിവർ ജർമ്മനിയിലെ മുൻഗാമികളായിരുന്നു."
+        },
+        "source": { "en": "WMC records" },
+        "href": "/about/founders"
+      },
+      {
+        "when": { "en": "4 August 2016" },
+        "title": { "en": "A turning point in Trivandrum" },
+        "body": {
+          "en": "A duly called General Council meeting in Trivandrum elected new officers and declared the official conference in Sri Lanka, beginning a new era of rejuvenation under the late Dr. Ibrahim Haji as Chairman."
+        },
+        "source": { "en": "WMC records" },
+        "href": "/#journey"
+      },
+      {
+        "when": { "en": "Since 1995" },
+        "title": {
+          "en": "Growth into six Regional Councils",
+          "ml": "ആറ് മേഖലാ കൗൺസിലുകളിലേക്കുള്ള വളർച്ച"
+        },
+        "body": {
+          "en": "The Council organised its members into six Regional Councils, America, Europe, Africa, the Middle East, India, and the Far East and Australia, each covering a defined territory, with Provinces as the primary unit beneath them.",
+          "ml": "കൗൺസിൽ അംഗങ്ങളെ ആറ് മേഖലാ കൗൺസിലുകളായി സംഘടിപ്പിച്ചു, അമേരിക്ക, യൂറോപ്പ്, ആഫ്രിക്ക, മിഡിൽ ഈസ്റ്റ്, ഇന്ത്യ, ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ, ഓരോന്നിനും നിശ്ചിത പ്രദേശം; അവയ്ക്കു കീഴിൽ പ്രവിശ്യകൾ പ്രാഥമിക ഘടകം."
+        },
+        "source": { "en": "By-Laws, Article X §I, Regions" },
+        "href": "/governance/by-laws#art-x"
+      },
+      {
+        "when": { "en": "1995 – 2026" },
+        "title": {
+          "en": "A conference every two years",
+          "ml": "രണ്ടു വർഷത്തിലൊരിക്കൽ ഒരു സമ്മേളനം"
+        },
+        "body": {
+          "en": "Fifteen Biennial Global Conferences, from New Jersey (1995) and Kochi (January 1998) to Trivandrum (2024, Hyatt Regency) and Dallas (21–24 August 2026, Wyndham DFW Airport), where the 2026–28 Global Council was elected in the Council’s 30th-anniversary year."
+        },
+        "source": { "en": "By-Laws, Article XIII; WMC records" },
+        "href": "/#journey"
+      },
+      {
+        "when": { "en": "2022 – 2026" },
+        "title": { "en": "Name and logo protected", "ml": "പേരും ലോഗോയും സംരക്ഷിച്ചു" },
+        "body": {
+          "en": "A stipulated judgement in Texas confirmed WMC’s ownership of its name and logo, and trademarks were registered in the USA, Europe, UK, Russia, Oman, UAE, Singapore, Canada, Australia, India, Africa and the Philippines. The Legal Forum won unauthorised-use cases in Ernakulam and Trivandrum.",
+          "ml": "ടെക്സസിലെ ഒരു ധാരണാവിധി WMC-യുടെ പേരിന്റെയും ലോഗോയുടെയും ഉടമസ്ഥാവകാശം സ്ഥിരീകരിച്ചു; യു.എസ്.എ, യൂറോപ്പ്, യു.കെ., റഷ്യ, ഒമാൻ, യു.എ.ഇ., സിംഗപ്പൂർ, കാനഡ, ഓസ്ട്രേലിയ, ഇന്ത്യ, ആഫ്രിക്ക, ഫിലിപ്പീൻസ് എന്നിവിടങ്ങളിൽ വ്യാപാരമുദ്ര രജിസ്റ്റർ ചെയ്തു. എറണാകുളത്തും തിരുവനന്തപുരത്തും അനധികൃത ഉപയോഗ കേസുകൾ നിയമ ഫോറം ജയിച്ചു."
+        },
+        "source": { "en": "WMC records" },
+        "href": "/#journey"
+      }
+    ],
+    "whoWeAre": {
+      "title": { "en": "Who we are" },
+      "text": {
+        "en": "WMC is a charitable, not-for-profit, non-sectarian global organisation and the largest Malayalee network in the world. With the adoption of its bylaws, the founding members handed the organisation to the global Malayalee community as a worldwide networking platform. It brings Malayalees together across continents, supports those returning to Kerala, and offers training, empowerment, service, support and charity to the whole diaspora."
+      },
+      "organisedTitle": {
+        "en": "How the Council is organised",
+        "ml": "കൗൺസിൽ സംഘടിപ്പിച്ചിരിക്കുന്ന വിധം"
+      },
+      "organised": [
+        { "en": "The Global Council" },
+        {
+          "en": "Six Regional Councils: America, Europe, Middle East, Far East and Australia, India and Africa"
+        },
+        { "en": "Provincial Councils: {provinces} provinces worldwide" },
+        {
+          "en": "The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and 20 named units across Kerala"
+        }
+      ],
+      "forumsTitle": { "en": "Forums and partners" },
+      "forums": {
+        "en": "The Women’s Forum and Youth Forum are WMC’s official bodies. WMC also supports the Health and Medical, Arts and Cultural, Business, NRK, Legal and Tourism forums. Partners include NIMS Hospital for health-related treatment and NICHE University, Kanyakumari, for education."
+      },
+      "highlightsTitle": { "en": "Charitable highlights" },
+      "highlights": [
+        { "en": "25 LED TVs (32-inch) for Punalur Taluk Hospital" },
+        { "en": "Scholarships worth ₹25 lakh for students, through Chiramel Achen" },
+        {
+          "en": "₹25 lakh for rooms giving free food and accommodation to relatives of cancer patients, Kozhikode Cancer Hospital"
+        },
+        { "en": "Free tickets home to Kerala for 37 Malayalees stranded in the Gulf" },
+        {
+          "en": "Navakerala village adoption, inspired by Gandhiji’s village self-rule; more than 500 women at Chennilode trained and employed"
+        },
+        { "en": "The rebuilt maternity ward at Ranni Government Hospital" },
+        { "en": "River-water pollution testing across Kerala" },
+        { "en": "A record number of eye donors pledged, in the Limca Book of Records" },
+        { "en": "Free heart surgeries for hundreds of children through the Chennai Province" },
+        { "en": "Tailoring schools for women" },
+        { "en": "The Clean Kerala campaign and WMC Harithajeevanam for domestic waste" },
+        { "en": "WMC’s first mobile hospital in Trivandrum" },
+        { "en": "A public library and community hall rebuilt in tsunami-hit Kollam" },
+        { "en": "Hearing aids, and classroom furniture for schoolchildren in Anchal" },
+        { "en": "ALTIUS leadership training for college students across Kerala" },
+        { "en": "The Miss Malayalee Worldwide event in Kochi" },
+        { "en": "Business Achievement Awards for Malayalee entrepreneurs" }
+      ],
+      "quote": {
+        "en": "“Service is our organization’s strength; unity is our movement; the progress of Malayalees worldwide is our mission.”"
+      },
+      "source": { "en": "WMC About and Global Biennial Report 2024–2026" }
+    },
+    "facts": [
+      {
+        "label": { "en": "Founded" },
+        "stat": "founded",
+        "format": null,
+        "value": null,
+        "source": null
+      },
+      {
+        "label": { "en": "Place" },
+        "stat": null,
+        "format": null,
+        "value": { "en": "New Jersey, United States", "ml": "ന്യൂജഴ്‌സി, അമേരിക്കൻ ഐക്യനാടുകൾ" },
+        "source": { "en": "By-Laws, Article XVI (State of New Jersey)" }
+      },
+      {
+        "label": { "en": "Legal name", "ml": "നിയമപരമായ പേര്" },
+        "stat": null,
+        "format": null,
+        "value": { "en": "World Malayalee Council, Inc." },
+        "source": { "en": "By-Laws, Article II", "ml": "ബൈലോ, ആർട്ടിക്കിൾ II" }
+      },
+      {
+        "label": { "en": "Regional Councils", "ml": "മേഖലാ കൗൺസിലുകൾ" },
+        "stat": "regionalCouncils",
+        "format": "words",
+        "value": null,
+        "source": null
+      },
+      {
+        "label": { "en": "Global conferences", "ml": "ആഗോള സമ്മേളനങ്ങൾ" },
+        "stat": "globalConferences",
+        "format": "withYears",
+        "value": null,
+        "source": null
+      },
+      {
+        "label": { "en": "Provinces", "ml": "പ്രവിശ്യകൾ" },
+        "stat": "provinces",
+        "format": null,
+        "value": null,
+        "source": null
+      },
+      {
+        "label": { "en": "Countries" },
+        "stat": "countries",
+        "format": null,
+        "value": null,
+        "source": null
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "title": {
+        "en": "A meeting point for Malayalees worldwide",
+        "ml": "ലോകമലയാളികൾക്ക് ഒരു സംഗമവേദി"
+      },
+      "text": {
+        "en": "To give Malayalees everywhere a place to meet and open new possibilities for their economic, political and social growth, drawing on their inherited culture and values.",
+        "ml": "എവിടെയുമുള്ള മലയാളികൾക്ക് ഒത്തുചേരാനും, പൈതൃക സംസ്കാരത്തിലും മൂല്യങ്ങളിലും അധിഷ്ഠിതമായി സാമ്പത്തിക, രാഷ്ട്രീയ, സാമൂഹിക വളർച്ചയ്ക്ക് പുതിയ സാധ്യതകൾ തുറക്കാനും ഒരിടം."
+      }
+    },
+    {
+      "title": {
+        "en": "A link between experience and Kerala",
+        "ml": "അനുഭവസമ്പത്തിനും കേരളത്തിനുമിടയിൽ ഒരു കണ്ണി"
+      },
+      "text": {
+        "en": "To connect the experience, expertise and enterprise of Malayalees in developing and developed countries, for the good of the whole community and of Kerala in particular.",
+        "ml": "വികസ്വര-വികസിത രാജ്യങ്ങളിലെ മലയാളികളുടെ അനുഭവവും വൈദഗ്ധ്യവും സംരംഭകത്വവും സമൂഹത്തിനാകെയും പ്രത്യേകിച്ച് കേരളത്തിനും ഗുണകരമാകും വിധം ബന്ധിപ്പിക്കുക."
+      }
+    },
+    {
+      "title": { "en": "Recognising Malayalee talent", "ml": "മലയാളി പ്രതിഭയെ അംഗീകരിക്കൽ" },
+      "text": {
+        "en": "To find and recognise Malayalee talent, skills and intelligence around the world, and mobilise them for professional development, career advancement and technological progress.",
+        "ml": "ലോകമെമ്പാടുമുള്ള മലയാളി പ്രതിഭയും കഴിവും ബുദ്ധിശക്തിയും കണ്ടെത്തി അംഗീകരിക്കുകയും തൊഴിൽ വികസനത്തിനും സാങ്കേതിക പുരോഗതിക്കുമായി അവയെ സമാഹരിക്കുകയും ചെയ്യുക."
+      }
+    },
+    {
+      "title": { "en": "A network across generations", "ml": "തലമുറകളെ ബന്ധിപ്പിക്കുന്ന ശൃംഖല" },
+      "text": {
+        "en": "To build an international network of Malayalees of every age group who communicate constantly and keep sharing and updating their knowledge.",
+        "ml": "നിരന്തരം ആശയവിനിമയം നടത്തുകയും അറിവ് പങ്കിടുകയും പുതുക്കുകയും ചെയ്യുന്ന എല്ലാ പ്രായത്തിലുമുള്ള മലയാളികളുടെ അന്താരാഷ്ട്ര ശൃംഖല കെട്ടിപ്പടുക്കുക."
+      }
+    },
+    {
+      "title": { "en": "A cultural awakening", "ml": "ഒരു സാംസ്കാരിക ഉണർവ്" },
+      "text": {
+        "en": "To bring a cultural awakening to the Malayalee diaspora, and an openness to the best of every culture, paving the way for world harmony.",
+        "ml": "പ്രവാസി മലയാളി സമൂഹത്തിൽ സാംസ്കാരിക ഉണർവും എല്ലാ സംസ്കാരങ്ങളിലെയും മികച്ചതിനോടുള്ള തുറന്ന സമീപനവും വളർത്തി ലോകസൗഹാർദ്ദത്തിന് വഴിയൊരുക്കുക."
+      }
+    }
+  ],
+  "values": [
+    {
+      "title": { "en": "Willing to help others", "ml": "മറ്റുള്ളവരെ സഹായിക്കാൻ സന്നദ്ധർ" },
+      "hint": {
+        "en": "Offer time and skill to those who ask.",
+        "ml": "ആവശ്യപ്പെടുന്നവർക്ക് സമയവും കഴിവും നൽകുക."
+      }
+    },
+    {
+      "title": {
+        "en": "Concerned about the poor and the needy",
+        "ml": "ദരിദ്രരെയും ആവശ്യക്കാരെയും കുറിച്ച് കരുതലുള്ളവർ"
+      },
+      "hint": {
+        "en": "Put the welfare of the vulnerable first.",
+        "ml": "ദുർബലരുടെ ക്ഷേമത്തിന് മുൻഗണന നൽകുക."
+      }
+    },
+    {
+      "title": { "en": "Straightforward and trustworthy", "ml": "നേരും വിശ്വാസ്യതയുമുള്ളവർ" },
+      "hint": {
+        "en": "Say what we mean and keep our word.",
+        "ml": "പറയുന്നത് ഉദ്ദേശിക്കുക, വാക്ക് പാലിക്കുക."
+      }
+    },
+    {
+      "title": { "en": "Fair and impartial", "ml": "നീതിയും നിഷ്പക്ഷതയുമുള്ളവർ" },
+      "hint": {
+        "en": "Treat every member and every view alike.",
+        "ml": "ഓരോ അംഗത്തെയും ഓരോ അഭിപ്രായത്തെയും തുല്യമായി കാണുക."
+      }
+    },
+    {
+      "title": {
+        "en": "Willing to build friendship and goodwill",
+        "ml": "സൗഹൃദവും സൗമനസ്യവും വളർത്താൻ സന്നദ്ധർ"
+      },
+      "hint": {
+        "en": "Build bridges across communities.",
+        "ml": "സമൂഹങ്ങൾക്കിടയിൽ പാലങ്ങൾ പണിയുക."
+      }
+    }
+  ],
+  "founders": [
+    {
+      "role": { "en": "First Global Chairman", "ml": "ആദ്യ ഗ്ലോബൽ ചെയർമാൻ" },
+      "years": "1995",
+      "names": [{ "name": "Dr. T.N. Seshan IAS", "personId": "t-n-seshan-ias" }],
+      "note": {
+        "en": "India’s then Chief Election Commissioner, invited as first Global Chairman at the founding convention."
+      },
+      "source": { "en": "WMC records" }
+    },
+    {
+      "role": { "en": "First Global President", "ml": "ആദ്യ ഗ്ലോബൽ പ്രസിഡന്റ്" },
+      "years": "1995",
+      "names": [{ "name": "K.P.P. Nambiar", "personId": "k-p-p-nambiar" }],
+      "note": { "en": "Industrialist, Bangalore." },
+      "source": { "en": "WMC records" }
+    },
+    {
+      "role": {
+        "en": "First Global Vice President – Administration",
+        "ml": "ആദ്യ ഗ്ലോബൽ വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ"
+      },
+      "years": "1995",
+      "names": [{ "name": "Andrew Pappachen", "personId": "andrew-pappachen" }],
+      "note": {
+        "en": "New Jersey; founder and author of the founding account. Later Global Chairman, President and Advisory Board Chairman."
+      },
+      "source": { "en": "WMC records" }
+    },
+    {
+      "role": { "en": "First Vice President", "ml": "ആദ്യ വൈസ് പ്രസിഡന്റ്" },
+      "years": "1995",
+      "names": [{ "name": "John Abraham", "personId": null }],
+      "note": {
+        "en": "Former Mayor of Teaneck, New Jersey.",
+        "ml": "ന്യൂജഴ്‌സിയിലെ ടീനെക്ക് മുൻ മേയർ."
+      },
+      "source": { "en": "WMC records" }
+    },
+    {
+      "role": { "en": "First Vice President", "ml": "ആദ്യ വൈസ് പ്രസിഡന്റ്" },
+      "years": "1995",
+      "names": [{ "name": "John Panicker", "personId": null }],
+      "source": { "en": "WMC records" }
+    },
+    {
+      "role": {
+        "en": "Chairman, World Malayalee Convention 1995",
+        "ml": "ചെയർമാൻ, ലോക മലയാളി കൺവെൻഷൻ 1995"
+      },
+      "years": "1995",
+      "names": null,
+      "note": null,
+      "source": null
+    },
+    {
+      "role": { "en": "Chair, Convention Planning Committee", "ml": "ചെയർ, കൺവെൻഷൻ ആസൂത്രണ സമിതി" },
+      "years": "1995",
+      "names": null,
+      "note": {
+        "en": "The Planning Committee became the Founding General Council.",
+        "ml": "ആസൂത്രണ സമിതി സ്ഥാപക ജനറൽ കൗൺസിലായി."
+      },
+      "source": { "en": "By-Laws, Article XXIII" }
+    },
+    {
+      "role": { "en": "First General Secretary", "ml": "ആദ്യ ജനറൽ സെക്രട്ടറി" },
+      "years": "1995 – 1997",
+      "names": null,
+      "note": null,
+      "source": null
+    },
+    {
+      "role": { "en": "First Treasurer", "ml": "ആദ്യ ട്രഷറർ" },
+      "years": "1995 – 1997",
+      "names": null,
+      "note": null,
+      "source": null
+    },
+    {
+      "role": { "en": "Germany Province pioneers", "ml": "ജർമ്മനി പ്രവിശ്യയുടെ മുൻഗാമികൾ" },
+      "years": "1995",
+      "names": [
+        { "name": "Thomas Kannenkeril", "personId": null },
+        { "name": "Thomas Arambankudy", "personId": "thomas-arambankudy" },
+        { "name": "Jolly Thadathil", "personId": "jolly-thadathil" },
+        { "name": "Joseph Mathew", "personId": "joseph-mathew" },
+        { "name": "Rajan Maymadam", "personId": null },
+        { "name": "Soman Mullassery", "personId": null },
+        { "name": "Jose Puthussery", "personId": null },
+        { "name": "Antony Thevarpadam", "personId": "antony-thevarpadam" },
+        { "name": "George Choorapoykayil", "personId": null },
+        { "name": "Mercy Thadathil", "personId": "mercy-thadathil" }
+      ],
+      "note": {
+        "en": "Founders of the first WMC Province.",
+        "ml": "ആദ്യ WMC പ്രവിശ്യയുടെ സ്ഥാപകർ."
+      },
+      "source": { "en": "WMC records" }
+    }
+  ],
+  "foundingBodies": [
+    {
+      "title": { "en": "Founding General Council", "ml": "സ്ഥാപക ജനറൽ കൗൺസിൽ" },
+      "text": {
+        "en": "The Planning Committee of the World Malayalee Convention 1995.",
+        "ml": "1995 ലോക മലയാളി കൺവെൻഷന്റെ ആസൂത്രണ സമിതി."
+      }
+    },
+    {
+      "title": { "en": "Founding Executive Council", "ml": "സ്ഥാപക എക്സിക്യൂട്ടീവ് കൗൺസിൽ" },
+      "text": {
+        "en": "The convention’s Executive Committee with the Chairmen and Co-Chairmen of its committees.",
+        "ml": "കൺവെൻഷന്റെ എക്സിക്യൂട്ടീവ് കമ്മിറ്റിയും അതിന്റെ സമിതികളുടെ ചെയർമാൻമാരും കോ-ചെയർമാൻമാരും."
+      }
+    },
+    {
+      "title": { "en": "Founding Cabinet", "ml": "സ്ഥാപക കാബിനറ്റ്" },
+      "text": {
+        "en": "The Executive Committee of the World Malayalee Convention 1995.",
+        "ml": "1995 ലോക മലയാളി കൺവെൻഷന്റെ എക്സിക്യൂട്ടീവ് കമ്മിറ്റി."
+      }
+    }
+  ],
+  "pillars": [
+    {
+      "title": { "en": "Non-sectarian" },
+      "text": {
+        "en": "The Council is open to Malayalees of every faith and none. It works through secularism and equal opportunity among Malayalees abroad and the people of Kerala.",
+        "ml": "എല്ലാ വിശ്വാസങ്ങളിലുമുള്ളവർക്കും വിശ്വാസമില്ലാത്തവർക്കും കൗൺസിൽ തുറന്നിരിക്കുന്നു. പ്രവാസി മലയാളികൾക്കും കേരളജനതയ്ക്കുമിടയിൽ മതനിരപേക്ഷതയിലൂടെയും തുല്യ അവസരത്തിലൂടെയും അത് പ്രവർത്തിക്കുന്നു."
+      },
+      "source": { "en": "By-Laws, Article III; official description of the Council" }
+    },
+    {
+      "title": { "en": "Non-political" },
+      "text": {
+        "en": "The Council supports no party and takes no party-political positions. It co-operates with community organisations, the Government of Kerala and national governments to achieve its objectives.",
+        "ml": "കൗൺസിൽ ഒരു പാർട്ടിയെയും പിന്തുണയ്ക്കുന്നില്ല, കക്ഷിരാഷ്ട്രീയ നിലപാടുകളെടുക്കുന്നില്ല. ലക്ഷ്യങ്ങൾ നേടാൻ സമൂഹ സംഘടനകൾ, കേരള സർക്കാർ, ദേശീയ സർക്കാരുകൾ എന്നിവയുമായി സഹകരിക്കുന്നു."
+      },
+      "source": {
+        "en": "By-Laws, Article III; official tagline “Non-Sectarian, Non-Political Community Organization”"
+      }
+    }
+  ],
+  "tiers": [
+    {
+      "title": { "en": "Global Council", "ml": "ഗ്ലോബൽ കൗൺസിൽ" },
+      "text": {
+        "en": "The General Council of all members, the Global Executive Council (the Board of Trustees) and the Global Cabinet, led by the Chairperson and the President."
+      }
+    },
+    {
+      "title": { "en": "Six Regional Councils", "ml": "ആറ് മേഖലാ കൗൺസിലുകൾ" },
+      "text": {
+        "en": "America, Europe, Africa, the Middle East, India, and the Far East and Australia. Each oversees and co-ordinates the Provinces in its territory; Coordination Councils may serve areas within a region."
+      }
+    },
+    {
+      "title": {
+        "en": "Provincial Councils and Units",
+        "ml": "പ്രൊവിൻഷ്യൽ കൗൺസിലുകളും യൂണിറ്റുകളും"
+      },
+      "text": {
+        "en": "The primary unit of the Council. Membership is held at the Province, which may form Provincial Units for a city or district.",
+        "ml": "കൗൺസിലിന്റെ പ്രാഥമിക ഘടകം. അംഗത്വം പ്രവിശ്യയിലാണ്; ഒരു നഗരത്തിനോ ജില്ലയ്ക്കോ വേണ്ടി പ്രവിശ്യയ്ക്ക് പ്രൊവിൻഷ്യൽ യൂണിറ്റുകൾ രൂപീകരിക്കാം."
+      }
+    }
+  ],
+  "rules": [
+    {
+      "text": {
+        "en": "Membership is held only at Province level; every listed, dues-paying member belongs to a Province."
+      },
+      "source": { "en": "By-Laws, Article IV §II" }
+    },
+    {
+      "text": {
+        "en": "Each member has one vote at Provincial, Regional and Global General Councils, in person. There is no proxy vote.",
+        "ml": "പ്രൊവിൻഷ്യൽ, മേഖലാ, ഗ്ലോബൽ ജനറൽ കൗൺസിലുകളിൽ ഓരോ അംഗത്തിനും നേരിട്ട് ഒരു വോട്ട്. പ്രോക്സി വോട്ടില്ല."
+      },
+      "source": { "en": "By-Laws, Article IV §VI" }
+    },
+    {
+      "text": {
+        "en": "Regions, Provinces and Forums may adopt their own rules, but the WMC By-Laws prevail in any dispute.",
+        "ml": "മേഖലകൾക്കും പ്രവിശ്യകൾക്കും ഫോറങ്ങൾക്കും സ്വന്തം ചട്ടങ്ങളാകാം; എന്നാൽ തർക്കമുണ്ടായാൽ WMC ബൈലോ നിലനിൽക്കും."
+      },
+      "source": { "en": "By-Laws, Article V §V–VI" }
+    },
+    {
+      "text": {
+        "en": "Where there is no Province, the Council may appoint Ambassadors to help form one.",
+        "ml": "പ്രവിശ്യയില്ലാത്തിടത്ത് ഒന്ന് രൂപീകരിക്കാൻ സഹായിക്കുന്നതിന് കൗൺസിലിന് അംബാസഡർമാരെ നിയമിക്കാം."
+      },
+      "source": { "en": "By-Laws, Article XI §I" }
+    }
+  ]
+}

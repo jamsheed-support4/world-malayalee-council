@@ -1,6 +1,7 @@
 import { useLocale } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
-import { Container, Img, LocalText, NeedData } from "@/components/ui";
+import { Container, LocalText, NeedData } from "@/components/ui";
+import { Portrait as SharedPortrait } from "@/components/ui/Portrait";
 import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import type { ListedRole, RoleList } from "@/lib/data";
@@ -22,17 +23,6 @@ function Name({ name, className }: { name: string | null; className: string }) {
   );
 }
 
-/** Initials for a portrait placeholder; titles such as Dr. and Adv. are skipped. */
-function initials(name: string): string {
-  return name
-    .replace(/\b(Dr|Prof|Adv|Rev|Fr|Mr|Mrs|Ms)\.\s*/gi, "")
-    .split(/[\s.]+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((w) => w[0]?.toUpperCase())
-    .join("");
-}
-
 function Portrait({
   member,
   sizes,
@@ -42,22 +32,13 @@ function Portrait({
   sizes: string;
   initialsClass: string;
 }) {
-  if (member.image)
-    return (
-      <Img
-        image={member.image}
-        alt={member.name ?? ""}
-        sizes={sizes}
-        className="size-full object-cover object-top"
-      />
-    );
   return (
-    <span
-      aria-hidden="true"
-      className={cx("font-display font-semibold text-utility", initialsClass)}
-    >
-      {member.name ? initials(member.name) : ""}
-    </span>
+    <SharedPortrait
+      image={member.image}
+      name={member.name}
+      sizes={sizes}
+      initialsClass={cx("text-utility", initialsClass)}
+    />
   );
 }
 

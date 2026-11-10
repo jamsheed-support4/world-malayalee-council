@@ -10,12 +10,14 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { format, resolveConfig } from "prettier";
 import { join } from "node:path";
 import {
+  AboutContent,
   type Affiliate,
   type Body,
   type BodyType,
   type Forum,
   HomeContent,
   type ForumRegionalWing,
+  GovernanceContent,
   type LocalizedText,
   Organisation,
   type Person,
@@ -44,6 +46,7 @@ import { extractRecords } from "./extract/records.ts";
 import { buildMessages, GENERATED_NAMESPACES } from "./extract/messages.ts";
 import { extractResources } from "./extract/resources.ts";
 import { extractHome } from "./extract/home.ts";
+import { extractAbout, extractGovernance } from "./extract/pages.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -1005,6 +1008,14 @@ const records = site.data.records;
 const resources = site.data.resources;
 // Home-page-only data (map, flagship project).
 const home = HomeContent.parse(extractHome(records.projects));
+// About and Governance page lists and texts.
+const about = AboutContent.parse(
+  extractAbout(
+    organisation.people,
+    records.conferences.map((c) => c.year),
+  ),
+);
+const governance = GovernanceContent.parse(extractGovernance());
 
 mkdirSync(CONTENT, { recursive: true });
 const prettierConfig = (await resolveConfig(join(CONTENT, "people.json"))) ?? {};
@@ -1034,6 +1045,8 @@ const files: Record<string, unknown> = {
   "bylaws.json": resources.bylaws,
   "forms.json": resources.forms,
   "home.json": home,
+  "about.json": about,
+  "governance.json": governance,
 };
 for (const [file, data] of Object.entries(files)) {
   const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });

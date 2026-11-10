@@ -1,0 +1,14 @@
+# Path redirects (docs/route-map.md §3). Cloudflare Pages reads this file; all are 301s.
+# Rows for other sections are added when their pages are built.
+
+# Variants of our own paths
+/about                      /about/our-story                  301
+/ml/about                   /ml/about/our-story               301
+/governance                 /governance/leadership            301
+/ml/governance              /ml/governance/leadership         301
+/history/office-bearers     /governance/past-leadership       301
+/ml/history/office-bearers  /ml/governance/past-leadership    301
+
+# Old site URLs
+/wmc/index.php/about-wmc/   /about/our-story                  301
+/wmc/index.php/teams/       /governance/leadership            301

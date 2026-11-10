@@ -67,6 +67,8 @@ These are template text in the reference, not content, and were not extracted. L
 
 Similar status notes to check at the same time: History "To be added from the authenticated archive", "Album being collected…", "To be added once a copy is received"; Impact "Projects marked Need data from WMC are being checked by the editorial team" and "No project matches. Statuses are being verified during migration."; Events "New events appear here once approved"; Home "Figures behind each of these are with the General Secretariat for authentication and are shown as {needData} until confirmed." (kept as message `Home.figuresBehindEachOfThese`); Resources "More videos are being added."
 
+Hidden on the About and Governance pages (decided 9 November 2026, branch `page/about-governance`; each is logged as "status note removed" in `docs/extraction-log.md`): Election Commission "2026–28 members are not published until authenticated."; Past leadership "Earlier terms, back to 1995, will be added as the archive is authenticated." (the sentence after it, linking the Dallas committee, stays); By-Laws overview "The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat." (replaced by `<NeedData />`); Vision box label "Pending approval"; Advisory Board "the Chairman will be shown as confirmed once the Secretariat approves."; founders roll source "; name pending".
+
 ## 8. Souvenir 2026 PDF: R2 URL needed
 
 Added 9 November 2026 (batch 3). Status: **needs the hosted URL.**
@@ -128,6 +130,12 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
   - Translate the two tracking answers from the reworded text (item 11), not the reference wording.
 - **Home page labels** (`HomePage` namespace in `src/messages/ml.json`, added 9 November 2026): every key except `heroEyebrow` and the three headquarters labels (`hqLabel`, `hqLegend`, `hqPill`, built from the footer's Malayalam head office line) shows in English on the Malayalam home page (the reference has no Malayalam for them either): Global Council groups (tab list name), swipe hint, map description, the province finder texts, Previous/Next conferences, the newsletter errors and confirmation, Loading.
 - **Site shell labels** (`Shell` namespace in `src/messages/ml.json`, added 9 November 2026): these show in English on Malayalam pages until WMC supplies Malayalam: Skip to content, Main (menu name for screen readers), Open menu, Close menu, Show menu, Unsubscribe, WMC on social media, WMC on Facebook / Instagram / YouTube / LinkedIn. "Language" (ഭാഷ) and "Newsletter" (വാർത്താക്കുറിപ്പ്) were taken from longer reference strings; confirm them.
+- **About, Governance and By-Laws pages** (added 9 November 2026, branch `page/about-governance`):
+  - Hand-written namespaces `AboutPage`, `GovernancePage` and `ByLawsPage` in `src/messages/ml.json` are English, except `GovernancePage.dallasCommitteeLink` (built from the reference's Malayalam). This covers the By-Laws reader's hero, search, contents, "Left blank in the adopted text", "Back to top" and "About this text"; "On this page", "Continue", "See all 15 Global Conferences…", "Vision"; the chart labels Global Council, Kerala Council, Provincial Units; "Current term · 2026–28", the people counts, the Advisory Board previous/former chairman sentences, Members, Changes, Amendments, Archive.
+  - The 26 new `Metadata` titles and descriptions (13 pages) are English on `/ml` too.
+  - 113 texts in `src/content/about.json` and `governance.json` have no Malayalam in the reference (they render in English with `lang="en"`), for example the "Who we are" card and its 17 charitable highlights, the Global Council 2024–26 and Chairpersons source lines, the Dallas venue line and the "Four provisions to know" band.
+  - The NEC previous-term line is stored in English only: the reference's Malayalam transliterates the names.
+  - The By-Laws text is English only ("The By-Laws are published in English only"); it is marked `lang="en"`.
 
 ## 15. Site shell (header and footer)
 
@@ -149,6 +157,18 @@ Added 9 November 2026. Status: **check with WMC / do with later pages.**
 - **Wayanad project note:** the reference's note says "Global · Fund assurance"; the page builds the note from the project data, which says "Rehabilitation fund assurance".
 - **Province names in the region cards** come from `provinces.json`: "German" (reference card: "German Province") and "Dadra and Nagar Haveli & Daman and Diu" (reference card: "Dadra & Nagar Haveli and Daman & Diu").
 - **Leader names on the Malayalam page** stay in English (CLAUDE.md: never translate names); the reference shows them transliterated.
+
+## 17. About, Governance and By-Laws pages (branch `page/about-governance`)
+
+Added 9 November 2026. Status: **check with WMC / do with later pages.**
+
+- **"20 named units across Kerala"** (About, Our story, "Who we are" card) is kept as the reference displays it, but `stats.json` `unitsInKerala` (shown on the home page and Global Network) is "15+". Ask WMC which figure is right; then move this one to `stats.json` too.
+- **Malayalam running text transliterates names**: the reference's Malayalam for the story timeline (for example the Germany pioneers sentence) writes the names in Malayalam script. It is used as the reference shows it; names in name fields stay English. Ask WMC whether running text should keep names in English.
+- **Links to pages not built yet**: "Share a record", the enquiry-form links (Current leadership, Election Commission) go to `/contact?topic=general`; the Alongside the Council "Forums" card goes to `/#forums`, and "See the full timeline" / "See all 15 Global Conferences" / "See the conference in the timeline" go to `/#journey`, as in the reference. Switch to `/forums` and `/history/conferences` once those pages exist if WMC prefers.
+- **By-Laws PDF** (2 MB) ships with the site at `/files/WMC-By-Laws.pdf` (`LOCAL_FILES` in `src/lib/config/files.ts`, copied by `pnpm images`).
+- **Path redirects**: `public/_redirects` now has the About and Governance rows from route-map §3 (`/about`, `/governance`, `/history/office-bearers`, the two old-site URLs). Add the other rows with their pages.
+- **Sitemap and robots** are not generated yet (CLAUDE.md quality bar). Add them once more sections exist.
+- **Founders roll links**: names that match a person exactly are linked to `people.json` (K.P.P. Nambiar, Andrew Pappachen, Dr. T.N. Seshan IAS, Thomas Arambankudy, Jolly Thadathil, Joseph Mathew, Antony Thevarpadam, Mercy Thadathil). The link is data only; nothing on the page changes. Confirm the two Germany pioneers "Joseph Mathew" and "Antony Thevarpadam" are the same people as the province committee members of those names.
 
 ---
 
