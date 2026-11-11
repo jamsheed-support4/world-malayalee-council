@@ -1,6 +1,10 @@
 # Path redirects (docs/route-map.md §3). Cloudflare Pages reads this file; all are 301s.
 # Rows for other sections are added when their pages are built.
 
+# English has no prefix: /en and /en/... go to the same page without it
+/en                         /                                 301
+/en/*                       /:splat                           301
+
 # Variants of our own paths
 /about                      /about/our-story                  301
 /ml/about                   /ml/about/our-story               301

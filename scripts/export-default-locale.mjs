@@ -7,9 +7,10 @@
 // requests those files from the URL it is on: "/" asks for /index.txt and
 // /__next.*.txt, "/about" asks for /about.txt and /about/__next.*.txt. The payloads
 // carry the locale value themselves, so they work unchanged at the new location.
+// Then each page's nested __PAGE__ prefetch file is moved to the flat name the router requests.
 
 import { existsSync } from "node:fs";
-import { mkdir, readdir, rename, rmdir } from "node:fs/promises";
+import { mkdir, readdir, rename, rm, rmdir } from "node:fs/promises";
 import path from "node:path";
 
 const OUT = path.resolve("out");
@@ -47,4 +48,36 @@ await moveFile(path.join(OUT, `${LOCALE}.html`), path.join(OUT, "index.html"));
 await moveFile(path.join(OUT, `${LOCALE}.txt`), path.join(OUT, "index.txt"));
 if (existsSync(SOURCE)) await moveTree(SOURCE, OUT);
 
-console.log(`export-default-locale: moved out/${LOCALE}/ to out/`);
+// The client router asks for a page's prefetch segment at a flat name,
+// "<page>/__next.$d$locale.impact.__PAGE__.txt", but the export writes it nested,
+// "<page>/__next.$d$locale/impact/__PAGE__.txt", so every prefetch was a 404.
+// Move each nested file to the flat name, joining the folders with dots.
+async function flattenSegments(dir) {
+  let moved = 0;
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (!entry.isDirectory()) continue;
+    if (!entry.name.startsWith("__next.")) {
+      moved += await flattenSegments(full);
+      continue;
+    }
+    const files = [];
+    const walk = async (d, parts) => {
+      for (const e of await readdir(d, { withFileTypes: true })) {
+        if (e.isDirectory()) await walk(path.join(d, e.name), [...parts, e.name]);
+        else files.push({ from: path.join(d, e.name), name: [...parts, e.name].join(".") });
+      }
+    };
+    await walk(full, [entry.name]);
+    for (const { from, name } of files) await moveFile(from, path.join(dir, name));
+    await rm(full, { recursive: true });
+    moved += files.length;
+  }
+  return moved;
+}
+
+const flattened = await flattenSegments(OUT);
+
+console.log(
+  `export-default-locale: moved out/${LOCALE}/ to out/; flattened ${flattened} prefetch segments`,
+);

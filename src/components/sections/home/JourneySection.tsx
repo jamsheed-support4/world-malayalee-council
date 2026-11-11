@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Container, Img, LocalText } from "@/components/ui";
 import { pickText } from "@/lib/localized";
@@ -18,7 +19,7 @@ export async function JourneySection({ stops }: { stops: JourneyStop[] }) {
   ]);
 
   const slides = stops.map((c) => (
-    <>
+    <Fragment key={c.year}>
       <div aria-hidden="true" className="ml-3 h-[22px] w-px bg-tick max-tablet:hidden" />
       <div
         aria-hidden="true"
@@ -62,7 +63,7 @@ export async function JourneySection({ stops }: { stops: JourneyStop[] }) {
           ) : null}
         </>
       ) : null}
-    </>
+    </Fragment>
   ));
 
   return (

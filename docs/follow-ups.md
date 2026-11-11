@@ -193,7 +193,23 @@ Added 10 November 2026. Status: **check with WMC / review.**
 - **"More projects"** lists the other detail pages in the data order (Mangalyam, IHMF, Poonthura, Women's aid, ALTIUS, Sharjah); the reference used its own order (ALTIUS second).
 - **Conference pages** show the landmark photograph, the card line and "← All conferences" only: all four blocks on the reference were placeholders (follow-up 7). Ask WMC for conference reports, officers elected, albums and souvenirs.
 
+## 20. Page size: send each page only the messages it uses (Day 9)
+
+Added 11 November 2026. Status: **do on Day 9.**
+
+- `NextIntlClientProvider` in `src/app/[locale]/layout.tsx` sends the whole message file (about 1,500 messages per language) to the browser on every page. Pass each page, or each client component, only the namespaces it uses. This makes pages smaller and keeps unused placeholder text (for example "Cover scan awaited", "Content owner (internal)") out of the page data; today it is never shown but is present in every page's payload.
+
+## 21. Links to pages not built yet
+
+Added 11 November 2026. Status: **resolves as the pages are built.**
+
+- A browser check of every built page type (11 November 2026) found no console errors or warnings apart from 404s for links to pages that do not exist yet: `/news`, `/news/press-coverage`, `/news/<year>/<slug>`, `/get-involved/membership`, `/get-involved/support-a-project`, `/contact`, `/faq`, `/search`, `/privacy`, `/terms`, `/cookies`, `/accessibility` (and their `/ml` versions). Next prefetches links in view, so each shows as a 404 in the console. Re-run the check when those pages are built.
+
 ## Done
+
+- **Prefetch files flattened** (11 November 2026): the static export wrote each page's prefetch segment as `<page>/__next.$d$locale/<route>/__PAGE__.txt`, but the router requests `<page>/__next.$d$locale.<route>.__PAGE__.txt`, so every prefetch on every page was a 404. `scripts/export-default-locale.mjs` now moves them to the flat names after the build.
+- **Language switch** (11 November 2026): the "English" link pointed at `/en/<path>`, which does not exist in the static export (next-intl adds the prefix when a link sets a locale; only middleware removes it). The switch now links to `/<path>` and `/ml/<path>`, and `public/_redirects` sends `/en/*` to `/*`.
+- **List keys** (11 November 2026): the home Journey slides and the four overview columns were fragments without keys. They are keyed now, and ESLint `react/jsx-key` (with `checkFragmentShorthand`) fails `pnpm lint` on a missing key.
 
 - **Event pages** (10 November 2026, follow-up 2): all 15 events have a page at `/events/<slug>` in English and Malayalam.
 - **Daily rebuild for upcoming and past events** (10 November 2026, follow-up 4): see follow-up 19.

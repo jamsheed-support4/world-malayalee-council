@@ -1,9 +1,10 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { Link, usePathname } from "@/i18n/navigation";
+import { usePathname } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { cx } from "@/lib/cx";
+import { localePath } from "@/lib/seo/metadata";
 
 const LABEL_KEY: Record<Locale, "english" | "malayalam"> = { en: "english", ml: "malayalam" };
 
@@ -24,7 +25,12 @@ const STYLES = {
   },
 } as const;
 
-/** English / മലയാളം switch. Links to the same page in the other language (/x and /ml/x). */
+/**
+ * English / മലയാളം switch. Links to the same page in the other language (/x and /ml/x).
+ * A plain link with the path built here: next-intl's Link with a `locale` writes "/en/x",
+ * which only middleware can serve, and a static export has none. A full page load also
+ * sets the right <html lang>.
+ */
 export function LanguageSwitch({ variant }: { variant: keyof typeof STYLES }) {
   const t = useTranslations("Shell");
   const locale = useLocale();
@@ -36,17 +42,16 @@ export function LanguageSwitch({ variant }: { variant: keyof typeof STYLES }) {
       {routing.locales.map((l) => {
         const active = l === locale;
         return (
-          <Link
+          <a
             key={l}
-            href={pathname}
-            locale={l}
+            href={localePath(l, pathname)}
             lang={l}
             hrefLang={l}
             aria-current={active ? "true" : undefined}
             className={cx(s.item, active ? s.on : s.off, l === "ml" && "font-ml font-bold")}
           >
             {t(LABEL_KEY[l])}
-          </Link>
+          </a>
         );
       })}
     </div>
