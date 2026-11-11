@@ -88,7 +88,10 @@ export function CheckIcon() {
   );
 }
 
-/** Kasavu map pin (copied to public/images/map by `pnpm images`). */
+/**
+ * Kasavu map pin (copied to public/images/map by `pnpm images`). Lazy, so pages that prefetch
+ * the home page are not told to preload it.
+ */
 export function KasavuPin({ className }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
@@ -97,6 +100,7 @@ export function KasavuPin({ className }: { className?: string }) {
       alt=""
       width={26}
       height={26}
+      loading="lazy"
       decoding="async"
       className={className}
     />

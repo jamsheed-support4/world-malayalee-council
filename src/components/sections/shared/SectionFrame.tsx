@@ -10,24 +10,27 @@ export const SECTION_WRAP = "mx-auto w-full max-w-[1200px] px-8 max-hero:px-[18p
 export type SectionTab = { key: string; href: string; label: ReactNode };
 
 type SectionFrameProps = {
-  /** First part of the eyebrow, linking to the section's first page. */
-  section: { label: ReactNode; href: string };
+  /** First part of the eyebrow, linking to the section's first page (plain text without `href`). */
+  section: { label: ReactNode; href?: string };
   /** " · Theme", " · Event", …: the kind of page, after the section link. */
   crumb?: ReactNode;
   title: ReactNode;
+  /** "p" when the page's own h1 is further down (the article reader). */
+  titleAs?: "h1" | "p";
   lede?: ReactNode;
   /** Large faint Malayalam word behind the heading. */
-  watermark: string;
+  watermark?: string;
   /** Links between the section's pages; each opens its own page. */
   tabs?: { items: SectionTab[]; current: string | null; label: string };
   children: ReactNode;
 };
 
-/** Dark hero, optional tab bar and page body shared by the Impact, Events and History pages. */
+/** Dark hero, optional tab bar and page body shared by the Impact, Events, History, News and Resources pages. */
 export function SectionFrame({
   section,
   crumb,
   title,
+  titleAs: Title = "h1",
   lede,
   watermark,
   tabs,
@@ -36,26 +39,32 @@ export function SectionFrame({
   return (
     <div className="min-h-[60vh] w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       <section className="relative overflow-hidden bg-forest text-pale-gold">
-        <span
-          aria-hidden="true"
-          lang="ml"
-          className="pointer-events-none absolute -top-2 -right-[2%] font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
-        >
-          {watermark}
-        </span>
+        {watermark ? (
+          <span
+            aria-hidden="true"
+            lang="ml"
+            className="pointer-events-none absolute -top-2 -right-[2%] font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
+          >
+            {watermark}
+          </span>
+        ) : null}
         <div className={`${SECTION_WRAP} relative pt-[50px] pb-[38px]`}>
           <Kicker className="mb-3 text-xs font-semibold tracking-[0.2em] text-gold-light">
-            <Link
-              href={section.href}
-              className="text-gold-light no-underline hover:text-gold-light hover:underline"
-            >
-              {section.label}
-            </Link>
+            {section.href ? (
+              <Link
+                href={section.href}
+                className="text-gold-light no-underline hover:text-gold-light hover:underline"
+              >
+                {section.label}
+              </Link>
+            ) : (
+              section.label
+            )}
             {crumb ? <> · {crumb}</> : null}
           </Kicker>
-          <h1 className="m-0 mb-3 font-display text-[38px] leading-[1.05] font-semibold text-white hero:text-[54px]">
+          <Title className="m-0 mb-3 font-display text-[38px] leading-[1.05] font-semibold text-white hero:text-[54px]">
             {title}
-          </h1>
+          </Title>
           {lede ? (
             <div className="m-0 max-w-[64ch] font-serif text-lg leading-[1.6] text-foot-mail">
               {lede}

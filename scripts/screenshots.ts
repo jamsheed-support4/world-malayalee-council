@@ -335,6 +335,66 @@ const PAGES: PagePair[] = [
     site: "/history/anniversary-archives",
     lang: "en",
   },
+  // News and media
+  { name: "news", reference: "/WMC News.dc.html#media-news", site: "/news", lang: "en" },
+  { name: "news-ml", reference: "/WMC News.dc.html#media-news", site: "/ml/news", lang: "ml" },
+  {
+    name: "news-press",
+    reference: "/WMC News.dc.html#media-press",
+    site: "/news/press-coverage",
+    lang: "en",
+  },
+  {
+    name: "news-article-dallas",
+    reference: "/WMC News.dc.html#media-article-n15",
+    site: "/news/2026/15th-biennial-global-conference-dallas-2026-28-global-council-elected",
+    lang: "en",
+  },
+  // Resources
+  {
+    name: "resources-photos",
+    reference: "/WMC Resources.dc.html#res-gallery",
+    site: "/resources/photos",
+    lang: "en",
+  },
+  {
+    name: "resources-photos-ml",
+    reference: "/WMC Resources.dc.html#res-gallery",
+    site: "/ml/resources/photos",
+    lang: "ml",
+  },
+  {
+    name: "resources-videos",
+    reference: "/WMC Resources.dc.html#res-video",
+    site: "/resources/videos",
+    lang: "en",
+  },
+  {
+    name: "resources-publications",
+    reference: "/WMC Resources.dc.html#res-publications",
+    site: "/resources/publications",
+    lang: "en",
+  },
+  {
+    name: "resources-articles",
+    reference: "/WMC Resources.dc.html#res-articles",
+    site: "/resources/articles",
+    lang: "en",
+  },
+  {
+    name: "resources-article-1",
+    reference: "/WMC Resources.dc.html#res-articles",
+    site: "/resources/articles/celebrating-31-years-of-community-service",
+    lang: "en",
+    // The reference opens an article in place: click its card.
+    prepareReference: async (page) => {
+      await page
+        .getByRole("button", { name: /Celebrating 31 Years of Community Service/ })
+        .first()
+        .click();
+      await page.waitForTimeout(500);
+    },
+  },
 ];
 
 const WIDTHS = [320, 768, 1024, 1440];
