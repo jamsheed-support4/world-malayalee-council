@@ -18,7 +18,7 @@ export async function ResourcesFrame({ tab, title, titleAs, lede, children }: Re
   const tn = await getTranslations("Nav");
   return (
     <SectionFrame
-      section={{ label: tn("resources") }}
+      section={{ label: tn("resources"), href: "/resources/photos" }}
       title={title}
       titleAs={titleAs}
       lede={lede}

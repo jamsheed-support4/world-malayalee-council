@@ -10,8 +10,8 @@ export const SECTION_WRAP = "mx-auto w-full max-w-[1200px] px-8 max-hero:px-[18p
 export type SectionTab = { key: string; href: string; label: ReactNode };
 
 type SectionFrameProps = {
-  /** First part of the eyebrow, linking to the section's first page (plain text without `href`). */
-  section: { label: ReactNode; href?: string };
+  /** First part of the eyebrow, linking to the section's first page (required, so it is never a dead link). */
+  section: { label: ReactNode; href: string };
   /** " · Theme", " · Event", …: the kind of page, after the section link. */
   crumb?: ReactNode;
   title: ReactNode;
@@ -50,16 +50,12 @@ export function SectionFrame({
         ) : null}
         <div className={`${SECTION_WRAP} relative pt-[50px] pb-[38px]`}>
           <Kicker className="mb-3 text-xs font-semibold tracking-[0.2em] text-gold-light">
-            {section.href ? (
-              <Link
-                href={section.href}
-                className="text-gold-light no-underline hover:text-gold-light hover:underline"
-              >
-                {section.label}
-              </Link>
-            ) : (
-              section.label
-            )}
+            <Link
+              href={section.href}
+              className="text-gold-light no-underline hover:text-gold-light hover:underline"
+            >
+              {section.label}
+            </Link>
             {crumb ? <> · {crumb}</> : null}
           </Kicker>
           <Title className="m-0 mb-3 font-display text-[38px] leading-[1.05] font-semibold text-white hero:text-[54px]">

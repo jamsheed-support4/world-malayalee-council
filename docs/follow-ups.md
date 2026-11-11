@@ -214,6 +214,7 @@ Added 11 November 2026. Status: **check with WMC / review.**
 - **Articles:** the reader is its own page instead of opening in place. Its hero keeps "Articles and perspectives" (as the reference) but as a paragraph; the article title is the page's h1. "Propose an article" goes to `/contact?topic=general` (follow-up 16).
 - **Structured data:** news items carry `NewsArticle` and articles `Article` (`src/lib/seo/jsonld.tsx`); articles use the Souvenir's month (2026-08) as the publication date.
 - **Gallery:** the photo viewer and the press clipping viewer use yet-another-react-lightbox (loaded only when opened) instead of the reference's own dialogs. The masonry is laid out for 1, 2, 3 and 4 columns and CSS picks one by width (no layout jump while the page loads), with card heights from the image sizes. Album card labels follow follow-up 9.
+- **Resources eyebrow links to the photo gallery (11 November 2026):** "Resources" in the hero is a link to `/resources/photos`, the first page of the group (plain text on the reference). `SectionFrame` now requires `section.href`, so a section without a landing page fails `pnpm typecheck`. A `pnpm dev` check of all 42 page types (English and Malayalam, 1440px and 375px) found no console errors or warnings apart from the 404s in follow-up 21.
 - **Press:** social post cards have square corners (design system) instead of the reference's rounded ones; the outlet's Facebook or Instagram embed loads only after "Show the post".
 
 ## Done
