@@ -8,12 +8,16 @@ import type {
   ByLaws,
   FaqGroup,
   FormReference,
+  Legal,
+  LegalDocKey,
   LocalizedText,
   Photo,
   Publications,
   Resources,
+  SystemPageKey,
   Video,
 } from "../../src/lib/schemas/index.ts";
+import { type LegacyData, resolveLegacyHash } from "../../src/lib/legacy-hash-map.ts";
 import {
   cleanAuthored,
   cleanText,
@@ -40,6 +44,16 @@ const RESOURCES = "WMC Resources.dc.html";
 const HISTORY = "WMC History.dc.html";
 const CONTACT = "WMC Contact.dc.html";
 const INVOLVED = "WMC Get Involved.dc.html";
+const LEGAL = "WMC Legal.dc.html";
+
+/**
+ * Track my enquiry is hidden in Phase 1 (follow-up 11), so the FAQ answer that sends
+ * people there tells them to contact the helpdesk with their reference instead.
+ */
+const FAQ_REWORDED: Record<string, string> = {
+  "Offices aim to reply within 5 working days. You can track progress with your reference number.":
+    "Offices aim to reply within 5 working days. If you need to follow up, contact the helpdesk with your reference number.",
+};
 
 /** The Malayalam the reference dictionary shows for "Need data from WMC" inside a sentence. */
 const ML_NEED_DATA = /WMC-യിൽ നിന്ന് വിവരം ആവശ്യമാണ്/g;
@@ -341,9 +355,11 @@ function extractFaq(): FaqGroup[] {
     const where = `faq ${topic} · ${q}`;
     const slug = slugify(topic!);
     if (!groups.has(slug)) groups.set(slug, { slug, title: lt(topic!, `faq ${topic}`), items: [] });
+    const reworded = FAQ_REWORDED[a!];
+    if (reworded) note("Track my enquiry hidden: answer reworded", `${where} answer`, a!, reworded);
     groups.get(slug)!.items.push({
       question: lt(q!, where),
-      answer: lt(a!, `${where} answer`),
+      answer: lt(reworded ?? a!, `${where} answer`),
       ...(src ? { source: lt(src, `${where} source`) } : {}),
     });
   }
@@ -492,6 +508,145 @@ function extractForms(): FormReference {
   };
 }
 
+// ---------------------------------------------------------------- Legal and system pages
+
+type RawSection = { title: string; paras: string[]; list: string[]; note: string };
+type RawDoc = {
+  title: string;
+  watermark: string;
+  lede: string;
+  history: string;
+  short: string[];
+  sections: RawSection[];
+};
+type RawState = {
+  big: string;
+  watermark: string;
+  kicker: string;
+  title: string;
+  body: string;
+  tipsTitle: string;
+  tips: string[];
+  foot: string;
+  status?: boolean;
+  retry?: boolean;
+};
+
+function extractLegal(): Legal {
+  const script = pageScript(LEGAL);
+  const dates = /const UPDATED = '([^']+)', UPDATED_ISO = '([^']+)', REVIEW = '([^']+)';/.exec(
+    script,
+  );
+  if (!dates) throw new Error(`${LEGAL}: UPDATED / UPDATED_ISO / REVIEW not found`);
+  const [, updated = "", updatedIso = "", review = ""] = dates;
+  const S = (title: string, paras?: string[], list?: string[], note?: string): RawSection => ({
+    title,
+    paras: paras ?? [],
+    list: list ?? [],
+    note: note ?? "",
+  });
+  const DOCS = pageLiteral<Record<LegalDocKey, RawDoc>>(LEGAL, "const DOCS =", {
+    S,
+    UPDATED: updated,
+    REVIEW: review,
+  });
+  const docs = (Object.keys(DOCS) as LegalDocKey[]).map((key) => {
+    const d = DOCS[key];
+    const at = `legal ${key}`;
+    return {
+      key,
+      title: lt(d.title, `${at} title`),
+      lede: lt(d.lede, `${at} lede`),
+      watermark: d.watermark,
+      short: d.short.map((s, i) => lt(s, `${at} in short ${i + 1}`)),
+      sections: d.sections.map((s) => {
+        const where = `${at} · ${s.title}`;
+        return {
+          id: slugify(s.title),
+          title: lt(s.title, where),
+          paras: s.paras.map((p, i) => lt(p, `${where} paragraph ${i + 1}`)),
+          list: s.list.map((l, i) => lt(l, `${where} item ${i + 1}`)),
+          ...(s.note ? { note: lt(s.note, `${where} note`) } : {}),
+        };
+      }),
+      history: lt(d.history, `${at} history`),
+    };
+  });
+
+  const STATES = pageLiteral<Record<SystemPageKey, RawState>>(LEGAL, "const STATES =");
+  note(
+    "demo text removed",
+    "legal maintenance status",
+    "Started 23 September 2026, 21:00 UTC · Expected back 23 September 2026, 23:00 UTC · What’s changing: Security updates and faster page loading",
+    "status box left out (prototype example times)",
+  );
+  note(
+    "demo text removed",
+    "legal noresults search term",
+    "karunya 1994",
+    "the visitor's own search term",
+  );
+  const system = (Object.keys(STATES) as SystemPageKey[]).map((key) => {
+    const s = STATES[key];
+    const at = `system ${key}`;
+    return {
+      key,
+      ...(s.big ? { big: s.big } : {}),
+      watermark: s.watermark,
+      kicker: lt(s.kicker, `${at} kicker`),
+      ...(s.title ? { title: lt(s.title, `${at} title`) } : {}),
+      body: lt(s.body, `${at} body`),
+      tipsTitle: lt(s.tipsTitle, `${at} tips title`),
+      tips: s.tips.map((x, i) => lt(x, `${at} tip ${i + 1}`)),
+      ...(s.foot ? { foot: lt(s.foot, `${at} foot`) } : {}),
+    };
+  });
+
+  const POPULAR = pageLiteral<Array<[string, string]>>(LEGAL, "const POPULAR =");
+  const popular = POPULAR.map(([label, hash]) => {
+    const action = resolveLegacyHash(hash, EMPTY_LEGACY);
+    if (action.kind !== "redirect") throw new Error(`Popular page ${hash} has no path`);
+    // Built without marking the text as content: the footer and menus use the same
+    // labels as messages, which must stay in the message files.
+    const ml = dictionaryLookup(label);
+    const where = `popular page ${label}`;
+    const text = {
+      en: cleanText(label, where),
+      ...(ml ? { ml: cleanText(ml, `${where} (ml)`) } : {}),
+    };
+    return { label: text, path: action.path };
+  });
+
+  type RawCookie = { key: string; name: string; desc: string; examples: string; locked?: boolean };
+  const CK = pageLiteral<RawCookie[]>(LEGAL, "const CK =");
+  const cookies = CK.map((c) => ({
+    key: c.key,
+    name: lt(c.name, `cookie ${c.key}`),
+    desc: lt(c.desc, `cookie ${c.key} description`),
+    examples: lt(c.examples, `cookie ${c.key} examples`),
+    locked: !!c.locked,
+  }));
+
+  return {
+    updated: updatedIso,
+    review: lt(review, "legal review"),
+    docs,
+    system,
+    popular,
+    cookies,
+  };
+}
+
+/** The Popular pages are fixed paths, so the hash resolver needs no record ids. */
+const EMPTY_LEGACY: LegacyData = {
+  projects: {},
+  news: {},
+  events: [],
+  milestones: [],
+  conferenceYears: [],
+  themes: [],
+};
+
 // ---------------------------------------------------------------- All
 
 export type ResourcesReport = { referencePhotos: number };
@@ -508,6 +663,7 @@ export function extractResources(): { resources: Resources; report: ResourcesRep
       faq: extractFaq(),
       bylaws: extractByLaws(),
       forms: extractForms(),
+      legal: extractLegal(),
     },
     report: { referencePhotos },
   };

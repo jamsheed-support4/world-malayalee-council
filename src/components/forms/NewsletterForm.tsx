@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { useId, useState } from "react";
 import { useForm } from "react-hook-form";
 import { NewsletterInput } from "@/lib/forms/newsletter";
+import { newReference } from "@/lib/forms/reference";
 import { submitForm } from "@/lib/forms/submit";
 
 /** Newsletter sign-up: email, consent and a hidden spam trap, sent through the form adapter. */
@@ -24,7 +25,7 @@ export function NewsletterForm({ helpdesk }: { helpdesk: string }) {
   });
 
   const onSubmit = handleSubmit(async (data) => {
-    const result = await submitForm("newsletter", data);
+    const result = await submitForm("newsletter", newReference(), data);
     if (result.ok) {
       setSentTo(data.email);
       setState("done");

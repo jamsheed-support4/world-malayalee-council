@@ -44,6 +44,12 @@ async function moveTree(fromDir, toDir) {
 if (!existsSync(path.join(OUT, `${LOCALE}.html`)))
   fail(`out/${LOCALE}.html not found; run next build first`);
 
+// The full English 404 page (src/app/[locale]/404) replaces the 404.html Next writes from
+// src/app/not-found.tsx. Cloudflare Pages serves it for missing paths; /ml/404.html covers /ml/...
+for (const ext of ["html", "txt"])
+  if (existsSync(path.join(SOURCE, `404.${ext}`)))
+    await rm(path.join(OUT, `404.${ext}`), { force: true });
+
 await moveFile(path.join(OUT, `${LOCALE}.html`), path.join(OUT, "index.html"));
 await moveFile(path.join(OUT, `${LOCALE}.txt`), path.join(OUT, "index.txt"));
 if (existsSync(SOURCE)) await moveTree(SOURCE, OUT);

@@ -395,6 +395,39 @@ const PAGES: PagePair[] = [
       await page.waitForTimeout(500);
     },
   },
+  // Get Involved, Contact, legal and system pages (the reference picks the view from the hash)
+  ...(
+    [
+      ["involve-membership", "/WMC Get Involved.dc.html#gi-membership", "/get-involved/membership"],
+      [
+        "involve-province",
+        "/WMC Get Involved.dc.html#gi-province",
+        "/get-involved/start-a-province",
+      ],
+      ["involve-ambassador", "/WMC Get Involved.dc.html#gi-ambassador", "/get-involved/ambassador"],
+      ["involve-volunteer", "/WMC Get Involved.dc.html#gi-volunteer", "/get-involved/volunteer"],
+      ["involve-partner", "/WMC Get Involved.dc.html#gi-partner", "/get-involved/partner"],
+      [
+        "involve-support",
+        "/WMC Get Involved.dc.html#gi-support",
+        "/get-involved/support-a-project",
+      ],
+      ["contact", "/WMC Contact.dc.html#ct-contact", "/contact"],
+      ["contact-faq", "/WMC Contact.dc.html#ct-faq", "/faq"],
+      ["contact-newsletter", "/WMC Contact.dc.html#ct-newsletter", "/newsletter"],
+      ["contact-unsubscribe", "/WMC Contact.dc.html#ct-unsubscribe", "/newsletter/unsubscribe"],
+      ["legal-privacy", "/WMC Legal.dc.html#lg-privacy", "/privacy"],
+      ["legal-terms", "/WMC Legal.dc.html#lg-terms", "/terms"],
+      ["legal-accessibility", "/WMC Legal.dc.html#lg-accessibility", "/accessibility"],
+      ["legal-cookies", "/WMC Legal.dc.html#lg-cookies", "/cookies"],
+      ["system-404", "/WMC Legal.dc.html#lg-404", "/404"],
+      ["system-maintenance", "/WMC Legal.dc.html#lg-maintenance", "/maintenance"],
+      ["system-noresults", "/WMC Legal.dc.html#lg-noresults?q=zzqxw", "/search?q=zzqxw"],
+    ] as const
+  ).flatMap(([name, reference, site]): PagePair[] => [
+    { name, reference, site, lang: "en" },
+    { name: `${name}-ml`, reference, site: `/ml${site}`, lang: "ml" },
+  ]),
 ];
 
 const WIDTHS = [320, 768, 1024, 1440];

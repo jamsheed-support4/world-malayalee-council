@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Card, LocalText, NeedData, Portrait } from "@/components/ui";
+import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import type { ListedRole, RoleList } from "@/lib/data";
@@ -218,7 +219,7 @@ export function NecPage({ members, previous }: NecProps) {
         </SourceLine>
         <p className="m-0 mt-3.5 text-[13.5px] leading-[1.55] text-muted">
           {t("questionsAboutNominationsUseThe")}{" "}
-          <Link href="/contact?topic=general">{tc("enquiryForm")}</Link>
+          <EnquiryLink topic="general">{tc("enquiryForm")}</EnquiryLink>
           {t("topicGeneralEnquiryAndMention")}
         </p>
       </section>

@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import { LocalText, NeedData, Portrait } from "@/components/ui";
-import { Link } from "@/i18n/navigation";
+import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import type { ListedRole, RoleDutyText, RoleList } from "@/lib/data";
 import type { ImageInfo } from "@/lib/schemas/index.ts";
 import { PersonName } from "../shared/Text";
@@ -106,7 +106,7 @@ export function LeadershipPage({ groups, term, email }: LeadershipProps) {
       ))}
       <p className="m-0 text-[13.5px] leading-[1.6] text-muted">
         {t("toContactAnOfficeBearer")} <a href={`mailto:${email}`}>{email}</a> {t("orUseThe")}{" "}
-        <Link href="/contact?topic=general">{tc("enquiryForm")}</Link>
+        <EnquiryLink topic="general">{tc("enquiryForm")}</EnquiryLink>
         {t("personalPhoneNumbersAndEmail")}
       </p>
     </>

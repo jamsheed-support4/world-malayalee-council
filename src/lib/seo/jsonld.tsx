@@ -57,3 +57,16 @@ export function articleJsonLd({
 export function JsonLd({ json }: { json: string }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />;
 }
+
+/** schema.org FAQPage data: each question with its answer as shown on the page. */
+export function faqJsonLd(items: Array<{ question: string; answer: string }>): string {
+  return JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((i) => ({
+      "@type": "Question",
+      name: i.question,
+      acceptedAnswer: { "@type": "Answer", text: i.answer },
+    })),
+  }).replace(/</g, "\u003c");
+}

@@ -7,7 +7,7 @@ import {
   readingMinutes,
 } from "@/components/sections/resources/article-parts";
 import { ResourcesFrame } from "@/components/sections/resources/ResourcesFrame";
-import { Link } from "@/i18n/navigation";
+import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import { getArticles } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { pageLocale } from "@/lib/seo/page";
@@ -60,12 +60,12 @@ export default async function Page({ params }: Props) {
         </p>
       </div>
       <ArticleList articles={cards} />
-      <Link
-        href="/contact?topic=general"
+      <EnquiryLink
+        topic="general"
         className="mt-5 inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
       >
         {tr("proposeAnArticle")}
-      </Link>
+      </EnquiryLink>
     </ResourcesFrame>
   );
 }

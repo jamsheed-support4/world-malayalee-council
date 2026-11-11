@@ -312,6 +312,99 @@ export const FormReference = z
   });
 export type FormReference = z.infer<typeof FormReference>;
 
+// ---------------------------------------------------------------- Legal and system pages
+
+export const LegalDocKey = z.enum(["privacy", "terms", "accessibility", "cookies"]);
+export type LegalDocKey = z.infer<typeof LegalDocKey>;
+
+export const LegalSection = z
+  .object({
+    /** Anchor id, from the heading ("who-we-are"). */
+    id: Slug,
+    title: LocalizedText,
+    paras: z.array(LocalizedText),
+    list: z.array(LocalizedText),
+    /** Small note under the section ("We never sell or rent personal information."). */
+    note: LocalizedText.optional(),
+  })
+  .strict();
+
+export const LegalDoc = z
+  .object({
+    key: LegalDocKey,
+    title: LocalizedText,
+    lede: LocalizedText,
+    /** Large faint Malayalam word behind the heading. */
+    watermark: z.string().min(1),
+    /** "In short" list. */
+    short: z.array(LocalizedText).min(1),
+    sections: z.array(LegalSection).min(1),
+    /** "Version 1.0 · first published …". */
+    history: LocalizedText,
+  })
+  .strict();
+export type LegalDoc = z.infer<typeof LegalDoc>;
+
+export const SystemPageKey = z.enum(["404", "500", "maintenance", "noresults"]);
+export type SystemPageKey = z.infer<typeof SystemPageKey>;
+
+export const SystemPage = z
+  .object({
+    key: SystemPageKey,
+    /** Large number above the heading ("404"); left out where the reference shows none. */
+    big: z.string().min(1).optional(),
+    watermark: z.string().min(1),
+    kicker: LocalizedText,
+    /** Left out for "noresults", whose heading is built from the search term. */
+    title: LocalizedText.optional(),
+    body: LocalizedText,
+    tipsTitle: LocalizedText,
+    tips: z.array(LocalizedText).min(1),
+    /** Line at the bottom ("Error 404 · Page not found"); 500 builds its own. */
+    foot: LocalizedText.optional(),
+  })
+  .strict();
+export type SystemPage = z.infer<typeof SystemPage>;
+
+export const CookieCategory = z
+  .object({
+    key: Slug,
+    name: LocalizedText,
+    desc: LocalizedText,
+    examples: LocalizedText,
+    /** Necessary cookies: always on. */
+    locked: z.boolean(),
+  })
+  .strict();
+export type CookieCategory = z.infer<typeof CookieCategory>;
+
+export const Legal = z
+  .object({
+    /** "Last updated" date of every policy. */
+    updated: z.iso.date(),
+    /** "Next review …", as displayed. */
+    review: LocalizedText,
+    docs: z.array(LegalDoc).length(4),
+    system: z.array(SystemPage).length(4),
+    /** "Popular pages" on the system pages. */
+    popular: z
+      .array(z.object({ label: LocalizedText, path: z.string().startsWith("/") }).strict())
+      .min(1),
+    cookies: z.array(CookieCategory).min(1),
+  })
+  .strict()
+  .superRefine((data, ctx) => {
+    for (const d of data.docs) {
+      const ids = new Set<string>();
+      for (const s of d.sections) {
+        if (ids.has(s.id))
+          ctx.addIssue({ code: "custom", message: `${d.key}: duplicate section ${s.id}` });
+        ids.add(s.id);
+      }
+    }
+  });
+export type Legal = z.infer<typeof Legal>;
+
 // ---------------------------------------------------------------- All
 
 export const Resources = z
@@ -324,6 +417,7 @@ export const Resources = z
     faq: z.array(FaqGroup).min(1),
     bylaws: ByLaws,
     forms: FormReference,
+    legal: Legal,
   })
   .strict()
   .superRefine((data, ctx) => {

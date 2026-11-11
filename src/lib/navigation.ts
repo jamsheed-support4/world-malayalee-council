@@ -218,3 +218,33 @@ export const FOOTER_POLICIES: NavLink[] = [
   { href: "/accessibility", label: "Home.ft17" },
   { href: "/cookies", label: "Home.ft18" },
 ];
+
+/**
+ * Filter tabs on the search page: the `type` filter scripts/build-search.ts gives each page
+ * from its path, with its label. Keep the keys in step with that script.
+ */
+export const SEARCH_TYPES: Array<{ key: string; label: MessageKey }> = [
+  { key: "pages", label: "SearchPage.pages" },
+  { key: "network", label: "Home.navNetwork" },
+  { key: "forums", label: "Home.navForums" },
+  { key: "projects", label: "Home.navProjects" },
+  { key: "news", label: "Home.navNews" },
+  { key: "events", label: "Home.navEvents" },
+  { key: "history", label: "Home.navHistory" },
+  { key: "resources", label: "Nav.resources" },
+];
+
+/**
+ * Suggestions before anything is typed: the first eight of the reference search dialog's
+ * list (`SEARCH_INDEX` in WMC Landing Page.dc.html, staff tools left out), as real paths.
+ */
+export const SEARCH_QUICK_LINKS: NavLink[] = [
+  { href: "/about/our-story", label: "SearchPage.quickAbout" },
+  { href: "/governance/leadership", label: "SearchPage.quickGovernance" },
+  { href: "/governance/by-laws", label: "SearchPage.quickByLaws" },
+  { href: "/global-network", label: "SearchPage.quickNetwork" },
+  { href: "/find", label: "SearchPage.quickFinder" },
+  { href: "/forums", label: "SearchPage.quickForums" },
+  { href: "/impact", label: "SearchPage.quickProjects" },
+  { href: "/news", label: "SearchPage.quickNews" },
+];

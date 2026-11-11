@@ -48,6 +48,7 @@ const site = SiteContent.safeParse({
     faq: content("faq.json"),
     bylaws: content("bylaws.json"),
     forms: content("forms.json"),
+    legal: content("legal.json"),
   },
 });
 if (!site.success) {

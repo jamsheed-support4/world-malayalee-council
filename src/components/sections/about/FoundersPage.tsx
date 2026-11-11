@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import { initials, LocalText, NeedData } from "@/components/ui";
-import { Link } from "@/i18n/navigation";
+import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import type { AboutContent, Founder } from "@/lib/schemas/index.ts";
 import { Kicker, PersonName, SourceLine } from "../shared/Text";
 
@@ -87,12 +87,12 @@ export function FoundersPage({ founders, foundingBodies }: FoundersProps) {
           <p className="m-0 mb-3 text-[13.5px] leading-[1.6] text-ink-soft">
             {t("ifYouHold1995Convention")}
           </p>
-          <Link
-            href="/contact?topic=general"
+          <EnquiryLink
+            topic="general"
             className="inline-block rounded-[5px] border border-rule bg-white px-3.5 py-[11px] text-[13.5px] leading-none font-semibold text-forest no-underline hover:bg-cream"
           >
             {t("shareARecord")}
-          </Link>
+          </EnquiryLink>
         </div>
         <div className="border border-gold-border bg-white px-5 py-[18px]">
           <Kicker className="mb-2 text-xs font-semibold tracking-[0.14em] text-gold-muted">

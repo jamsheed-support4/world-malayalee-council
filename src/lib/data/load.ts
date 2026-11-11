@@ -17,6 +17,7 @@ import governance from "@/content/governance.json";
 import history from "@/content/history.json";
 import home from "@/content/home.json";
 import images from "@/content/images.json";
+import legal from "@/content/legal.json";
 import news from "@/content/news.json";
 import people from "@/content/people.json";
 import press from "@/content/press.json";
@@ -55,7 +56,7 @@ const site = SiteContent.parse({
     affiliates,
   },
   records: { themes, projects, events, news, press, history, conferences },
-  resources: { gallery, videos, publications, articles, anniversaries, faq, bylaws, forms },
+  resources: { gallery, videos, publications, articles, anniversaries, faq, bylaws, forms, legal },
 });
 
 export const organisation = site.organisation;

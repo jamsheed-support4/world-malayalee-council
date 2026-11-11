@@ -46,6 +46,10 @@ const STAY = new Set([
   "desk",
   "cms",
   "launch",
+  // The enquiry dialog opens on the page itself (EnquiryDialog in the site shell).
+  "enquiry",
+  "enquiry-general",
+  "enquiry-event",
 ]);
 
 const EXACT: Record<string, string> = {
@@ -54,10 +58,6 @@ const EXACT: Record<string, string> = {
   "enquiry-volunteer": "/get-involved/volunteer",
   "enquiry-partner": "/get-involved/partner",
   "enquiry-support": "/get-involved/support-a-project",
-  // The enquiry dialog is built with the Contact page; until then the topic preselects the form.
-  enquiry: "/contact?topic=general",
-  "enquiry-general": "/contact?topic=general",
-  "enquiry-event": "/contact?topic=event",
   search: "/search",
   privacy: "/privacy",
   terms: "/terms",

@@ -65,7 +65,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1517 text fields have Malayalam from the reference dictionary.
+Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (19)
 
@@ -282,7 +282,7 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | forum youth Middle East Youth Forum | (no term) | null |
 
-## unknown value in text → {needData} (34)
+## unknown value in text → {needData} (36)
 
 | Where | Before | After |
 |---|---|---|
@@ -292,6 +292,8 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | publications Other publications · World Malayalee Journal action | Copies: Need data from WMC | Copies: {needData} |
 | anniversary 2025 · Anniversary publication, 2025 note | Wording as printed · publisher and copy: need data from WMC | Wording as printed · publisher and copy: {needData} |
 | anniversary 1995 · First World Malayalee Convention, New Jersey note | Need data from WMC from the founding records | {needData} from the founding records |
+| legal privacy · How long we keep it note | Retention periods: need data from WMC. | Retention periods: {needData}. |
+| legal terms · Governing law note | Jurisdiction: need data from WMC. | Jurisdiction: {needData}. |
 | home t draftBadge | Draft, Need data from WMC | Draft, {needData} |
 | home L k5 | Source: WMC By-Laws Art. III. Vision statement Need data from WMC. | Source: WMC By-Laws Art. III. Vision statement {needData}. |
 | home L k116 | Need data from WMC | {needData} |
@@ -356,13 +358,15 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | event me-oath-2024 report | report identical to summary | null |
 | event orlando-2024 report | report identical to summary | null |
 
-## demo text removed (3)
+## demo text removed (5)
 
 | Where | Before | After |
 |---|---|---|
 | video library v1 | 15th Biennial Global Conference, opening session |  |
 | video library v2 | Youth Forum: ALTIUS information session |  |
 | video library v3 | Women’s Forum annual meeting, Europe |  |
+| legal maintenance status | Started 23 September 2026, 21:00 UTC · Expected back 23 September 2026, 23:00 UTC · What’s changing: Security updates and faster page loading | status box left out (prototype example times) |
+| legal noresults search term | karunya 1994 | the visitor's own search term |
 
 ## large file → hosted URL (config) (1)
 
@@ -392,6 +396,12 @@ Malayalam: 1517 text fields have Malayalam from the reference dictionary.
 | Where | Before | After |
 |---|---|---|
 | anniversary 1995 · First World Malayalee Convention, New Jersey wording | To be transcribed from the original | null |
+
+## Track my enquiry hidden: answer reworded (1)
+
+| Where | Before | After |
+|---|---|---|
+| faq Enquiries and this website · How long will a reply take? answer | Offices aim to reply within 5 working days. You can track progress with your reference number. | Offices aim to reply within 5 working days. If you need to follow up, contact the helpdesk with your reference number. |
 
 ## staff tools and demo data left out (2)
 
