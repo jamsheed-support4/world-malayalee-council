@@ -1,0 +1,28 @@
+# Rebuilds the site once a day so the Events page moves an event from "Upcoming" to
+# "Past" the day after it ends (the split is worked out at build time; docs/follow-ups.md #4).
+# It calls a Cloudflare Pages deploy hook, stored as the repository secret
+# CLOUDFLARE_DEPLOY_HOOK_URL. Nothing is built here: Cloudflare builds and deploys main.
+name: Daily rebuild
+
+on:
+  schedule:
+    # 00:15 UTC every day, just after the date changes.
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  trigger-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the Cloudflare Pages deploy hook
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::warning::CLOUDFLARE_DEPLOY_HOOK_URL is not set, so no rebuild was triggered."
+            exit 0
+          fi
+          curl --fail --silent --show-error --retry 3 --retry-delay 30 -X POST "$HOOK" > /dev/null
+          echo "Deploy hook called."

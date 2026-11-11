@@ -20,5 +20,9 @@ export default defineConfig([
       ],
     },
   },
+  {
+    // A list item without a key, including a <>…</> fragment, fails lint.
+    rules: { "react/jsx-key": ["error", { checkFragmentShorthand: true }] },
+  },
   globalIgnores([".next/**", "out/**", "next-env.d.ts", "reference/**"]),
 ]);

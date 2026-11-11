@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { getTranslations } from "next-intl/server";
 import { Container, NeedData } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
@@ -31,7 +32,7 @@ const MORE = "mt-3 mb-0 text-[13px] leading-none font-semibold";
 export async function OverviewBand({ stats }: { stats: Stats }) {
   const t = await getTranslations("Home");
   const cols = [
-    <>
+    <Fragment key="about">
       <h2 className={H2}>{t("navAbout")}</h2>
       <p className="m-0 mb-2.5 font-serif text-[15.5px] leading-[1.6] text-body">
         {t("aboutText")}
@@ -42,8 +43,8 @@ export async function OverviewBand({ stats }: { stats: Stats }) {
           {t("aboutWmc")}
         </Link>
       </p>
-    </>,
-    <>
+    </Fragment>,
+    <Fragment key="objectives">
       <h2 className={H2}>{t("objectives")}</h2>
       <p className="m-0 mb-2.5 font-serif text-[15.5px] leading-[1.6] text-body">
         {t("toBringMalayaleesWorldwideTogether")}
@@ -56,8 +57,8 @@ export async function OverviewBand({ stats }: { stats: Stats }) {
           {t("allFiveObjectives")}
         </Link>
       </p>
-    </>,
-    <>
+    </Fragment>,
+    <Fragment key="values">
       <h2 className={H2}>{t("askMember")}</h2>
       <ul className="m-0 flex list-none flex-col gap-[9px] p-0">
         {(["v1", "v2", "v3", "v4", "v5"] as const).map((k) => (
@@ -70,8 +71,8 @@ export async function OverviewBand({ stats }: { stats: Stats }) {
           </li>
         ))}
       </ul>
-    </>,
-    <>
+    </Fragment>,
+    <Fragment key="numbers">
       <h2 className={H2}>{t("inNumbers")}</h2>
       <dl className="m-0 flex flex-col gap-[9px]">
         {FIGURES.map(([key, label], i) => {
@@ -101,7 +102,7 @@ export async function OverviewBand({ stats }: { stats: Stats }) {
       <p className="mt-3 mb-0 border-l-3 border-kasavu bg-mint-soft px-3 py-[9px] text-[13px] leading-normal font-medium text-leaf">
         {t("ourGoalDoubleTheNumber")}
       </p>
-    </>,
+    </Fragment>,
   ];
 
   return (

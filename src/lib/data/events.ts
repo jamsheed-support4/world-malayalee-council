@@ -28,3 +28,8 @@ export async function getPastEvents(on: string = today()): Promise<Event[]> {
     .filter((e) => isPast(e, on))
     .sort((a, b) => (b.start ?? "").localeCompare(a.start ?? ""));
 }
+
+/** Whether an event has taken place (as of the build date in a static export). */
+export async function isPastEvent(event: Event, on: string = today()): Promise<boolean> {
+  return isPast(event, on);
+}

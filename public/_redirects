@@ -1,6 +1,10 @@
 # Path redirects (docs/route-map.md §3). Cloudflare Pages reads this file; all are 301s.
 # Rows for other sections are added when their pages are built.
 
+# English has no prefix: /en and /en/... go to the same page without it
+/en                         /                                 301
+/en/*                       /:splat                           301
+
 # Variants of our own paths
 /about                      /about/our-story                  301
 /ml/about                   /ml/about/our-story               301
@@ -8,6 +12,10 @@
 /ml/governance              /ml/governance/leadership         301
 /history/office-bearers     /governance/past-leadership       301
 /ml/history/office-bearers  /ml/governance/past-leadership    301
+/projects                   /impact                           301
+/ml/projects                /ml/impact                        301
+/history/2026-dallas        /events/dallas-2026               301
+/ml/history/2026-dallas     /ml/events/dallas-2026            301
 
 # Global Network (Kerala Council has no page of its own: it is a box on the India page)
 /global-network/directory                                   /global-network                             301
@@ -51,3 +59,12 @@
 /wmc/index.php/wmc-nrk-forum/                               /forums/nrk                                 301
 /wmc/index.php/wmc-international-arts-culture/              /forums/art-culture                         301
 /wmc/index.php/wmc-international-health-and-medicine/       /forums/health-medical                      301
+
+# Old site URLs: Events
+/register.html                                            /events                                     301
+/memberships/events/1/register                              /events/dallas-2026                         301
+/WyndhamDFWAirportWMC.jpg                                   /events/dallas-2026                         301
+/image1.png                                                 /events/dallas-2026                         301
+/image2.png                                                 /events/dallas-2026                         301
+/wmc/index.php/events/                                      /events                                     301
+/wmc/index.php/15th-biennial-global-conference-aug-21-24-2026-dallas-texas-usa/  /events/dallas-2026  301

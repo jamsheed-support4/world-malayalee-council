@@ -24,3 +24,8 @@ export async function getProject(slug: string): Promise<Project | null> {
 export async function getProjectCount(filter: { theme?: string } = {}): Promise<number> {
   return (await getProjects(filter)).length;
 }
+
+/** The projects that have a detail page, in the reference's order. */
+export async function getDetailProjects(): Promise<Project[]> {
+  return records.projects.filter((p) => p.slug && p.detail);
+}
