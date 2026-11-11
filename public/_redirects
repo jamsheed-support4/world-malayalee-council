@@ -16,6 +16,10 @@
 /ml/projects                /ml/impact                        301
 /history/2026-dallas        /events/dallas-2026               301
 /ml/history/2026-dallas     /ml/events/dallas-2026            301
+/resources                  /resources/photos                 301
+/ml/resources               /ml/resources/photos              301
+/news/videos                /resources/videos                 301
+/ml/news/videos             /ml/resources/videos              301
 
 # Global Network (Kerala Council has no page of its own: it is a box on the India page)
 /global-network/directory                                   /global-network                             301
@@ -68,3 +72,15 @@
 /image2.png                                                 /events/dallas-2026                         301
 /wmc/index.php/events/                                      /events                                     301
 /wmc/index.php/15th-biennial-global-conference-aug-21-24-2026-dallas-texas-usa/  /events/dallas-2026  301
+
+# Old site URLs: News and Resources (the 5 old articles aren't in the news list: route-map §3b)
+/wmc/index.php/2026/02/19/general-council-meeting-north-provice-kerala-council/                /news  301
+/wmc/index.php/2026/02/19/charity-drive-by-bahrain-province-committee/                         /news  301
+/wmc/index.php/2026/02/19/biennial-conference-2026-at-bth-kochi/                               /news  301
+/wmc/index.php/2026/02/19/general-council-meeting-2026-central-province-kerala-council/         /news  301
+/wmc/index.php/2026/02/19/general-council-meeting-2026-south-province-kerala-council/          /news  301
+/wmc/index.php/category/wmc-news/                           /news                                       301
+/wmc/index.php/2026/02/                                     /news                                       301
+/wmc/index.php/author/wmcadmin/                             /news                                       301
+/wmc/wp-content/uploads/*                                   /resources/photos                           301
+/confrence.mp4                                              /resources/videos                           301

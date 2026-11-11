@@ -3,7 +3,8 @@ import { index, records } from "./load.ts";
 
 /** WMC's own news, newest first. Press coverage is kept separate. */
 export async function getNews(): Promise<NewsItem[]> {
-  return records.news;
+  // Partial dates ("2025-12") sort as strings; equal dates keep the data order.
+  return records.news.toSorted((a, b) => b.date.localeCompare(a.date));
 }
 
 /** A news item by its URL parts (/news/[year]/[slug]). */

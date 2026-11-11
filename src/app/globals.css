@@ -121,6 +121,20 @@
   --color-chip-line-soft: #e3dcc8; /* milestone category chips */
   --shadow-card-hover: 0 8px 22px rgb(4 61 50 / 0.1); /* conference card hover */
 
+  /* News and Resources pages */
+  --color-forum: #6a3d9a; /* forum and article-kind pills */
+  --color-forum-bg: #eee6f6;
+  --color-third-line: #e0c88a; /* "Third-party" pill border */
+  --color-clip-bg: #f4f1e8; /* behind clippings and the PDF viewer */
+  --color-count: #9aa49f; /* photo counts beside album headings */
+  --color-read-time: #8a958f; /* "N min read" */
+  --color-lightbox-meta: #c9d6cf; /* album and credit line in the photo viewer */
+  --color-facebook: #1877f2;
+  --color-instagram: #c13584;
+  --color-youtube: #dc0000;
+  --shadow-gallery: 0 12px 28px rgb(4 61 50 / 0.22); /* photo card hover */
+  --shadow-cover: 0 10px 24px rgb(4 61 50 / 0.16); /* Souvenir cover */
+
   /* Breakpoints (mobile first). Below "tablet" is the phone layout. */
   --breakpoint-*: initial;
   --breakpoint-xs: 25.0625rem; /* 401px */
@@ -128,7 +142,9 @@
   --breakpoint-compact: 32.5625rem; /* 521px */
   --breakpoint-tag: 35.0625rem; /* 561px: tagline pill shows */
   --breakpoint-tablet: 40.0625rem; /* 641px: leaves the phone layout (640 and below) */
+  --breakpoint-news: 43.8125rem; /* 701px: news rows get their date column (700 and below: stacked) */
   --breakpoint-hero: 51.3125rem; /* 821px: home hero text beside the image (820 and below: stacked) */
+  --breakpoint-gallery3: 53.75rem; /* 860px: photo gallery has 3 columns (2 below, 4 from "mail") */
   --breakpoint-nav: 56.3125rem; /* 901px: full menu instead of the hamburger (900 and below) */
   --breakpoint-wide: 65.0625rem; /* 1041px: footer and card grids go full width */
   --breakpoint-mail: 68.8125rem; /* 1101px: utility bar mail link shows */
@@ -344,4 +360,18 @@
     rgb(250 244 226 / 0.05) 0 1px,
     transparent 1px 14px
   );
+}
+
+/* Photo and clipping viewer (yet-another-react-lightbox): WMC colours on its controls. */
+.wmc-viewer {
+  --yarl__color_backdrop: rgb(6 20 15 / 0.92);
+  --yarl__color_button: var(--color-white);
+  --yarl__color_button_active: var(--color-gold-light);
+  --yarl__slide_captions_container_background: rgb(4 30 24 / 0.78);
+  --yarl__slide_description_color: var(--color-pale-gold);
+}
+
+/* Gold chevron on the rounded album dropdown (the native arrow is hidden). */
+@utility select-chevron {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%239A6B09' stroke-width='1.8'/%3E%3C/svg%3E");
 }

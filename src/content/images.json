@@ -1,4 +1,18 @@
 {
+  "assets/conference-group.jpeg": {
+    "base": "/images/press/social-group",
+    "width": 1320,
+    "height": 718,
+    "widths": [480, 960, 1320],
+    "formats": ["avif", "webp"]
+  },
+  "assets/conference-lamp.jpeg": {
+    "base": "/images/press/social-lamp",
+    "width": 1024,
+    "height": 682,
+    "widths": [480, 960, 1024],
+    "formats": ["avif", "webp"]
+  },
   "assets/gallery/2024/p044_Biennial_01.jpg": {
     "base": "/images/gallery/2024/p044-biennial-01",
     "width": 1600,

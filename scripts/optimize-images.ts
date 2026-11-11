@@ -40,6 +40,9 @@ const FIXED: Record<string, string> = {
   "assets/opt/project-mangalyam.png": "projects/mangalyam",
   "assets/opt/wmc-logo.webp": "logos/wmc-logo",
   "assets/wmc-logo-icon.png": "logos/wmc-logo-icon",
+  // Covers of the click-to-load social posts on Press coverage (alternating, as the reference).
+  "assets/conference-group.jpeg": "press/social-group",
+  "assets/conference-lamp.jpeg": "press/social-lamp",
 };
 
 /** Copied unchanged (vector or already final). */

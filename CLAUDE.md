@@ -96,5 +96,6 @@ reference/                original mockup export (read-only)
 - If mockup data conflicts with the knowledge base, the mockup files win; flag the conflict.
 - Ask before adding any new dependency not listed above.
 - Don't leave a dev server running after a task. Use pnpm build to verify; I run pnpm dev myself.
+- Browser checks must include pnpm dev, because React dev warnings (keys, prop types) only appear in development mode.
 - Record anything to fix later in docs/follow-ups.md.
 - After content or follow-up changes, run `pnpm need-data` to refresh docs/need-data-report.md (everything still needed from WMC, by page).

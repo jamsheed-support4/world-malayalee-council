@@ -22,12 +22,6 @@ Added 9 November 2026. Status: **Photo removed until WMC confirms; restore if th
 
 ---
 
-## 3. News page filters: show only filters with more than one option
-
-Added 9 November 2026 (batch 2). Status: **do when building the News page.**
-
-- On the reference every displayed news item has type "Announcement" and no forum, so the type and forum filters have only one real option today. Show a filter only when the data gives it more than one option (count from the data, not a fixed list). Today that leaves the region filter.
-
 ## 5. "Kurian A": not linked
 
 Added 9 November 2026 (batch 2). Status: **question for WMC.**
@@ -132,6 +126,8 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
 
 - **Impact, Events and History pages** (added 10 November 2026, branch `page/impact-events-history`): hand-written namespaces `ImpactPage`, `EventsPage`, `HistoryPage` and `Precision` in `src/messages/ml.json` are English except where the reference dictionary has Malayalam (Timeline, Date, Objectives, Activities, Region, "day range", "month range", the "Pledged, paid and delivered" line and the two filter-empty messages). English on `/ml`: Theme, Project, Event, Milestone, Milestones, Conference, Current, Upcoming, Past, "There are no upcoming events at the moment.", "See past events →", "Only outcomes backed by a dated source are shown; nothing is estimated.", the project and event counts, "Region: …", WMC records, Paid, Delivered, More projects, "Report and album →", "Details and registration →", the event ledes and the precision words day, month, year, period, approximate. The 18 new `Metadata` keys (titles and descriptions) are English on `/ml`. Most project, event and milestone texts have no Malayalam in the reference (rendered with `lang="en"`).
 
+- **News and Resources pages** (added 11 November 2026, branch `page/news-resources`): hand-written namespaces `NewsPage` and `ResourcesPage` in `src/messages/ml.json` are English except where the reference dictionary has Malayalam (Article, Region, Forum, Type, All forums, Photo gallery, Album, Global Council, "<region> Region", Date, the Article and Message kinds). English on `/ml`: the WMC news lede, "Third-party" and its note, Online articles, On social media, In print and their ledes, "Read on …", "Show the post / video / reel", "Loads from …", "Open on …", the social note, "All clippings", the clipping viewer labels; the gallery's "All albums (N photos)", "Showing N of N", "Loading more photos…", "You’ve seen all N photos", the end notes, the short album names on the photo cards, the photo viewer labels; On YouTube and its lede, "Watch on YouTube", "Talks and conference sessions hosted by WMC."; "Open in new tab", "What’s inside the souvenir", "Editorial board:", the PDF viewer note; the articles notice, All / English / Malayalam, "Read →", "N min read", "← All articles", "← Back to all articles", the reader's "Published in … author’s own" line, the Memoir, Story and Poem kinds. The 13 new `Metadata` keys are English on `/ml`. Most news items, press texts, photo captions and publication texts have no Malayalam in the reference (rendered with `lang="en"`); articles keep their own language.
+
 ## 15. Site shell (header and footer)
 
 Added 9 November 2026 (branch `ui/shell`). Status: **check with WMC / review when building pages.**
@@ -203,10 +199,27 @@ Added 11 November 2026. Status: **do on Day 9.**
 
 Added 11 November 2026. Status: **resolves as the pages are built.**
 
-- A browser check of every built page type (11 November 2026) found no console errors or warnings apart from 404s for links to pages that do not exist yet: `/news`, `/news/press-coverage`, `/news/<year>/<slug>`, `/get-involved/membership`, `/get-involved/support-a-project`, `/contact`, `/faq`, `/search`, `/privacy`, `/terms`, `/cookies`, `/accessibility` (and their `/ml` versions). Next prefetches links in view, so each shows as a 404 in the console. Re-run the check when those pages are built.
+- A browser check of every built page type (11 November 2026) found no console errors or warnings apart from 404s for links to pages that do not exist yet: `/get-involved/membership`, `/get-involved/support-a-project`, `/contact`, `/faq`, `/search`, `/privacy`, `/terms`, `/cookies`, `/accessibility` (and their `/ml` versions). Next prefetches links in view, so each shows as a 404 in the console. Re-run the check when those pages are built.
+- Branch `page/news-resources` (11 November 2026): the News pages now exist, so `/news`, `/news/press-coverage` and the 25 article links resolve. The check of the News and Resources pages (English and Malayalam, 1440px and 375px) found only the 404s above (`/contact`, `/faq`, `/search`, `/get-involved/membership`, `/privacy`, `/terms`, `/cookies`, `/accessibility`). It also found that every page prefetching the home page was told to preload the map pin (`kasavu-pin.svg`) and warned that it went unused; the pin is now `loading="lazy"`, which removes the hint.
+
+## 22. News and Resources pages (branch `page/news-resources`)
+
+Added 11 November 2026. Status: **check with WMC / review.**
+
+- **Pages:** `/news` (25 items, newest first), `/news/<year>/<slug>` (25), `/news/press-coverage`, `/resources/photos`, `/resources/videos`, `/resources/publications`, `/resources/articles` and `/resources/articles/<slug>` (23), in English and Malayalam. Each tab is its own page. `public/_redirects` has the route-map §3 rows for `/resources`, `/news/videos`, the old-site news URLs, `/wmc/wp-content/uploads/*` and `/confrence.mp4`.
+- **Filters (follow-up 3, done):** the News region, forum and type dropdowns show only when the data gives more than one option. Today only Region shows (every item is "Announcement" with no forum). The articles language filter shows because there are English and Malayalam articles.
+- **News article page:** the reference showed an empty grey photo box and "Article text to follow." for every item (the data has no photo or body text). Both are left out; the page shows the summary, source and media enquiries line. Ask WMC for full article texts and photos.
+- **Video library:** the reference's three demo items are left out (follow-up 10); the section keeps its heading and text and shows `<NeedData />`. "More videos are being added." is hidden (follow-up 7). The two YouTube videos are still labelled "WMC video 1 / 2", as on the reference; ask WMC for their titles.
+- **Publications:** Download PDF, Open in new tab, the viewer button and the "The PDF is large…" note are hidden until `NEXT_PUBLIC_SOUVENIR_PDF_URL` is set (follow-up 8); the cover is then not a link either. "Read above" now links to the Biennial Report and "Read and download on the By-Laws page" to `/governance/by-laws` (plain text on the reference).
+- **Articles:** the reader is its own page instead of opening in place. Its hero keeps "Articles and perspectives" (as the reference) but as a paragraph; the article title is the page's h1. "Propose an article" goes to `/contact?topic=general` (follow-up 16).
+- **Structured data:** news items carry `NewsArticle` and articles `Article` (`src/lib/seo/jsonld.tsx`); articles use the Souvenir's month (2026-08) as the publication date.
+- **Gallery:** the photo viewer and the press clipping viewer use yet-another-react-lightbox (loaded only when opened) instead of the reference's own dialogs. The masonry is laid out for 1, 2, 3 and 4 columns and CSS picks one by width (no layout jump while the page loads), with card heights from the image sizes. Album card labels follow follow-up 9.
+- **Resources eyebrow links to the photo gallery (11 November 2026):** "Resources" in the hero is a link to `/resources/photos`, the first page of the group (plain text on the reference). `SectionFrame` now requires `section.href`, so a section without a landing page fails `pnpm typecheck`. A `pnpm dev` check of all 42 page types (English and Malayalam, 1440px and 375px) found no console errors or warnings apart from the 404s in follow-up 21.
+- **Press:** social post cards have square corners (design system) instead of the reference's rounded ones; the outlet's Facebook or Instagram embed loads only after "Show the post".
 
 ## Done
 
+- **News filters** (11 November 2026, follow-up 3): only filters with more than one option show; see follow-up 22.
 - **Prefetch files flattened** (11 November 2026): the static export wrote each page's prefetch segment as `<page>/__next.$d$locale/<route>/__PAGE__.txt`, but the router requests `<page>/__next.$d$locale.<route>.__PAGE__.txt`, so every prefetch on every page was a 404. `scripts/export-default-locale.mjs` now moves them to the flat names after the build.
 - **Language switch** (11 November 2026): the "English" link pointed at `/en/<path>`, which does not exist in the static export (next-intl adds the prefix when a link sets a locale; only middleware removes it). The switch now links to `/<path>` and `/ml/<path>`, and `public/_redirects` sends `/en/*` to `/*`.
 - **List keys** (11 November 2026): the home Journey slides and the four overview columns were fragments without keys. They are keyed now, and ESLint `react/jsx-key` (with `checkFragmentShorthand`) fails `pnpm lint` on a missing key.
