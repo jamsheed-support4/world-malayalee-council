@@ -246,6 +246,95 @@ const PAGES: PagePair[] = [
     site: "/forums/women",
     lang: "en",
   },
+  // Impact
+  { name: "impact", reference: "/WMC Impact.dc.html#impact-index", site: "/impact", lang: "en" },
+  {
+    name: "impact-ml",
+    reference: "/WMC Impact.dc.html#impact-index",
+    site: "/ml/impact",
+    lang: "ml",
+  },
+  {
+    name: "impact-theme-housing",
+    reference: "/WMC Impact.dc.html#impact-theme-housing",
+    site: "/impact/themes/housing",
+    lang: "en",
+  },
+  {
+    name: "impact-karunya",
+    reference: "/WMC Impact.dc.html#impact-project-karunya",
+    site: "/impact/karunya-bhavanam",
+    lang: "en",
+  },
+  {
+    name: "impact-ihmf",
+    reference: "/WMC Impact.dc.html#impact-project-ihmf",
+    site: "/impact/international-health-and-medical-forum",
+    lang: "en",
+  },
+  // Events (upcoming and past are split by today's date on both sides)
+  { name: "events", reference: "/WMC Events.dc.html#ev-upcoming", site: "/events", lang: "en" },
+  {
+    name: "events-past",
+    reference: "/WMC Events.dc.html#ev-past",
+    site: "/events/past",
+    lang: "en",
+  },
+  {
+    name: "events-past-ml",
+    reference: "/WMC Events.dc.html#ev-past",
+    site: "/ml/events/past",
+    lang: "ml",
+  },
+  {
+    name: "events-dallas-2026",
+    reference: "/WMC Events.dc.html#ev-page-dallas-2026",
+    site: "/events/dallas-2026",
+    lang: "en",
+  },
+  {
+    name: "events-mangalyam-2025",
+    reference: "/WMC Events.dc.html#ev-page-mangalyam-2025",
+    site: "/events/mangalyam-2025",
+    lang: "en",
+  },
+  // History
+  {
+    name: "history",
+    reference: "/WMC History.dc.html#hist-milestones",
+    site: "/history",
+    lang: "en",
+  },
+  {
+    name: "history-ml",
+    reference: "/WMC History.dc.html#hist-milestones",
+    site: "/ml/history",
+    lang: "ml",
+  },
+  {
+    name: "history-milestone-founding",
+    reference: "/WMC History.dc.html#hist-m-founding",
+    site: "/history/milestones/founding",
+    lang: "en",
+  },
+  {
+    name: "history-conferences",
+    reference: "/WMC History.dc.html#hist-conferences",
+    site: "/history/conferences",
+    lang: "en",
+  },
+  {
+    name: "history-conference-2024",
+    reference: "/WMC History.dc.html#hist-c-2024",
+    site: "/history/conferences/2024",
+    lang: "en",
+  },
+  {
+    name: "history-anniversary",
+    reference: "/WMC History.dc.html#hist-anniversary",
+    site: "/history/anniversary-archives",
+    lang: "en",
+  },
 ];
 
 const WIDTHS = [320, 768, 1024, 1440];

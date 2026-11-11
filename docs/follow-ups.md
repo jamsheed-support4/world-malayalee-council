@@ -22,24 +22,11 @@ Added 9 November 2026. Status: **Photo removed until WMC confirms; restore if th
 
 ---
 
-## 2. Event pages: build all 15
-
-Added 9 November 2026 (batch 2). Status: **do when building the Events pages.**
-
-- Every event in `src/content/events.json` gets its own page at `/events/<slug>` (15 pages, route-map table I), in English and Malayalam. Old hashes `#ev-page-<id>` go to the same slug.
-
 ## 3. News page filters: show only filters with more than one option
 
 Added 9 November 2026 (batch 2). Status: **do when building the News page.**
 
 - On the reference every displayed news item has type "Announcement" and no forum, so the type and forum filters have only one real option today. Show a filter only when the data gives it more than one option (count from the data, not a fixed list). Today that leaves the region filter.
-
-## 4. Upcoming and past events: daily automatic rebuild
-
-Added 9 November 2026 (batch 2). Status: **plan; decide the details when building the Events page.**
-
-- The reference splits events by comparing the end date with today. In a static export, "today" is the build date (`getUpcomingEvents` / `getPastEvents` in `src/lib/data/events.ts`). On 9 November 2026 all 15 events are past and none are upcoming.
-- Plan a daily automatic rebuild (for example a scheduled Cloudflare Pages deploy hook) so an event moves to "Past" the day after it ends. Decide the schedule and mechanism when the Events page is built.
 
 ## 5. "Kurian A": not linked
 
@@ -66,6 +53,8 @@ Added 9 November 2026 (batch 2). Status: **decided: hide.**
 These are template text in the reference, not content, and were not extracted. Leave them out when building the pages: History "Report being collected", "Report and photographs being collected", "Photograph being collected" (shown even where a photo exists), and "Cover scan awaited" on every Anniversary Archives item; Impact "Content owner (internal): Global Projects Office · verified by the editorial team".
 
 Similar status notes to check at the same time: History "To be added from the authenticated archive", "Album being collected…", "To be added once a copy is received"; Impact "Projects marked Need data from WMC are being checked by the editorial team" and "No project matches. Statuses are being verified during migration."; Events "New events appear here once approved"; Home "Figures behind each of these are with the General Secretariat for authentication and are shown as {needData} until confirmed." (kept as message `Home.figuresBehindEachOfThese`); Resources "More videos are being added."
+
+Hidden on the Impact, Events and History pages (decided 10 November 2026, branch `page/impact-events-history`; these are template text in the page code, not data, so nothing changes in `docs/extraction-log.md`): Impact "Projects marked Need data from WMC are being checked by the editorial team" (the bullet is left out), "Statuses are being verified during migration." (the empty-filter message keeps "No project matches. Clear the filters."), "Content owner (internal): …"; Events "New events appear here once approved"; History "Report being collected", "Report and photographs being collected", "Photograph being collected", "Cover scan awaited", "Items are added once the editorial team confirms them.", and the conference page's four placeholder blocks ("Report being collected.", "To be added from the authenticated archive.", "Album being collected…", "To be added once a copy is received."). The reference's "precision: unknown" on two Karunya timeline rows is left out (stored as `precision: null`).
 
 Hidden on the About and Governance pages (decided 9 November 2026, branch `page/about-governance`; each is logged as "status note removed" in `docs/extraction-log.md`): Election Commission "2026–28 members are not published until authenticated."; Past leadership "Earlier terms, back to 1995, will be added as the archive is authenticated." (the sentence after it, linking the Dallas committee, stays); By-Laws overview "The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat." (replaced by `<NeedData />`); Vision box label "Pending approval"; Advisory Board "the Chairman will be shown as confirmed once the Secretariat approves."; founders roll source "; name pending".
 
@@ -141,6 +130,8 @@ Text the site shows that has no Malayalam in the reference. Add new items here a
   - The 9 new `Metadata` titles and descriptions are English on `/ml`; region, province and forum page titles use the content's Malayalam where it exists.
   - Most province names, the region intros, province activities and forum texts have no Malayalam in the reference; they render in English with `lang="en"`.
 
+- **Impact, Events and History pages** (added 10 November 2026, branch `page/impact-events-history`): hand-written namespaces `ImpactPage`, `EventsPage`, `HistoryPage` and `Precision` in `src/messages/ml.json` are English except where the reference dictionary has Malayalam (Timeline, Date, Objectives, Activities, Region, "day range", "month range", the "Pledged, paid and delivered" line and the two filter-empty messages). English on `/ml`: Theme, Project, Event, Milestone, Milestones, Conference, Current, Upcoming, Past, "There are no upcoming events at the moment.", "See past events →", "Only outcomes backed by a dated source are shown; nothing is estimated.", the project and event counts, "Region: …", WMC records, Paid, Delivered, More projects, "Report and album →", "Details and registration →", the event ledes and the precision words day, month, year, period, approximate. The 18 new `Metadata` keys (titles and descriptions) are English on `/ml`. Most project, event and milestone texts have no Malayalam in the reference (rendered with `lang="en"`).
+
 ## 15. Site shell (header and footer)
 
 Added 9 November 2026 (branch `ui/shell`). Status: **check with WMC / review when building pages.**
@@ -189,7 +180,23 @@ Added 10 November 2026. Status: **check with WMC / do with later pages.**
 
 ---
 
+## 19. Impact, Events and History pages (branch `page/impact-events-history`)
+
+Added 10 November 2026. Status: **check with WMC / review.**
+
+- **Daily rebuild (follow-up 4, decided):** `.github/workflows/daily-rebuild.yml` calls a Cloudflare Pages deploy hook every day at 00:15 UTC (and on demand from the Actions tab). The hook URL is the repository secret `CLOUDFLARE_DEPLOY_HOOK_URL`; without it the workflow logs a warning and does nothing. An event moves to Past on the first build after its last day (UTC).
+- **No upcoming events:** the reference shows the filter bar and "No upcoming events match these filters. New events appear here once approved." The new page hides the filters and shows "There are no upcoming events at the moment." with a link to Past events.
+- **Filters show only real options:** event region, type and year options come from that tab's events, and the project region options from the projects on that page (the reference used a fixed list of seven regions for events). A dropdown with one option or none is left out. The project status filter keeps the reference's Ongoing and Completed (Planned has no projects, so it is left out; Wayanad's "Rehabilitation fund assurance" shows under All statuses only, as on the reference).
+- **Event pages** keep the reference's four lists with their empty texts (Related projects, Video links, Press links, Source references); the album stays hidden, as on the reference. Ask WMC for event photographs, videos and press links to fill them.
+- **"Register interest"** on an upcoming event goes to `/contact?topic=event` until the enquiry dialog is built (follow-up 16).
+- **Conference images:** cards and conference pages use the stored landmark description as alt text (follow-up 6); the reference used "<city> <year>".
+- **"More projects"** lists the other detail pages in the data order (Mangalyam, IHMF, Poonthura, Women's aid, ALTIUS, Sharjah); the reference used its own order (ALTIUS second).
+- **Conference pages** show the landmark photograph, the card line and "← All conferences" only: all four blocks on the reference were placeholders (follow-up 7). Ask WMC for conference reports, officers elected, albums and souvenirs.
+
 ## Done
+
+- **Event pages** (10 November 2026, follow-up 2): all 15 events have a page at `/events/<slug>` in English and Malayalam.
+- **Daily rebuild for upcoming and past events** (10 November 2026, follow-up 4): see follow-up 19.
 
 - **Kerala units figure** (10 November 2026, follow-up 17): computed from the unit records (20). The India region text's named units are stored as `units` on the four Kerala provinces; the data layer counts them for "Units in Kerala" (home) and the About "Who we are" card, replacing "15+". `unitsInKerala` is no longer in `stats.json`. The Global Network messages that said "15+ units" now take `{unitsInKerala}`. Logged in `docs/extraction-log.md`.
 - **Names in Malayalam prose** (10 November 2026, follow-up 17): Malayalam-script names inside Malayalam sentences are allowed; names on cards, lists and labels stay English. Added to CLAUDE.md.

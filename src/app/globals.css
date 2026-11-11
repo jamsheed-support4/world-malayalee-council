@@ -115,6 +115,12 @@
   --color-badge-bg: #fbefd2; /* province name badge */
   --color-badge-line: #ead39a;
 
+  /* Impact, Events and History pages */
+  --color-meta: #7a857f; /* event and milestone meta lines */
+  --color-closed-line: #cfd8d2; /* "Registration is closed" box */
+  --color-chip-line-soft: #e3dcc8; /* milestone category chips */
+  --shadow-card-hover: 0 8px 22px rgb(4 61 50 / 0.1); /* conference card hover */
+
   /* Breakpoints (mobile first). Below "tablet" is the phone layout. */
   --breakpoint-*: initial;
   --breakpoint-xs: 25.0625rem; /* 401px */
