@@ -1,0 +1,529 @@
+{
+  "updated": "2026-09-23",
+  "review": { "en": "September 2027" },
+  "docs": [
+    {
+      "key": "privacy",
+      "title": { "en": "Privacy policy" },
+      "lede": {
+        "en": "How the World Malayalee Council collects, uses and protects your personal information."
+      },
+      "watermark": "സ്വകാര്യത",
+      "short": [
+        {
+          "en": "We collect only what we need to answer you, manage membership interest or send the newsletter."
+        },
+        { "en": "We never sell your information or use it for advertising." },
+        { "en": "Your enquiry is seen only by the office responsible for it." },
+        { "en": "You can ask to see, correct or delete your information at any time." }
+      ],
+      "sections": [
+        {
+          "id": "who-we-are",
+          "title": { "en": "Who we are" },
+          "paras": [
+            {
+              "en": "The World Malayalee Council (WMC) is a non-sectarian, non-political community organisation founded in 1995. The Global Secretariat, under the Office of the General Secretary, is responsible for the personal information collected through this website."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "what-we-collect",
+          "title": { "en": "What we collect" },
+          "paras": [{ "en": "We collect information you give us directly:" }],
+          "list": [
+            { "en": "Enquiries: your name, email, region, the category and your message." },
+            {
+              "en": "Membership interest and other Get Involved requests: your name, contact details, country and city, and the answers you give on the form."
+            },
+            {
+              "en": "Newsletter: your email, and optionally your first name, language and region."
+            },
+            {
+              "en": "Technical information: necessary cookies and basic server logs used to keep the site secure."
+            }
+          ],
+          "note": {
+            "en": "We do not collect payment details. No payment is taken on this website."
+          }
+        },
+        {
+          "id": "how-we-use-it",
+          "title": { "en": "How we use it" },
+          "paras": [
+            {
+              "en": "We use your information only for the purpose you gave it for: to reply to your enquiry, to pass your membership interest to your province, to send the newsletter you asked for, and to keep the website secure and working."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "our-legal-basis",
+          "title": { "en": "Our legal basis" },
+          "paras": [
+            {
+              "en": "We rely on your consent for enquiries and the newsletter, and on our legitimate interest in running and protecting the website. You can withdraw consent at any time."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "who-can-see-it",
+          "title": { "en": "Who can see it" },
+          "paras": [
+            {
+              "en": "Your information is seen only by the office handling your request, for example the Regional Council secretary for membership, or the Global Projects Office for project support. We may use trusted service providers, such as email delivery, who act only on our instructions."
+            }
+          ],
+          "list": [],
+          "note": { "en": "We never sell or rent personal information." }
+        },
+        {
+          "id": "how-long-we-keep-it",
+          "title": { "en": "How long we keep it" },
+          "paras": [],
+          "list": [
+            { "en": "Enquiries: 24 months after the enquiry is closed." },
+            { "en": "Membership interest not taken forward: 12 months." },
+            { "en": "Newsletter: until you unsubscribe." },
+            { "en": "Server logs: up to 90 days." }
+          ],
+          "note": { "en": "Retention periods: {needData}." }
+        },
+        {
+          "id": "international-transfers",
+          "title": { "en": "International transfers" },
+          "paras": [
+            {
+              "en": "WMC works across six regions, so information may be handled by offices in other countries. We take reasonable steps to protect it wherever it is handled."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "your-rights",
+          "title": { "en": "Your rights" },
+          "paras": [{ "en": "You can ask us to:" }],
+          "list": [
+            { "en": "see the information we hold about you;" },
+            { "en": "correct anything that is wrong;" },
+            { "en": "delete your information;" },
+            { "en": "stop sending you the newsletter, using the link in every issue." }
+          ]
+        },
+        {
+          "id": "children",
+          "title": { "en": "Children" },
+          "paras": [
+            {
+              "en": "Our forms are intended for people aged 16 and over. Younger people should ask a parent or guardian to contact us for them."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "changes-to-this-policy",
+          "title": { "en": "Changes to this policy" },
+          "paras": [
+            {
+              "en": "If we change this policy, we will update the “Last updated” date at the top of this page. Significant changes will also be announced in the newsletter."
+            }
+          ],
+          "list": []
+        }
+      ],
+      "history": { "en": "Version 1.0 · first published 23 September 2026" }
+    },
+    {
+      "key": "terms",
+      "title": { "en": "Terms of use" },
+      "lede": { "en": "The rules for using this website and its content." },
+      "watermark": "നിബന്ധന",
+      "short": [
+        { "en": "You may read, share and link to our pages for non-commercial purposes." },
+        { "en": "The WMC name, logo and tagline may not be used without permission." },
+        { "en": "Nothing on this website takes payment." },
+        { "en": "Only worldmalayaleecouncil.org speaks for the Council online." }
+      ],
+      "sections": [
+        {
+          "id": "about-these-terms",
+          "title": { "en": "About these terms" },
+          "paras": [
+            {
+              "en": "By using worldmalayaleecouncil.org you agree to these terms. If you do not agree, please do not use the website."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "using-the-website",
+          "title": { "en": "Using the website" },
+          "paras": [
+            {
+              "en": "You may use this website to learn about the Council, contact us and take part in its work. Please do not misuse it, for example by trying to break its security, sending spam through its forms or pretending to be someone else."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "content-and-trademarks",
+          "title": { "en": "Content and trademarks" },
+          "paras": [
+            {
+              "en": "Text and photographs on this website belong to the World Malayalee Council or are used with permission, and each photograph carries its credit. You may share short extracts with a link back to the page."
+            },
+            {
+              "en": "The WMC name, logo and tagline are trademarks of the Council and may not be used without written permission from the Office of the General Secretary."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "what-you-send-us",
+          "title": { "en": "What you send us" },
+          "paras": [
+            {
+              "en": "When you send an enquiry, article proposal or photograph, you confirm that it is accurate and that you have the right to share it. We may edit submissions for length and clarity before publishing, and we credit the author."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "no-payments-on-this-website",
+          "title": { "en": "No payments on this website" },
+          "paras": [
+            {
+              "en": "This website never asks for card or bank details. Membership dues and project support are handled through your province or the project team, using official channels they will explain to you."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "other-websites",
+          "title": { "en": "Other websites" },
+          "paras": [
+            {
+              "en": "We link to other websites for your convenience, including regional and province pages. We are not responsible for their content. Some websites use the WMC name without the Council’s authority; only this website and the channels listed on it are official."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "accuracy",
+          "title": { "en": "Accuracy" },
+          "paras": [
+            {
+              "en": "We work hard to publish only verified information, and we show when a fact is still being checked. Even so, we cannot guarantee that every detail is complete or current. Please tell us if you find an error."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "governing-law",
+          "title": { "en": "Governing law" },
+          "paras": [
+            {
+              "en": "These terms are governed by the law of the jurisdiction in which the Council is registered."
+            }
+          ],
+          "list": [],
+          "note": { "en": "Jurisdiction: {needData}." }
+        },
+        {
+          "id": "changes-to-these-terms",
+          "title": { "en": "Changes to these terms" },
+          "paras": [
+            {
+              "en": "We may update these terms. The “Last updated” date shows when they last changed."
+            }
+          ],
+          "list": []
+        }
+      ],
+      "history": { "en": "Version 1.0 · first published 23 September 2026" }
+    },
+    {
+      "key": "accessibility",
+      "title": { "en": "Accessibility statement" },
+      "lede": {
+        "en": "Our commitment to a website that everyone can use, in English and Malayalam."
+      },
+      "watermark": "പ്രാപ്യത",
+      "short": [
+        { "en": "We aim to meet WCAG 2.2 level AA across the website." },
+        {
+          "en": "Every page works with a keyboard and a screen reader, and can be zoomed to 200%."
+        },
+        { "en": "A few known limitations are listed below, with the alternatives we offer." },
+        { "en": "Report a barrier and we will reply within 5 working days." }
+      ],
+      "sections": [
+        {
+          "id": "our-commitment",
+          "title": { "en": "Our commitment" },
+          "paras": [
+            {
+              "en": "The World Malayalee Council wants every Malayalee, wherever they live and whatever their abilities, to be able to use this website. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "what-you-can-expect",
+          "title": { "en": "What you can expect" },
+          "paras": [],
+          "list": [
+            {
+              "en": "Every function can be used with a keyboard alone, with a visible focus outline."
+            },
+            { "en": "Pages have one main heading and a logical order of headings and landmarks." },
+            {
+              "en": "Images carry text alternatives; decorative patterns are hidden from screen readers."
+            },
+            { "en": "Text and controls meet colour-contrast requirements." },
+            {
+              "en": "Pages can be zoomed to 200% and reflow on small screens without sideways scrolling."
+            },
+            { "en": "Animations stop when your device asks for reduced motion." },
+            { "en": "Forms have visible labels, clear error messages and do not time out." }
+          ]
+        },
+        {
+          "id": "languages",
+          "title": { "en": "Languages" },
+          "paras": [
+            {
+              "en": "Most public pages can be read in English and Malayalam using the language switch at the top of the page. Malayalam text is set in the Manjari typeface and marked with the correct language so screen readers pronounce it correctly."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "known-limitations",
+          "title": { "en": "Known limitations" },
+          "paras": [],
+          "list": [
+            {
+              "en": "The home page banner includes its lettering in the image. Its full wording is provided as a text alternative."
+            },
+            {
+              "en": "The world map is visual; the same information is listed in the directory of regions and provinces."
+            },
+            {
+              "en": "Some older souvenirs and documents are scanned PDFs without tagged text. Ask us and we will provide an accessible copy."
+            },
+            { "en": "Some newer pages are available in English only for now." },
+            {
+              "en": "Some videos do not yet have captions. We add captions before new videos are published."
+            }
+          ]
+        },
+        {
+          "id": "report-a-barrier",
+          "title": { "en": "Report a barrier" },
+          "paras": [
+            {
+              "en": "If something on this website stops you from using it, please tell us. Send a Technical enquiry through the contact page, describing the page and the problem. We will reply within 5 working days."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "how-we-test",
+          "title": { "en": "How we test" },
+          "paras": [
+            {
+              "en": "We test with keyboards, screen readers (NVDA, VoiceOver and TalkBack), browser zoom and automated checks, and we include accessibility in every new page before it is published."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "review-of-this-statement",
+          "title": { "en": "Review of this statement" },
+          "paras": [
+            {
+              "en": "This statement was prepared on 23 September 2026 and will be reviewed by September 2027, or sooner if the website changes significantly."
+            }
+          ],
+          "list": []
+        }
+      ],
+      "history": { "en": "Version 1.0 · first published 23 September 2026" }
+    },
+    {
+      "key": "cookies",
+      "title": { "en": "Cookie preferences" },
+      "lede": {
+        "en": "Choose which optional cookies this website may use. Necessary cookies are always on."
+      },
+      "watermark": "കുക്കി",
+      "short": [
+        { "en": "Necessary cookies keep the website working and secure. They are always on." },
+        { "en": "Everything else is off until you choose to switch it on." },
+        { "en": "We do not use advertising or tracking cookies." },
+        { "en": "Your choice is saved on this device for 12 months." }
+      ],
+      "sections": [
+        {
+          "id": "what-cookies-are",
+          "title": { "en": "What cookies are" },
+          "paras": [
+            {
+              "en": "Cookies are small files a website stores on your device. Some are needed for the site to work; others are optional and help us remember your choices or understand how the site is used."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "the-cookies-we-use",
+          "title": { "en": "The cookies we use" },
+          "paras": [],
+          "list": [
+            {
+              "en": "Necessary: remember your cookie choice, keep forms secure and protect against spam."
+            },
+            { "en": "Preferences: remember your language (English or Malayalam)." },
+            { "en": "Anonymous statistics: count visits to each page, without identifying you." },
+            { "en": "Video and media: load videos from YouTube only after you press play." }
+          ]
+        },
+        {
+          "id": "changing-your-mind",
+          "title": { "en": "Changing your mind" },
+          "paras": [
+            {
+              "en": "You can change your choices at any time on this page. The link to Cookie preferences is also in the footer of every page. You can also delete cookies in your browser’s settings."
+            }
+          ],
+          "list": []
+        },
+        {
+          "id": "more-information",
+          "title": { "en": "More information" },
+          "paras": [
+            { "en": "How we handle personal information is explained in our privacy policy." }
+          ],
+          "list": []
+        }
+      ],
+      "history": { "en": "Version 1.0 · first published 23 September 2026" }
+    }
+  ],
+  "system": [
+    {
+      "key": "404",
+      "big": "404",
+      "watermark": "വഴി",
+      "kicker": { "en": "Page not found" },
+      "title": { "en": "We can’t find that page" },
+      "body": {
+        "en": "The page may have moved during the move to our new website, or the address may be mistyped. Try searching, or use one of the links below."
+      },
+      "tipsTitle": { "en": "What you can do" },
+      "tips": [
+        { "en": "Check the address for typing errors." },
+        { "en": "Old WMC links are being redirected, search for the page title." },
+        { "en": "Tell the helpdesk which link brought you here, so we can fix it." }
+      ],
+      "foot": { "en": "Error 404 · Page not found" }
+    },
+    {
+      "key": "500",
+      "big": "500",
+      "watermark": "ക്ഷമിക്കൂ",
+      "kicker": { "en": "Something went wrong" },
+      "title": { "en": "Something went wrong on our side" },
+      "body": {
+        "en": "It isn’t anything you did. Please try again in a few minutes. If it keeps happening, let the helpdesk know and include the time below."
+      },
+      "tipsTitle": { "en": "What you can do" },
+      "tips": [
+        { "en": "Try again, the problem is often brief." },
+        {
+          "en": "If you were sending a form, check your email for a reference before sending it again."
+        },
+        { "en": "Contact the helpdesk if the problem continues." }
+      ]
+    },
+    {
+      "key": "maintenance",
+      "watermark": "നവീകരണം",
+      "kicker": { "en": "Scheduled maintenance" },
+      "title": { "en": "We’re making improvements" },
+      "body": {
+        "en": "The website is briefly unavailable while we carry out planned work. Forms are paused, and nothing you sent before the work began has been lost."
+      },
+      "tipsTitle": { "en": "While you wait" },
+      "tips": [
+        { "en": "Official announcements continue on our listed social channels." },
+        { "en": "Urgent matters can be sent to wmcglobalnrk@worldmalayaleecouncil.org." },
+        { "en": "Please try again after the time shown." }
+      ],
+      "foot": { "en": "Planned maintenance · the notice time is shown in UTC" }
+    },
+    {
+      "key": "noresults",
+      "watermark": "തിരയൽ",
+      "kicker": { "en": "Search" },
+      "body": {
+        "en": "We couldn’t find anything that matches. Try a different word, or browse the sections below."
+      },
+      "tipsTitle": { "en": "Search tips" },
+      "tips": [
+        { "en": "Check the spelling, or try fewer words." },
+        { "en": "Search in English or മലയാളം, names are matched in both." },
+        { "en": "Try a place, year or theme, such as “Dubai”, “2026” or “housing”." }
+      ]
+    }
+  ],
+  "popular": [
+    {
+      "label": { "en": "Our global network", "ml": "ഞങ്ങളുടെ ആഗോള ശൃംഖല" },
+      "path": "/global-network"
+    },
+    { "label": { "en": "Upcoming events", "ml": "വരാനിരിക്കുന്ന പരിപാടികൾ" }, "path": "/events" },
+    {
+      "label": { "en": "Global Council 2026–28", "ml": "ഗ്ലോബൽ കൗൺസിൽ 2026–28" },
+      "path": "/governance/leadership"
+    },
+    { "label": { "en": "Register membership interest" }, "path": "/get-involved/membership" },
+    { "label": { "en": "Frequently asked questions" }, "path": "/faq" }
+  ],
+  "cookies": [
+    {
+      "key": "necessary",
+      "name": { "en": "Necessary" },
+      "desc": { "en": "Keep the website working and secure. These cannot be switched off." },
+      "examples": { "en": "Cookie choice · form security · spam protection" },
+      "locked": true
+    },
+    {
+      "key": "preferences",
+      "name": { "en": "Preferences" },
+      "desc": { "en": "Remember your language and similar choices between visits." },
+      "examples": { "en": "Language: English or മലയാളം" },
+      "locked": false
+    },
+    {
+      "key": "statistics",
+      "name": { "en": "Anonymous statistics" },
+      "desc": {
+        "en": "Count page visits so we know which pages help people most. You are not identified."
+      },
+      "examples": { "en": "Privacy-friendly analytics, no advertising" },
+      "locked": false
+    },
+    {
+      "key": "media",
+      "name": { "en": "Video and media" },
+      "desc": {
+        "en": "Allow YouTube videos to load inside our pages. Off means videos open on YouTube instead."
+      },
+      "examples": { "en": "YouTube (privacy-enhanced mode)" },
+      "locked": false
+    }
+  ]
+}

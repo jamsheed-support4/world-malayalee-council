@@ -84,3 +84,11 @@
 /wmc/index.php/author/wmcadmin/                             /news                                       301
 /wmc/wp-content/uploads/*                                   /resources/photos                           301
 /confrence.mp4                                              /resources/videos                           301
+
+# Contact (Track my enquiry is hidden in Phase 1; remove this pair when Phase 2 adds the page)
+/contact/track              /contact                          301
+/ml/contact/track           /ml/contact                       301
+
+# Old site URLs: Get Involved and Contact
+/wmc/index.php/services/                                    /get-involved                               301
+/wmc/index.php/contact-us/                                  /contact                                    301

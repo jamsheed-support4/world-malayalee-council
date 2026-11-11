@@ -2,7 +2,7 @@
 
 Each page has exactly one canonical URL. Everything else that pointed at a page redirects to that URL: old mockup hashes, old-site URLs from `reference/assets/seo/_redirects`, and paths from `reference/assets/seo/pages.js`.
 
-Last updated: 10 November 2026 (Kerala Council is a box on the India page, not its own page). Earlier: 9 November 2026 (batch 2: news, events and project detail pages follow the extracted data). Source: [audit.md](audit.md) part (a), plus the decisions recorded there.
+Last updated: 11 November 2026 (forms, legal and search pages: the enquiry dialog, `/404` and `/ml/404`). Earlier: 10 November 2026 (Kerala Council is a box on the India page, not its own page). Earlier: 9 November 2026 (batch 2: news, events and project detail pages follow the extracted data). Source: [audit.md](audit.md) part (a), plus the decisions recorded there.
 
 ## How to read this
 
@@ -75,12 +75,12 @@ Last updated: 10 November 2026 (Kerala Council is a box on the India page, not i
 | `/accessibility` | Accessibility statement | |
 | `/cookies` | Cookie preferences | |
 | `/maintenance` | Maintenance page | `noindex`, not linked |
-| `404.html` | Not found | Next.js `not-found` |
+| `404.html`, `/ml/404.html` | Not found | Built from `src/app/[locale]/404` (`noindex`). Cloudflare Pages serves the nearest `404.html`, so missing `/ml/...` paths get the Malayalam page. `scripts/export-default-locale.mjs` puts the English one in place of the build's own `404.html`. |
 | (error boundary) | Server error | Mockup `#lg-500`. A static export has no real 500, so this is the client error boundary. |
 
 **Not built in Phase 1:** Track my enquiry (`/contact/track`, hidden per decision 3), Member login, and the staff tools (Enquiry Desk, Content Studio, Launch Readiness).
 
-The enquiry dialog is not a route. It opens on the current page. A deep link `/contact?topic=<topic>` preselects the topic on the contact form.
+The enquiry dialog is not a route. It opens on the current page, on any page: for the old hashes `#enquiry`, `#enquiry-general` and `#enquiry-event`, and for links built with `EnquiryLink` (the reference's `#enquiry-general` / `#enquiry-event` links). Without JavaScript those links go to `/contact?topic=general|event`. On the Contact page, `?topic=<category>` preselects the category when it is one of general, membership, media, partner, technical.
 
 ---
 

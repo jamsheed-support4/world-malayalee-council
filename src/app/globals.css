@@ -121,6 +121,13 @@
   --color-chip-line-soft: #e3dcc8; /* milestone category chips */
   --shadow-card-hover: 0 8px 22px rgb(4 61 50 / 0.1); /* conference card hover */
 
+  /* Forms, legal and system pages (WMC Get Involved, Contact and Legal .dc.html) */
+  --color-error-bg: #fff8f6; /* invalid field on the Contact page */
+  --color-switch-locked: #8fb5a5; /* "Always on" cookie switch */
+  --color-step-todo: #8c968f; /* enquiry steps not reached yet */
+  --color-overlay: rgb(4 35 29 / 0.55); /* behind the enquiry dialog */
+  --shadow-dialog: 0 24px 60px rgb(0 0 0 / 0.28);
+
   /* News and Resources pages */
   --color-forum: #6a3d9a; /* forum and article-kind pills */
   --color-forum-bg: #eee6f6;

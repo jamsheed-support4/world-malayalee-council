@@ -1,7 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { LocalText, NeedData } from "@/components/ui";
-import { Link } from "@/i18n/navigation";
+import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import { cx } from "@/lib/cx";
 import { dateRange } from "@/lib/dates";
 import type { Event } from "@/lib/schemas/index.ts";
@@ -180,12 +180,12 @@ export function EventPage({ event, past }: { event: Event; past: boolean }) {
               <p className="m-0 mb-3 text-[13.5px] leading-[1.55] text-sage">
                 {te("sendYourDetailsAndThe")}
               </p>
-              <Link
-                href="/contact?topic=event"
+              <EnquiryLink
+                topic="event"
                 className="inline-block rounded-[5px] bg-kasavu px-4 py-3 text-sm leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest hover:no-underline"
               >
                 {tc("registerInterest")}
-              </Link>
+              </EnquiryLink>
             </section>
           )}
           {event.sources ? (

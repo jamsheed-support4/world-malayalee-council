@@ -20,14 +20,22 @@ export async function messageMetadata(
   params: Promise<{ locale: string }>,
   path: string,
   key: string,
+  /** Merged over the result, e.g. `{ robots: NOINDEX }`. */
+  extra: Metadata = {},
 ): Promise<Metadata> {
   const locale = await pageLocale(params);
   const t = await getTranslations({ locale, namespace: "Metadata" });
-  return pageMetadata({
-    locale,
-    path,
-    title: t(`${key}Title`),
-    description: t(`${key}Description`),
-    siteName: t("siteName"),
-  });
+  return {
+    ...pageMetadata({
+      locale,
+      path,
+      title: t(`${key}Title`),
+      description: t(`${key}Description`),
+      siteName: t("siteName"),
+    }),
+    ...extra,
+  };
 }
+
+/** For pages that must stay out of search engines (search, 404, maintenance). */
+export const NOINDEX: Metadata["robots"] = { index: false, follow: true };

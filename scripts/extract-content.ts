@@ -1092,6 +1092,7 @@ const files: Record<string, unknown> = {
   "faq.json": resources.faq,
   "bylaws.json": resources.bylaws,
   "forms.json": resources.forms,
+  "legal.json": resources.legal,
   "home.json": home,
   "about.json": about,
   "governance.json": governance,

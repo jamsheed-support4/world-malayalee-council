@@ -3,9 +3,16 @@ import type {
   AnniversaryYear,
   Article,
   ByLaws,
+  CookieCategory,
   FaqGroup,
   FormReference,
+  Legal,
+  LegalDoc,
+  LegalDocKey,
+  LocalizedText,
   Publications,
+  SystemPage,
+  SystemPageKey,
   Video,
 } from "@/lib/schemas/index.ts";
 import { index, resources } from "./load.ts";
@@ -63,4 +70,35 @@ export async function getByLaws(): Promise<ByLaws> {
 /** Countries, dial codes, states, enquiry topics and office routing for the forms. */
 export async function getFormReference(): Promise<FormReference> {
   return resources.forms;
+}
+
+// ---------------------------------------------------------------- Legal and system pages
+
+/** A policy page (privacy, terms, accessibility, cookies). */
+export async function getLegalDoc(key: LegalDocKey): Promise<LegalDoc> {
+  const doc = resources.legal.docs.find((d) => d.key === key);
+  if (!doc) throw new Error(`legal.json: no ${key} document`);
+  return doc;
+}
+
+/** "Last updated" date (ISO) and "Next review" text, shared by every policy. */
+export async function getLegalDates(): Promise<{ updated: string; review: LocalizedText }> {
+  return { updated: resources.legal.updated, review: resources.legal.review };
+}
+
+/** Text of a system page (404, 500, maintenance, no search results). */
+export async function getSystemPage(key: SystemPageKey): Promise<SystemPage> {
+  const page = resources.legal.system.find((s) => s.key === key);
+  if (!page) throw new Error(`legal.json: no ${key} system page`);
+  return page;
+}
+
+/** "Popular pages" links on the system pages. */
+export async function getPopularPages(): Promise<Legal["popular"]> {
+  return resources.legal.popular;
+}
+
+/** Cookie categories on the Cookie preferences page. */
+export async function getCookieCategories(): Promise<CookieCategory[]> {
+  return resources.legal.cookies;
 }
