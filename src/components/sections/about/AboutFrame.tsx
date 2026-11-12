@@ -20,7 +20,7 @@ export async function AboutFrame({ page, children }: { page: string; children: R
   const next = pages[i + 1];
 
   return (
-    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
+    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       <PageHero
         eyebrow={th("navAbout")}
         title={current.title}

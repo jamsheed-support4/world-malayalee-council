@@ -8,6 +8,7 @@ import {
 import { ProjectList } from "@/components/sections/impact/ProjectList";
 import { getProjectCount, getProjects, getThemes } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/impact">) {
   return messageMetadata(params, "/impact", "impact");
@@ -38,7 +39,9 @@ export default async function Page({ params }: PageProps<"/[locale]/impact">) {
           {projects.length}
         </span>
       </h2>
-      <ProjectList projects={projectCards(projects, themes)} />
+      <ClientMessages islands={["projectList"]}>
+        <ProjectList projects={projectCards(projects, themes)} />
+      </ClientMessages>
     </ImpactFrame>
   );
 }

@@ -44,7 +44,12 @@ export function Honeypot({ field, label }: { field: UseFormRegisterReturn; label
 
 /** "See the privacy notice" link inside consent text. */
 export function PrivacyLink({ children }: { children: ReactNode }) {
-  return <Link href="/privacy">{children}</Link>;
+  // Underlined: inside a sentence, colour alone must not mark a link (WCAG 1.4.1).
+  return (
+    <Link href="/privacy" className="underline">
+      {children}
+    </Link>
+  );
 }
 
 /**

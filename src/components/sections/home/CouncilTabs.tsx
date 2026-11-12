@@ -32,13 +32,13 @@ export function CouncilTabs({
           </Tabs.Trigger>
         ))}
       </Tabs.List>
-      <Tabs.Content value="all" className="outline-none">
+      <Tabs.Content value="all">
         {groups.map((g) => (
           <div key={g.id}>{g.content}</div>
         ))}
       </Tabs.Content>
       {groups.map((g) => (
-        <Tabs.Content key={g.id} value={g.id} className="outline-none">
+        <Tabs.Content key={g.id} value={g.id}>
           {g.content}
         </Tabs.Content>
       ))}

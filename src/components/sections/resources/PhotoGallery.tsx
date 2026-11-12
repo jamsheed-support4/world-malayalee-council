@@ -171,7 +171,7 @@ export function PhotoGallery({ albums }: { albums: GalleryAlbum[] }) {
           key={l.columns}
           className={cx("flex-wrap items-start gap-x-4", l.columns === 1 && "flex", l.className)}
         >
-          {layout(shown, totals, l.columns).map((g) => (
+          {layout(shown, totals, l.columns).map((g, gi) => (
             <section
               key={g.album.id}
               aria-label={g.album.group.text}
@@ -197,6 +197,9 @@ export function PhotoGallery({ albums }: { albums: GalleryAlbum[] }) {
                         key={p.image.base}
                         photo={p}
                         label={t("enlarge", { caption: p.short.text })}
+                        // The first photo is the largest paint on a phone. It is the same file in
+                        // every layout, so the hidden layouts do not fetch it again.
+                        priority={gi === 0 && p.index === 0}
                         onOpen={() => setOpen({ album: p.album.id, index: p.index })}
                       />
                     ))}
@@ -273,7 +276,17 @@ export function PhotoGallery({ albums }: { albums: GalleryAlbum[] }) {
 }
 
 /** A framed photo; the region, place and caption show over it until hovered. */
-function PhotoCard({ photo, label, onOpen }: { photo: Flat; label: string; onOpen: () => void }) {
+function PhotoCard({
+  photo,
+  label,
+  priority,
+  onOpen,
+}: {
+  photo: Flat;
+  label: string;
+  priority: boolean;
+  onOpen: () => void;
+}) {
   return (
     <button
       type="button"
@@ -285,6 +298,7 @@ function PhotoCard({ photo, label, onOpen }: { photo: Flat; label: string; onOpe
         <Img
           image={photo.image}
           alt={photo.caption.text}
+          priority={priority}
           sizes="(min-width: 1101px) 290px, (min-width: 860px) 33vw, (min-width: 561px) 50vw, 100vw"
           className="block h-auto min-h-[120px] w-full object-cover"
         />

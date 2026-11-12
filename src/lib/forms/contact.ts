@@ -1,4 +1,4 @@
-import { z } from "zod";
+import { z } from "./zod";
 import { EMAIL, EMAIL_CONTACT, PHONE, phoneDigits } from "./fields";
 
 // The Contact page form (reference/WMC Contact.dc.html `errors()`) and the enquiry dialog

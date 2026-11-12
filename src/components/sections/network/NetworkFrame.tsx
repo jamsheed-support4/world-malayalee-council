@@ -46,7 +46,7 @@ export function NetworkFrame({
 }: NetworkFrameProps) {
   const t = useTranslations();
   return (
-    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
+    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       {/* Only the watermark layer clips, so the province picker can drop below the hero. */}
       <section className="relative z-[5] bg-forest text-pale-gold">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">

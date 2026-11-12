@@ -20,6 +20,7 @@ export function MobileNav({ args, label }: { args: MenuArgs; label: string }) {
   const text = useLinkText(args);
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     // The header reads this to stay expanded while the menu is open.
@@ -28,7 +29,10 @@ export function MobileNav({ args, label }: { args: MenuArgs; label: string }) {
     if (!open) return;
 
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key !== "Escape") return;
+      // Focus inside the closing panel would be lost: return it to the menu button.
+      if (rootRef.current?.contains(document.activeElement)) triggerRef.current?.focus();
+      setOpen(false);
     };
     const onPointer = (e: PointerEvent) => {
       if (header && !header.contains(e.target as Node)) setOpen(false);
@@ -51,6 +55,7 @@ export function MobileNav({ args, label }: { args: MenuArgs; label: string }) {
   return (
     <Collapsible.Root ref={rootRef} open={open} onOpenChange={setOpen} className="nav:hidden">
       <Collapsible.Trigger
+        ref={triggerRef}
         data-menu-toggle=""
         aria-label={t(open ? "Shell.closeMenu" : "Shell.openMenu")}
         className="group inline-flex size-[42px] flex-none cursor-pointer items-center justify-center rounded-md border border-rule bg-white p-0 text-forest"

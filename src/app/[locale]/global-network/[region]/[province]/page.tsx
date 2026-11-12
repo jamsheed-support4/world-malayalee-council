@@ -20,6 +20,7 @@ import {
 import { pickText } from "@/lib/localized";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 type Props = PageProps<"/[locale]/global-network/[region]/[province]">;
 
@@ -91,7 +92,11 @@ export default async function Page({ params }: Props) {
       tab="province"
       title={<LocalText text={province.name} />}
       lede={<p className="m-0">{countryRegion}</p>}
-      chips={<ProvincePicker regions={picker} current={province.name} />}
+      chips={
+        <ClientMessages islands={["provincePicker"]}>
+          <ProvincePicker regions={picker} current={province.name} />
+        </ClientMessages>
+      }
     >
       <ProvincePage
         province={province}

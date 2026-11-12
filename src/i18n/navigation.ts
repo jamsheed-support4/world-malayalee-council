@@ -1,5 +1,6 @@
-import { createNavigation } from "next-intl/navigation";
-import { routing } from "./routing";
+import { navigation } from "./navigation-base";
 
 // Locale-aware Link and helpers: English paths have no prefix, Malayalam paths start with /ml.
-export const { Link, redirect, usePathname, useRouter, getPathname } = createNavigation(routing);
+// Link prefetches on hover and focus, not on view (./link.tsx).
+export { Link } from "./link";
+export const { redirect, usePathname, useRouter, getPathname } = navigation;

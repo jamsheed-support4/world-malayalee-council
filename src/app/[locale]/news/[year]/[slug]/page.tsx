@@ -28,12 +28,18 @@ async function load(params: Props["params"]) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = await pageLocale(params);
   const item = await load(params);
-  const t = await getTranslations({ locale, namespace: "Metadata" });
+  const [t, tn] = await Promise.all([
+    getTranslations({ locale, namespace: "Metadata" }),
+    getTranslations({ locale, namespace: "News" }),
+  ]);
+  // The date line shown above the summary comes first, so the description differs from the
+  // event page that has the same summary.
+  const dateLine = `${pickText(item.dateLabel, locale)} ${tn("publishedByTheGlobalSecretariat")}.`;
   return pageMetadata({
     locale,
     path: `/news/${item.year}/${item.slug}`,
     title: t("newsItemTitle", { title: pickText(item.title, locale) }),
-    description: describe(pickText(item.summary, locale)),
+    description: describe(`${dateLine} ${pickText(item.summary, locale)}`),
     siteName: t("siteName"),
   });
 }

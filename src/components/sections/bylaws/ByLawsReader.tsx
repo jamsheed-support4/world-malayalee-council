@@ -7,6 +7,7 @@ import { Decor } from "../home/Decor";
 import { KasavuRule } from "../shared/PageHero";
 import { Kicker } from "../shared/Text";
 import { ReaderTools } from "./ReaderTools";
+import { ClientMessages } from "@/i18n/client-messages";
 
 type Article = ByLaws["articles"][number];
 type Block = Article["sections"][number]["blocks"][number];
@@ -131,7 +132,7 @@ export function ByLawsReader({ bylaws, summary, pdf, provisions }: ReaderProps) 
   ] as const;
 
   return (
-    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
+    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       <section className="relative overflow-hidden bg-cream">
         <Decor
           words={[
@@ -308,32 +309,34 @@ export function ByLawsReader({ bylaws, summary, pdf, provisions }: ReaderProps) 
           ]}
         />
         <Container size="section" className="relative pt-14 pb-24">
-          <ReaderTools
-            items={bylaws.articles.map((a) => ({
-              id: a.id,
-              num: a.num,
-              title: <LocalText text={a.title} />,
-            }))}
-          >
-            {bylaws.articles.map((a) => (
-              <ArticleText key={a.id} article={a} />
-            ))}
-            <div className="grid gap-2.5 border border-rule-faint bg-white px-7 py-[26px]">
-              <p className="m-0 font-display text-[22px] leading-[1.2] font-semibold text-forest">
-                {t("aboutTitle")}
-              </p>
-              <p className="m-0 font-serif text-[15px] leading-[1.65] text-ink-soft">
-                {t("aboutText")}
-              </p>
-              <a
-                href={pdf}
-                download="WMC-By-Laws.pdf"
-                className="text-sm leading-none font-semibold"
-              >
-                {t("downloadOriginal")} <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </ReaderTools>
+          <ClientMessages islands={["readerTools"]}>
+            <ReaderTools
+              items={bylaws.articles.map((a) => ({
+                id: a.id,
+                num: a.num,
+                title: <LocalText text={a.title} />,
+              }))}
+            >
+              {bylaws.articles.map((a) => (
+                <ArticleText key={a.id} article={a} />
+              ))}
+              <div className="grid gap-2.5 border border-rule-faint bg-white px-7 py-[26px]">
+                <p className="m-0 font-display text-[22px] leading-[1.2] font-semibold text-forest">
+                  {t("aboutTitle")}
+                </p>
+                <p className="m-0 font-serif text-[15px] leading-[1.65] text-ink-soft">
+                  {t("aboutText")}
+                </p>
+                <a
+                  href={pdf}
+                  download="WMC-By-Laws.pdf"
+                  className="text-sm leading-none font-semibold"
+                >
+                  {t("downloadOriginal")} <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </ReaderTools>
+          </ClientMessages>
         </Container>
       </div>
     </div>

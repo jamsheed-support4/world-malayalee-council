@@ -77,9 +77,10 @@ export function PrintClippings({
               key={c.id}
               type="button"
               onClick={() => setOpen(i)}
-              aria-label={t("openClipping", { title: text(c.headline) })}
               className="flex w-full min-w-0 cursor-zoom-in flex-col overflow-hidden border border-chip-line-soft bg-white p-0 text-left whitespace-normal transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-panel motion-reduce:transition-none"
             >
+              {/* The visible text names the button (WCAG 2.5.3); this only adds the action. */}
+              <span className="sr-only">{t("openClipping", { title: "" }).trim()} </span>
               <span className="block aspect-[4/5] w-full overflow-hidden border-b border-rule-faint bg-clip-bg">
                 <Img
                   image={c.image}

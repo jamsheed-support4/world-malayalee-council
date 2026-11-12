@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import { getFormOptions } from "@/lib/data";
 import { INVOLVE_ROUTES, type InvolveKey } from "@/lib/forms/get-involved";
+import { ClientMessages } from "@/i18n/client-messages";
 
 /**
  * A Get Involved page (reference/WMC Get Involved.dc.html): the six routes in a numbered
@@ -72,7 +73,9 @@ export async function InvolvePage({ current }: { current: InvolveKey }) {
         </nav>
 
         <section className="border border-t-[5px] border-gold-border border-t-kasavu bg-white px-7 py-[26px] max-tablet:px-[18px]">
-          <InvolveForm routeKey={current} options={options} />
+          <ClientMessages islands={["involveForm"]}>
+            <InvolveForm routeKey={current} options={options} />
+          </ClientMessages>
         </section>
       </div>
     </SectionFrame>

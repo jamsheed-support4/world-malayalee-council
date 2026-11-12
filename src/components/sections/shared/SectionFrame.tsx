@@ -37,7 +37,7 @@ export function SectionFrame({
   children,
 }: SectionFrameProps) {
   return (
-    <div className="min-h-[60vh] w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
+    <div className="min-h-[60vh] w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       <section className="relative overflow-hidden bg-forest text-pale-gold">
         {watermark ? (
           <span

@@ -8,6 +8,7 @@ import { getProjects, getTheme, getThemes } from "@/lib/data";
 import { pickText } from "@/lib/localized";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 type Props = PageProps<"/[locale]/impact/themes/[theme]">;
 
@@ -46,7 +47,9 @@ export default async function Page({ params }: Props) {
       lede={<LocalText text={theme.description} />}
     >
       <OutcomesNote />
-      <ProjectList projects={projectCards(projects, themes)} />
+      <ClientMessages islands={["projectList"]}>
+        <ProjectList projects={projectCards(projects, themes)} />
+      </ClientMessages>
     </ImpactFrame>
   );
 }

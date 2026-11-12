@@ -1,4 +1,4 @@
-import { z } from "zod";
+import { z } from "./zod";
 import { EMAIL, PHONE, phoneDigits } from "./fields";
 import type { FormKind } from "./submit";
 

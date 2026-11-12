@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { NeedData } from "@/components/ui";
 import { ResourcesFrame } from "@/components/sections/resources/ResourcesFrame";
 import { YouTubeCard } from "@/components/sections/resources/YouTubeCard";
+import { ClientMessages } from "@/i18n/client-messages";
 import { getVideos } from "@/lib/data";
 import { isFallback, pickText } from "@/lib/localized";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
@@ -47,16 +48,18 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/vi
       lede={tr("talksConferencesAndProgrammesWith")}
     >
       <VideoSection title={t("youtubeTitle")} lede={t("youtubeLede")}>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(min(320px,100%),1fr))] gap-[18px]">
-          {videos.map((v) => (
-            <YouTubeCard
-              key={v.youtubeId}
-              id={v.youtubeId}
-              label={pickText(v.label, locale)}
-              labelLang={isFallback(v.label, locale) ? "en" : undefined}
-            />
-          ))}
-        </div>
+        <ClientMessages islands={["resources"]}>
+          <div className="grid grid-cols-[repeat(auto-fill,minmax(min(320px,100%),1fr))] gap-[18px]">
+            {videos.map((v) => (
+              <YouTubeCard
+                key={v.youtubeId}
+                id={v.youtubeId}
+                label={pickText(v.label, locale)}
+                labelLang={isFallback(v.label, locale) ? "en" : undefined}
+              />
+            ))}
+          </div>
+        </ClientMessages>
       </VideoSection>
       {/* The reference's library list held only demo items (follow-up 10). */}
       <VideoSection title={nav("videoLibrary")} lede={t("libraryLede")}>

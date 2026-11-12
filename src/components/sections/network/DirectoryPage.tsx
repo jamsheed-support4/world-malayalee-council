@@ -6,6 +6,7 @@ import { pickText } from "@/lib/localized";
 import type { Province, Region, Stats } from "@/lib/schemas/index.ts";
 import { DirectoryList, type DirectoryProvince } from "./DirectoryList";
 import { PillTabs } from "./PillTabs";
+import { ClientMessages } from "@/i18n/client-messages";
 
 type DirectoryPageProps = {
   regions: Region[];
@@ -52,11 +53,13 @@ export function DirectoryPage({ regions, provinces, stats, helpdesk }: Directory
   });
 
   const where = (
-    <DirectoryList
-      regions={regions.map((r) => ({ slug: r.slug, name: r.name, territory: r.territory }))}
-      provinces={listed}
-      helpdesk={helpdesk}
-    />
+    <ClientMessages islands={["directoryList"]}>
+      <DirectoryList
+        regions={regions.map((r) => ({ slug: r.slug, name: r.name, territory: r.territory }))}
+        provinces={listed}
+        helpdesk={helpdesk}
+      />
+    </ClientMessages>
   );
 
   const target = (

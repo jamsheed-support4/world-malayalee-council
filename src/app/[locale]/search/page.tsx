@@ -3,6 +3,7 @@ import { SiteSearch } from "@/components/sections/search/SiteSearch";
 import { SectionFrame } from "@/components/sections/shared/SectionFrame";
 import { getPopularPages, getSystemPage } from "@/lib/data";
 import { messageMetadata, NOINDEX, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/search">) {
   return messageMetadata(params, "/search", "search", { robots: NOINDEX });
@@ -23,7 +24,9 @@ export default async function Page({ params }: PageProps<"/[locale]/search">) {
       title={t("title")}
       watermark="തിരയൽ"
     >
-      <SiteSearch noResults={noResults} popular={popular} />
+      <ClientMessages islands={["siteSearch"]}>
+        <SiteSearch noResults={noResults} popular={popular} />
+      </ClientMessages>
     </SectionFrame>
   );
 }

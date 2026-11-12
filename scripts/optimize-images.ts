@@ -57,7 +57,7 @@ const COPIES: Record<string, string> = {
 const WIDTHS: Record<string, number[]> = {
   people: [160, 320, 480, 640],
   journey: [240, 480],
-  hero: [640, 1080, 1600],
+  hero: [640, 828, 1080, 1600],
   map: [960, 1600, 2000],
   logos: [128, 260, 520],
 };
@@ -155,8 +155,11 @@ async function encode(
 ): Promise<[ImageInfo, boolean]> {
   const src = await bestSource(path);
   const base = `/images/${name}`;
-  if (previous?.base === base && upToDate(previous, src.file)) return [previous, false];
   const widths = widthsFor(name, src.width);
+  // Re-encode when the source is newer or the width list for its group has changed.
+  const sameWidths = previous?.widths.join() === widths.join();
+  if (previous?.base === base && sameWidths && upToDate(previous, src.file))
+    return [previous, false];
   const largest = Math.max(...widths);
   mkdirSync(dirname(join(PUBLIC, base)), { recursive: true });
   let height = 0;

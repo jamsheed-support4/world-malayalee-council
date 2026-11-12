@@ -17,6 +17,57 @@ type ArticleInput = {
   siteName: string;
 };
 
+/** The Council as a schema.org Organization: the publisher of articles and the home page's entity. */
+function organization(siteName: string) {
+  return {
+    "@type": "Organization",
+    name: siteName,
+    url: SITE_URL,
+    logo: { "@type": "ImageObject", url: `${SITE_URL}/images/logos/wmc-logo-520.webp` },
+  };
+}
+
+/** "3 July 1995" -> "1995-07-03"; null when the text is not a full date. */
+function isoDate(text: string | null): string | null {
+  if (!text) return null;
+  const d = new Date(`${text} UTC`);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString().slice(0, 10);
+}
+
+type OrganizationInput = {
+  siteName: string;
+  /** Founding date as the site shows it ("3 July 1995"), or null when unknown. */
+  founded: string | null;
+  /** The public helpdesk address. */
+  email: string;
+  /** Official social profile links; unknown ones are null and left out. */
+  social: Array<string | null>;
+};
+
+/**
+ * schema.org Organization data for the home page, from the same data the page shows.
+ * Unknown values are left out rather than guessed.
+ */
+export function organizationJsonLd({
+  siteName,
+  founded,
+  email,
+  social,
+}: OrganizationInput): string {
+  const foundingDate = isoDate(founded);
+  const sameAs = social.filter((s): s is string => Boolean(s));
+  const data = {
+    "@context": "https://schema.org",
+    ...organization(siteName),
+    image: `${SITE_URL}/images/og/share-1200x630.jpg`,
+    email,
+    contactPoint: { "@type": "ContactPoint", contactType: "customer support", email },
+    ...(foundingDate ? { foundingDate } : {}),
+    ...(sameAs.length ? { sameAs } : {}),
+  };
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
 /** schema.org Article / NewsArticle data for a page, as a JSON string for a script tag. */
 export function articleJsonLd({
   kind,
@@ -30,12 +81,7 @@ export function articleJsonLd({
   siteName,
 }: ArticleInput): string {
   const url = `${SITE_URL}${localePath(locale, path)}`;
-  const publisher = {
-    "@type": "Organization",
-    name: siteName,
-    url: SITE_URL,
-    logo: { "@type": "ImageObject", url: `${SITE_URL}/images/logos/wmc-logo-520.webp` },
-  };
+  const publisher = organization(siteName);
   const data = {
     "@context": "https://schema.org",
     "@type": kind,
@@ -68,5 +114,5 @@ export function faqJsonLd(items: Array<{ question: string; answer: string }>): s
       name: i.question,
       acceptedAnswer: { "@type": "Answer", text: i.answer },
     })),
-  }).replace(/</g, "\u003c");
+  }).replace(/</g, "\\u003c");
 }

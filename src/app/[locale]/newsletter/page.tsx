@@ -4,6 +4,7 @@ import { ContactColumns, ContactFrame } from "@/components/sections/contact/Cont
 import { Link } from "@/i18n/navigation";
 import { getFormOptions } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/newsletter">) {
   return messageMetadata(params, "/newsletter", "newsletter");
@@ -17,7 +18,9 @@ export default async function Page({ params }: PageProps<"/[locale]/newsletter">
     <ContactFrame page="newsletter">
       <ContactColumns>
         <div>
-          <NewsletterPageForm regions={options.contactRegions} helpdesk={options.helpdesk} />
+          <ClientMessages islands={["newsletterPageForm"]}>
+            <NewsletterPageForm regions={options.contactRegions} helpdesk={options.helpdesk} />
+          </ClientMessages>
         </div>
         <aside className="border border-gold-border bg-cream-soft p-5">
           <h2 className="m-0 mb-2.5 font-display text-[22px] leading-[1.15] font-semibold text-forest">

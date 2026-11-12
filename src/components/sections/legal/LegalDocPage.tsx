@@ -8,6 +8,7 @@ import { isFallback, pickText } from "@/lib/localized";
 import type { LegalDocKey, LocalizedText } from "@/lib/schemas/index.ts";
 import { CookieChoices } from "./CookieChoices";
 import { PrintButton } from "./PrintButton";
+import { ClientMessages } from "@/i18n/client-messages";
 
 const TABS: Array<{ key: LegalDocKey; href: string; label: string }> = [
   { key: "privacy", href: "/privacy", label: "Home.privTitle" },
@@ -106,7 +107,11 @@ export async function LegalDocPage({ docKey }: { docKey: LegalDocKey }) {
             </ul>
           </section>
 
-          {docKey === "cookies" ? <CookieChoices categories={cookies} /> : null}
+          {docKey === "cookies" ? (
+            <ClientMessages islands={["cookieChoices"]}>
+              <CookieChoices categories={cookies} />
+            </ClientMessages>
+          ) : null}
 
           {doc.sections.map((s, i) => (
             <section key={s.id} className="mb-7">

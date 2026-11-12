@@ -5,6 +5,7 @@ import { AnnouncementBadge } from "@/components/sections/news/parts";
 import { Link } from "@/i18n/navigation";
 import { getNews } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/news">) {
   return messageMetadata(params, "/news", "news");
@@ -38,7 +39,9 @@ export default async function Page({ params }: PageProps<"/[locale]/news">) {
           <Link href="/news/press-coverage">{nav("pressCoverage")}</Link>.
         </span>
       </p>
-      <NewsList items={rows} />
+      <ClientMessages islands={["newsList"]}>
+        <NewsList items={rows} />
+      </ClientMessages>
     </NewsFrame>
   );
 }

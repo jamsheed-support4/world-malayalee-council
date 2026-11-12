@@ -46,7 +46,7 @@
   --color-foot-muted: #9fb2a8;
   --color-foot-soft: #b7c5bd;
   --color-foot-ink: #13201b; /* text on the gold language pill */
-  --color-desc: #6b7a72; /* menu link descriptions */
+  --color-desc: #62716a; /* menu link descriptions (darkened from #6b7a72 for 4.5:1 on cream and mint) */
   --color-foot-mail: #d6e0da; /* helpdesk email in the footer */
   --color-logo-frame: #e8d9a8; /* footer logo frame */
   --color-logo-ring: #6b5a1e;
@@ -76,8 +76,8 @@
   --color-link: #1e63b0; /* small text links ("All news", "Open") */
 
   /* About, Governance and By-Laws pages */
-  --color-gold-faint: #8a7a4e; /* source labels under figures and cards */
-  --color-gold-pale: #9a8b62; /* past and placeholder names, initials */
+  --color-gold-faint: #796b45; /* source labels under figures and cards (darkened from #8a7a4e for 4.5:1) */
+  --color-gold-pale: #776b4b; /* past and placeholder names, initials (darkened from #9a8b62 for 4.5:1) */
   --color-note-bg: #fbf4e1; /* "How we source this page", notices */
   --color-note-text: #7c5a00; /* note headings */
   --color-notice-line: #e8d39a; /* past-leadership notice border */
@@ -88,7 +88,7 @@
   --color-dash-line: #b7a67a; /* dashed groupings, By-Laws contents numbers */
   --color-toggle-bg: #f3eee0; /* pill toggle track */
   --color-row-line: #f3efe4; /* list row dividers */
-  --color-blank-text: #8c8163; /* "Left blank in the adopted text" */
+  --color-blank-text: #746b52; /* "Left blank in the adopted text" (darkened from #8c8163 for 4.5:1) */
   --color-stripe: #fbf7ec; /* Vision placeholder stripes */
   --color-sage-muted: #9fb8ac; /* source labels on dark green */
 
@@ -110,13 +110,13 @@
   --color-chip-line: rgb(250 244 226 / 0.45); /* picker chip border */
   --color-hero-help: #b9ccc2; /* "Viewing …" line in the hero */
   --color-pick-hover: #f6efdd; /* province row hover in the picker */
-  --color-pick-meta: #7a877f; /* country under a province name */
+  --color-pick-meta: #646f68; /* country under a province name (darkened from #7a877f for 4.5:1) */
   --color-kerala-bg: #fffcf3; /* Kerala Council box */
   --color-badge-bg: #fbefd2; /* province name badge */
   --color-badge-line: #ead39a;
 
   /* Impact, Events and History pages */
-  --color-meta: #7a857f; /* event and milestone meta lines */
+  --color-meta: #656e69; /* event and milestone meta lines (darkened from #7a857f for 4.5:1) */
   --color-closed-line: #cfd8d2; /* "Registration is closed" box */
   --color-chip-line-soft: #e3dcc8; /* milestone category chips */
   --shadow-card-hover: 0 8px 22px rgb(4 61 50 / 0.1); /* conference card hover */
@@ -133,7 +133,7 @@
   --color-forum-bg: #eee6f6;
   --color-third-line: #e0c88a; /* "Third-party" pill border */
   --color-clip-bg: #f4f1e8; /* behind clippings and the PDF viewer */
-  --color-count: #9aa49f; /* photo counts beside album headings */
+  --color-count: #62716a; /* photo counts beside album headings (darkened from #9aa49f for 4.5:1) */
   --color-read-time: #8a958f; /* "N min read" */
   --color-lightbox-meta: #c9d6cf; /* album and credit line in the photo viewer */
   --color-facebook: #1877f2;
@@ -192,9 +192,19 @@
     scroll-margin-top: calc(var(--hh, 96px) + 14px);
   }
 
+  /* Gold ring with a dark green halo inside it: at least 3:1 against both the cream
+     and the dark green backgrounds (WCAG 1.4.11). */
   :focus-visible {
     outline: 2px solid var(--color-kasavu);
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-forest);
+  }
+
+  /* Links inside running text are underlined, so colour is not the only sign of a link
+     (WCAG 1.4.1). Styled links (buttons, cards, menus) carry classes and keep their look. */
+  :where(p, dd) a:not([class]) {
+    text-decoration-line: underline;
+    text-underline-offset: 0.15em;
   }
 
   /* Malayalam text always uses Manjari, with no extra letter-spacing. */

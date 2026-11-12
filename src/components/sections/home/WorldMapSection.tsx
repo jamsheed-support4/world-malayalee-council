@@ -9,6 +9,7 @@ import type { HomeContent, ImageInfo, MapPoint, Province, Region } from "@/lib/s
 import { Decor } from "./Decor";
 import { KasavuPin } from "./icons";
 import { ProvinceFinder, type FinderProvince, type FinderTerritory } from "./ProvinceFinder";
+import { ClientMessages } from "@/i18n/client-messages";
 
 /** Region order on the home page (reference `REGIONS`). */
 const ORDER = ["america", "europe", "middle-east", "india", "far-east-australia", "africa"];
@@ -311,11 +312,13 @@ export async function WorldMapSection({
           </p>
         </div>
 
-        <ProvinceFinder
-          provinces={finderProvinces}
-          territories={finderTerritories}
-          helpdesk={helpdesk}
-        />
+        <ClientMessages islands={["provinceFinder"]}>
+          <ProvinceFinder
+            provinces={finderProvinces}
+            territories={finderTerritories}
+            helpdesk={helpdesk}
+          />
+        </ClientMessages>
 
         {/* Region cards */}
         <div className="grid grid-cols-1 gap-px border border-band-rule bg-band-rule tablet:grid-cols-2 wide:grid-cols-3">

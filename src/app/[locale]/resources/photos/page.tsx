@@ -6,6 +6,7 @@ import { ResourcesFrame } from "@/components/sections/resources/ResourcesFrame";
 import { getAlbums, getPhotoCount } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 type Props = PageProps<"/[locale]/resources/photos">;
 
@@ -35,7 +36,9 @@ export default async function Page({ params }: Props) {
   ]);
   return (
     <ResourcesFrame tab="photos" title={nav("photoGallery")} lede={tr("albumsByEventRegionAnd")}>
-      <PhotoGallery albums={albums} />
+      <ClientMessages islands={["photoGallery"]}>
+        <PhotoGallery albums={albums} />
+      </ClientMessages>
     </ResourcesFrame>
   );
 }

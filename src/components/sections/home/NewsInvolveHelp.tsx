@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { JOIN_LINK } from "@/lib/navigation";
 import type { Event, NewsItem, SiteContact, SocialNetwork } from "@/lib/schemas/index.ts";
 import { Decor } from "./Decor";
+import { ClientMessages } from "@/i18n/client-messages";
 
 /** "21 August 2026", "August 2026" or "2026", as precise as the date is. */
 function formatDate(date: string, locale: string): string {
@@ -282,7 +283,9 @@ export async function ChannelsNewsletter({ contact }: { contact: SiteContact }) 
           </ul>
         </div>
         <div id="newsletter" className="border border-sage-line bg-mint p-7 max-tablet:p-5">
-          <NewsletterForm helpdesk={contact.emails.helpdesk} />
+          <ClientMessages islands={["newsletterForm"]}>
+            <NewsletterForm helpdesk={contact.emails.helpdesk} />
+          </ClientMessages>
         </div>
       </Container>
     </section>
