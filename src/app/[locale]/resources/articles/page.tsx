@@ -11,6 +11,7 @@ import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import { getArticles } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 type Props = PageProps<"/[locale]/resources/articles">;
 
@@ -59,7 +60,9 @@ export default async function Page({ params }: Props) {
           {t("articlesNotice", { count: articles.length })}
         </p>
       </div>
-      <ArticleList articles={cards} />
+      <ClientMessages islands={["resources"]}>
+        <ArticleList articles={cards} />
+      </ClientMessages>
       <EnquiryLink
         topic="general"
         className="mt-5 inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"

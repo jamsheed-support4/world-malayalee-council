@@ -91,7 +91,7 @@ export function CommitteeCards({ entries }: { entries: PictureRole[] }) {
 const PC_CARD =
   "flex min-w-0 items-center border border-l-3 border-gold-border border-l-kasavu bg-stripe";
 const PC_ROLE =
-  "m-0 mb-1.5 text-[10.5px] leading-none font-bold tracking-[0.16em] text-gold-text uppercase";
+  "m-0 mb-1.5 text-[10.5px] leading-none font-bold tracking-[0.16em] text-gold-text-strong uppercase";
 
 /**
  * The provincial committee as the reference lays it out: the president's card on the left,

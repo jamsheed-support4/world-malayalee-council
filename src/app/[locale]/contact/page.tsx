@@ -6,6 +6,7 @@ import { getFormOptions, getSiteContact } from "@/lib/data";
 import { isFallback, pickText } from "@/lib/localized";
 import type { LocalizedText } from "@/lib/schemas/index.ts";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/contact">) {
   return messageMetadata(params, "/contact", "contact");
@@ -28,7 +29,9 @@ export default async function Page({ params }: PageProps<"/[locale]/contact">) {
     <ContactFrame page="contact">
       <ContactColumns>
         <div>
-          <ContactForm options={options} />
+          <ClientMessages islands={["contactForm"]}>
+            <ContactForm options={options} />
+          </ClientMessages>
         </div>
         <aside className="grid gap-3.5">
           <section className="border border-gold-border bg-white p-5">

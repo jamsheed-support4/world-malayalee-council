@@ -180,11 +180,11 @@ export function DirectoryList({
       {tree.map(({ region: r, groups, count }) => (
         <section key={r.slug} className="mb-[22px] border border-gold-border bg-white">
           <header className="flex flex-wrap items-baseline justify-between gap-2.5 bg-forest px-[18px] py-3.5 text-white">
-            <h3 className="m-0 font-display text-2xl leading-[1.1] font-semibold">
+            <h2 className="m-0 font-display text-2xl leading-[1.1] font-semibold">
               <Link href={`/global-network/${r.slug}`} className="text-white hover:text-gold-light">
                 {t("regionalCouncil", { region: pickText(r.name, locale) })}
               </Link>
-            </h3>
+            </h2>
             <span className="text-[13px] leading-[1.3] font-medium text-sage">
               {t("provinceCount", { count })}
             </span>

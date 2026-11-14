@@ -9,6 +9,7 @@ import type { HomeContent, ImageInfo, MapPoint, Province, Region } from "@/lib/s
 import { Decor } from "./Decor";
 import { KasavuPin } from "./icons";
 import { ProvinceFinder, type FinderProvince, type FinderTerritory } from "./ProvinceFinder";
+import { ClientMessages } from "@/i18n/client-messages";
 
 /** Region order on the home page (reference `REGIONS`). */
 const ORDER = ["america", "europe", "middle-east", "india", "far-east-australia", "africa"];
@@ -130,7 +131,7 @@ export async function WorldMapSection({
     <section
       id="regions"
       aria-labelledby="regions-title"
-      className="relative overflow-hidden bg-cream py-28 text-ink max-tablet:py-16"
+      className="cv-section relative overflow-hidden bg-cream py-28 text-ink [--cv-h:4050px] max-tablet:py-16 tablet:[--cv-h:2500px] wide:[--cv-h:2320px]"
     >
       <Decor
         words={[
@@ -231,7 +232,7 @@ export async function WorldMapSection({
                   className="absolute top-(--y) left-(--x) z-[2] -translate-1/2"
                 >
                   <span className="block size-3 rounded-full border-[2.5px] border-pink bg-white shadow-[0_0_0_4px_rgb(229_23_126/0.14)]" />
-                  <span className="absolute top-1/2 left-[18px] -translate-y-1/2 rounded-full border border-pink/60 bg-white px-2 py-1 text-[11px] leading-none font-semibold whitespace-nowrap text-pink">
+                  <span className="absolute top-1/2 left-[18px] -translate-y-1/2 rounded-full border border-pink/60 bg-white px-2 py-1 text-[11px] leading-none font-semibold whitespace-nowrap text-pink-text">
                     {tc("Nav.founded1995NewJersey")}
                   </span>
                 </span>
@@ -311,11 +312,13 @@ export async function WorldMapSection({
           </p>
         </div>
 
-        <ProvinceFinder
-          provinces={finderProvinces}
-          territories={finderTerritories}
-          helpdesk={helpdesk}
-        />
+        <ClientMessages islands={["provinceFinder"]}>
+          <ProvinceFinder
+            provinces={finderProvinces}
+            territories={finderTerritories}
+            helpdesk={helpdesk}
+          />
+        </ClientMessages>
 
         {/* Region cards */}
         <div className="grid grid-cols-1 gap-px border border-band-rule bg-band-rule tablet:grid-cols-2 wide:grid-cols-3">
@@ -364,7 +367,7 @@ export async function WorldMapSection({
                             </span>
                             <Link
                               href={`/global-network/${r.slug}/${p.slug}`}
-                              className="text-ink hover:text-pink"
+                              className="text-ink hover:text-pink-text"
                             >
                               <LocalText text={p.short} />
                             </Link>

@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import type { AboutContent } from "@/lib/schemas/index.ts";
 import { Kicker, SourceLine } from "../shared/Text";
+import { MlWord } from "@/components/ui/MlWord";
 
 /** The three tiers step in, from the dark Global Council to the white Provincial row. */
 const TIERS = [
@@ -94,9 +95,9 @@ export function IdentityPage({ pillars, tiers, rules }: IdentityProps) {
           <span
             aria-hidden="true"
             lang="ml"
-            className="pointer-events-none absolute -right-2.5 -bottom-6 font-ml text-[120px] leading-[0.8] font-bold text-kasavu opacity-[0.14] select-none"
+            className="pointer-events-none absolute -right-2.5 -bottom-6 mlw-host font-ml text-[120px] leading-[0.8] font-bold text-kasavu opacity-[0.14] select-none"
           >
-            കേരളം
+            <MlWord text="കേരളം" size={120} />
           </span>
           <Kicker className={cx(KICKER, "text-gold-light")}>{tc("specialStatus")}</Kicker>
           <h2 className="m-0 mb-2.5 font-display text-[32px] leading-[1.1] font-semibold text-white">

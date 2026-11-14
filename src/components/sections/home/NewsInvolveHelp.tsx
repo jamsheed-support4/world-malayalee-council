@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { JOIN_LINK } from "@/lib/navigation";
 import type { Event, NewsItem, SiteContact, SocialNetwork } from "@/lib/schemas/index.ts";
 import { Decor } from "./Decor";
+import { ClientMessages } from "@/i18n/client-messages";
 
 /** "21 August 2026", "August 2026" or "2026", as precise as the date is. */
 function formatDate(date: string, locale: string): string {
@@ -83,7 +84,7 @@ export async function NewsEvents({ news, events }: { news: NewsItem[]; events: E
                 <h3 className="m-0 mb-1.5 font-serif text-[21px] leading-[1.35] font-normal">
                   <Link
                     href={`/news/${n.year}/${n.slug}`}
-                    className="text-ink-deep hover:text-pink"
+                    className="text-ink-deep hover:text-pink-text"
                   >
                     <LocalText text={n.title} />
                   </Link>
@@ -107,11 +108,11 @@ export async function NewsEvents({ news, events }: { news: NewsItem[]; events: E
           {events.length ? (
             events.map((e) => (
               <article key={e.slug} className="border-t border-gold-border py-5">
-                <p className="m-0 mb-1.5 text-[13px] leading-none font-semibold text-pink">
+                <p className="m-0 mb-1.5 text-[13px] leading-none font-semibold text-pink-text">
                   {eventDate(e, locale) ?? <NeedData />}
                 </p>
                 <h3 className="m-0 mb-1.5 font-display text-2xl leading-[1.08] font-semibold">
-                  <Link href={`/events/${e.slug}`} className="text-utility hover:text-pink">
+                  <Link href={`/events/${e.slug}`} className="text-utility hover:text-pink-text">
                     <LocalText text={e.title} />
                   </Link>
                 </h3>
@@ -282,7 +283,9 @@ export async function ChannelsNewsletter({ contact }: { contact: SiteContact }) 
           </ul>
         </div>
         <div id="newsletter" className="border border-sage-line bg-mint p-7 max-tablet:p-5">
-          <NewsletterForm helpdesk={contact.emails.helpdesk} />
+          <ClientMessages islands={["newsletterForm"]}>
+            <NewsletterForm helpdesk={contact.emails.helpdesk} />
+          </ClientMessages>
         </div>
       </Container>
     </section>

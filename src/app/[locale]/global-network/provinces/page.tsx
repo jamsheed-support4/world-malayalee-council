@@ -5,6 +5,7 @@ import { ProvinceList } from "@/components/sections/network/ProvinceList";
 import { ProvincePicker } from "@/components/sections/network/ProvincePicker";
 import { getProvinces, getRegions } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/global-network/provinces">) {
   return messageMetadata(params, "/global-network/provinces", "provinces");
@@ -29,7 +30,11 @@ export default async function Page({ params }: PageProps<"/[locale]/global-netwo
           {t("allProvincesLede", { provinces: provinces.length, regions: picker.length })}
         </p>
       }
-      chips={<ProvincePicker regions={picker} />}
+      chips={
+        <ClientMessages islands={["provincePicker"]}>
+          <ProvincePicker regions={picker} />
+        </ClientMessages>
+      }
     >
       <ProvinceList regions={picker} />
     </NetworkFrame>

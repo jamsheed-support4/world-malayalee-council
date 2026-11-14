@@ -4,6 +4,7 @@ import { EventsFrame } from "@/components/sections/events/EventsFrame";
 import { eventRows } from "@/components/sections/events/rows";
 import { getPastEvents } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/events/past">) {
   return messageMetadata(params, "/events/past", "eventsPast");
@@ -19,7 +20,9 @@ export default async function Page({ params }: PageProps<"/[locale]/events/past"
 
   return (
     <EventsFrame tab="past" title={tn("pastEvents")} lede={t("pastLede")}>
-      <EventList events={eventRows(events)} past />
+      <ClientMessages islands={["eventList"]}>
+        <EventList events={eventRows(events)} past />
+      </ClientMessages>
     </EventsFrame>
   );
 }

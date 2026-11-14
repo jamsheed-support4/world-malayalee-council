@@ -56,9 +56,14 @@ The "Next.js (Static HTML Export)" preset only fills in `npx next build` and `ou
 
 ### Files Cloudflare reads from the build output
 
-- `public/_headers` → `out/_headers`: long-lived caching for `/_next/static/*`, security headers for every page, and `noindex` on `*.pages.dev` addresses.
-- `public/_redirects` → `out/_redirects`: the 301s from `docs/route-map.md` (added with the routes).
+- `out/_headers`, written by `scripts/write-headers.mjs` during the build: long-lived caching for `/_next/static/*`, security headers and the content security policy for every page, and `noindex, nofollow, noarchive` on `*.pages.dev` addresses. The policy adds the origins of `NEXT_PUBLIC_FORM_ENDPOINT` (form service) and `NEXT_PUBLIC_SOUVENIR_PDF_URL` (Souvenir PDF on R2) when they are set, so set them in the Cloudflare build environment, not only in the browser bundle.
+- `public/_redirects` → `out/_redirects`: the 301s from `docs/route-map.md`.
+- `public/robots.txt` → `out/robots.txt` and `out/sitemap.xml` (written by `scripts/seo-check.ts` from the built pages, with hreflang alternates).
 - `out/404.html` is served for unknown URLs.
+
+English pages show Malayalam watermarks and labels as images, so they don't download the Manjari font (`<MlWord>`). After adding or changing one, run `pnpm build && pnpm ml-glyphs && pnpm build`; the build fails with that instruction if an image is missing.
+
+`scripts/seo-check.ts` also fails the build when a page lacks a title, description, canonical, hreflang or share image, when two pages in one language share a title or description, when an image has no `alt`, when an internal link or anchor is broken, or when an old-site URL from `reference/assets/seo/` has no page or redirect. Run it on its own with `pnpm seo-check` after a build.
 
 ### Custom domain
 

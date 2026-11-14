@@ -5,6 +5,7 @@ import { getFaq } from "@/lib/data";
 import { pickText } from "@/lib/localized";
 import { faqJsonLd, JsonLd } from "@/lib/seo/jsonld";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/faq">) {
   return messageMetadata(params, "/faq", "faq");
@@ -26,7 +27,9 @@ export default async function Page({ params }: PageProps<"/[locale]/faq">) {
   return (
     <ContactFrame page="faq">
       <JsonLd json={json} />
-      <FaqSearch groups={groups} />
+      <ClientMessages islands={["faqSearch"]}>
+        <FaqSearch groups={groups} />
+      </ClientMessages>
     </ContactFrame>
   );
 }

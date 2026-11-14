@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import { KasavuRule } from "./PageHero";
 import { Kicker } from "./Text";
+import { MlWord } from "@/components/ui/MlWord";
 
 /** Page width of the Impact, Events and History pages: 1200px, 32px gutters (18px on phones). */
 export const SECTION_WRAP = "mx-auto w-full max-w-[1200px] px-8 max-hero:px-[18px]";
@@ -37,15 +38,15 @@ export function SectionFrame({
   children,
 }: SectionFrameProps) {
   return (
-    <div className="min-h-[60vh] w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
+    <div className="min-h-[60vh] w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       <section className="relative overflow-hidden bg-forest text-pale-gold">
         {watermark ? (
           <span
             aria-hidden="true"
             lang="ml"
-            className="pointer-events-none absolute -top-2 -right-[2%] font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
+            className="pointer-events-none absolute -top-2 -right-[2%] mlw-host font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
           >
-            {watermark}
+            <MlWord text={watermark} size={170} />
           </span>
         ) : null}
         <div className={`${SECTION_WRAP} relative pt-[50px] pb-[38px]`}>

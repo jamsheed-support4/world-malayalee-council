@@ -38,6 +38,7 @@ import {
 } from "@/lib/data";
 import type { LegacyData } from "@/lib/legacy-hash-map";
 import type { ImageInfo } from "@/lib/schemas/index.ts";
+import { JsonLd, organizationJsonLd } from "@/lib/seo/jsonld";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 /** Latest news items on the home page (the reference's published-news view shows 5, with summaries). */
@@ -142,6 +143,14 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
+      <JsonLd
+        json={organizationJsonLd({
+          siteName: t("siteName"),
+          founded: stats.founded.value,
+          email: contact.emails.helpdesk,
+          social: Object.values(contact.social),
+        })}
+      />
       <HomeLoader logo={logo} label={t("siteName")} />
       <LegacyHashRedirect data={legacy} />
       <HeroBanner image={hero} mobile={heroMobile} alt={home.hero.image.alt} />

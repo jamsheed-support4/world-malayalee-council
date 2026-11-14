@@ -1,0 +1,7 @@
+# Production: https://worldmalayaleecouncil.org
+# Preview deployments (*.pages.dev) are kept out of search results by the
+# X-Robots-Tag: noindex header in _headers, since this file is the same on every host.
+User-agent: *
+Allow: /
+
+Sitemap: https://worldmalayaleecouncil.org/sitemap.xml

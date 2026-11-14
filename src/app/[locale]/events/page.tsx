@@ -5,6 +5,7 @@ import { eventRows } from "@/components/sections/events/rows";
 import { Link } from "@/i18n/navigation";
 import { getUpcomingEvents } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/events">) {
   return messageMetadata(params, "/events", "events");
@@ -21,7 +22,9 @@ export default async function Page({ params }: PageProps<"/[locale]/events">) {
   return (
     <EventsFrame tab="upcoming" title={th("upcoming")} lede={t("upcomingLede")}>
       {events.length > 0 ? (
-        <EventList events={eventRows(events)} past={false} />
+        <ClientMessages islands={["eventList"]}>
+          <EventList events={eventRows(events)} past={false} />
+        </ClientMessages>
       ) : (
         // No upcoming events at all: say so plainly instead of showing empty filters.
         <div className="border border-dashed border-rule bg-white px-5 py-6">

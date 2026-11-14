@@ -12,7 +12,7 @@ export async function GovernanceFrame({ page, children }: { page: string; childr
   if (!current) throw new Error(`No Governance page ${page}`);
 
   return (
-    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class])]:no-underline [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
+    <div className="w-full max-w-full overflow-x-clip bg-cream [&_a:not([class])]:text-action [&_a:not([class]):hover]:text-gold-text [&_a:not([class]):hover]:underline">
       <PageHero
         eyebrow={t("governanceAndLeadership")}
         title={current.title}

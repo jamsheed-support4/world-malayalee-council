@@ -4,6 +4,7 @@ import { UndatedBox } from "@/components/sections/history/HistoryParts";
 import { MilestoneTimeline } from "@/components/sections/history/MilestoneTimeline";
 import { getMilestoneCategories, getMilestones, getUndatedMilestones } from "@/lib/data";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
+import { ClientMessages } from "@/i18n/client-messages";
 
 export function generateMetadata({ params }: PageProps<"/[locale]/history">) {
   return messageMetadata(params, "/history", "history");
@@ -25,18 +26,20 @@ export default async function Page({ params }: PageProps<"/[locale]/history">) {
       title={tn("milestonesSince1995")}
       lede={th("meaningfulFirstsLaunchesAchievementsAnd")}
     >
-      <MilestoneTimeline
-        categories={categories}
-        milestones={milestones.map(({ id, date, precision, category, title, text, source }) => ({
-          id,
-          date,
-          precision,
-          category,
-          title,
-          text,
-          source,
-        }))}
-      />
+      <ClientMessages islands={["milestoneTimeline"]}>
+        <MilestoneTimeline
+          categories={categories}
+          milestones={milestones.map(({ id, date, precision, category, title, text, source }) => ({
+            id,
+            date,
+            precision,
+            category,
+            title,
+            text,
+            source,
+          }))}
+        />
+      </ClientMessages>
       <UndatedBox items={undated} categories={new Map(categories.map((c) => [c.slug, c.name]))} />
     </HistoryFrame>
   );

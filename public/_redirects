@@ -30,6 +30,7 @@
 /ml/global-network/india/kerala-council                     /ml/global-network/india#kerala-council     301
 
 # Old site URLs
+/wmc/                       /                                 301
 /wmc/index.php/about-wmc/   /about/our-story                  301
 /wmc/index.php/teams/       /governance/leadership            301
 /wmc/index.php/regions/                                     /global-network                             301

@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Per-word images for <MlWord>, written by pnpm ml-glyphs. */
+@import "./ml-glyphs.css";
 
 /* WMC design tokens. Only these colours and breakpoints exist; add new ones here, never inline. */
 @theme {
@@ -15,7 +17,8 @@
 
   /* Kasavu gold */
   --color-kasavu: #c9a227; /* rules, borders, dots, timeline rail */
-  --color-gold-text: #9a6b09; /* eyebrows, dates, meta */
+  --color-gold-text: #9a6b09; /* eyebrows, dates, meta; also borders and decoration */
+  --color-gold-text-strong: #926609; /* gold text on darker creams and mint (4.5:1; #9a6b09 is 4.2-4.4 there) */
   --color-gold-light: #e8c76a; /* hover and accents on dark green */
   --color-gold-border: #eadfbc; /* card borders, dividers */
 
@@ -30,7 +33,8 @@
   --color-muted: #5e6f67;
 
   /* Brand and status */
-  --color-pink: #e5177e; /* logo pink */
+  --color-pink: #e5177e; /* logo pink: logo, backgrounds and decoration */
+  --color-pink-text: #df1479; /* pink used as text (4.65:1 on white; logo pink is 4.42) */
   --color-need-data: #c62828; /* "Need data from WMC" marker only */
 
   /* Header and footer details from WMC Landing Page.dc.html */
@@ -46,7 +50,7 @@
   --color-foot-muted: #9fb2a8;
   --color-foot-soft: #b7c5bd;
   --color-foot-ink: #13201b; /* text on the gold language pill */
-  --color-desc: #6b7a72; /* menu link descriptions */
+  --color-desc: #62716a; /* menu link descriptions (darkened from #6b7a72 for 4.5:1 on cream and mint) */
   --color-foot-mail: #d6e0da; /* helpdesk email in the footer */
   --color-logo-frame: #e8d9a8; /* footer logo frame */
   --color-logo-ring: #6b5a1e;
@@ -76,8 +80,8 @@
   --color-link: #1e63b0; /* small text links ("All news", "Open") */
 
   /* About, Governance and By-Laws pages */
-  --color-gold-faint: #8a7a4e; /* source labels under figures and cards */
-  --color-gold-pale: #9a8b62; /* past and placeholder names, initials */
+  --color-gold-faint: #796b45; /* source labels under figures and cards (darkened from #8a7a4e for 4.5:1) */
+  --color-gold-pale: #776b4b; /* past and placeholder names, initials (darkened from #9a8b62 for 4.5:1) */
   --color-note-bg: #fbf4e1; /* "How we source this page", notices */
   --color-note-text: #7c5a00; /* note headings */
   --color-notice-line: #e8d39a; /* past-leadership notice border */
@@ -88,7 +92,7 @@
   --color-dash-line: #b7a67a; /* dashed groupings, By-Laws contents numbers */
   --color-toggle-bg: #f3eee0; /* pill toggle track */
   --color-row-line: #f3efe4; /* list row dividers */
-  --color-blank-text: #8c8163; /* "Left blank in the adopted text" */
+  --color-blank-text: #746b52; /* "Left blank in the adopted text" (darkened from #8c8163 for 4.5:1) */
   --color-stripe: #fbf7ec; /* Vision placeholder stripes */
   --color-sage-muted: #9fb8ac; /* source labels on dark green */
 
@@ -110,13 +114,13 @@
   --color-chip-line: rgb(250 244 226 / 0.45); /* picker chip border */
   --color-hero-help: #b9ccc2; /* "Viewing …" line in the hero */
   --color-pick-hover: #f6efdd; /* province row hover in the picker */
-  --color-pick-meta: #7a877f; /* country under a province name */
+  --color-pick-meta: #646f68; /* country under a province name (darkened from #7a877f for 4.5:1) */
   --color-kerala-bg: #fffcf3; /* Kerala Council box */
   --color-badge-bg: #fbefd2; /* province name badge */
   --color-badge-line: #ead39a;
 
   /* Impact, Events and History pages */
-  --color-meta: #7a857f; /* event and milestone meta lines */
+  --color-meta: #656e69; /* event and milestone meta lines (darkened from #7a857f for 4.5:1) */
   --color-closed-line: #cfd8d2; /* "Registration is closed" box */
   --color-chip-line-soft: #e3dcc8; /* milestone category chips */
   --shadow-card-hover: 0 8px 22px rgb(4 61 50 / 0.1); /* conference card hover */
@@ -133,7 +137,7 @@
   --color-forum-bg: #eee6f6;
   --color-third-line: #e0c88a; /* "Third-party" pill border */
   --color-clip-bg: #f4f1e8; /* behind clippings and the PDF viewer */
-  --color-count: #9aa49f; /* photo counts beside album headings */
+  --color-count: #62716a; /* photo counts beside album headings (darkened from #9aa49f for 4.5:1) */
   --color-read-time: #8a958f; /* "N min read" */
   --color-lightbox-meta: #c9d6cf; /* album and credit line in the photo viewer */
   --color-facebook: #1877f2;
@@ -192,9 +196,19 @@
     scroll-margin-top: calc(var(--hh, 96px) + 14px);
   }
 
+  /* Gold ring with a dark green halo inside it: at least 3:1 against both the cream
+     and the dark green backgrounds (WCAG 1.4.11). */
   :focus-visible {
     outline: 2px solid var(--color-kasavu);
     outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-forest);
+  }
+
+  /* Links inside running text are underlined, so colour is not the only sign of a link
+     (WCAG 1.4.1). Styled links (buttons, cards, menus) carry classes and keep their look. */
+  :where(p, dd) a:not([class]) {
+    text-decoration-line: underline;
+    text-underline-offset: 0.15em;
   }
 
   /* Malayalam text always uses Manjari, with no extra letter-spacing. */
@@ -241,6 +255,67 @@
   ) {
   font-family: var(--font-ml) !important;
   letter-spacing: 0 !important;
+}
+
+/* Long home sections (council, map, journey): the browser skips their layout, paint and
+   animations until they come near the viewport. The HTML is unchanged (search, Pagefind,
+   find in page and #anchors still work). --cv-h is the measured height for the breakpoint,
+   used only until the section has been rendered once. The sections already clip overflow,
+   so the paint containment this adds changes nothing visible. */
+.cv-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto var(--cv-h);
+}
+/* Arriving at an #anchor, render everything: the jump must not land on estimated heights. */
+html:has(:target) .cv-section {
+  content-visibility: visible;
+}
+
+/* <MlWord>: Malayalam words on English pages are painted from an image of the word in
+   Manjari, so English pages don't download the font. The box takes the text's place exactly:
+   its advance width, and the full line height with the glyphs placed where the text's half
+   leading would put them. Per-word sizes and images are in ml-glyphs.css (pnpm ml-glyphs).
+   On Malayalam pages the text itself shows and the image box is hidden. */
+.mlw-img {
+  display: none;
+}
+html[lang="en"] .mlw-img {
+  display: inline-block;
+  position: relative;
+  vertical-align: top;
+  width: calc(var(--mlw-w) * 1em);
+  height: 1lh;
+}
+html[lang="en"] .mlw-img::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--mlw-x) * 1em);
+  top: calc((1lh - var(--mlw-c) * 1em) / 2 + var(--mlw-y) * 1em);
+  width: calc(var(--mlw-iw) * 1em);
+  height: calc(var(--mlw-ih) * 1em);
+  background-color: currentColor;
+  mask: var(--mlw-img) no-repeat 0 0 / 100% 100%;
+}
+/* The element holding the word (class mlw-host) must not name Manjari either: Chrome loads
+   an element's first font for its line metrics even when no glyph uses it. Its line box is
+   set by line-height and the image box, so the font change moves nothing. (The class is
+   doubled to outrank the Manjari rule above.) */
+html[lang="en"] .mlw-host.mlw-host {
+  font-family: system-ui, sans-serif !important;
+}
+/* The text stays for screen readers, in a system font (the class is doubled to outrank the
+   Manjari rule above). */
+html[lang="en"] .mlw-text.mlw-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  font-family: system-ui, sans-serif !important;
 }
 
 /* Header: the slim bar (scrolled) and the logo when it expands again. */

@@ -31,6 +31,7 @@ import {
   useQuery,
   useStateList,
 } from "./parts";
+import { MlWord } from "@/components/ui/MlWord";
 
 type Sent = { reference: string; office: string; name: string };
 
@@ -553,10 +554,14 @@ function FormLanguageSwitch() {
             className={cx(
               "rounded-full px-3 py-[7px] text-[12.5px] leading-none font-semibold no-underline",
               on ? "bg-forest text-white hover:text-white" : "text-forest hover:text-forest",
-              l === "ml" && "font-ml",
+              l === "ml" && "mlw-host font-ml",
             )}
           >
-            {l === "en" ? t("english") : t("malayalam")}
+            {l === "en" ? (
+              t("english")
+            ) : (
+              <MlWord text={t("malayalam")} weight={600} size={12.5} lineHeight={1} />
+            )}
           </a>
         );
       })}

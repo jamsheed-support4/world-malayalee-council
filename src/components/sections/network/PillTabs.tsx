@@ -50,7 +50,7 @@ export function PillTabs({
           key={tab.id}
           value={tab.id}
           forceMount
-          className="outline-none data-[state=inactive]:hidden"
+          className="data-[state=inactive]:hidden"
         >
           {tab.content}
         </Tabs.Content>

@@ -1,4 +1,4 @@
-import { z } from "zod";
+import { z } from "./zod";
 import { EMAIL, EMAIL_CONTACT } from "./fields";
 
 /** Home page newsletter sign-up. Error messages are keys in the `HomePage` messages. */

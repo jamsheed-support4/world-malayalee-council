@@ -26,19 +26,19 @@ export function CouncilTabs({
           <Tabs.Trigger
             key={tab.id}
             value={tab.id}
-            className="relative cursor-pointer border-0 bg-transparent px-4 pt-3 pb-3.5 text-[15px] leading-none font-semibold text-ink-deep hover:text-pink data-[state=active]:after:absolute data-[state=active]:after:inset-x-0 data-[state=active]:after:-bottom-px data-[state=active]:after:h-[3px] data-[state=active]:after:bg-pink"
+            className="relative cursor-pointer border-0 bg-transparent px-4 pt-3 pb-3.5 text-[15px] leading-none font-semibold text-ink-deep hover:text-pink-text data-[state=active]:after:absolute data-[state=active]:after:inset-x-0 data-[state=active]:after:-bottom-px data-[state=active]:after:h-[3px] data-[state=active]:after:bg-pink"
           >
             {tab.label}
           </Tabs.Trigger>
         ))}
       </Tabs.List>
-      <Tabs.Content value="all" className="outline-none">
+      <Tabs.Content value="all">
         {groups.map((g) => (
           <div key={g.id}>{g.content}</div>
         ))}
       </Tabs.Content>
       {groups.map((g) => (
-        <Tabs.Content key={g.id} value={g.id} className="outline-none">
+        <Tabs.Content key={g.id} value={g.id}>
           {g.content}
         </Tabs.Content>
       ))}
