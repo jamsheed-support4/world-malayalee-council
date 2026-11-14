@@ -232,7 +232,7 @@ export async function WorldMapSection({
                   className="absolute top-(--y) left-(--x) z-[2] -translate-1/2"
                 >
                   <span className="block size-3 rounded-full border-[2.5px] border-pink bg-white shadow-[0_0_0_4px_rgb(229_23_126/0.14)]" />
-                  <span className="absolute top-1/2 left-[18px] -translate-y-1/2 rounded-full border border-pink/60 bg-white px-2 py-1 text-[11px] leading-none font-semibold whitespace-nowrap text-pink-text">
+                  <span className="absolute top-1/2 left-[18px] -translate-y-1/2 rounded-full border border-pink/60 bg-white px-2 py-1 text-[11px] leading-none font-semibold whitespace-nowrap text-pink">
                     {tc("Nav.founded1995NewJersey")}
                   </span>
                 </span>
@@ -367,7 +367,7 @@ export async function WorldMapSection({
                             </span>
                             <Link
                               href={`/global-network/${r.slug}/${p.slug}`}
-                              className="text-ink hover:text-pink-text"
+                              className="text-ink hover:text-pink"
                             >
                               <LocalText text={p.short} />
                             </Link>

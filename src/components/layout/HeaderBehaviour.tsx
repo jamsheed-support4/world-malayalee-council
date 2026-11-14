@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { SETTLE_ATTR } from "@/lib/settle-anchor";
 
 /** Below this scroll position the header always shows in full. */
 const TOP_ZONE = 120;
@@ -87,6 +88,13 @@ export function HeaderBehaviour({ slimLabel, showMenuLabel, wrapNav = false, chi
         frame = 0;
         const now = y();
         setCompact(now > COMPACT_AT);
+        // Opening the home page at a section: the page is placing the heading (settle-anchor.ts).
+        // Those small scrolls go both ways; they must not bring the full header back.
+        if (root.hasAttribute(SETTLE_ATTR)) {
+          if (now > TOP_ZONE) shrink();
+          last = now;
+          return;
+        }
         if (now <= TOP_ZONE) {
           expand();
           clearTimeout(idle);

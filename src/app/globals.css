@@ -33,8 +33,7 @@
   --color-muted: #5e6f67;
 
   /* Brand and status */
-  --color-pink: #e5177e; /* logo pink: logo, backgrounds and decoration */
-  --color-pink-text: #df1479; /* pink used as text (4.65:1 on white; logo pink is 4.42) */
+  --color-pink: #df1479; /* pink text, buttons and pills (4.65:1 with white). The logo's #e5177e is only in the logo image. */
   --color-need-data: #c62828; /* "Need data from WMC" marker only */
 
   /* Header and footer details from WMC Landing Page.dc.html */

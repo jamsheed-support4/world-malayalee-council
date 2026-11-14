@@ -81,7 +81,7 @@ function PhotoCard({
       >
         <p
           className={cx(
-            "m-0 leading-[1.2] font-semibold text-pink-text",
+            "m-0 leading-[1.2] font-semibold text-pink",
             lg ? "text-[13px] tracking-[0.03em]" : "text-[11.5px] leading-[1.3]",
             "max-tablet:text-xs",
           )}
