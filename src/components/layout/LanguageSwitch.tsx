@@ -5,6 +5,7 @@ import { usePathname } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { cx } from "@/lib/cx";
 import { localePath } from "@/lib/seo/metadata";
+import { MlWord } from "@/components/ui/MlWord";
 
 const LABEL_KEY: Record<Locale, "english" | "malayalam"> = { en: "english", ml: "malayalam" };
 
@@ -13,6 +14,8 @@ const STYLES = {
   bar: {
     group: "flex items-center gap-0.5 rounded-md border border-pale-gold/28 p-px",
     item: "rounded px-[9px] py-1 text-xs leading-none font-semibold",
+    /** Font size of the items in px (text-xs), for the Malayalam label image. */
+    size: 12,
     on: "bg-pale-gold text-utility",
     off: "text-mint hover:bg-pale-gold/14",
   },
@@ -20,6 +23,7 @@ const STYLES = {
   footer: {
     group: "flex gap-0.5 rounded-full border border-foot-text/28 p-[3px]",
     item: "rounded-full px-4 py-2 text-[13px] leading-none font-semibold",
+    size: 13,
     on: "bg-foot-gold text-foot-ink",
     off: "text-foot-text hover:bg-pale-gold/14",
   },
@@ -48,9 +52,17 @@ export function LanguageSwitch({ variant }: { variant: keyof typeof STYLES }) {
             lang={l}
             hrefLang={l}
             aria-current={active ? "true" : undefined}
-            className={cx(s.item, active ? s.on : s.off, l === "ml" && "font-ml font-bold")}
+            className={cx(
+              s.item,
+              active ? s.on : s.off,
+              l === "ml" && "mlw-host font-ml font-bold",
+            )}
           >
-            {t(LABEL_KEY[l])}
+            {l === "ml" ? (
+              <MlWord text={t(LABEL_KEY[l])} size={s.size} lineHeight={1} />
+            ) : (
+              t(LABEL_KEY[l])
+            )}
           </a>
         );
       })}

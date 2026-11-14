@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { FOOTER_COUNCIL, FOOTER_POLICIES, FOOTER_REGIONS } from "@/lib/navigation";
 import type { ImageInfo, Region, SiteContact, SocialNetwork } from "@/lib/schemas/index.ts";
 import { LanguageSwitch } from "./LanguageSwitch";
+import { MlWord } from "@/components/ui/MlWord";
 
 const SOCIAL_ICONS: Record<SocialNetwork, ReactNode> = {
   facebook: (
@@ -108,9 +109,9 @@ export function Footer({
             </Link>
             <p
               lang="ml"
-              className="mt-[18px] mb-3 font-ml text-[19px] leading-[1.3] font-bold text-foot-gold"
+              className="mt-[18px] mb-3 mlw-host font-ml text-[19px] leading-[1.3] font-bold text-foot-gold"
             >
-              {t("Shell.malayalamName")}
+              <MlWord text={t("Shell.malayalamName")} size={19} lineHeight={1.3} />
             </p>
             <p className="m-0 mb-3 max-w-[22ch] font-serif text-[21px] leading-[1.35] font-semibold text-white">
               {t("Home.ft1")}

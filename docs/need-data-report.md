@@ -561,6 +561,6 @@ Status: check with WMC / review.
 
 ### 24. SEO, performance, accessibility and security polish (branch `polish/seo-performance`)
 
-Status: decisions needed (Lighthouse Performance, brand colours) and launch-day tasks.
+Status: Lighthouse Performance still below 90 on four pages; one colour question; launch-day tasks.
 
-- **Brand colours below WCAG AA contrast (design-system tokens, not changed):** logo pink `#E5177E` with white text or on white (4.4:1, needs 4.5:1; Join button, map pills, home labels); dark gold `#9A6B09` on the darkest creams (4.37–4.45:1, small eyebrows on province and India pages). The header wordmark `#FE3379` (3.5:1) is part of the logo, which WCAG exempts, but Lighthouse still counts it. Darkening pink to about `#DF1479` (4.65:1) and dark gold slightly would clear them. Ask WMC or the designer.
+- **Colours (decided 13 November 2026):** pink used as text is `#DF1479` (`text-pink-text`, 4.65:1 on white); logo pink `#E5177E` stays for the logo, backgrounds and decoration, and the header wordmark keeps `#FE3379`. Dark gold text on the darker creams and on mint uses `#926609` (`text-gold-text-strong`, 4.51–4.83:1): province committee role labels, the By-Laws contents numerals, the journey dates; `#9A6B09` stays for all other text (it passes on white and the main cream), borders and decoration. **Still below 4.5:1, not changed:** white text on logo-pink buttons and pills (Join WMC, Register your interest, newsletter Subscribe, the headquarters pill: 4.41:1) and the header wordmark (part of the logo, which WCAG exempts, but Lighthouse counts it). Using `#DF1479` as the button background would pass (4.65:1); ask WMC.

@@ -1,4 +1,5 @@
 import { cx } from "@/lib/cx";
+import { MlWord } from "@/components/ui/MlWord";
 
 type WatermarkProps = {
   /** Large faint word, usually Malayalam (for example the section title). */
@@ -19,9 +20,9 @@ export function Watermark({ text, lang = "ml", lamp = false, className }: Waterm
       {text ? (
         <span
           lang={lang}
-          className="absolute top-[1%] left-[-2%] font-ml text-[190px] leading-[0.82] font-bold whitespace-nowrap text-watermark opacity-5"
+          className="absolute top-[1%] left-[-2%] mlw-host font-ml text-[190px] leading-[0.82] font-bold whitespace-nowrap text-watermark opacity-5"
         >
-          {text}
+          {lang === "ml" ? <MlWord text={text} size={190} /> : text}
         </span>
       ) : null}
       {lamp ? (

@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import { KasavuRule } from "../shared/PageHero";
 import { Kicker } from "../shared/Text";
+import { MlWord } from "@/components/ui/MlWord";
 
 /** The reference's page width for these pages: 1240px, 32px gutters (18px on phones). */
 const WRAP = "mx-auto w-full max-w-[1240px] px-8 max-[620px]:px-[18px]";
@@ -52,9 +53,9 @@ export function NetworkFrame({
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
           <span
             lang="ml"
-            className="absolute -top-2 -right-[2%] font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
+            className="absolute -top-2 -right-[2%] mlw-host font-ml text-[clamp(110px,14vw,170px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
           >
-            {watermark}
+            <MlWord text={watermark} size={170} />
           </span>
         </div>
         <div className={`${WRAP} relative pt-[50px] pb-[38px]`}>

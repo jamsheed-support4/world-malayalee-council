@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cx } from "@/lib/cx";
+import { MlWord } from "@/components/ui/MlWord";
 
 /** Line art used faintly behind the home sections (from WMC Landing Page.dc.html). */
 const ART: Record<"palm" | "mandala" | "lamp" | "boat", { viewBox: string; body: ReactNode }> = {
@@ -68,9 +69,12 @@ export function Decor({ words = [], art = [], children }: DecorProps) {
         <span
           key={w.text}
           lang="ml"
-          className={cx("absolute font-ml leading-[0.82] font-bold whitespace-nowrap", w.className)}
+          className={cx(
+            "mlw-host absolute font-ml leading-[0.82] font-bold whitespace-nowrap",
+            w.className,
+          )}
         >
-          {w.text}
+          <MlWord text={w.text} size={220} />
         </span>
       ))}
       {art.map((a, i) => (

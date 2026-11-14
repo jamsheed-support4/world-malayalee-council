@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { isFallback, pickText } from "@/lib/localized";
 import type { LocalizedText, SystemPage } from "@/lib/schemas/index.ts";
 import { SystemSearchForm } from "./SystemSearchForm";
+import { MlWord } from "@/components/ui/MlWord";
 
 export type PopularPage = { label: LocalizedText; path: string };
 
@@ -146,9 +147,9 @@ export function SystemView({
       <span
         aria-hidden="true"
         lang="ml"
-        className="pointer-events-none absolute -bottom-10 -left-[3%] font-ml text-[clamp(120px,16vw,220px)] leading-[0.8] font-bold whitespace-nowrap text-watermark opacity-6 select-none"
+        className="pointer-events-none absolute -bottom-10 -left-[3%] mlw-host font-ml text-[clamp(120px,16vw,220px)] leading-[0.8] font-bold whitespace-nowrap text-watermark opacity-6 select-none"
       >
-        {page.watermark}
+        <MlWord text={page.watermark} size={220} />
       </span>
       <div className="relative mx-auto w-full max-w-[1200px] px-8 pt-16 pb-[70px] text-center max-nav:px-[18px]">
         {body}

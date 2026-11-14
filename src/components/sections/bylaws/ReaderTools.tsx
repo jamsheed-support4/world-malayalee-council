@@ -139,7 +139,7 @@ export function ReaderTools({ items, children }: { items: ContentsItem[]; childr
                   <span
                     className={cx(
                       "font-display text-base leading-none",
-                      on ? "font-bold text-gold-text" : "font-semibold text-dash-line",
+                      on ? "font-bold text-gold-text-strong" : "font-semibold text-dash-line",
                     )}
                   >
                     {item.num}

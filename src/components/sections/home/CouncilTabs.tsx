@@ -26,7 +26,7 @@ export function CouncilTabs({
           <Tabs.Trigger
             key={tab.id}
             value={tab.id}
-            className="relative cursor-pointer border-0 bg-transparent px-4 pt-3 pb-3.5 text-[15px] leading-none font-semibold text-ink-deep hover:text-pink data-[state=active]:after:absolute data-[state=active]:after:inset-x-0 data-[state=active]:after:-bottom-px data-[state=active]:after:h-[3px] data-[state=active]:after:bg-pink"
+            className="relative cursor-pointer border-0 bg-transparent px-4 pt-3 pb-3.5 text-[15px] leading-none font-semibold text-ink-deep hover:text-pink-text data-[state=active]:after:absolute data-[state=active]:after:inset-x-0 data-[state=active]:after:-bottom-px data-[state=active]:after:h-[3px] data-[state=active]:after:bg-pink"
           >
             {tab.label}
           </Tabs.Trigger>

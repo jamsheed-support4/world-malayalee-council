@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Container, LocalText } from "@/components/ui";
 import { Kicker } from "./Text";
 import type { LocalizedText } from "@/lib/schemas/index.ts";
+import { MlWord } from "@/components/ui/MlWord";
 
 type PageHeroProps = {
   eyebrow: ReactNode;
@@ -18,9 +19,9 @@ export function PageHero({ eyebrow, title, lede, watermark }: PageHeroProps) {
       <span
         aria-hidden="true"
         lang="ml"
-        className="pointer-events-none absolute -top-2.5 -right-[2%] font-ml text-[clamp(110px,14vw,180px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
+        className="pointer-events-none absolute -top-2.5 -right-[2%] mlw-host font-ml text-[clamp(110px,14vw,180px)] leading-[0.85] font-bold whitespace-nowrap text-kasavu opacity-10 select-none"
       >
-        {watermark}
+        <MlWord text={watermark} size={180} />
       </span>
       <Container className="relative pt-[52px] pb-10">
         <Kicker className="mb-3 text-xs font-semibold tracking-[0.2em] text-gold-light">

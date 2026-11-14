@@ -81,7 +81,7 @@ function PhotoCard({
       >
         <p
           className={cx(
-            "m-0 leading-[1.2] font-semibold text-pink",
+            "m-0 leading-[1.2] font-semibold text-pink-text",
             lg ? "text-[13px] tracking-[0.03em]" : "text-[11.5px] leading-[1.3]",
             "max-tablet:text-xs",
           )}
@@ -191,7 +191,7 @@ export async function CouncilSection({
     <section
       id="council"
       aria-labelledby="council-title"
-      className="relative overflow-hidden bg-white pt-24 pb-28 max-tablet:py-16"
+      className="cv-section relative overflow-hidden bg-white pt-24 pb-28 [--cv-h:3650px] max-tablet:py-16 tablet:[--cv-h:5700px] wide:[--cv-h:2500px]"
     >
       <Decor
         words={[

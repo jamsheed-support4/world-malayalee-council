@@ -202,12 +202,15 @@ export async function ProjectsSection({
                 {t("mangalyamMassWeddingGandhiBhavan")}
               </figcaption>
             </figure>
-            <p className="m-0 mb-2.5 text-[12.5px] leading-none font-semibold tracking-[0.05em] text-pink">
+            <p className="m-0 mb-2.5 text-[12.5px] leading-none font-semibold tracking-[0.05em] text-pink-text">
               {t("flagshipProject")}
             </p>
             <h3 className="m-0 mb-3.5 font-display text-[clamp(28px,3.2vw,36px)] leading-[1.05] font-semibold text-utility">
               {flagship.slug ? (
-                <Link href={`/impact/${flagship.slug}`} className="text-utility hover:text-pink">
+                <Link
+                  href={`/impact/${flagship.slug}`}
+                  className="text-utility hover:text-pink-text"
+                >
                   {t("mangalyamMassWeddingFor25")}
                 </Link>
               ) : (
@@ -254,7 +257,10 @@ export async function ProjectsSection({
                 <article key={p.id} className="border-t border-line py-5">
                   <h3 className="m-0 mb-1.5 font-display text-[23px] leading-[1.08] font-semibold text-utility">
                     {p.slug ? (
-                      <Link href={`/impact/${p.slug}`} className="text-utility hover:text-pink">
+                      <Link
+                        href={`/impact/${p.slug}`}
+                        className="text-utility hover:text-pink-text"
+                      >
                         <LocalText text={p.name} />
                       </Link>
                     ) : (

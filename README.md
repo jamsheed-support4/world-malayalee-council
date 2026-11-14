@@ -61,6 +61,8 @@ The "Next.js (Static HTML Export)" preset only fills in `npx next build` and `ou
 - `public/robots.txt` → `out/robots.txt` and `out/sitemap.xml` (written by `scripts/seo-check.ts` from the built pages, with hreflang alternates).
 - `out/404.html` is served for unknown URLs.
 
+English pages show Malayalam watermarks and labels as images, so they don't download the Manjari font (`<MlWord>`). After adding or changing one, run `pnpm build && pnpm ml-glyphs && pnpm build`; the build fails with that instruction if an image is missing.
+
 `scripts/seo-check.ts` also fails the build when a page lacks a title, description, canonical, hreflang or share image, when two pages in one language share a title or description, when an image has no `alt`, when an internal link or anchor is broken, or when an old-site URL from `reference/assets/seo/` has no page or redirect. Run it on its own with `pnpm seo-check` after a build.
 
 ### Custom domain

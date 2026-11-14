@@ -42,7 +42,7 @@ export async function JourneySection({ stops }: { stops: JourneyStop[] }) {
       {c.journey ? (
         <>
           <p
-            className={`${TEXT} mt-[3px] text-[11px] leading-[1.3] font-semibold tracking-[0.03em] text-gold-text max-tablet:text-xs`}
+            className={`${TEXT} mt-[3px] text-[11px] leading-[1.3] font-semibold tracking-[0.03em] text-gold-text-strong max-tablet:text-xs`}
           >
             <LocalText text={c.journey.caption} />
           </p>
@@ -70,7 +70,7 @@ export async function JourneySection({ stops }: { stops: JourneyStop[] }) {
     <section
       id="journey"
       aria-labelledby="journey-title"
-      className="relative overflow-hidden bg-mint py-28 max-tablet:py-16"
+      className="cv-section relative overflow-hidden bg-mint py-28 [--cv-h:2150px] max-tablet:py-16 tablet:[--cv-h:780px] wide:[--cv-h:820px]"
     >
       <Decor
         words={[
