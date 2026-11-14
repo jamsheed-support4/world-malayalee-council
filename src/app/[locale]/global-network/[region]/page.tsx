@@ -15,7 +15,7 @@ import {
   getStat,
   withImages,
 } from "@/lib/data";
-import { pickText } from "@/lib/localized";
+import { isFallback, pickText } from "@/lib/localized";
 import type { Region } from "@/lib/schemas/index.ts";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { pageLocale } from "@/lib/seo/page";
@@ -69,13 +69,18 @@ export default async function Page({ params }: Props) {
   ]);
   const main = current.find((l) => l.id === `region-${region.slug}-${term.id}`);
   const keralaList = kerala[0];
-  const territory = pickText(region.territoryShort ?? region.territory, locale);
+  const territoryText = region.territoryShort ?? region.territory;
+  const territory = pickText(territoryText, locale);
 
   return (
     <NetworkFrame
       tab="region"
       title={title}
-      lede={<p className="m-0">{territory.endsWith(".") ? territory : `${territory}.`}</p>}
+      lede={
+        <p className="m-0" lang={isFallback(territoryText, locale) ? "en" : undefined}>
+          {territory.endsWith(".") ? territory : `${territory}.`}
+        </p>
+      }
       chips={<RegionChips regions={regions} current={region.slug} />}
     >
       <RegionPage

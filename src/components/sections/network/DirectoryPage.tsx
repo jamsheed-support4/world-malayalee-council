@@ -2,7 +2,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { LocalText, NeedData } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { norm } from "@/lib/finder";
-import { pickText } from "@/lib/localized";
+import { isFallback, pickText } from "@/lib/localized";
 import type { Province, Region, Stats } from "@/lib/schemas/index.ts";
 import { DirectoryList, type DirectoryProvince } from "./DirectoryList";
 import { PillTabs } from "./PillTabs";
@@ -105,7 +105,13 @@ export function DirectoryPage({ regions, provinces, stats, helpdesk }: Directory
               <span role="cell" className="font-bold text-gold-text">
                 {row.target || t("targetNew")}
               </span>
-              <span role="cell" className="text-[13px] text-muted max-[640px]:col-span-full">
+              <span
+                role="cell"
+                lang={
+                  row.open.length && row.open.every((c) => isFallback(c, locale)) ? "en" : undefined
+                }
+                className="text-[13px] text-muted max-[640px]:col-span-full"
+              >
                 {row.open.length
                   ? row.open.map((c) => pickText(c, locale)).join(", ")
                   : t("noOpenCountries")}

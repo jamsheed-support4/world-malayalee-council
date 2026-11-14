@@ -3,6 +3,8 @@ import type { ImageInfo } from "@/lib/schemas/index.ts";
 type ImgProps = {
   image: ImageInfo;
   alt: string;
+  /** Language of the alt text when it differs from the page ("en" on a Malayalam page). */
+  altLang?: "en";
   /** Rendered width hint for the browser, e.g. "(min-width: 1041px) 25vw, 50vw". */
   sizes?: string;
   /** Above the fold: loads eagerly with high priority. */
@@ -25,6 +27,7 @@ const srcSet = (image: ImageInfo, format: string) =>
 export function Img({
   image,
   alt,
+  altLang,
   sizes = "100vw",
   priority = false,
   art,
@@ -53,6 +56,7 @@ export function Img({
       <img
         src={fallback}
         alt={alt}
+        lang={altLang}
         width={image.width}
         height={image.height}
         loading={priority ? "eager" : "lazy"}

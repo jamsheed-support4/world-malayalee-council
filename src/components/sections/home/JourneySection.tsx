@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Container, Img, LocalText } from "@/components/ui";
-import { pickText } from "@/lib/localized";
+import { isFallback, pickText } from "@/lib/localized";
 import type { Conference, ImageInfo } from "@/lib/schemas/index.ts";
 import { Decor } from "./Decor";
 import { JourneyCarousel } from "./JourneyCarousel";
@@ -29,6 +29,7 @@ export async function JourneySection({ stops }: { stops: JourneyStop[] }) {
         <Img
           image={c.picture}
           alt={pickText(c.image.alt, locale)}
+          altLang={isFallback(c.image.alt, locale) ? "en" : undefined}
           sizes="(min-width: 1181px) 260px, (min-width: 641px) 30vw, 92px"
           pictureClassName="max-tablet:col-start-1 max-tablet:row-span-8 max-tablet:row-start-1"
           className="mb-3 block aspect-square h-auto w-full border border-frame object-cover max-tablet:m-0 max-tablet:size-[92px]"

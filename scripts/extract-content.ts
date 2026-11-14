@@ -1122,7 +1122,8 @@ for (const [file, drafts] of Object.entries(ML_CONTENT_DRAFTS)) {
   };
   visit(files[file]);
   const unused = Object.keys(drafts).filter((en) => !used.has(en));
-  if (unused.length) throw new Error(`ML_CONTENT_DRAFTS ${file}: no field for ${unused.join(" | ")}`);
+  if (unused.length)
+    throw new Error(`ML_CONTENT_DRAFTS ${file}: no field for ${unused.join(" | ")}`);
 }
 for (const [file, data] of Object.entries(files)) {
   const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });
@@ -1146,10 +1147,12 @@ for (const locale of ["en", "ml"] as const) {
     for (const [key, ml] of Object.entries(ML_MESSAGE_DRAFTS)) {
       const path = key.split(".");
       const parentOf = (t: Record<string, unknown>) =>
-        path.slice(0, -1).reduce<Record<string, unknown> | undefined>(
-          (node, p) => node?.[p] as Record<string, unknown> | undefined,
-          t,
-        );
+        path
+          .slice(0, -1)
+          .reduce<Record<string, unknown> | undefined>(
+            (node, p) => node?.[p] as Record<string, unknown> | undefined,
+            t,
+          );
       const mlNode = parentOf(tree);
       const enValue = parentOf(messages.en)?.[path.at(-1)!];
       if (!mlNode || typeof enValue !== "string")
@@ -1161,10 +1164,16 @@ for (const locale of ["en", "ml"] as const) {
   }
   for (const ns of Object.keys(tree))
     if (ns in kept) throw new Error(`Generated namespace ${ns} collides with a hand-written one`);
-  const ordered = Object.fromEntries(
-    GENERATED_NAMESPACES.filter((ns) => ns in tree).map((ns) => [ns, tree[ns]]),
-  );
-  const json = await format(JSON.stringify({ ...kept, ...ordered }), {
+  // Keep every namespace where it is in the current file so a re-run gives a value-only diff;
+  // new generated namespaces go at the end, in GENERATED_NAMESPACES order.
+  const merged: Record<string, unknown> = {};
+  for (const ns of Object.keys(current)) {
+    if (ns in kept) merged[ns] = kept[ns];
+    else if (ns in tree) merged[ns] = tree[ns];
+  }
+  for (const ns of GENERATED_NAMESPACES) if (ns in tree && !(ns in merged)) merged[ns] = tree[ns];
+  // Indented input: Prettier keeps objects expanded, as in the hand-edited namespaces.
+  const json = await format(JSON.stringify(merged, null, 2), {
     ...prettierConfig,
     filepath: file,
   });

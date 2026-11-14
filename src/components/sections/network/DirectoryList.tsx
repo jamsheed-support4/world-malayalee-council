@@ -5,7 +5,7 @@ import { useId, useMemo, useState } from "react";
 import { Badge, LocalText } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { hit, norm } from "@/lib/finder";
-import { pickText } from "@/lib/localized";
+import { isFallback, pickText } from "@/lib/localized";
 import type { LocalizedText, ProvinceStatus } from "@/lib/schemas/index.ts";
 
 export type DirectoryRegion = {
@@ -130,7 +130,7 @@ export function DirectoryList({
         >
           <option value="">{tg("allCountries")}</option>
           {countries.map((c) => (
-            <option key={c.en} value={c.en}>
+            <option key={c.en} value={c.en} lang={isFallback(c, locale) ? "en" : undefined}>
               {pickText(c, locale)}
             </option>
           ))}

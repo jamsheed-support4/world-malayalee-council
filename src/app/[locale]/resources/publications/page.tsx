@@ -48,6 +48,7 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/pu
     <Img
       image={cover}
       alt={pickText(souvenir.cover.alt, locale)}
+      altLang={isFallback(souvenir.cover.alt, locale) ? "en" : undefined}
       sizes="(min-width: 641px) 220px, 100vw"
       className="block h-auto w-full"
     />

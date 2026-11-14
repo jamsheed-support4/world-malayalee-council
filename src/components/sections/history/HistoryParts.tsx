@@ -3,7 +3,7 @@ import { Fragment } from "react";
 import { Img, LocalText, NeedData } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
-import { pickText } from "@/lib/localized";
+import { isFallback, pickText } from "@/lib/localized";
 import type {
   AnniversaryYear,
   Conference,
@@ -88,6 +88,7 @@ export function MilestoneDetail({
           <Img
             image={image}
             alt={pickText(milestone.title, locale)}
+            altLang={isFallback(milestone.title, locale) ? "en" : undefined}
             sizes="(min-width: 800px) 760px, 100vw"
             className="block max-h-[420px] w-full border border-gold-border object-cover"
           />
@@ -155,6 +156,7 @@ export function ConferenceGrid({ items }: { items: ConferenceCard[] }) {
                   <Img
                     image={image}
                     alt={pickText(c.image.alt, locale)}
+                    altLang={isFallback(c.image.alt, locale) ? "en" : undefined}
                     sizes={
                       big ? "(min-width: 761px) 640px, 100vw" : "(min-width: 600px) 300px, 100vw"
                     }
@@ -210,6 +212,7 @@ export function ConferenceDetail({ item }: { item: ConferenceCard }) {
           <Img
             image={image}
             alt={pickText(c.image.alt, locale)}
+            altLang={isFallback(c.image.alt, locale) ? "en" : undefined}
             sizes="(min-width: 880px) 820px, 100vw"
             priority
             className="block h-full w-full object-cover"

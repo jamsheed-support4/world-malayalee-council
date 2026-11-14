@@ -20,6 +20,7 @@ const ANCHOR_OFFSET = "scroll-mt-[calc(var(--hh,96px)+66px)]";
 
 function Fact({ fact, stats, years }: { fact: GlanceFact } & Omit<StoryProps, "story">) {
   const t = useTranslations("AboutPage");
+  const tc = useTranslations("Common");
   const stat = fact.stat ? stats[fact.stat] : null;
   let value: ReactNode = fact.value ? <LocalText text={fact.value} /> : null;
   if (stat) {
@@ -27,7 +28,12 @@ function Fact({ fact, stats, years }: { fact: GlanceFact } & Omit<StoryProps, "s
     else if (fact.format === "words") value = t("figureInWords", { value: stat.value });
     else if (fact.format === "withYears")
       value = t("figureWithYears", { value: stat.value, ...years });
-    else value = stat.value;
+    // As the reference displays it: a date's month in the page language ("3 ജൂലൈ 1995").
+    else
+      value = stat.value.replace(
+        /\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/,
+        (month) => tc(`months.${month.toLowerCase()}`),
+      );
   }
   const source = stat ? stat.source : fact.source;
   return (

@@ -98,7 +98,7 @@ export function ProvincePage({
         <InfoCard label={t("status")} note={tc("sourceLabel", { source })}>
           <Badge status={province.status} className="text-[11.5px]" />
         </InfoCard>
-        <InfoCard label={tg("areaCovered")}>{area || <NeedData />}</InfoCard>
+        <InfoCard label={tg("areaCovered")}>{area ? <span lang="en">{area}</span> : <NeedData />}</InfoCard>
       </div>
 
       {intro ? (

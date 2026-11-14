@@ -2,6 +2,39 @@
 
 Items to fix before launch. Add new items at the end with the next number; mark an item done by moving it to "Done" with the date and what was changed.
 
+## Before launch
+
+Checklist drawn from the open items below (14 November 2026). Tick an item when it is done and move the numbered item to "Done". Items marked **WMC** need an answer or material from WMC; the rest is setup work.
+
+**Must be done (the site is wrong or broken without them)**
+
+- [ ] **Form service** (16, 23, 24): choose the service, set `NEXT_PUBLIC_FORM_ENDPOINT` in the Cloudflare Pages build environment, and send a real test submission from each of the ten forms. The service must send the confirmation emails the forms promise ("We confirm every subscription by email", "A copy has been sent to your email", the dialog's acknowledgment copy), or that wording must change first.
+- [ ] **Track my enquiry wording** (23): the Contact lede ("a reference number you can track") and the confirmation ("You can check progress at any time") promise tracking the site doesn't offer. Reword them or build tracking.
+- [ ] **Souvenir PDF** (8, 24): upload `reference/WMC-Souvenir-2026.pdf` to Cloudflare R2 and set `NEXT_PUBLIC_SOUVENIR_PDF_URL`; the download, open and viewer buttons appear and the CSP allows the host.
+- [ ] **WMC: Social media links** (15): the official Facebook, Instagram, YouTube and LinkedIn URLs into `src/content/site.json`. Until then every page's footer shows four unlinked icons with "Need data from WMC".
+- [ ] **WMC: Malayalam review** (14): a native speaker reviews `docs/malayalam-review.md` (855 drafts, 2,030 texts from the reference), the corrections are applied, and `pnpm ml-review` shows a Status on every row.
+- [ ] **WMC: Legal pages** (23): approval of the four policies, then remove the "Draft, awaiting Council approval" badge and update "Last updated"; the retention periods and the jurisdiction (both "Need data from WMC").
+- [ ] **WMC: Office phone** (15): confirm `+1 214 684 3449` (footer, every page) is an office line, not a personal number.
+- [ ] **Decide: font of English text on Malayalam pages** (25): keep Manjari's Latin letters, or use the English fonts as the reference does.
+- [ ] **WMC: Need data from WMC** (`docs/need-data-report.md`, `pnpm need-data`): 156 items on 56 pages show the red "Need data from WMC" marker. Send the report to WMC, and agree which pages may launch with markers.
+
+**Launch day (outside this repository)**
+
+- [ ] **Daily rebuild** (19): create the Cloudflare Pages deploy hook and save it as the repository secret `CLOUDFLARE_DEPLOY_HOOK_URL`, so events move to Past on their own.
+- [ ] **Old hosts and domains** (24): the staging host `wmc.creativeclub.in` 301s every path to production and is removed from Google (Search Console Removals); WMC decides on the related domains (inventory M055–M063).
+- [ ] **Search Console**: verify the production domain and submit `https://worldmalayaleecouncil.org/sitemap.xml`.
+- [ ] **Performance** (24): re-measure Lighthouse mobile on PageSpeed Insights after the first deploy (home was 71 locally, four pages below 90).
+
+**Final checks on the launch build**
+
+- [ ] `pnpm lint`, `pnpm typecheck` and `pnpm build` pass (the build runs the content, glyph, SEO and search checks).
+- [ ] `pnpm content-audit` reports no findings (`docs/content-audit.md`).
+- [ ] `pnpm need-data` and `pnpm ml-review` are re-run, and their reports are the ones sent to WMC.
+- [ ] A `pnpm dev` pass of every route type in English and Malayalam, 1440 and 375px, shows no console errors or warnings.
+- [ ] `pnpm screenshots`: the reference comparison is reviewed page by page.
+
+**Can wait until after launch (WMC answers that improve content)**: photo of Anil Thalavady (1), Kurian A (5), Gallery albums "RAK Onam 2026" and "Conference cities" (9), real videos (10), anniversary archive values (12), founders roll links (17), ambassadors and the Africa and Far East & Australia committees (18), event and conference material (19), news article texts and video titles (22), cookie choices for embeds and maintenance times (23).
+
 ---
 
 ## 1. Check the photo used for Anil Thalavady (Ras Al Khaimah)
@@ -100,36 +133,14 @@ Added 9 November 2026 (batch 3). Status: **review when building pages.**
 
 ## 14. Malayalam review list
 
-Added 9 November 2026 (batch 3). Status: **send to WMC for Malayalam translation and review.**
+Added 9 November 2026, updated 14 November 2026 (branch `polish/malayalam-qa`). Status: **Malayalam drafts written; send docs/malayalam-review.md to a native speaker (WMC) for review.**
 
-Text the site shows that has no Malayalam in the reference. Add new items here as they are found.
-
-- **FAQ, all 16 Q&A** (`src/content/faq.json`, from `FAQ` in `WMC Contact.dc.html`):
-  - About WMC: What is the World Malayalee Council? · When and where was WMC founded? · Is WMC political or religious?
-  - Membership: Who can become a member? · How do I join? · Can I pay dues or donate on this website? · Can I vote in WMC elections?
-  - Provinces and regions: There is no province near me. What can I do? · How is the Council organised?
-  - Events and conferences: How often is the Global Conference held? · How do I register for an event?
-  - Projects and support: How can I support a project? · How are project outcomes reported?
-  - Enquiries and this website: How long will a reply take? · I lost my enquiry reference. What now? · How do I report an accessibility problem?
-  - Translate the two tracking answers from the reworded text (item 11), not the reference wording.
-- **Home page labels** (`HomePage` namespace in `src/messages/ml.json`, added 9 November 2026): every key except `heroEyebrow` and the three headquarters labels (`hqLabel`, `hqLegend`, `hqPill`, built from the footer's Malayalam head office line) shows in English on the Malayalam home page (the reference has no Malayalam for them either): Global Council groups (tab list name), swipe hint, map description, the province finder texts, Previous/Next conferences, the newsletter errors and confirmation, Loading.
-- **Site shell labels** (`Shell` namespace in `src/messages/ml.json`, added 9 November 2026): these show in English on Malayalam pages until WMC supplies Malayalam: Skip to content, Main (menu name for screen readers), Open menu, Close menu, Show menu, Unsubscribe, WMC on social media, WMC on Facebook / Instagram / YouTube / LinkedIn. "Language" (ഭാഷ) and "Newsletter" (വാർത്താക്കുറിപ്പ്) were taken from longer reference strings; confirm them.
-- **About, Governance and By-Laws pages** (added 9 November 2026, branch `page/about-governance`):
-  - Hand-written namespaces `AboutPage`, `GovernancePage` and `ByLawsPage` in `src/messages/ml.json` are English, except `GovernancePage.dallasCommitteeLink` (built from the reference's Malayalam). This covers the By-Laws reader's hero, search, contents, "Left blank in the adopted text", "Back to top" and "About this text"; "On this page", "Continue", "See all 15 Global Conferences…", "Vision"; the chart labels Global Council, Kerala Council, Provincial Units; "Current term · 2026–28", the people counts, the Advisory Board previous/former chairman sentences, Members, Changes, Amendments, Archive.
-  - The 26 new `Metadata` titles and descriptions (13 pages) are English on `/ml` too.
-  - 113 texts in `src/content/about.json` and `governance.json` have no Malayalam in the reference (they render in English with `lang="en"`), for example the "Who we are" card and its 17 charitable highlights, the Global Council 2024–26 and Chairpersons source lines, the Dallas venue line and the "Four provisions to know" band.
-  - The NEC previous-term line is stored in English only: the reference's Malayalam transliterates the names.
-  - The By-Laws text is English only ("The By-Laws are published in English only"); it is marked `lang="en"`.
-- **Global Network and Forums pages** (added 10 November 2026, branch `page/network-forums`):
-  - Hand-written namespaces `NetworkPage` (60 labels) and `ForumsPage` (21 labels) in `src/messages/ml.json` are English: for example "Our global network", "Regional committee", "Provincial committee", "Former committees · 2024–26", "Activities 2024–26", "Choose a province", the directory result count, the Find page's "No province in … yet" and the forum level tabs and section titles.
-  - The 9 new `Metadata` titles and descriptions are English on `/ml`; region, province and forum page titles use the content's Malayalam where it exists.
-  - Most province names, the region intros, province activities and forum texts have no Malayalam in the reference; they render in English with `lang="en"`.
-
-- **Impact, Events and History pages** (added 10 November 2026, branch `page/impact-events-history`): hand-written namespaces `ImpactPage`, `EventsPage`, `HistoryPage` and `Precision` in `src/messages/ml.json` are English except where the reference dictionary has Malayalam (Timeline, Date, Objectives, Activities, Region, "day range", "month range", the "Pledged, paid and delivered" line and the two filter-empty messages). English on `/ml`: Theme, Project, Event, Milestone, Milestones, Conference, Current, Upcoming, Past, "There are no upcoming events at the moment.", "See past events →", "Only outcomes backed by a dated source are shown; nothing is estimated.", the project and event counts, "Region: …", WMC records, Paid, Delivered, More projects, "Report and album →", "Details and registration →", the event ledes and the precision words day, month, year, period, approximate. The 18 new `Metadata` keys (titles and descriptions) are English on `/ml`. Most project, event and milestone texts have no Malayalam in the reference (rendered with `lang="en"`).
-
-- **News and Resources pages** (added 11 November 2026, branch `page/news-resources`): hand-written namespaces `NewsPage` and `ResourcesPage` in `src/messages/ml.json` are English except where the reference dictionary has Malayalam (Article, Region, Forum, Type, All forums, Photo gallery, Album, Global Council, "<region> Region", Date, the Article and Message kinds). English on `/ml`: the WMC news lede, "Third-party" and its note, Online articles, On social media, In print and their ledes, "Read on …", "Show the post / video / reel", "Loads from …", "Open on …", the social note, "All clippings", the clipping viewer labels; the gallery's "All albums (N photos)", "Showing N of N", "Loading more photos…", "You’ve seen all N photos", the end notes, the short album names on the photo cards, the photo viewer labels; On YouTube and its lede, "Watch on YouTube", "Talks and conference sessions hosted by WMC."; "Open in new tab", "What’s inside the souvenir", "Editorial board:", the PDF viewer note; the articles notice, All / English / Malayalam, "Read →", "N min read", "← All articles", "← Back to all articles", the reader's "Published in … author’s own" line, the Memoir, Story and Poem kinds. The 13 new `Metadata` keys are English on `/ml`. Most news items, press texts, photo captions and publication texts have no Malayalam in the reference (rendered with `lang="en"`); articles keep their own language.
-
-- **Forms, legal, system and search pages** (added 11 November 2026, branch `page/forms-legal-search`): hand-written namespaces `Forms`, `InvolvePage`, `ContactPage`, `EnquiryDialog`, `LegalPage` and `SearchPage` in `src/messages/ml.json` are English except where the reference or existing messages have Malayalam (the membership route title, intro and submit; Start a province, Volunteer, Partner with WMC, Support a project; the city hint; Contact, Contact and helpdesk, FAQ, Newsletter, Frequently asked questions, Send an enquiry, Region, Select your region, Full name, Email, Language; Select your country; No payment is taken on this website; Reference number; Search; Search the site; About WMC, By-Laws, Forums, Projects). The generated `GetInvolved` namespace has the reference's Malayalam for the membership form. English on `/ml`: the other route labels, subtitles, intros and submit buttons; the field hints; the Contact form, its errors and confirmation; the newsletter and unsubscribe pages; the whole enquiry dialog; the legal and system page labels; the search page labels. The legal texts in `src/content/legal.json` (four policies, system pages, cookie categories) have no Malayalam except three Popular-page labels; they render with `lang="en"`. The new `Metadata` titles and descriptions are English on `/ml`.
+- **Review file:** `docs/malayalam-review.md` (`pnpm ml-review`) lists every Malayalam text the site shows, grouped by page, with an ID, English, Malayalam, **Status** and **Corrected Malayalam** columns: 2,888 texts, of which 855 are drafts written for this site (`Draft`), 2,030 come from the reference (`Reference`, check them too) and 3 are deliberately English (`English only`: the header wordmark "World Malayalee" / "Council" and the language name "English"). The reviewer fills only Status (`OK` or `Corrected`) and Corrected Malayalam; re-running the script keeps both, matched by ID, and shows `Applied` once a correction is in.
+- **What was drafted** (14 November 2026, in the style of the reference's own Malayalam): all hand-written message namespaces (page titles and descriptions, the site shell, every page's labels, the forms, the enquiry dialog, legal and search pages: 580 messages in `src/messages/ml.json`, keys in `DRAFT_MESSAGE_KEYS`), 9 generated form labels (`ML_MESSAGE_DRAFTS`) and 275 label-like content texts in 16 content files (`ML_CONTENT_DRAFTS`: the 16 FAQ questions and answers, form options, role titles, body and forum names, project labels and similar), all in `scripts/extract/ml-drafts.ts`. Each content draft is logged in `docs/extraction-log.md` as "Malayalam draft (awaiting native review)".
+- **Not drafted** (long prose; stays English with `lang="en"` until WMC supplies Malayalam): the legal policies, project, province, event and news texts, articles, the By-Laws, photo captions, and the titles and descriptions of pages built from that content (for example `/ml/impact/karunya-bhavanam`).
+- **Applying corrections:** drafts in `scripts/extract/ml-drafts.ts` (content and generated messages, then `pnpm extract`) or `src/messages/ml.json` (hand-written namespaces); reference Malayalam through `scripts/extract-content.ts`. Then `pnpm build && pnpm ml-review`. Close this item when every row has a Status.
+- **Leftover English on /ml pages** (scan in the same file, 14 November 2026): no UI label is English any more. The Contact dropdown in the utility bar had no label, so Radix named it "Main" (English on `/ml`, and a second "Main" landmark on every page); it now uses the translated "Contact". Country and state options in the forms, directory country lists, region territories, the province "Area covered" place names, photo alt texts with no Malayalam and leader photos now carry `lang="en"`. What remains (53 texts on 46 pages) is English content where a `lang` attribute does not help or doesn't belong: 50 page titles and descriptions of untranslated content (a `<title>` cannot carry its own language), two English quotations inside a Malayalam article (`article-13`), and one gallery section label.
+- **Review note:** at 320px the newsletter page's region select clips its drafted label "ആഗോള വാർത്തകൾ മാത്രം" (native select, still usable); a shorter wording would fit.
 
 ## 15. Site shell (header and footer)
 
@@ -228,7 +239,7 @@ Added 11 November 2026. Status: **check with WMC / review.**
 
 ## 24. SEO, performance, accessibility and security polish (branch `polish/seo-performance`)
 
-Added 12 November 2026, updated 14 November 2026. Status: **Lighthouse Performance still below 90 on four pages; one colour question; launch-day tasks.**
+Added 12 November 2026, updated 14 November 2026. Status: **Lighthouse Performance still below 90 on four pages; launch-day tasks.**
 
 - **Lighthouse mobile, 14 November 2026** (median of 3; the three builds measured back to back, because this machine's speed varies from day to day, so numbers from different days are not comparable). Original = before this branch, round 1 = commit `fc209b7`, round 2 = this update.
 
@@ -259,6 +270,18 @@ Added 12 November 2026, updated 14 November 2026. Status: **Lighthouse Performan
 - **Launch-day tasks outside this repo (migration inventory M055–M063):** the staging host `wmc.creativeclub.in` should 301 every path to production and be removed from Google (Search Console Removals); the related domains (`worldmalayaleecouncil.net`, `worldmalayaleecouncilglobal.com`, `wmcamerica.org`, `wmcmiddleeast.com`, `wmchealthtourism.org`) are "Review" rows awaiting WMC's decision on ownership. These are DNS or Cloudflare bulk-redirect settings, not `_redirects` rows.
 - **Malayalam pages share English titles and descriptions** where the reference has no Malayalam text (most event, forum and about pages). They are declared as alternates of the English page by hreflang, so the SEO check only requires uniqueness within one language. Malayalam metadata for these pages needs WMC's translations (follow-up 14).
 - **Next.js 16.4.6** (from 16.4.5, with `eslint-config-next`): a backport release (route handler compression, Turbopack dev memory fixes, a Tailwind pin in create-next-app); nothing in it affects a static export.
+
+## 25. Malayalam QA, content audit and reference comparison (branch `polish/malayalam-qa`)
+
+Added 15 November 2026. Status: **review; one question for the project owner.**
+
+- **Malayalam drafts and review list:** see follow-up 14 (`pnpm ml-review` → `docs/malayalam-review.md`).
+- **`pnpm extract` keeps the message files' order:** it used to move the generated namespaces after the hand-written ones and collapse short objects, so a re-run gave a reorder-only diff of thousands of lines. It now keeps every namespace where it is in the current file (new ones go at the end), so a re-run changes only values.
+- **Content audit of the built site** (`pnpm content-audit` → `docs/content-audit.md`): every page in `out/` (434) as served, checked for banned text (the `BANNED_TEXT` list: em-dashes, TBC, "pending", "sample", Souvenir citations, …), "Need data from WMC" outside `<NeedData />`, unfilled placeholders, prototype leftovers (staff tools, test logins, designer notes), personal phone numbers or emails, the reference's hard-coded counts (19 projects, 15+), old hash routes, `<html lang>` and payment fields. Result 15 November 2026: no findings; 784 `<NeedData />` markers. The adopted By-Laws text is exempt from the word "pending" only ("…pending payment of the Global dues", quoted word for word). Checked against a test page with one violation of each kind: all nine checks fire.
+- **About "At a glance", Founded:** the Malayalam page showed "3 July 1995"; the reference shows "3 ജൂലൈ 1995". The month is now written with the reference's own month names (`Common.months`); English is unchanged.
+- **Other checks, 15 November 2026:** no page in English or Malayalam scrolls sideways at 320px (all 434 pages); a `pnpm dev` pass of 44 route types in English and Malayalam at 1440 and 375px (176 visits) showed no console errors or warnings and no failed requests.
+- **Screenshot comparison** (`pnpm screenshots`, 53 page pairs, 320 / 768 / 1024 / 1440px, with menus open: 348 shots, none failed). Differences found, all agreed earlier or listed here: Malayalam menu on its own row (15); Kerala units 20 instead of "15+" and the red "Need data from WMC" for Members (home); pages that the reference shows as an overlay with no footer, or governance tabs that the reference shows on one long page, differ in height by design; the reference's 1440 and 320px Malayalam home scrolls sideways (1559 and 362px wide), ours does not. New this branch: Malayalam drafts where the reference left English (for example the glance labels "Founded", "Place", "Countries", the "Dallas 2026 committee" tab and the By-Laws reader's hero and labels; the By-Laws text itself stays English); Malayalam pages are at most 12% taller than their English twins (form pages at 320px), against 0–2% on the reference.
+- **Question for the project owner (font of English text on Malayalam pages):** on `/ml`, the page font is Manjari and the rule in `src/app/globals.css` ("Malayalam text uses Manjari…") forces it on most text elements. English inside them (names on leader cards such as "John Mathai", the By-Laws text, `lang="en"` content without its own font class) is drawn with Manjari's Latin letters. The reference keeps Cormorant Garamond / Source fonts for that English text. Matching it changes the text metrics on every Malayalam page, so it was not changed here. Should English text on Malayalam pages use the English fonts, as in the reference?
 
 ## Done
 
