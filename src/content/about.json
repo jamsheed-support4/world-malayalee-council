@@ -100,7 +100,10 @@
       },
       {
         "when": { "en": "4 August 2016" },
-        "title": { "en": "A turning point in Trivandrum" },
+        "title": {
+          "en": "A turning point in Trivandrum",
+          "ml": "തിരുവനന്തപുരത്ത് ഒരു വഴിത്തിരിവ്"
+        },
         "body": {
           "en": "A duly called General Council meeting in Trivandrum elected new officers and declared the official conference in Sri Lanka, beginning a new era of rejuvenation under the late Dr. Ibrahim Haji as Chairman."
         },
@@ -144,7 +147,7 @@
       }
     ],
     "whoWeAre": {
-      "title": { "en": "Who we are" },
+      "title": { "en": "Who we are", "ml": "ഞങ്ങൾ ആരാണ്" },
       "text": {
         "en": "WMC is a charitable, not-for-profit, non-sectarian global organisation and the largest Malayalee network in the world. With the adoption of its bylaws, the founding members handed the organisation to the global Malayalee community as a worldwide networking platform. It brings Malayalees together across continents, supports those returning to Kerala, and offers training, empowerment, service, support and charity to the whole diaspora."
       },
@@ -162,11 +165,14 @@
           "en": "The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and {unitsInKerala} named units across Kerala"
         }
       ],
-      "forumsTitle": { "en": "Forums and partners" },
+      "forumsTitle": { "en": "Forums and partners", "ml": "ഫോറങ്ങളും പങ്കാളികളും" },
       "forums": {
         "en": "The Women’s Forum and Youth Forum are WMC’s official bodies. WMC also supports the Health and Medical, Arts and Cultural, Business, NRK, Legal and Tourism forums. Partners include NIMS Hospital for health-related treatment and NICHE University, Kanyakumari, for education."
       },
-      "highlightsTitle": { "en": "Charitable highlights" },
+      "highlightsTitle": {
+        "en": "Charitable highlights",
+        "ml": "ജീവകാരുണ്യ പ്രവർത്തനങ്ങളിൽ ചിലത്"
+      },
       "highlights": [
         { "en": "25 LED TVs (32-inch) for Punalur Taluk Hospital" },
         { "en": "Scholarships worth ₹25 lakh for students, through Chiramel Achen" },
@@ -197,14 +203,14 @@
     },
     "facts": [
       {
-        "label": { "en": "Founded" },
+        "label": { "en": "Founded", "ml": "സ്ഥാപിതം" },
         "stat": "founded",
         "format": null,
         "value": null,
         "source": null
       },
       {
-        "label": { "en": "Place" },
+        "label": { "en": "Place", "ml": "സ്ഥലം" },
         "stat": null,
         "format": null,
         "value": { "en": "New Jersey, United States", "ml": "ന്യൂജഴ്‌സി, അമേരിക്കൻ ഐക്യനാടുകൾ" },
@@ -239,7 +245,7 @@
         "source": null
       },
       {
-        "label": { "en": "Countries" },
+        "label": { "en": "Countries", "ml": "രാജ്യങ്ങൾ" },
         "stat": "countries",
         "format": null,
         "value": null,
@@ -459,7 +465,7 @@
   ],
   "pillars": [
     {
-      "title": { "en": "Non-sectarian" },
+      "title": { "en": "Non-sectarian", "ml": "മതേതരം" },
       "text": {
         "en": "The Council is open to Malayalees of every faith and none. It works through secularism and equal opportunity among Malayalees abroad and the people of Kerala.",
         "ml": "എല്ലാ വിശ്വാസങ്ങളിലുമുള്ളവർക്കും വിശ്വാസമില്ലാത്തവർക്കും കൗൺസിൽ തുറന്നിരിക്കുന്നു. പ്രവാസി മലയാളികൾക്കും കേരളജനതയ്ക്കുമിടയിൽ മതനിരപേക്ഷതയിലൂടെയും തുല്യ അവസരത്തിലൂടെയും അത് പ്രവർത്തിക്കുന്നു."
@@ -467,7 +473,7 @@
       "source": { "en": "By-Laws, Article III; official description of the Council" }
     },
     {
-      "title": { "en": "Non-political" },
+      "title": { "en": "Non-political", "ml": "രാഷ്ട്രീയേതരം" },
       "text": {
         "en": "The Council supports no party and takes no party-political positions. It co-operates with community organisations, the Government of Kerala and national governments to achieve its objectives.",
         "ml": "കൗൺസിൽ ഒരു പാർട്ടിയെയും പിന്തുണയ്ക്കുന്നില്ല, കക്ഷിരാഷ്ട്രീയ നിലപാടുകളെടുക്കുന്നില്ല. ലക്ഷ്യങ്ങൾ നേടാൻ സമൂഹ സംഘടനകൾ, കേരള സർക്കാർ, ദേശീയ സർക്കാരുകൾ എന്നിവയുമായി സഹകരിക്കുന്നു."

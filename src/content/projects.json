@@ -36,14 +36,14 @@
       "source": { "en": "WMC project details, Nov 2026" },
       "sections": [
         {
-          "title": { "en": "Key handover" },
+          "title": { "en": "Key handover", "ml": "താക്കോൽ കൈമാറ്റം" },
           "intro": {
             "en": "At the WMC Global Conference in Trivandrum (August 2024), the Chief Minister of Kerala, Shri Pinarayi Vijayan, handed over the keys to the project’s beneficiaries."
           },
           "rows": []
         },
         {
-          "title": { "en": "Contributions by provinces" },
+          "title": { "en": "Contributions by provinces", "ml": "പ്രവിശ്യകളുടെ സംഭാവനകൾ" },
           "intro": null,
           "rows": [
             {
@@ -97,7 +97,7 @@
           },
           "value": { "en": "Ajman, Fujairah, Dubai, Sharjah and Umm Al Quwain provinces" }
         },
-        { "label": { "en": "Houses" }, "value": { "en": "Six complete houses" } },
+        { "label": { "en": "Houses", "ml": "വീടുകൾ" }, "value": { "en": "Six complete houses" } },
         {
           "label": { "en": "Location", "ml": "സ്ഥലം" },
           "value": { "en": "Kerala, India", "ml": "കേരളം, ഇന്ത്യ" }
@@ -224,7 +224,7 @@
       "source": { "en": "WMC project details, Nov 2026" },
       "sections": [
         {
-          "title": { "en": "Guests who blessed the couples" },
+          "title": { "en": "Guests who blessed the couples", "ml": "ദമ്പതികളെ ആശീർവദിച്ച അതിഥികൾ" },
           "intro": null,
           "rows": [
             { "text": { "en": "K.B. Ganesh Kumar" }, "meta": null, "personId": null },
@@ -241,7 +241,7 @@
           ]
         },
         {
-          "title": { "en": "WMC representatives" },
+          "title": { "en": "WMC representatives", "ml": "WMC പ്രതിനിധികൾ" },
           "intro": null,
           "rows": [
             {
@@ -289,10 +289,16 @@
           "label": { "en": "Lead organisation", "ml": "നേതൃ സംഘടന" },
           "value": { "en": "Philadelphia Province, America Region" }
         },
-        { "label": { "en": "Partner" }, "value": { "en": "Gandhi Bhavan, Pathanapuram" } },
+        {
+          "label": { "en": "Partner", "ml": "പങ്കാളി" },
+          "value": { "en": "Gandhi Bhavan, Pathanapuram" }
+        },
         { "label": { "en": "Date", "ml": "തീയതി" }, "value": { "en": "2 October 2025" } },
-        { "label": { "en": "Couples" }, "value": { "en": "25" } },
-        { "label": { "en": "Attendance" }, "value": { "en": "More than 3,000 people" } }
+        { "label": { "en": "Couples", "ml": "ദമ്പതികൾ" }, "value": { "en": "25" } },
+        {
+          "label": { "en": "Attendance", "ml": "പങ്കാളിത്തം" },
+          "value": { "en": "More than 3,000 people" }
+        }
       ],
       "timeline": []
     },
@@ -429,7 +435,10 @@
       "source": { "en": "WMC project details, Nov 2026" },
       "sections": [
         {
-          "title": { "en": "Online medical and health tourism seminars" },
+          "title": {
+            "en": "Online medical and health tourism seminars",
+            "ml": "ഓൺലൈൻ മെഡിക്കൽ, ആരോഗ്യ ടൂറിസം സെമിനാറുകൾ"
+          },
           "intro": null,
           "rows": [
             {
@@ -619,7 +628,7 @@
           ]
         },
         {
-          "title": { "en": "Helplines" },
+          "title": { "en": "Helplines", "ml": "ഹെൽപ്പ്ലൈനുകൾ" },
           "intro": {
             "en": "Send a message with your contact details through the helpdesk and it is passed to the right expert group."
           },
@@ -654,7 +663,10 @@
           ]
         },
         {
-          "title": { "en": "Province, unit and community work" },
+          "title": {
+            "en": "Province, unit and community work",
+            "ml": "പ്രവിശ്യ, യൂണിറ്റ്, സാമൂഹിക പ്രവർത്തനങ്ങൾ"
+          },
           "intro": null,
           "rows": [
             {
@@ -717,7 +729,7 @@
           ]
         },
         {
-          "title": { "en": "Future plans" },
+          "title": { "en": "Future plans", "ml": "ഭാവി പദ്ധതികൾ" },
           "intro": null,
           "rows": [
             {
@@ -744,21 +756,21 @@
       ],
       "facts": [
         {
-          "label": { "en": "Lead" },
+          "label": { "en": "Lead", "ml": "നേതൃത്വം" },
           "value": {
             "en": "International Health & Medical Forum · President Dr. Jimmy Lonappan Moyalan"
           }
         },
         {
-          "label": { "en": "Network" },
+          "label": { "en": "Network", "ml": "ശൃംഖല" },
           "value": { "en": "About 100 members · about 150 experts" }
         },
         {
-          "label": { "en": "Services" },
+          "label": { "en": "Services", "ml": "സേവനങ്ങൾ" },
           "value": { "en": "11 health tourism packages · 7 helpline categories" }
         },
         {
-          "label": { "en": "Conference sponsors" },
+          "label": { "en": "Conference sponsors", "ml": "സമ്മേളന സ്പോൺസർമാർ" },
           "value": { "en": "NIMS, SK Hospital and KIMS" }
         }
       ],
@@ -817,7 +829,7 @@
       "source": { "en": "WMC project details, Nov 2026" },
       "sections": [
         {
-          "title": { "en": "Facilities" },
+          "title": { "en": "Facilities", "ml": "സൗകര്യങ്ങൾ" },
           "intro": {
             "en": "WMC members donated the training centre’s equipment and fund its teachers."
           },
@@ -836,7 +848,7 @@
           ]
         },
         {
-          "title": { "en": "Impact" },
+          "title": { "en": "Impact", "ml": "സ്വാധീനം" },
           "intro": null,
           "rows": [
             {
@@ -859,7 +871,7 @@
           ]
         },
         {
-          "title": { "en": "History" },
+          "title": { "en": "History", "ml": "ചരിത്രം" },
           "intro": null,
           "rows": [
             {
@@ -899,10 +911,13 @@
           "value": { "en": "Europe Regional Council", "ml": "യൂറോപ്പ് മേഖലാ കൗൺസിൽ" }
         },
         {
-          "label": { "en": "Local partner" },
+          "label": { "en": "Local partner", "ml": "പ്രാദേശിക പങ്കാളി" },
           "value": { "en": "Cheru Resmi Centre, led by Sr. Mercy Mathew" }
         },
-        { "label": { "en": "Trainees" }, "value": { "en": "About 100 women a year" } },
+        {
+          "label": { "en": "Trainees", "ml": "പരിശീലനാർത്ഥികൾ" },
+          "value": { "en": "About 100 women a year" }
+        },
         {
           "label": { "en": "Location", "ml": "സ്ഥലം" },
           "value": { "en": "Poonthura, Trivandrum, Kerala" }
@@ -982,7 +997,7 @@
       "source": { "en": "WMC project details, Nov 2026" },
       "sections": [
         {
-          "title": { "en": "Global Women’s Forum" },
+          "title": { "en": "Global Women’s Forum", "ml": "ഗ്ലോബൽ വനിതാ ഫോറം" },
           "intro": null,
           "rows": [
             {
@@ -1016,7 +1031,7 @@
           ]
         },
         {
-          "title": { "en": "America Region Women’s Forum" },
+          "title": { "en": "America Region Women’s Forum", "ml": "അമേരിക്ക മേഖലാ വനിതാ ഫോറം" },
           "intro": {
             "en": "The forum reports ₹4.8 lakh in medical, education and marriage aid across Kerala; the items listed below add up to ₹4.125 lakh."
           },
@@ -1068,7 +1083,7 @@
           ]
         },
         {
-          "title": { "en": "Province women’s forums" },
+          "title": { "en": "Province women’s forums", "ml": "പ്രവിശ്യാ വനിതാ ഫോറങ്ങൾ" },
           "intro": null,
           "rows": [
             {
@@ -1092,9 +1107,12 @@
         }
       ],
       "facts": [
-        { "label": { "en": "Lead" }, "value": { "en": "Global Women’s Forum (“Snehitha”)" } },
         {
-          "label": { "en": "Global total, 2024–26" },
+          "label": { "en": "Lead", "ml": "നേതൃത്വം" },
+          "value": { "en": "Global Women’s Forum (“Snehitha”)" }
+        },
+        {
+          "label": { "en": "Global total, 2024–26", "ml": "ആഗോള ആകെ, 2024–26" },
           "value": { "en": "About ₹6 lakh, member-funded" }
         },
         {
@@ -1216,7 +1234,7 @@
           "value": { "en": "World Malayalee Council" }
         },
         {
-          "label": { "en": "Who it is for" },
+          "label": { "en": "Who it is for", "ml": "ആർക്കുവേണ്ടി" },
           "value": { "en": "Selected students from colleges across Kerala" }
         },
         {
@@ -1420,7 +1438,7 @@
           ]
         },
         {
-          "title": { "en": "Education support" },
+          "title": { "en": "Education support", "ml": "വിദ്യാഭ്യാസ സഹായം" },
           "intro": null,
           "rows": [
             {
@@ -1464,7 +1482,10 @@
           ]
         },
         {
-          "title": { "en": "Youth, wellness and sustainability" },
+          "title": {
+            "en": "Youth, wellness and sustainability",
+            "ml": "യുവജനങ്ങൾ, ക്ഷേമം, സുസ്ഥിരത"
+          },
           "intro": null,
           "rows": [
             {
@@ -1495,7 +1516,10 @@
           ]
         },
         {
-          "title": { "en": "Culture, awards and environment" },
+          "title": {
+            "en": "Culture, awards and environment",
+            "ml": "സംസ്കാരം, പുരസ്കാരങ്ങൾ, പരിസ്ഥിതി"
+          },
           "intro": null,
           "rows": [
             {
@@ -1531,9 +1555,18 @@
         }
       ],
       "facts": [
-        { "label": { "en": "Lead" }, "value": { "en": "Sharjah Province, Middle East Region" } },
-        { "label": { "en": "Period" }, "value": { "en": "August 2024 to May 2026" } },
-        { "label": { "en": "Students supported" }, "value": { "en": "22" } },
+        {
+          "label": { "en": "Lead", "ml": "നേതൃത്വം" },
+          "value": { "en": "Sharjah Province, Middle East Region" }
+        },
+        {
+          "label": { "en": "Period", "ml": "കാലയളവ്" },
+          "value": { "en": "August 2024 to May 2026" }
+        },
+        {
+          "label": { "en": "Students supported", "ml": "സഹായം ലഭിച്ച വിദ്യാർത്ഥികൾ" },
+          "value": { "en": "22" }
+        },
         {
           "label": { "en": "Vision", "ml": "ദർശനം" },
           "value": { "en": "Sustainability, women’s empowerment and youth leadership" }

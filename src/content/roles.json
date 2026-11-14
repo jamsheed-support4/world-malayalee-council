@@ -313,7 +313,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "t-n-seshan-ias",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Chennai" },
     "period": null
   },
@@ -322,7 +322,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "babu-paul",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Kerala" },
     "period": null
   },
@@ -331,7 +331,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "padmavibhushan-dr-e-c-g-sudarshan",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Texas" },
     "period": null
   },
@@ -340,7 +340,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "lekha-sreenivasan",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Trivandrum" },
     "period": null
   },
@@ -349,7 +349,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "andrew-pappachen",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
     "period": null
   },
@@ -358,7 +358,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "soman-baby",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Bahrain" },
     "period": null
   },
@@ -367,7 +367,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "jolly-thadathil",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Germany" },
     "period": null
   },
@@ -376,7 +376,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "ibrahim-haji",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": null,
     "period": null
   },
@@ -385,7 +385,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "vijayalekshmy",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Kerala" },
     "period": null
   },
@@ -394,7 +394,7 @@
     "bodyId": "global-council",
     "termId": null,
     "personId": "gopala-pillai",
-    "position": { "en": "Global Chairperson" },
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Dallas / North Texas", "ml": "ഡാളസ് / നോർത്ത് ടെക്സസ്" },
     "period": { "en": "2024–2026" }
   },

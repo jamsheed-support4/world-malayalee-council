@@ -184,7 +184,7 @@
       },
       {
         "roleId": "advisory-board-2024-26-1",
-        "position": { "en": "Global Advisory Board Chairman" },
+        "position": { "en": "Global Advisory Board Chairman", "ml": "ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ" },
         "place": { "en": "Middle East – Bahrain", "ml": "മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ" }
       },
       {
@@ -335,12 +335,12 @@
       },
       {
         "roleId": "dallas-2026-committee-past-7",
-        "position": { "en": "Co-Convener" },
+        "position": { "en": "Co-Convener", "ml": "കോ-കൺവീനർ" },
         "place": null
       },
       {
         "roleId": "dallas-2026-committee-past-8",
-        "position": { "en": "Co-Convener" },
+        "position": { "en": "Co-Convener", "ml": "കോ-കൺവീനർ" },
         "place": null
       },
       {
@@ -361,7 +361,7 @@
       },
       {
         "roleId": "dallas-2026-committee-past-11",
-        "position": { "en": "Co-Convener" },
+        "position": { "en": "Co-Convener", "ml": "കോ-കൺവീനർ" },
         "place": null
       },
       {
@@ -514,7 +514,7 @@
   },
   {
     "id": "advisory-board-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "advisory-board",
     "termId": "2024-26",
     "entries": [
@@ -527,7 +527,7 @@
   },
   {
     "id": "advisory-board-former",
-    "title": { "en": "Former Advisory Board Chairman" },
+    "title": { "en": "Former Advisory Board Chairman", "ml": "മുൻ ഉപദേശക സമിതി ചെയർമാൻ" },
     "shownOn": "advisory-board",
     "termId": null,
     "entries": [
@@ -546,22 +546,22 @@
     "entries": [
       {
         "roleId": "region-america-2026-28-1",
-        "position": { "en": "Region Chairman" },
+        "position": { "en": "Region Chairman", "ml": "മേഖലാ ചെയർമാൻ" },
         "place": null
       },
       {
         "roleId": "region-america-2026-28-2",
-        "position": { "en": "Region President" },
+        "position": { "en": "Region President", "ml": "മേഖലാ പ്രസിഡന്റ്" },
         "place": { "en": "South Jersey Province" }
       },
       {
         "roleId": "region-america-2026-28-3",
-        "position": { "en": "Region Secretary" },
+        "position": { "en": "Region Secretary", "ml": "മേഖലാ സെക്രട്ടറി" },
         "place": { "en": "South Jersey Province" }
       },
       {
         "roleId": "region-america-2026-28-4",
-        "position": { "en": "Region Treasurer" },
+        "position": { "en": "Region Treasurer", "ml": "മേഖലാ ട്രഷറർ" },
         "place": null
       }
     ]
@@ -574,22 +574,22 @@
     "entries": [
       {
         "roleId": "region-europe-2026-28-1",
-        "position": { "en": "Region Chairman" },
+        "position": { "en": "Region Chairman", "ml": "മേഖലാ ചെയർമാൻ" },
         "place": { "en": "German Province" }
       },
       {
         "roleId": "region-europe-2026-28-2",
-        "position": { "en": "Region President" },
+        "position": { "en": "Region President", "ml": "മേഖലാ പ്രസിഡന്റ്" },
         "place": { "en": "German Province" }
       },
       {
         "roleId": "region-europe-2026-28-3",
-        "position": { "en": "Region Secretary" },
+        "position": { "en": "Region Secretary", "ml": "മേഖലാ സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "region-europe-2026-28-4",
-        "position": { "en": "Region Treasurer" },
+        "position": { "en": "Region Treasurer", "ml": "മേഖലാ ട്രഷറർ" },
         "place": { "en": "Sussex Province, UK" }
       }
     ]
@@ -602,22 +602,22 @@
     "entries": [
       {
         "roleId": "region-india-2026-28-1",
-        "position": { "en": "Region Chairperson" },
+        "position": { "en": "Region Chairperson", "ml": "മേഖലാ ചെയർപേഴ്സൺ" },
         "place": { "en": "India", "ml": "ഇന്ത്യ" }
       },
       {
         "roleId": "region-india-2026-28-2",
-        "position": { "en": "Region President" },
+        "position": { "en": "Region President", "ml": "മേഖലാ പ്രസിഡന്റ്" },
         "place": null
       },
       {
         "roleId": "region-india-2026-28-3",
-        "position": { "en": "Region Secretary" },
+        "position": { "en": "Region Secretary", "ml": "മേഖലാ സെക്രട്ടറി" },
         "place": { "en": "Dadra and Nagar Haveli Province" }
       },
       {
         "roleId": "region-india-2026-28-4",
-        "position": { "en": "Region Treasurer" },
+        "position": { "en": "Region Treasurer", "ml": "മേഖലാ ട്രഷറർ" },
         "place": { "en": "Mumbai Province" }
       }
     ]
@@ -630,35 +630,35 @@
     "entries": [
       {
         "roleId": "region-middle-east-2026-28-1",
-        "position": { "en": "Region Chairman" },
+        "position": { "en": "Region Chairman", "ml": "മേഖലാ ചെയർമാൻ" },
         "place": { "en": "Dubai Province", "ml": "ദുബായ് പ്രവിശ്യ" }
       },
       {
         "roleId": "region-middle-east-2026-28-2",
-        "position": { "en": "Region President" },
+        "position": { "en": "Region President", "ml": "മേഖലാ പ്രസിഡന്റ്" },
         "place": { "en": "Ajman Province" }
       },
       {
         "roleId": "region-middle-east-2026-28-3",
-        "position": { "en": "Region Secretary" },
+        "position": { "en": "Region Secretary", "ml": "മേഖലാ സെക്രട്ടറി" },
         "place": { "en": "Umm Al Quwain Province" }
       },
       {
         "roleId": "region-middle-east-2026-28-4",
-        "position": { "en": "Region Treasurer" },
+        "position": { "en": "Region Treasurer", "ml": "മേഖലാ ട്രഷറർ" },
         "place": { "en": "Umm Al Quwain Province" }
       }
     ]
   },
   {
     "id": "region-india-2026-28-other",
-    "title": { "en": "Other office bearers" },
+    "title": { "en": "Other office bearers", "ml": "മറ്റ് ഭാരവാഹികൾ" },
     "shownOn": "region-india",
     "termId": "2026-28",
     "entries": [
       {
         "roleId": "region-india-2026-28-5",
-        "position": { "en": "Vice President (Org)" },
+        "position": { "en": "Vice President (Org)", "ml": "വൈസ് പ്രസിഡന്റ് (ഓർഗ്.)" },
         "place": null
       },
       {
@@ -685,49 +685,53 @@
   },
   {
     "id": "region-india-2026-28-executive",
-    "title": { "en": "Executive Committee members" },
+    "title": { "en": "Executive Committee members", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗങ്ങൾ" },
     "shownOn": "region-india",
     "termId": "2026-28",
     "entries": [
       {
         "roleId": "region-india-2026-28-8",
-        "position": { "en": "Executive Committee member" },
+        "position": { "en": "Executive Committee member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "region-india-2026-28-9",
-        "position": { "en": "Executive Committee member" },
+        "position": { "en": "Executive Committee member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "region-india-2026-28-10",
-        "position": { "en": "Executive Committee member" },
+        "position": { "en": "Executive Committee member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "region-india-2026-28-11",
-        "position": { "en": "Executive Committee member" },
+        "position": { "en": "Executive Committee member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "region-india-2026-28-12",
-        "position": { "en": "Executive Committee member" },
+        "position": { "en": "Executive Committee member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "region-india-2026-28-13",
-        "position": { "en": "Executive Committee member" },
+        "position": { "en": "Executive Committee member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       }
     ]
   },
   {
     "id": "kerala-council-2026-28",
-    "title": { "en": "Kerala Council committee" },
+    "title": { "en": "Kerala Council committee", "ml": "കേരള കൗൺസിൽ കമ്മിറ്റി" },
     "shownOn": "kerala-council",
     "termId": "2026-28",
     "entries": [
-      { "roleId": "kerala-council-2026-28-1", "position": { "en": "Chairperson" }, "place": null },
+      {
+        "roleId": "kerala-council-2026-28-1",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      },
       {
         "roleId": "kerala-council-2026-28-2",
         "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
@@ -773,7 +777,7 @@
       },
       {
         "roleId": "region-america-2024-26-5",
-        "position": { "en": "Vice President (Admin)" },
+        "position": { "en": "Vice President (Admin)", "ml": "വൈസ് പ്രസിഡന്റ് (അഡ്മിൻ)" },
         "place": null
       },
       {
@@ -788,7 +792,7 @@
       },
       {
         "roleId": "region-america-2024-26-8",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
@@ -800,7 +804,7 @@
   },
   {
     "id": "region-america-2024-26-america-region-women-s-forum",
-    "title": { "en": "America Region Women’s Forum" },
+    "title": { "en": "America Region Women’s Forum", "ml": "അമേരിക്ക മേഖലാ വനിതാ ഫോറം" },
     "shownOn": "region-america",
     "termId": "2024-26",
     "entries": [
@@ -821,7 +825,7 @@
       },
       {
         "roleId": "forum-women-america-2024-26-4",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
@@ -831,17 +835,17 @@
       },
       {
         "roleId": "forum-women-america-2024-26-6",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       },
       {
         "roleId": "forum-women-america-2024-26-7",
-        "position": { "en": "Board Members" },
+        "position": { "en": "Board Members", "ml": "ബോർഡ് അംഗങ്ങൾ" },
         "place": null
       },
       {
         "roleId": "forum-women-america-2024-26-8",
-        "position": { "en": "Board Members" },
+        "position": { "en": "Board Members", "ml": "ബോർഡ് അംഗങ്ങൾ" },
         "place": null
       }
     ]
@@ -896,7 +900,7 @@
   },
   {
     "id": "region-europe-2024-26-europe-region-forums",
-    "title": { "en": "Europe Region Forums" },
+    "title": { "en": "Europe Region Forums", "ml": "യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ" },
     "shownOn": "region-europe",
     "termId": "2024-26",
     "entries": [
@@ -912,14 +916,14 @@
       },
       {
         "roleId": "forum-women-europe-2024-26-2",
-        "position": { "en": "Women’s Forum Secretary" },
+        "position": { "en": "Women’s Forum Secretary", "ml": "വനിതാ ഫോറം സെക്രട്ടറി" },
         "place": null
       }
     ]
   },
   {
     "id": "region-india-2024-26-india-region",
-    "title": { "en": "India Region" },
+    "title": { "en": "India Region", "ml": "ഇന്ത്യ മേഖല" },
     "shownOn": "region-india",
     "termId": "2024-26",
     "entries": [
@@ -991,12 +995,12 @@
       },
       {
         "roleId": "region-middle-east-2024-26-3",
-        "position": { "en": "Vice Chairmen" },
+        "position": { "en": "Vice Chairmen", "ml": "വൈസ് ചെയർമാൻമാർ" },
         "place": null
       },
       {
         "roleId": "region-middle-east-2024-26-4",
-        "position": { "en": "Vice Chairmen" },
+        "position": { "en": "Vice Chairmen", "ml": "വൈസ് ചെയർമാൻമാർ" },
         "place": null
       },
       {
@@ -1026,12 +1030,12 @@
       },
       {
         "roleId": "region-middle-east-2024-26-10",
-        "position": { "en": "Joint Secretaries" },
+        "position": { "en": "Joint Secretaries", "ml": "ജോയിന്റ് സെക്രട്ടറിമാർ" },
         "place": null
       },
       {
         "roleId": "region-middle-east-2024-26-11",
-        "position": { "en": "Joint Secretaries" },
+        "position": { "en": "Joint Secretaries", "ml": "ജോയിന്റ് സെക്രട്ടറിമാർ" },
         "place": null
       },
       {
@@ -1041,7 +1045,7 @@
       },
       {
         "roleId": "region-middle-east-2024-26-13",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       },
       { "roleId": "region-middle-east-2024-26-14", "position": { "en": "NEC" }, "place": null }
@@ -1049,7 +1053,7 @@
   },
   {
     "id": "region-middle-east-2024-26-middle-east-women-s-forum",
-    "title": { "en": "Middle East Women’s Forum" },
+    "title": { "en": "Middle East Women’s Forum", "ml": "മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം" },
     "shownOn": "region-middle-east",
     "termId": "2024-26",
     "entries": [
@@ -1093,14 +1097,14 @@
       },
       {
         "roleId": "province-north-texas-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-north-texas-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-north-texas",
     "termId": "2024-26",
     "entries": [
@@ -1136,7 +1140,7 @@
       },
       {
         "roleId": "province-north-texas-2024-26-7",
-        "position": { "en": "Vice President Admin" },
+        "position": { "en": "Vice President Admin", "ml": "വൈസ് പ്രസിഡന്റ് അഡ്മിൻ" },
         "place": null
       }
     ]
@@ -1162,12 +1166,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-dallas-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-dallas-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-dallas-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-dallas",
     "termId": "2024-26",
     "entries": [
@@ -1214,12 +1222,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-florida-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-florida-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-florida-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-florida",
     "termId": "2024-26",
     "entries": [
@@ -1255,17 +1267,17 @@
       },
       {
         "roleId": "province-florida-2024-26-7",
-        "position": { "en": "Vice President Org." },
+        "position": { "en": "Vice President Org.", "ml": "വൈസ് പ്രസിഡന്റ് ഓർഗ്." },
         "place": null
       },
       {
         "roleId": "province-florida-2024-26-8",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "province-florida-2024-26-9",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       }
     ]
@@ -1293,14 +1305,14 @@
       },
       {
         "roleId": "province-new-york-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-new-york-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-new-york",
     "termId": "2024-26",
     "entries": [
@@ -1331,27 +1343,36 @@
       },
       {
         "roleId": "province-new-york-2024-26-6",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "province-new-york-2024-26-7",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       },
       {
         "roleId": "province-new-york-2024-26-8",
-        "position": { "en": "Cultural Prog. Coordinator" },
+        "position": {
+          "en": "Cultural Prog. Coordinator",
+          "ml": "സാംസ്കാരിക പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ"
+        },
         "place": null
       },
       {
         "roleId": "province-new-york-2024-26-9",
-        "position": { "en": "Treasurer (from Jan 2024 until Jan 2025, per Malayalam report)" },
+        "position": {
+          "en": "Treasurer (from Jan 2024 until Jan 2025, per Malayalam report)",
+          "ml": "ട്രഷറർ (2024 ജനുവരി മുതൽ 2025 ജനുവരി വരെ, മലയാളം റിപ്പോർട്ട് പ്രകാരം)"
+        },
         "place": null
       },
       {
         "roleId": "province-new-york-2024-26-10",
-        "position": { "en": "Secretary (from March 2025, per Malayalam report)" },
+        "position": {
+          "en": "Secretary (from March 2025, per Malayalam report)",
+          "ml": "സെക്രട്ടറി (2025 മാർച്ച് മുതൽ, മലയാളം റിപ്പോർട്ട് പ്രകാരം)"
+        },
         "place": null
       }
     ]
@@ -1377,12 +1398,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-houston-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-houston-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-houston-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-houston",
     "termId": "2024-26",
     "entries": [
@@ -1408,22 +1433,22 @@
       },
       {
         "roleId": "province-houston-2024-26-5",
-        "position": { "en": "Vice President Admin" },
+        "position": { "en": "Vice President Admin", "ml": "വൈസ് പ്രസിഡന്റ് അഡ്മിൻ" },
         "place": null
       },
       {
         "roleId": "province-houston-2024-26-6",
-        "position": { "en": "Vice President Org" },
+        "position": { "en": "Vice President Org", "ml": "വൈസ് പ്രസിഡന്റ് ഓർഗ്." },
         "place": null
       },
       {
         "roleId": "province-houston-2024-26-7",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "province-houston-2024-26-8",
-        "position": { "en": "Cultural Forum Coordinator" },
+        "position": { "en": "Cultural Forum Coordinator", "ml": "സാംസ്കാരിക ഫോറം കോ-ഓർഡിനേറ്റർ" },
         "place": null
       }
     ]
@@ -1451,20 +1476,20 @@
       },
       {
         "roleId": "province-philadelphia-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-philadelphia-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-philadelphia",
     "termId": "2024-26",
     "entries": [
       {
         "roleId": "province-philadelphia-2024-26-1",
-        "position": { "en": "Chair Person" },
+        "position": { "en": "Chair Person", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       },
       {
@@ -1484,7 +1509,7 @@
       },
       {
         "roleId": "province-philadelphia-2024-26-5",
-        "position": { "en": "Vice Chair Person" },
+        "position": { "en": "Vice Chair Person", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
         "place": null
       },
       {
@@ -1504,22 +1529,25 @@
       },
       {
         "roleId": "province-philadelphia-2024-26-9",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "province-philadelphia-2024-26-10",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       },
       {
         "roleId": "province-philadelphia-2024-26-11",
-        "position": { "en": "Cultural Program Coordinator" },
+        "position": {
+          "en": "Cultural Program Coordinator",
+          "ml": "സാംസ്കാരിക പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ"
+        },
         "place": null
       },
       {
         "roleId": "province-philadelphia-2024-26-12",
-        "position": { "en": "Program Coordinator" },
+        "position": { "en": "Program Coordinator", "ml": "പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ" },
         "place": null
       }
     ]
@@ -1547,20 +1575,20 @@
       },
       {
         "roleId": "province-california-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-california-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-california",
     "termId": "2024-26",
     "entries": [
       {
         "roleId": "province-california-2024-26-1",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       },
       {
@@ -1603,14 +1631,14 @@
       },
       {
         "roleId": "province-south-jersey-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-south-jersey-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-south-jersey",
     "termId": "2024-26",
     "entries": [
@@ -1659,14 +1687,14 @@
       },
       {
         "roleId": "province-north-jersey-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-north-jersey-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-north-jersey",
     "termId": "2024-26",
     "entries": [
@@ -1715,14 +1743,14 @@
       },
       {
         "roleId": "province-sunnyvale-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-sunnyvale-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-sunnyvale",
     "termId": "2024-26",
     "entries": [
@@ -1758,7 +1786,7 @@
       },
       {
         "roleId": "province-sunnyvale-2024-26-7",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       }
     ]
@@ -1784,12 +1812,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-alberta-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-alberta-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-alberta-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-alberta",
     "termId": "2024-26",
     "entries": [
@@ -1836,12 +1868,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-ontario-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-ontario-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-ontario-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-ontario",
     "termId": "2024-26",
     "entries": [
@@ -1888,12 +1924,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-german-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-german-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-german-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-german",
     "termId": "2024-26",
     "entries": [
@@ -1929,7 +1969,7 @@
       },
       {
         "roleId": "province-german-2024-26-7",
-        "position": { "en": "Vice Chair Person" },
+        "position": { "en": "Vice Chair Person", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
         "place": null
       },
       {
@@ -1949,12 +1989,12 @@
       },
       {
         "roleId": "province-german-2024-26-11",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "province-german-2024-26-12",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       }
     ]
@@ -1982,14 +2022,14 @@
       },
       {
         "roleId": "province-frankfurt-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-frankfurt-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-frankfurt",
     "termId": "2024-26",
     "entries": [
@@ -2015,47 +2055,47 @@
       },
       {
         "roleId": "province-frankfurt-2024-26-5",
-        "position": { "en": "Vice-Chairman" },
+        "position": { "en": "Vice-Chairman", "ml": "വൈസ് ചെയർമാൻ" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-6",
-        "position": { "en": "Vice-President" },
+        "position": { "en": "Vice-President", "ml": "വൈസ് പ്രസിഡന്റ്" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-7",
-        "position": { "en": "Joint-Secretary" },
+        "position": { "en": "Joint-Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-8",
-        "position": { "en": "Exec. Member" },
+        "position": { "en": "Exec. Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-9",
-        "position": { "en": "Exec. Member" },
+        "position": { "en": "Exec. Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-10",
-        "position": { "en": "Exec. Member" },
+        "position": { "en": "Exec. Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-11",
-        "position": { "en": "Exec. Member" },
+        "position": { "en": "Exec. Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-12",
-        "position": { "en": "Exec. Member" },
+        "position": { "en": "Exec. Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       },
       {
         "roleId": "province-frankfurt-2024-26-13",
-        "position": { "en": "Exec. Member" },
+        "position": { "en": "Exec. Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       }
     ]
@@ -2083,14 +2123,14 @@
       },
       {
         "roleId": "province-baden-wurttemberg-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-baden-wurttemberg-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-baden-wurttemberg",
     "termId": "2024-26",
     "entries": [
@@ -2121,7 +2161,7 @@
       },
       {
         "roleId": "province-baden-wurttemberg-2024-26-6",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
@@ -2162,12 +2202,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-uk-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-uk-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-uk-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-uk",
     "termId": "2024-26",
     "entries": [
@@ -2191,7 +2235,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-uk-2024-26-5", "position": { "en": "Joint Secretary" }, "place": null }
+      {
+        "roleId": "province-uk-2024-26-5",
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
+        "place": null
+      }
     ]
   },
   {
@@ -2217,14 +2265,14 @@
       },
       {
         "roleId": "province-uk-north-west-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-uk-north-west-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-uk-north-west",
     "termId": "2024-26",
     "entries": [
@@ -2250,7 +2298,7 @@
       },
       {
         "roleId": "province-uk-north-west-2024-26-5",
-        "position": { "en": "Vice Chair Person" },
+        "position": { "en": "Vice Chair Person", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
         "place": null
       },
       {
@@ -2260,12 +2308,12 @@
       },
       {
         "roleId": "province-uk-north-west-2024-26-7",
-        "position": { "en": "Executive Member" },
+        "position": { "en": "Executive Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       },
       {
         "roleId": "province-uk-north-west-2024-26-8",
-        "position": { "en": "Executive Member" },
+        "position": { "en": "Executive Member", "ml": "എക്സിക്യൂട്ടീവ് അംഗം" },
         "place": null
       }
     ]
@@ -2291,12 +2339,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-belfast-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-belfast-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-belfast-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-belfast",
     "termId": "2024-26",
     "entries": [
@@ -2327,27 +2379,27 @@
       },
       {
         "roleId": "province-belfast-2024-26-6",
-        "position": { "en": "Executive Committee Member" },
+        "position": { "en": "Executive Committee Member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "province-belfast-2024-26-7",
-        "position": { "en": "Executive Committee Member" },
+        "position": { "en": "Executive Committee Member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "province-belfast-2024-26-8",
-        "position": { "en": "Executive Committee Member" },
+        "position": { "en": "Executive Committee Member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "province-belfast-2024-26-9",
-        "position": { "en": "Executive Committee Member" },
+        "position": { "en": "Executive Committee Member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       },
       {
         "roleId": "province-belfast-2024-26-10",
-        "position": { "en": "Executive Committee Member" },
+        "position": { "en": "Executive Committee Member", "ml": "എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം" },
         "place": null
       }
     ]
@@ -2373,12 +2425,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-ireland-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-ireland-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-ireland-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-ireland",
     "termId": "2024-26",
     "entries": [
@@ -2432,12 +2488,12 @@
       },
       {
         "roleId": "province-cork-ireland-2026-28-5",
-        "position": { "en": "Women’s Forum Representative" },
+        "position": { "en": "Women’s Forum Representative", "ml": "വനിതാ ഫോറം പ്രതിനിധി" },
         "place": null
       },
       {
         "roleId": "province-cork-ireland-2026-28-6",
-        "position": { "en": "Youth Wing Coordinator" },
+        "position": { "en": "Youth Wing Coordinator", "ml": "യുവജന വിഭാഗം കോ-ഓർഡിനേറ്റർ" },
         "place": null
       }
     ]
@@ -2463,7 +2519,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-sussex-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-sussex-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
@@ -2516,12 +2576,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-dubai-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-dubai-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-dubai-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-dubai",
     "termId": "2024-26",
     "entries": [
@@ -2568,12 +2632,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-sharjah-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-sharjah-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-sharjah-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-sharjah",
     "termId": "2024-26",
     "entries": [
@@ -2630,12 +2698,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-ajman-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-ajman-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-ajman-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-ajman",
     "termId": "2024-26",
     "entries": [
@@ -2684,14 +2756,14 @@
       },
       {
         "roleId": "province-umm-al-quwain-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-umm-al-quwain-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-umm-al-quwain",
     "termId": "2024-26",
     "entries": [
@@ -2740,14 +2812,14 @@
       },
       {
         "roleId": "province-fujairah-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-fujairah-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-fujairah",
     "termId": "2024-26",
     "entries": [
@@ -2796,14 +2868,14 @@
       },
       {
         "roleId": "province-ras-al-khaimah-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-ras-al-khaimah-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-ras-al-khaimah",
     "termId": "2024-26",
     "entries": [
@@ -2850,7 +2922,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-al-ain-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-al-ain-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
@@ -2874,12 +2950,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-bahrain-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-bahrain-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-bahrain-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-bahrain",
     "termId": "2024-26",
     "entries": [
@@ -2910,7 +2990,7 @@
       },
       {
         "roleId": "province-bahrain-2024-26-6",
-        "position": { "en": "WMC - Vice Chairman" },
+        "position": { "en": "WMC - Vice Chairman", "ml": "WMC - വൈസ് ചെയർമാൻ" },
         "place": null
       },
       {
@@ -2938,10 +3018,26 @@
         "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
         "place": null
       },
-      { "roleId": "province-bahrain-2024-26-12", "position": { "en": "EC Member" }, "place": null },
-      { "roleId": "province-bahrain-2024-26-13", "position": { "en": "EC Member" }, "place": null },
-      { "roleId": "province-bahrain-2024-26-14", "position": { "en": "EC Member" }, "place": null },
-      { "roleId": "province-bahrain-2024-26-15", "position": { "en": "EC Member" }, "place": null }
+      {
+        "roleId": "province-bahrain-2024-26-12",
+        "position": { "en": "EC Member", "ml": "EC അംഗം" },
+        "place": null
+      },
+      {
+        "roleId": "province-bahrain-2024-26-13",
+        "position": { "en": "EC Member", "ml": "EC അംഗം" },
+        "place": null
+      },
+      {
+        "roleId": "province-bahrain-2024-26-14",
+        "position": { "en": "EC Member", "ml": "EC അംഗം" },
+        "place": null
+      },
+      {
+        "roleId": "province-bahrain-2024-26-15",
+        "position": { "en": "EC Member", "ml": "EC അംഗം" },
+        "place": null
+      }
     ]
   },
   {
@@ -2965,12 +3061,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-riyadh-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-riyadh-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-riyadh-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-riyadh",
     "termId": "2024-26",
     "entries": [
@@ -2994,7 +3094,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-riyadh-2024-26-5", "position": { "en": "Patron" }, "place": null }
+      {
+        "roleId": "province-riyadh-2024-26-5",
+        "position": { "en": "Patron", "ml": "രക്ഷാധികാരി" },
+        "place": null
+      }
     ]
   },
   {
@@ -3018,12 +3122,16 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-jeddah-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-jeddah-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
     "id": "province-jeddah-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-jeddah",
     "termId": "2024-26",
     "entries": [
@@ -3049,7 +3157,7 @@
       },
       {
         "roleId": "province-jeddah-2024-26-5",
-        "position": { "en": "Global Goodwill Ambassador" },
+        "position": { "en": "Global Goodwill Ambassador", "ml": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ" },
         "place": null
       },
       {
@@ -3094,7 +3202,7 @@
       },
       {
         "roleId": "province-jeddah-2024-26-14",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       }
     ]
@@ -3120,7 +3228,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-oman-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-oman-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
@@ -3144,7 +3256,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-dammam-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-dammam-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
@@ -3170,14 +3286,14 @@
       },
       {
         "roleId": "province-south-kerala-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-south-kerala-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-south-kerala",
     "termId": "2024-26",
     "entries": [
@@ -3226,14 +3342,14 @@
       },
       {
         "roleId": "province-central-kerala-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-central-kerala-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-central-kerala",
     "termId": "2024-26",
     "entries": [
@@ -3282,14 +3398,14 @@
       },
       {
         "roleId": "province-north-central-kerala-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-north-central-kerala-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-north-central-kerala",
     "termId": "2024-26",
     "entries": [
@@ -3339,14 +3455,14 @@
       },
       {
         "roleId": "province-north-kerala-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
   },
   {
     "id": "province-north-kerala-2024-26",
-    "title": { "en": "Previous term 2024–26" },
+    "title": { "en": "Previous term 2024–26", "ml": "മുൻ കാലാവധി 2024–26" },
     "shownOn": "province-north-kerala",
     "termId": "2024-26",
     "entries": [
@@ -3563,7 +3679,7 @@
       },
       {
         "roleId": "province-pollachi-2026-28-4",
-        "position": { "en": "Chairperson" },
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
       }
     ]
@@ -3589,7 +3705,11 @@
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": null
       },
-      { "roleId": "province-pune-2026-28-4", "position": { "en": "Chairperson" }, "place": null }
+      {
+        "roleId": "province-pune-2026-28-4",
+        "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
+        "place": null
+      }
     ]
   },
   {
@@ -3623,14 +3743,14 @@
       },
       {
         "roleId": "forum-women-2024-26-2",
-        "position": { "en": "Global Secretary" },
+        "position": { "en": "Global Secretary", "ml": "ഗ്ലോബൽ സെക്രട്ടറി" },
         "place": { "en": "Umm Al Quwain, Middle East" }
       }
     ]
   },
   {
     "id": "forum-women-america",
-    "title": { "en": "America Region Women’s Forum" },
+    "title": { "en": "America Region Women’s Forum", "ml": "അമേരിക്ക മേഖലാ വനിതാ ഫോറം" },
     "shownOn": "forum-women",
     "termId": "2024-26",
     "entries": [
@@ -3651,7 +3771,7 @@
       },
       {
         "roleId": "forum-women-america-2024-26-4",
-        "position": { "en": "Joint Secretary" },
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
         "place": null
       },
       {
@@ -3661,24 +3781,24 @@
       },
       {
         "roleId": "forum-women-america-2024-26-6",
-        "position": { "en": "Joint Treasurer" },
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
         "place": null
       },
       {
         "roleId": "forum-women-america-2024-26-7",
-        "position": { "en": "Board Members" },
+        "position": { "en": "Board Members", "ml": "ബോർഡ് അംഗങ്ങൾ" },
         "place": null
       },
       {
         "roleId": "forum-women-america-2024-26-8",
-        "position": { "en": "Board Members" },
+        "position": { "en": "Board Members", "ml": "ബോർഡ് അംഗങ്ങൾ" },
         "place": null
       }
     ]
   },
   {
     "id": "forum-women-middle-east",
-    "title": { "en": "Middle East Women’s Forum" },
+    "title": { "en": "Middle East Women’s Forum", "ml": "മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം" },
     "shownOn": "forum-women",
     "termId": "2024-26",
     "entries": [
@@ -3701,7 +3821,7 @@
   },
   {
     "id": "forum-women-europe",
-    "title": { "en": "Europe Region Women’s Forum" },
+    "title": { "en": "Europe Region Women’s Forum", "ml": "യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം" },
     "shownOn": "forum-women",
     "termId": "2024-26",
     "entries": [
@@ -3719,13 +3839,13 @@
   },
   {
     "id": "forum-women-india",
-    "title": { "en": "India Region Women’s Forum" },
+    "title": { "en": "India Region Women’s Forum", "ml": "ഇന്ത്യ മേഖലാ വനിതാ ഫോറം" },
     "shownOn": "forum-women",
     "termId": "2026-28",
     "entries": [
       {
         "roleId": "forum-women-india-2026-28-1",
-        "position": { "en": "President (2026–28)" },
+        "position": { "en": "President (2026–28)", "ml": "പ്രസിഡന്റ് (2026–28)" },
         "place": { "en": "India", "ml": "ഇന്ത്യ" }
       }
     ]
@@ -3738,19 +3858,19 @@
     "entries": [
       {
         "roleId": "forum-youth-2026-28-1",
-        "position": { "en": "Global Youth Forum President" },
+        "position": { "en": "Global Youth Forum President", "ml": "ഗ്ലോബൽ യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
         "place": { "en": "Sharjah, Middle East" }
       },
       {
         "roleId": "forum-youth-2026-28-2",
-        "position": { "en": "Global Youth Forum Secretary" },
+        "position": { "en": "Global Youth Forum Secretary", "ml": "ഗ്ലോബൽ യൂത്ത് ഫോറം സെക്രട്ടറി" },
         "place": { "en": "Umm Al Quwain, Middle East" }
       }
     ]
   },
   {
     "id": "forum-youth-middle-east",
-    "title": { "en": "Middle East Youth Forum" },
+    "title": { "en": "Middle East Youth Forum", "ml": "മിഡിൽ ഈസ്റ്റ് യൂത്ത് ഫോറം" },
     "shownOn": "forum-youth",
     "termId": null,
     "entries": [
@@ -3768,7 +3888,7 @@
   },
   {
     "id": "forum-youth-europe",
-    "title": { "en": "Europe Region Youth Forum" },
+    "title": { "en": "Europe Region Youth Forum", "ml": "യൂറോപ്പ് മേഖലാ യൂത്ത് ഫോറം" },
     "shownOn": "forum-youth",
     "termId": "2024-26",
     "entries": [
@@ -3781,13 +3901,13 @@
   },
   {
     "id": "forum-youth-india",
-    "title": { "en": "India Region Youth Forum" },
+    "title": { "en": "India Region Youth Forum", "ml": "ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം" },
     "shownOn": "forum-youth",
     "termId": "2026-28",
     "entries": [
       {
         "roleId": "forum-youth-india-2026-28-1",
-        "position": { "en": "President (2026–28)" },
+        "position": { "en": "President (2026–28)", "ml": "പ്രസിഡന്റ് (2026–28)" },
         "place": { "en": "India", "ml": "ഇന്ത്യ" }
       }
     ]
@@ -3875,14 +3995,17 @@
     "entries": [
       {
         "roleId": "forum-business-2024-26-1",
-        "position": { "en": "International Business Forum President" },
+        "position": {
+          "en": "International Business Forum President",
+          "ml": "അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ്"
+        },
         "place": { "en": "Dubai Province, Middle East" }
       }
     ]
   },
   {
     "id": "forum-tourism-current",
-    "title": { "en": "Current" },
+    "title": { "en": "Current", "ml": "നിലവിലുള്ളത്" },
     "shownOn": "forum-tourism",
     "termId": null,
     "entries": [

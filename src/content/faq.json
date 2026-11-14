@@ -4,16 +4,24 @@
     "title": { "en": "About WMC", "ml": "WMC-യെക്കുറിച്ച്" },
     "items": [
       {
-        "question": { "en": "What is the World Malayalee Council?" },
-        "answer": {
-          "en": "A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress."
+        "question": {
+          "en": "What is the World Malayalee Council?",
+          "ml": "എന്താണ് വേൾഡ് മലയാളി കൗൺസിൽ?"
         },
-        "source": { "en": "By-Laws, Article III" }
+        "answer": {
+          "en": "A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress.",
+          "ml": "സാംസ്കാരിക, സാമൂഹിക, വിദ്യാഭ്യാസ, സാമ്പത്തിക പുരോഗതിക്കായി മലയാളികളെ ഒന്നിപ്പിക്കുന്ന, മതേതരവും രാഷ്ട്രീയേതരവുമായ ഒരു ആഗോള സംഘടന."
+        },
+        "source": { "en": "By-Laws, Article III", "ml": "ബൈലോ, ആർട്ടിക്കിൾ III" }
       },
       {
-        "question": { "en": "When and where was WMC founded?" },
+        "question": {
+          "en": "When and where was WMC founded?",
+          "ml": "WMC എപ്പോൾ, എവിടെയാണ് സ്ഥാപിതമായത്?"
+        },
         "answer": {
-          "en": "On 3 July 1995, on the final day of the first World Malayalee Convention in New Jersey, United States."
+          "en": "On 3 July 1995, on the final day of the first World Malayalee Convention in New Jersey, United States.",
+          "ml": "1995 ജൂലൈ 3-ന്, അമേരിക്കയിലെ ന്യൂജഴ്‌സിയിൽ നടന്ന ആദ്യ വേൾഡ് മലയാളി കൺവെൻഷന്റെ അവസാന ദിവസം."
         },
         "source": {
           "en": "By-Laws, Articles XVII and XXIII",
@@ -21,124 +29,168 @@
         }
       },
       {
-        "question": { "en": "Is WMC political or religious?" },
+        "question": { "en": "Is WMC political or religious?", "ml": "WMC രാഷ്ട്രീയമോ മതപരമോ ആണോ?" },
         "answer": {
-          "en": "No. The Council is non-sectarian and non-political, and does not support any party or religion."
+          "en": "No. The Council is non-sectarian and non-political, and does not support any party or religion.",
+          "ml": "അല്ല. കൗൺസിൽ മതേതരവും രാഷ്ട്രീയേതരവുമാണ്; ഒരു പാർട്ടിയെയോ മതത്തെയോ പിന്തുണയ്ക്കുന്നില്ല."
         },
-        "source": { "en": "By-Laws, Article III" }
+        "source": { "en": "By-Laws, Article III", "ml": "ബൈലോ, ആർട്ടിക്കിൾ III" }
       }
     ]
   },
   {
     "slug": "membership",
-    "title": { "en": "Membership" },
+    "title": { "en": "Membership", "ml": "അംഗത്വം" },
     "items": [
       {
-        "question": { "en": "Who can become a member?" },
+        "question": { "en": "Who can become a member?", "ml": "ആർക്കൊക്കെ അംഗമാകാം?" },
         "answer": {
-          "en": "Malayalees and people with a connection to Kerala who accept the Council’s aims. The five eligibility categories are listed on the membership page."
+          "en": "Malayalees and people with a connection to Kerala who accept the Council’s aims. The five eligibility categories are listed on the membership page.",
+          "ml": "കൗൺസിലിന്റെ ലക്ഷ്യങ്ങൾ അംഗീകരിക്കുന്ന മലയാളികൾക്കും കേരളവുമായി ബന്ധമുള്ളവർക്കും. അഞ്ച് യോഗ്യതാ വിഭാഗങ്ങൾ അംഗത്വ പേജിൽ നൽകിയിട്ടുണ്ട്."
         },
-        "source": { "en": "By-Laws, Article IV §III" }
+        "source": { "en": "By-Laws, Article IV §III", "ml": "ബൈലോ, ആർട്ടിക്കിൾ IV §III" }
       },
       {
-        "question": { "en": "How do I join?" },
+        "question": { "en": "How do I join?", "ml": "എങ്ങനെ ചേരാം?" },
         "answer": {
-          "en": "Membership is held through a province. Register your interest and your province will contact you to confirm membership and the biennial dues."
+          "en": "Membership is held through a province. Register your interest and your province will contact you to confirm membership and the biennial dues.",
+          "ml": "അംഗത്വം ഒരു പ്രവിശ്യയിലൂടെയാണ്. നിങ്ങളുടെ താൽപ്പര്യം രജിസ്റ്റർ ചെയ്യുക; അംഗത്വവും ദ്വൈവാർഷിക വരിസംഖ്യയും സ്ഥിരീകരിക്കാൻ നിങ്ങളുടെ പ്രവിശ്യ ബന്ധപ്പെടും."
         },
-        "source": { "en": "By-Laws, Article IV §II" }
+        "source": { "en": "By-Laws, Article IV §II", "ml": "ബൈലോ, ആർട്ടിക്കിൾ IV §II" }
       },
       {
-        "question": { "en": "Can I pay dues or donate on this website?" },
+        "question": {
+          "en": "Can I pay dues or donate on this website?",
+          "ml": "ഈ വെബ്സൈറ്റിൽ വരിസംഖ്യ അടയ്ക്കാനോ സംഭാവന നൽകാനോ കഴിയുമോ?"
+        },
         "answer": {
-          "en": "No. No payment is taken on this website. Your province or the project team will explain how to pay through official channels."
+          "en": "No. No payment is taken on this website. Your province or the project team will explain how to pay through official channels.",
+          "ml": "ഇല്ല. ഈ വെബ്സൈറ്റിൽ പണമടവ് ഇല്ല. ഔദ്യോഗിക മാർഗ്ഗങ്ങളിലൂടെ പണമടയ്ക്കുന്ന വിധം നിങ്ങളുടെ പ്രവിശ്യയോ പദ്ധതി സംഘമോ വിശദീകരിക്കും."
         }
       },
       {
-        "question": { "en": "Can I vote in WMC elections?" },
-        "answer": {
-          "en": "Every listed, dues-paying member has one vote at each General Council, in person. There is no proxy vote."
+        "question": {
+          "en": "Can I vote in WMC elections?",
+          "ml": "WMC തിരഞ്ഞെടുപ്പുകളിൽ എനിക്ക് വോട്ട് ചെയ്യാമോ?"
         },
-        "source": { "en": "By-Laws, Article IV §VI" }
+        "answer": {
+          "en": "Every listed, dues-paying member has one vote at each General Council, in person. There is no proxy vote.",
+          "ml": "പട്ടികയിലുള്ള, വരിസംഖ്യ അടച്ച ഓരോ അംഗത്തിനും ഓരോ ജനറൽ കൗൺസിലിലും നേരിട്ട് ഒരു വോട്ട്. പ്രോക്സി വോട്ട് ഇല്ല."
+        },
+        "source": { "en": "By-Laws, Article IV §VI", "ml": "ബൈലോ, ആർട്ടിക്കിൾ IV §VI" }
       }
     ]
   },
   {
     "slug": "provinces-and-regions",
-    "title": { "en": "Provinces and regions" },
+    "title": { "en": "Provinces and regions", "ml": "പ്രവിശ്യകളും മേഖലകളും" },
     "items": [
       {
-        "question": { "en": "There is no province near me. What can I do?" },
-        "answer": {
-          "en": "You can start a province with at least 15 eligible members, or become a WMC Ambassador where no province exists yet."
+        "question": {
+          "en": "There is no province near me. What can I do?",
+          "ml": "എന്റെ അടുത്ത് പ്രവിശ്യയില്ല. ഞാൻ എന്ത് ചെയ്യണം?"
         },
-        "source": { "en": "By-Laws, Article XI" }
+        "answer": {
+          "en": "You can start a province with at least 15 eligible members, or become a WMC Ambassador where no province exists yet.",
+          "ml": "കുറഞ്ഞത് 15 യോഗ്യരായ അംഗങ്ങളുമായി ഒരു പ്രവിശ്യ തുടങ്ങാം, അല്ലെങ്കിൽ ഇതുവരെ പ്രവിശ്യയില്ലാത്തിടത്ത് WMC അംബാസഡറാകാം."
+        },
+        "source": { "en": "By-Laws, Article XI", "ml": "ബൈലോ, ആർട്ടിക്കിൾ XI" }
       },
       {
-        "question": { "en": "How is the Council organised?" },
-        "answer": {
-          "en": "In three tiers: the Global Council, six Regional Councils, and Provinces with their Units."
+        "question": {
+          "en": "How is the Council organised?",
+          "ml": "കൗൺസിൽ എങ്ങനെയാണ് സംഘടിപ്പിച്ചിരിക്കുന്നത്?"
         },
-        "source": { "en": "By-Laws, Article X" }
+        "answer": {
+          "en": "In three tiers: the Global Council, six Regional Councils, and Provinces with their Units.",
+          "ml": "മൂന്ന് തട്ടുകളായി: ഗ്ലോബൽ കൗൺസിൽ, ആറ് മേഖലാ കൗൺസിലുകൾ, യൂണിറ്റുകളോടു കൂടിയ പ്രവിശ്യകൾ."
+        },
+        "source": { "en": "By-Laws, Article X", "ml": "ബൈലോ, ആർട്ടിക്കിൾ X" }
       }
     ]
   },
   {
     "slug": "events-and-conferences",
-    "title": { "en": "Events and conferences" },
+    "title": { "en": "Events and conferences", "ml": "പരിപാടികളും സമ്മേളനങ്ങളും" },
     "items": [
       {
-        "question": { "en": "How often is the Global Conference held?" },
-        "answer": {
-          "en": "Every two years, in even years. The 15th Biennial Global Conference was held in Dallas in 2026."
+        "question": {
+          "en": "How often is the Global Conference held?",
+          "ml": "ആഗോള സമ്മേളനം എത്ര ഇടവിട്ടാണ് നടക്കുന്നത്?"
         },
-        "source": { "en": "By-Laws, Article XIII §I" }
+        "answer": {
+          "en": "Every two years, in even years. The 15th Biennial Global Conference was held in Dallas in 2026.",
+          "ml": "രണ്ട് വർഷത്തിലൊരിക്കൽ, ഇരട്ട വർഷങ്ങളിൽ. 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം 2026-ൽ ഡാളസിൽ നടന്നു."
+        },
+        "source": { "en": "By-Laws, Article XIII §I", "ml": "ബൈലോ, ആർട്ടിക്കിൾ XIII §I" }
       },
       {
-        "question": { "en": "How do I register for an event?" },
+        "question": {
+          "en": "How do I register for an event?",
+          "ml": "ഒരു പരിപാടിക്ക് എങ്ങനെ രജിസ്റ്റർ ചെയ്യാം?"
+        },
         "answer": {
-          "en": "Open the event page and use “Register interest”. The host confirms your place by email."
+          "en": "Open the event page and use “Register interest”. The host confirms your place by email.",
+          "ml": "പരിപാടിയുടെ പേജ് തുറന്ന് “താൽപ്പര്യം രജിസ്റ്റർ ചെയ്യുക” ഉപയോഗിക്കുക. ആതിഥേയർ ഇമെയിൽ വഴി നിങ്ങളുടെ സ്ഥാനം സ്ഥിരീകരിക്കും."
         }
       }
     ]
   },
   {
     "slug": "projects-and-support",
-    "title": { "en": "Projects and support" },
+    "title": { "en": "Projects and support", "ml": "പദ്ധതികളും പിന്തുണയും" },
     "items": [
       {
-        "question": { "en": "How can I support a project?" },
+        "question": {
+          "en": "How can I support a project?",
+          "ml": "ഒരു പദ്ധതിയെ എങ്ങനെ പിന്തുണയ്ക്കാം?"
+        },
         "answer": {
-          "en": "Choose “Support a project” under Get Involved. The project team will reply with how to help."
+          "en": "Choose “Support a project” under Get Involved. The project team will reply with how to help.",
+          "ml": "“പങ്കാളിയാകുക” എന്നതിനു കീഴിൽ “ഒരു പദ്ധതിയെ പിന്തുണയ്ക്കുക” തിരഞ്ഞെടുക്കുക. എങ്ങനെ സഹായിക്കാമെന്ന് പദ്ധതി സംഘം മറുപടി നൽകും."
         }
       },
       {
-        "question": { "en": "How are project outcomes reported?" },
+        "question": {
+          "en": "How are project outcomes reported?",
+          "ml": "പദ്ധതി ഫലങ്ങൾ എങ്ങനെയാണ് റിപ്പോർട്ട് ചെയ്യുന്നത്?"
+        },
         "answer": {
-          "en": "Pledged, paid and delivered amounts are always shown separately, and only with a dated source."
+          "en": "Pledged, paid and delivered amounts are always shown separately, and only with a dated source.",
+          "ml": "വാഗ്ദാനം ചെയ്തതും നൽകിയതും കൈമാറിയതുമായ തുകകൾ എപ്പോഴും വെവ്വേറെയും തീയതിയുള്ള ഉറവിടത്തോടെ മാത്രവുമാണ് കാണിക്കുന്നത്."
         }
       }
     ]
   },
   {
     "slug": "enquiries-and-this-website",
-    "title": { "en": "Enquiries and this website" },
+    "title": { "en": "Enquiries and this website", "ml": "അന്വേഷണങ്ങളും ഈ വെബ്സൈറ്റും" },
     "items": [
       {
-        "question": { "en": "How long will a reply take?" },
+        "question": { "en": "How long will a reply take?", "ml": "മറുപടിക്ക് എത്ര സമയമെടുക്കും?" },
         "answer": {
-          "en": "Offices aim to reply within 5 working days. If you need to follow up, contact the helpdesk with your reference number."
+          "en": "Offices aim to reply within 5 working days. If you need to follow up, contact the helpdesk with your reference number.",
+          "ml": "5 പ്രവൃത്തി ദിവസത്തിനുള്ളിൽ മറുപടി നൽകാനാണ് ഓഫീസുകളുടെ ലക്ഷ്യം. തുടർന്ന് അന്വേഷിക്കണമെങ്കിൽ നിങ്ങളുടെ റഫറൻസ് നമ്പറുമായി സഹായകേന്ദ്രവുമായി ബന്ധപ്പെടുക."
         }
       },
       {
-        "question": { "en": "I lost my enquiry reference. What now?" },
+        "question": {
+          "en": "I lost my enquiry reference. What now?",
+          "ml": "എന്റെ അന്വേഷണ റഫറൻസ് നഷ്ടപ്പെട്ടു. ഇനി എന്ത് ചെയ്യണം?"
+        },
         "answer": {
-          "en": "It is in your confirmation email. If you can’t find it, send a new enquiry and mention the date you wrote."
+          "en": "It is in your confirmation email. If you can’t find it, send a new enquiry and mention the date you wrote.",
+          "ml": "അത് നിങ്ങളുടെ സ്ഥിരീകരണ ഇമെയിലിലുണ്ട്. കണ്ടെത്താനായില്ലെങ്കിൽ, നിങ്ങൾ എഴുതിയ തീയതി സൂചിപ്പിച്ച് പുതിയ ഒരു അന്വേഷണം അയയ്ക്കുക."
         }
       },
       {
-        "question": { "en": "How do I report an accessibility problem?" },
+        "question": {
+          "en": "How do I report an accessibility problem?",
+          "ml": "ഒരു പ്രാപ്യതാ പ്രശ്നം എങ്ങനെ റിപ്പോർട്ട് ചെയ്യാം?"
+        },
         "answer": {
-          "en": "Send a Technical enquiry describing the page and the problem. We aim to fix barriers quickly."
+          "en": "Send a Technical enquiry describing the page and the problem. We aim to fix barriers quickly.",
+          "ml": "പേജും പ്രശ്നവും വിവരിച്ച് ഒരു സാങ്കേതിക അന്വേഷണം അയയ്ക്കുക. തടസ്സങ്ങൾ വേഗത്തിൽ പരിഹരിക്കാനാണ് ഞങ്ങളുടെ ലക്ഷ്യം."
         }
       }
     ]

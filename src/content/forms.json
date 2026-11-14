@@ -5288,67 +5288,96 @@
   },
   "defaultStateLabel": "State / province / region",
   "enquiryTopics": [
-    { "key": "membership", "label": { "en": "Membership interest" } },
-    { "key": "volunteer", "label": { "en": "Volunteering" } },
-    { "key": "support", "label": { "en": "Project support" } },
-    { "key": "partner", "label": { "en": "Partnership" } },
-    { "key": "province", "label": { "en": "No province near me" } },
-    { "key": "event", "label": { "en": "Event registration or enquiry" } },
-    { "key": "general", "label": { "en": "General enquiry" } }
+    { "key": "membership", "label": { "en": "Membership interest", "ml": "അംഗത്വ താൽപ്പര്യം" } },
+    { "key": "volunteer", "label": { "en": "Volunteering", "ml": "സന്നദ്ധസേവനം" } },
+    { "key": "support", "label": { "en": "Project support", "ml": "പദ്ധതി പിന്തുണ" } },
+    { "key": "partner", "label": { "en": "Partnership", "ml": "പങ്കാളിത്തം" } },
+    {
+      "key": "province",
+      "label": { "en": "No province near me", "ml": "എന്റെ അടുത്ത് പ്രവിശ്യയില്ല" }
+    },
+    {
+      "key": "event",
+      "label": {
+        "en": "Event registration or enquiry",
+        "ml": "പരിപാടി രജിസ്ട്രേഷൻ അല്ലെങ്കിൽ അന്വേഷണം"
+      }
+    },
+    { "key": "general", "label": { "en": "General enquiry", "ml": "പൊതു അന്വേഷണം" } }
   ],
   "contactCategories": [
     {
       "key": "general",
-      "label": { "en": "General" },
-      "office": { "en": "Global Helpdesk" },
-      "hint": { "en": "Questions about the Council, its work or this website’s content." }
+      "label": { "en": "General", "ml": "പൊതുവായത്" },
+      "office": { "en": "Global Helpdesk", "ml": "ഗ്ലോബൽ സഹായകേന്ദ്രം" },
+      "hint": {
+        "en": "Questions about the Council, its work or this website’s content.",
+        "ml": "കൗൺസിൽ, അതിന്റെ പ്രവർത്തനം, ഈ വെബ്സൈറ്റിലെ ഉള്ളടക്കം എന്നിവയെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾ."
+      }
     },
     {
       "key": "membership",
-      "label": { "en": "Membership" },
-      "office": { "en": "your Regional Council secretary" },
+      "label": { "en": "Membership", "ml": "അംഗത്വം" },
+      "office": {
+        "en": "your Regional Council secretary",
+        "ml": "നിങ്ങളുടെ മേഖലാ കൗൺസിൽ സെക്രട്ടറി"
+      },
       "hint": {
-        "en": "To join, the membership route is quicker, it matches you with your province."
+        "en": "To join, the membership route is quicker, it matches you with your province.",
+        "ml": "ചേരാൻ അംഗത്വ മാർഗ്ഗമാണ് വേഗം; അത് നിങ്ങളെ നിങ്ങളുടെ പ്രവിശ്യയുമായി ബന്ധിപ്പിക്കും."
       }
     },
     {
       "key": "media",
-      "label": { "en": "Media" },
-      "office": { "en": "Media and Communications Office" },
-      "hint": { "en": "Press enquiries, interview requests and permission to use WMC material." }
+      "label": { "en": "Media", "ml": "മാധ്യമം" },
+      "office": { "en": "Media and Communications Office", "ml": "മാധ്യമ-ആശയവിനിമയ ഓഫീസ്" },
+      "hint": {
+        "en": "Press enquiries, interview requests and permission to use WMC material.",
+        "ml": "മാധ്യമ അന്വേഷണങ്ങൾ, അഭിമുഖ അഭ്യർത്ഥനകൾ, WMC ഉള്ളടക്കം ഉപയോഗിക്കാനുള്ള അനുമതി."
+      }
     },
     {
       "key": "partner",
-      "label": { "en": "Partnership" },
-      "office": { "en": "Office of the General Secretary" },
-      "hint": { "en": "For governments, institutions, businesses and community organisations." }
+      "label": { "en": "Partnership", "ml": "പങ്കാളിത്തം" },
+      "office": { "en": "Office of the General Secretary", "ml": "ജനറൽ സെക്രട്ടറിയുടെ ഓഫീസ്" },
+      "hint": {
+        "en": "For governments, institutions, businesses and community organisations.",
+        "ml": "സർക്കാരുകൾ, സ്ഥാപനങ്ങൾ, ബിസിനസുകൾ, സാമൂഹിക സംഘടനകൾ എന്നിവർക്ക്."
+      }
     },
     {
       "key": "technical",
-      "label": { "en": "Technical" },
-      "office": { "en": "Website Support" },
-      "hint": { "en": "Problems using this website, forms or accessibility barriers." }
+      "label": { "en": "Technical", "ml": "സാങ്കേതികം" },
+      "office": { "en": "Website Support", "ml": "വെബ്സൈറ്റ് സഹായം" },
+      "hint": {
+        "en": "Problems using this website, forms or accessibility barriers.",
+        "ml": "ഈ വെബ്സൈറ്റോ ഫോമുകളോ ഉപയോഗിക്കുന്നതിലെ പ്രശ്നങ്ങൾ, പ്രാപ്യതാ തടസ്സങ്ങൾ."
+      }
     }
   ],
   "contactRegions": [
     { "en": "America", "ml": "അമേരിക്ക" },
     { "en": "Europe", "ml": "യൂറോപ്പ്" },
     { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
-    { "en": "India, including Kerala Council" },
+    { "en": "India, including Kerala Council", "ml": "ഇന്ത്യ, കേരള കൗൺസിൽ ഉൾപ്പെടെ" },
     { "en": "Far East & Australia", "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ" },
     { "en": "Africa", "ml": "ആഫ്രിക്ക" },
-    { "en": "Not sure" }
+    { "en": "Not sure", "ml": "ഉറപ്പില്ല" }
   ],
   "offices": [
     {
-      "office": { "en": "General enquiries" },
-      "for": { "en": "Information, membership, media, website and general questions" },
+      "office": { "en": "General enquiries", "ml": "പൊതു അന്വേഷണങ്ങൾ" },
+      "for": {
+        "en": "Information, membership, media, website and general questions",
+        "ml": "വിവരങ്ങൾ, അംഗത്വം, മാധ്യമം, വെബ്സൈറ്റ്, പൊതുവായ ചോദ്യങ്ങൾ"
+      },
       "email": "info@worldmalayaleecouncil.org"
     },
     {
-      "office": { "en": "Office bearers and forums" },
+      "office": { "en": "Office bearers and forums", "ml": "ഭാരവാഹികളും ഫോറങ്ങളും" },
       "for": {
-        "en": "Global Chairman, President, General Secretary, Treasurer, office bearers, and the NRK, Women’s, Youth, Health & Medical and Business forums"
+        "en": "Global Chairman, President, General Secretary, Treasurer, office bearers, and the NRK, Women’s, Youth, Health & Medical and Business forums",
+        "ml": "ഗ്ലോബൽ ചെയർമാൻ, പ്രസിഡന്റ്, ജനറൽ സെക്രട്ടറി, ട്രഷറർ, ഭാരവാഹികൾ, NRK, വനിതാ, യൂത്ത്, ആരോഗ്യ-മെഡിക്കൽ, ബിസിനസ് ഫോറങ്ങൾ"
       },
       "email": "wmcglobalnrk@worldmalayaleecouncil.org"
     }
@@ -5397,6 +5426,6 @@
       "en": "Education and Back to School Support",
       "ml": "വിദ്യാഭ്യാസവും സ്കൂൾ തിരിച്ചുവരവ് സഹായവും"
     },
-    { "en": "Any project" }
+    { "en": "Any project", "ml": "ഏതെങ്കിലും പദ്ധതി" }
   ]
 }

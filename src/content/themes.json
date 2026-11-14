@@ -49,7 +49,7 @@
   },
   {
     "slug": "environment",
-    "name": { "en": "Environment" },
+    "name": { "en": "Environment", "ml": "പരിസ്ഥിതി" },
     "description": {
       "en": "Environmental action and sustainable living in Kerala and beyond.",
       "ml": "കേരളത്തിലും പുറത്തും പരിസ്ഥിതി പ്രവർത്തനവും സുസ്ഥിര ജീവിതവും."

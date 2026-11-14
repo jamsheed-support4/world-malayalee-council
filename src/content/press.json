@@ -3,7 +3,7 @@
     {
       "outlet": "Manorama Online",
       "domain": "manoramaonline.com",
-      "language": { "en": "Malayalam" },
+      "language": { "en": "Malayalam", "ml": "മലയാളം" },
       "date": { "en": "26 August 2026" },
       "headline": { "en": "World Malayalee Council: new leadership takes charge" },
       "url": "https://www.manoramaonline.com/global-malayali/us/2026/08/26/world-malayalee-council-new-leadership-takes-charge.html",
@@ -12,7 +12,7 @@
     {
       "outlet": "Deepika",
       "domain": "deepika.com",
-      "language": { "en": "Malayalam" },
+      "language": { "en": "Malayalam", "ml": "മലയാളം" },
       "date": { "en": "August 2026", "ml": "2026 ഓഗസ്റ്റ്" },
       "headline": {
         "en": "World Malayalee Council’s 15th Global Conference off to a spectacular start in Dallas"
@@ -23,7 +23,7 @@
     {
       "outlet": "Society Today",
       "domain": "societytodaynews.com",
-      "language": { "en": "Malayalam" },
+      "language": { "en": "Malayalam", "ml": "മലയാളം" },
       "date": { "en": "September 2026" },
       "headline": { "en": "World Malayalee Council concludes its 15th Global Biennial Conference" },
       "url": "https://societytodaynews.com/world-malayalee-council-concludes-its-15th-global-biennial-conference/",
@@ -32,7 +32,7 @@
     {
       "outlet": "Society Today",
       "domain": "societytodaynews.com",
-      "language": { "en": "English" },
+      "language": { "en": "English", "ml": "ഇംഗ്ലീഷ്" },
       "date": { "en": "September 2026" },
       "headline": { "en": "15th Global Biennial Conference in Dallas" },
       "url": "https://societytodaynews.com/en/15th-global-biennial-conference-in-dallas/",
@@ -42,27 +42,27 @@
   "social": [
     {
       "platform": "Facebook",
-      "label": { "en": "Facebook post" },
+      "label": { "en": "Facebook post", "ml": "Facebook പോസ്റ്റ്" },
       "url": "https://www.facebook.com/share/1APP4rLw8G/"
     },
     {
       "platform": "Facebook",
-      "label": { "en": "Facebook post" },
+      "label": { "en": "Facebook post", "ml": "Facebook പോസ്റ്റ്" },
       "url": "https://www.facebook.com/share/p/1DrPKRjH5q/"
     },
     {
       "platform": "Facebook",
-      "label": { "en": "Facebook post" },
+      "label": { "en": "Facebook post", "ml": "Facebook പോസ്റ്റ്" },
       "url": "https://www.facebook.com/share/p/19J21WSWbM/"
     },
     {
       "platform": "Facebook",
-      "label": { "en": "Facebook video" },
+      "label": { "en": "Facebook video", "ml": "Facebook വീഡിയോ" },
       "url": "https://www.facebook.com/share/v/1Bw6Vo6pur/"
     },
     {
       "platform": "Instagram",
-      "label": { "en": "Instagram reel" },
+      "label": { "en": "Instagram reel", "ml": "Instagram റീൽ" },
       "url": "https://www.instagram.com/reel/DcJMGbGz1uY/"
     }
   ],

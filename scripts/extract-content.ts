@@ -44,6 +44,7 @@ import {
 import { type PhotoSlot, type Sighting, writePhotoCheck } from "./extract/photo-check.ts";
 import { extractRecords } from "./extract/records.ts";
 import { buildMessages, GENERATED_NAMESPACES } from "./extract/messages.ts";
+import { ML_CONTENT_DRAFTS, ML_MESSAGE_DRAFTS } from "./extract/ml-drafts.ts";
 import { extractResources } from "./extract/resources.ts";
 import { extractHome } from "./extract/home.ts";
 import { extractAbout, extractGovernance } from "./extract/pages.ts";
@@ -1097,6 +1098,32 @@ const files: Record<string, unknown> = {
   "about.json": about,
   "governance.json": governance,
 };
+/** Fields with the reference's Malayalam, counted before the drafts below are added. */
+const mlCount = JSON.stringify([organisation, records, resources]).match(/"ml":/g)?.length ?? 0;
+// Draft Malayalam for label-like content the reference shows only in English
+// (scripts/extract/ml-drafts.ts, awaiting native review).
+for (const [file, drafts] of Object.entries(ML_CONTENT_DRAFTS)) {
+  if (!(file in files)) throw new Error(`ML_CONTENT_DRAFTS: unknown file ${file}`);
+  const used = new Set<string>();
+  const visit = (node: unknown): void => {
+    if (Array.isArray(node)) return node.forEach(visit);
+    if (!node || typeof node !== "object") return;
+    const o = node as Record<string, unknown>;
+    if (typeof o.en === "string" && Object.keys(o).every((k) => k === "en" || k === "ml")) {
+      const ml = drafts[o.en];
+      if (ml !== undefined && !o.ml) {
+        o.ml = ml;
+        if (!used.has(o.en)) note("Malayalam draft (awaiting native review)", file, o.en, ml);
+        used.add(o.en);
+      }
+      return;
+    }
+    Object.values(o).forEach(visit);
+  };
+  visit(files[file]);
+  const unused = Object.keys(drafts).filter((en) => !used.has(en));
+  if (unused.length) throw new Error(`ML_CONTENT_DRAFTS ${file}: no field for ${unused.join(" | ")}`);
+}
 for (const [file, data] of Object.entries(files)) {
   const json = await format(JSON.stringify(data), { ...prettierConfig, filepath: file });
   writeFileSync(join(CONTENT, file), json);
@@ -1114,6 +1141,24 @@ for (const locale of ["en", "ml"] as const) {
   // Hand-written namespaces (Metadata, NotFound, …) are kept; generated ones are replaced.
   const kept = Object.fromEntries(Object.entries(current).filter(([ns]) => !generated.has(ns)));
   const tree = messages[locale];
+  if (locale === "ml") {
+    // Draft Malayalam where the reference's Malayalam table repeats the English.
+    for (const [key, ml] of Object.entries(ML_MESSAGE_DRAFTS)) {
+      const path = key.split(".");
+      const parentOf = (t: Record<string, unknown>) =>
+        path.slice(0, -1).reduce<Record<string, unknown> | undefined>(
+          (node, p) => node?.[p] as Record<string, unknown> | undefined,
+          t,
+        );
+      const mlNode = parentOf(tree);
+      const enValue = parentOf(messages.en)?.[path.at(-1)!];
+      if (!mlNode || typeof enValue !== "string")
+        throw new Error(`ML_MESSAGE_DRAFTS: no generated message ${key}`);
+      if (mlNode[path.at(-1)!] !== enValue) continue; // the reference has Malayalam now
+      mlNode[path.at(-1)!] = ml;
+      note("Malayalam draft (awaiting native review)", `message ${key}`, enValue, ml);
+    }
+  }
   for (const ns of Object.keys(tree))
     if (ns in kept) throw new Error(`Generated namespace ${ns} collides with a hand-written one`);
   const ordered = Object.fromEntries(
@@ -1318,7 +1363,6 @@ for (const p of organisation.people) {
 }
 const nearDuplicates = [...byCore.values()].filter((names) => names.length > 1);
 
-const mlCount = JSON.stringify([organisation, records, resources]).match(/"ml":/g)?.length ?? 0;
 const lines = [
   "# Extraction log",
   "",
