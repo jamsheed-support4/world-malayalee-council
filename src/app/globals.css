@@ -167,7 +167,7 @@
   --font-sans: var(--font-source-sans), var(--font-manjari), system-ui, sans-serif;
   --font-serif: var(--font-source-serif), var(--font-manjari), Georgia, serif;
   --font-ml: var(--font-manjari), var(--font-source-sans), sans-serif;
-  --font-wordmark: var(--font-oswald), var(--font-source-sans), sans-serif;
+  --font-wordmark: var(--font-oswald), var(--font-source-sans), var(--font-manjari), sans-serif;
 }
 
 @layer base {
@@ -210,9 +210,9 @@
     text-underline-offset: 0.15em;
   }
 
-  /* Malayalam text always uses Manjari, with no extra letter-spacing. */
+  /* Malayalam text has no extra letter-spacing. The font comes from the design stacks, which
+     fall back to Manjari for Malayalam letters. */
   [lang="ml"] {
-    font-family: var(--font-ml);
     letter-spacing: 0;
   }
 }
@@ -246,13 +246,15 @@
   }
 }
 
-/* Malayalam text uses Manjari with no letter-spacing (reference rule), except text marked English. */
+/* Malayalam text has no letter-spacing (reference rule), except text marked English. Fonts are
+   not overridden: every design stack (Cormorant, Source Sans, Source Serif, Oswald) ends in
+   Manjari, so English text on Malayalam pages keeps the design fonts and Malayalam letters
+   fall through to Manjari. */
 [lang="ml"]
   :is(h1, h2, h3, h4, p, a, span, li, dt, dd, button, label, option, select, input, figcaption):not(
     [lang="en"],
     [lang="en"] *
   ) {
-  font-family: var(--font-ml) !important;
   letter-spacing: 0 !important;
 }
 

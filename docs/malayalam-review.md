@@ -17,6 +17,14 @@ regenerated.
   messages: `src/messages/ml.json`; reference content: `scripts/extract-content.ts`).
   After a correction is applied its Status shows `Applied`.
 
+## Notes for the reviewer
+
+| ID | Where | Note |
+|---|---|---|
+| M-d1882b69 | message ContactPage.nlGlobalOnly | Newsletter page, region dropdown (default choice). On a 320px phone it shows on two lines in a box that wraps, so a longer wording still fits; a shorter one keeps it to one line. |
+| M-4aca67ac | message ContactPage.contactLede | Reworded 16 November 2026: the site has no enquiry tracking, so the text now asks visitors to quote the reference number to the helpdesk. |
+| M-d9ab5c3c | message ContactPage.keepRef | Reworded 16 November 2026 (Contact form confirmation), as above. |
+
 ## Summary
 
 2888 texts: 855 drafts, 2030 from the reference, 3 English only. Reviewed: 0.
@@ -2811,7 +2819,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-2ca06c59 | Draft | message Metadata.unsubscribeTitle | Unsubscribe from the WMC newsletter \| World Malayalee Council | WMC വാർത്താക്കുറിപ്പിൽ നിന്ന് ഒഴിവാകുക \| വേൾഡ് മലയാളി കൗൺസിൽ |  |  |
 | M-5ec76358 | Draft | message Metadata.unsubscribeDescription | Stop receiving the WMC newsletter. | WMC വാർത്താക്കുറിപ്പ് ലഭിക്കുന്നത് നിർത്തുക. |  |  |
 | M-9f14c362 | Draft | message ContactPage.tabsLabel | Contact pages | ബന്ധപ്പെടാനുള്ള പേജുകൾ |  |  |
-| M-4aca67ac | Draft | message ContactPage.contactLede | Write to the office responsible. Every enquiry gets a reference number you can track. | ബന്ധപ്പെട്ട ഓഫീസിലേക്ക് എഴുതുക. ഓരോ അന്വേഷണത്തിനും ട്രാക്ക് ചെയ്യാവുന്ന ഒരു റഫറൻസ് നമ്പർ ലഭിക്കും. |  |  |
+| M-4aca67ac | Draft | message ContactPage.contactLede | Write to the office responsible. Every enquiry gets a reference number. Quote it when you contact the helpdesk. | ബന്ധപ്പെട്ട ഓഫീസിലേക്ക് എഴുതുക. ഓരോ അന്വേഷണത്തിനും ഒരു റഫറൻസ് നമ്പർ ലഭിക്കും. സഹായകേന്ദ്രവുമായി ബന്ധപ്പെടുമ്പോൾ അത് സൂചിപ്പിക്കുക. |  |  |
 | M-eb3c75ed | Draft | message ContactPage.faqLede | Answers about the Council, membership, provinces, events and this website. | കൗൺസിൽ, അംഗത്വം, പ്രവിശ്യകൾ, പരിപാടികൾ, ഈ വെബ്സൈറ്റ് എന്നിവയെക്കുറിച്ചുള്ള ഉത്തരങ്ങൾ. |  |  |
 | M-3d670fb4 | Draft | message ContactPage.newsLede | News from the World Malayalee Council, in your inbox about once a month. | വേൾഡ് മലയാളി കൗൺസിലിന്റെ വാർത്തകൾ, ഏകദേശം മാസത്തിലൊരിക്കൽ നിങ്ങളുടെ ഇൻബോക്സിൽ. |  |  |
 | M-2f98f4be | Draft | message ContactPage.unsubTitle | Unsubscribe | അൺസബ്സ്ക്രൈബ് |  |  |
@@ -2842,7 +2850,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-3044c938 | Draft | message ContactPage.dlCategory | Category | വിഭാഗം |  |  |
 | M-174ad931 | Draft | message ContactPage.dlSentTo | Sent to | അയച്ചത് |  |  |
 | M-f6e58dc4 | Draft | message ContactPage.dlReplyBy | Reply expected by | മറുപടി പ്രതീക്ഷിക്കുന്നത് |  |  |
-| M-d9ab5c3c | Draft | message ContactPage.keepRef | Keep this reference. You can check progress at any time with the reference and the email address you used. | ഈ റഫറൻസ് സൂക്ഷിക്കുക. റഫറൻസും നിങ്ങൾ ഉപയോഗിച്ച ഇമെയിൽ വിലാസവും ഉപയോഗിച്ച് എപ്പോൾ വേണമെങ്കിലും പുരോഗതി പരിശോധിക്കാം. |  |  |
+| M-d9ab5c3c | Draft | message ContactPage.keepRef | Every enquiry gets a reference number. Quote it when you contact the helpdesk. | ഓരോ അന്വേഷണത്തിനും ഒരു റഫറൻസ് നമ്പർ ലഭിക്കും. സഹായകേന്ദ്രവുമായി ബന്ധപ്പെടുമ്പോൾ അത് സൂചിപ്പിക്കുക. |  |  |
 | M-b6a9a71b | Draft | message ContactPage.again | Send another enquiry | മറ്റൊരു അന്വേഷണം അയയ്ക്കുക |  |  |
 | M-3b99e42f | Draft | message ContactPage.officesTitle | Official addresses | ഔദ്യോഗിക വിലാസങ്ങൾ |  |  |
 | M-35704431 | Draft | message ContactPage.officesIntro | Each address belongs to an office, not a person, so it stays the same when office bearers change. | ഓരോ വിലാസവും ഒരു വ്യക്തിയുടേതല്ല, ഒരു ഓഫീസിന്റേതാണ്; അതിനാൽ ഭാരവാഹികൾ മാറുമ്പോഴും അത് മാറില്ല. |  |  |

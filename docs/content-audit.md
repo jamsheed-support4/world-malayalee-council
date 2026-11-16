@@ -8,7 +8,7 @@ the same rules run on src/content and src/messages in `pnpm validate` (part of t
 
 ## Summary
 
-434 pages, 61585 texts checked. <NeedData /> markers: 784 on 434 pages (details in [need-data-report.md](need-data-report.md)).
+434 pages, 61587 texts checked. <NeedData /> markers: 784 on 434 pages (details in [need-data-report.md](need-data-report.md)).
 
 | Check | Result |
 |---|---|

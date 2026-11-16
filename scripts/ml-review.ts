@@ -383,6 +383,28 @@ const lines: string[] = [
   "",
 ];
 
+/** Points the reviewer should know about a text, by message key (kept in the script). */
+const NOTES: Record<string, string> = {
+  "ContactPage.nlGlobalOnly":
+    "Newsletter page, region dropdown (default choice). On a 320px phone it shows on two lines in a box that wraps, so a longer wording still fits; a shorter one keeps it to one line.",
+  "ContactPage.contactLede":
+    "Reworded 16 November 2026: the site has no enquiry tracking, so the text now asks visitors to quote the reference number to the helpdesk.",
+  "ContactPage.keepRef":
+    "Reworded 16 November 2026 (Contact form confirmation), as above.",
+};
+lines.push(
+  "## Notes for the reviewer",
+  "",
+  "| ID | Where | Note |",
+  "|---|---|---|",
+  ...Object.entries(NOTES).map(([key, note]) => {
+    const row = rows.find((r) => r.where === `message ${key}`);
+    if (!row) throw new Error(`ml-review: NOTES key ${key} has no row`);
+    return `| ${row.id} | ${cell(row.where)} | ${cell(note)} |`;
+  }),
+  "",
+);
+
 const kinds = (list: Row[]) =>
   (["Draft", "Reference", "English only"] as const).map(
     (k) => list.filter((r) => r.kind === k).length,
