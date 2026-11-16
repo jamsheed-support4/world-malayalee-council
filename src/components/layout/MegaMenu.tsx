@@ -41,6 +41,10 @@ export function useLinkText(args: MenuArgs) {
   });
 }
 
+/** Pointer must rest this long on a menu item before its panel opens (hover intent), so
+ *  passing over the menu on the way somewhere else doesn't flash panels open. */
+const OPEN_DELAY_MS = 120;
+
 /** Desktop main menu (above 900px). Panels open on hover, click and keyboard (Radix). */
 export function MegaMenu({ args, label }: { args: MenuArgs; label: string }) {
   const t = useTranslations();
@@ -49,7 +53,7 @@ export function MegaMenu({ args, label }: { args: MenuArgs; label: string }) {
   return (
     <NavigationMenu.Root
       aria-label={label}
-      delayDuration={0}
+      delayDuration={OPEN_DELAY_MS}
       className="relative ml-[clamp(20px,2.4vw,40px)] hidden min-w-0 flex-auto justify-center nav:flex navwrap:order-3 navwrap:mt-1.5 navwrap:ml-0 navwrap:w-full navwrap:basis-full navwrap:border-t navwrap:border-rule-soft desktop-row:min-w-max"
     >
       <NavigationMenu.List className="m-0 flex list-none flex-nowrap items-center gap-x-[clamp(16px,1.6vw,30px)] p-0 text-[clamp(14px,1.05vw,16px)] leading-none font-semibold navwrap:justify-center navwrap:gap-x-[clamp(22px,3.4vw,40px)]">
