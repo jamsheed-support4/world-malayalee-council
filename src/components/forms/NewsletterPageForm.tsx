@@ -3,7 +3,7 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useId, useRef, useState } from "react";
-import { useForm } from "react-hook-form";
+import { useForm, useWatch } from "react-hook-form";
 import { Link } from "@/i18n/navigation";
 import { cx } from "@/lib/cx";
 import { NewsletterPageValues, UnsubscribeValues } from "@/lib/forms/newsletter";
@@ -46,6 +46,7 @@ export function NewsletterPageForm({
   const {
     register,
     handleSubmit,
+    control,
     formState: { errors, isSubmitting },
   } = useForm<NewsletterPageValues>({
     defaultValues: { email: "", name: "", language: "en", region: "", consent: false, website: "" },
@@ -53,6 +54,10 @@ export function NewsletterPageForm({
     // The reference shows one message under the form, after Subscribe is pressed.
     reValidateMode: "onSubmit",
   });
+
+  const regionValue = useWatch({ control, name: "region" });
+  const region = regions.find((r) => r.en === regionValue);
+  const regionLabel = region ? pickText(region, locale) : t("nlGlobalOnly");
 
   const onSubmit = handleSubmit(async (v) => {
     setFailed(false);
@@ -129,14 +134,35 @@ export function NewsletterPageForm({
         </label>
         <label className={FIELD_LABEL}>
           <span>{t("nlRegion")}</span>
-          <select className={fieldClass(false, "contact")} {...register("region")}>
-            <option value="">{t("nlGlobalOnly")}</option>
-            {regions.map((r) => (
-              <option key={r.en} value={r.en}>
-                {pickText(r, locale)}
-              </option>
-            ))}
-          </select>
+          {/* The longest choices ("India, including Kerala Council" and its Malayalam) don't
+              fit one line of a native select at 320px. The box shows the choice and may wrap;
+              the real select lies on top of it (transparent text), so tapping still opens the
+              native list, and the label, keyboard and focus ring stay on the select. */}
+          <span className="relative block">
+            <span
+              aria-hidden="true"
+              className={cx(fieldClass(false, "contact"), "block pr-[34px]")}
+            >
+              {regionLabel}
+              <svg
+                viewBox="0 0 12 8"
+                className="absolute top-1/2 right-[13px] h-2 w-3 -translate-y-1/2"
+              >
+                <path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+              </svg>
+            </span>
+            <select
+              className="absolute inset-0 size-full cursor-pointer appearance-none rounded-md bg-transparent text-transparent [&>option]:text-ink-deep"
+              {...register("region")}
+            >
+              <option value="">{t("nlGlobalOnly")}</option>
+              {regions.map((r) => (
+                <option key={r.en} value={r.en}>
+                  {pickText(r, locale)}
+                </option>
+              ))}
+            </select>
+          </span>
         </label>
       </div>
       <Honeypot field={register("website")} label={t("website")} />

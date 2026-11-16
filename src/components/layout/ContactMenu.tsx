@@ -10,7 +10,12 @@ export function ContactMenu() {
   const t = useTranslations();
 
   return (
-    <NavigationMenu.Root delayDuration={0} className="relative hidden tablet:block">
+    // Labelled, or Radix names it "Main" (English on /ml, and a second "Main" landmark).
+    <NavigationMenu.Root
+      aria-label={t(CONTACT_MENU.label)}
+      delayDuration={0}
+      className="relative hidden tablet:block"
+    >
       <NavigationMenu.List className="m-0 flex list-none p-0">
         <NavigationMenu.Item className="relative">
           <NavigationMenu.Trigger className="block cursor-pointer border-0 bg-transparent py-[5px] text-[13px] leading-none font-medium text-mint hover:text-gold-light max-desktop:py-1.5 data-[state=open]:text-gold-light">

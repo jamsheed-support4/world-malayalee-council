@@ -1,10 +1,10 @@
 {
   "categories": [
-    { "slug": "conferences", "name": { "en": "Conferences" } },
+    { "slug": "conferences", "name": { "en": "Conferences", "ml": "സമ്മേളനങ്ങൾ" } },
     { "slug": "growth", "name": { "en": "Institutional growth", "ml": "സ്ഥാപന വളർച്ച" } },
-    { "slug": "projects", "name": { "en": "Projects" } },
-    { "slug": "partnerships", "name": { "en": "Partnerships" } },
-    { "slug": "recognition", "name": { "en": "Recognition" } }
+    { "slug": "projects", "name": { "en": "Projects", "ml": "പദ്ധതികൾ" } },
+    { "slug": "partnerships", "name": { "en": "Partnerships", "ml": "പങ്കാളിത്തങ്ങൾ" } },
+    { "slug": "recognition", "name": { "en": "Recognition", "ml": "അംഗീകാരങ്ങൾ" } }
   ],
   "milestones": [
     {

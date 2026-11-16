@@ -460,6 +460,295 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
+## Malayalam draft (awaiting native review) (284)
+
+| Where | Before | After |
+|---|---|---|
+| faq.json | What is the World Malayalee Council? | എന്താണ് വേൾഡ് മലയാളി കൗൺസിൽ? |
+| faq.json | A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress. | സാംസ്കാരിക, സാമൂഹിക, വിദ്യാഭ്യാസ, സാമ്പത്തിക പുരോഗതിക്കായി മലയാളികളെ ഒന്നിപ്പിക്കുന്ന, മതേതരവും രാഷ്ട്രീയേതരവുമായ ഒരു ആഗോള സംഘടന. |
+| faq.json | By-Laws, Article III | ബൈലോ, ആർട്ടിക്കിൾ III |
+| faq.json | When and where was WMC founded? | WMC എപ്പോൾ, എവിടെയാണ് സ്ഥാപിതമായത്? |
+| faq.json | On 3 July 1995, on the final day of the first World Malayalee Convention in New Jersey, United States. | 1995 ജൂലൈ 3-ന്, അമേരിക്കയിലെ ന്യൂജഴ്‌സിയിൽ നടന്ന ആദ്യ വേൾഡ് മലയാളി കൺവെൻഷന്റെ അവസാന ദിവസം. |
+| faq.json | Is WMC political or religious? | WMC രാഷ്ട്രീയമോ മതപരമോ ആണോ? |
+| faq.json | No. The Council is non-sectarian and non-political, and does not support any party or religion. | അല്ല. കൗൺസിൽ മതേതരവും രാഷ്ട്രീയേതരവുമാണ്; ഒരു പാർട്ടിയെയോ മതത്തെയോ പിന്തുണയ്ക്കുന്നില്ല. |
+| faq.json | Membership | അംഗത്വം |
+| faq.json | Who can become a member? | ആർക്കൊക്കെ അംഗമാകാം? |
+| faq.json | Malayalees and people with a connection to Kerala who accept the Council’s aims. The five eligibility categories are listed on the membership page. | കൗൺസിലിന്റെ ലക്ഷ്യങ്ങൾ അംഗീകരിക്കുന്ന മലയാളികൾക്കും കേരളവുമായി ബന്ധമുള്ളവർക്കും. അഞ്ച് യോഗ്യതാ വിഭാഗങ്ങൾ അംഗത്വ പേജിൽ നൽകിയിട്ടുണ്ട്. |
+| faq.json | By-Laws, Article IV §III | ബൈലോ, ആർട്ടിക്കിൾ IV §III |
+| faq.json | How do I join? | എങ്ങനെ ചേരാം? |
+| faq.json | Membership is held through a province. Register your interest and your province will contact you to confirm membership and the biennial dues. | അംഗത്വം ഒരു പ്രവിശ്യയിലൂടെയാണ്. നിങ്ങളുടെ താൽപ്പര്യം രജിസ്റ്റർ ചെയ്യുക; അംഗത്വവും ദ്വൈവാർഷിക വരിസംഖ്യയും സ്ഥിരീകരിക്കാൻ നിങ്ങളുടെ പ്രവിശ്യ ബന്ധപ്പെടും. |
+| faq.json | By-Laws, Article IV §II | ബൈലോ, ആർട്ടിക്കിൾ IV §II |
+| faq.json | Can I pay dues or donate on this website? | ഈ വെബ്സൈറ്റിൽ വരിസംഖ്യ അടയ്ക്കാനോ സംഭാവന നൽകാനോ കഴിയുമോ? |
+| faq.json | No. No payment is taken on this website. Your province or the project team will explain how to pay through official channels. | ഇല്ല. ഈ വെബ്സൈറ്റിൽ പണമടവ് ഇല്ല. ഔദ്യോഗിക മാർഗ്ഗങ്ങളിലൂടെ പണമടയ്ക്കുന്ന വിധം നിങ്ങളുടെ പ്രവിശ്യയോ പദ്ധതി സംഘമോ വിശദീകരിക്കും. |
+| faq.json | Can I vote in WMC elections? | WMC തിരഞ്ഞെടുപ്പുകളിൽ എനിക്ക് വോട്ട് ചെയ്യാമോ? |
+| faq.json | Every listed, dues-paying member has one vote at each General Council, in person. There is no proxy vote. | പട്ടികയിലുള്ള, വരിസംഖ്യ അടച്ച ഓരോ അംഗത്തിനും ഓരോ ജനറൽ കൗൺസിലിലും നേരിട്ട് ഒരു വോട്ട്. പ്രോക്സി വോട്ട് ഇല്ല. |
+| faq.json | By-Laws, Article IV §VI | ബൈലോ, ആർട്ടിക്കിൾ IV §VI |
+| faq.json | Provinces and regions | പ്രവിശ്യകളും മേഖലകളും |
+| faq.json | There is no province near me. What can I do? | എന്റെ അടുത്ത് പ്രവിശ്യയില്ല. ഞാൻ എന്ത് ചെയ്യണം? |
+| faq.json | You can start a province with at least 15 eligible members, or become a WMC Ambassador where no province exists yet. | കുറഞ്ഞത് 15 യോഗ്യരായ അംഗങ്ങളുമായി ഒരു പ്രവിശ്യ തുടങ്ങാം, അല്ലെങ്കിൽ ഇതുവരെ പ്രവിശ്യയില്ലാത്തിടത്ത് WMC അംബാസഡറാകാം. |
+| faq.json | By-Laws, Article XI | ബൈലോ, ആർട്ടിക്കിൾ XI |
+| faq.json | How is the Council organised? | കൗൺസിൽ എങ്ങനെയാണ് സംഘടിപ്പിച്ചിരിക്കുന്നത്? |
+| faq.json | In three tiers: the Global Council, six Regional Councils, and Provinces with their Units. | മൂന്ന് തട്ടുകളായി: ഗ്ലോബൽ കൗൺസിൽ, ആറ് മേഖലാ കൗൺസിലുകൾ, യൂണിറ്റുകളോടു കൂടിയ പ്രവിശ്യകൾ. |
+| faq.json | By-Laws, Article X | ബൈലോ, ആർട്ടിക്കിൾ X |
+| faq.json | Events and conferences | പരിപാടികളും സമ്മേളനങ്ങളും |
+| faq.json | How often is the Global Conference held? | ആഗോള സമ്മേളനം എത്ര ഇടവിട്ടാണ് നടക്കുന്നത്? |
+| faq.json | Every two years, in even years. The 15th Biennial Global Conference was held in Dallas in 2026. | രണ്ട് വർഷത്തിലൊരിക്കൽ, ഇരട്ട വർഷങ്ങളിൽ. 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം 2026-ൽ ഡാളസിൽ നടന്നു. |
+| faq.json | By-Laws, Article XIII §I | ബൈലോ, ആർട്ടിക്കിൾ XIII §I |
+| faq.json | How do I register for an event? | ഒരു പരിപാടിക്ക് എങ്ങനെ രജിസ്റ്റർ ചെയ്യാം? |
+| faq.json | Open the event page and use “Register interest”. The host confirms your place by email. | പരിപാടിയുടെ പേജ് തുറന്ന് “താൽപ്പര്യം രജിസ്റ്റർ ചെയ്യുക” ഉപയോഗിക്കുക. ആതിഥേയർ ഇമെയിൽ വഴി നിങ്ങളുടെ സ്ഥാനം സ്ഥിരീകരിക്കും. |
+| faq.json | Projects and support | പദ്ധതികളും പിന്തുണയും |
+| faq.json | How can I support a project? | ഒരു പദ്ധതിയെ എങ്ങനെ പിന്തുണയ്ക്കാം? |
+| faq.json | Choose “Support a project” under Get Involved. The project team will reply with how to help. | “പങ്കാളിയാകുക” എന്നതിനു കീഴിൽ “ഒരു പദ്ധതിയെ പിന്തുണയ്ക്കുക” തിരഞ്ഞെടുക്കുക. എങ്ങനെ സഹായിക്കാമെന്ന് പദ്ധതി സംഘം മറുപടി നൽകും. |
+| faq.json | How are project outcomes reported? | പദ്ധതി ഫലങ്ങൾ എങ്ങനെയാണ് റിപ്പോർട്ട് ചെയ്യുന്നത്? |
+| faq.json | Pledged, paid and delivered amounts are always shown separately, and only with a dated source. | വാഗ്ദാനം ചെയ്തതും നൽകിയതും കൈമാറിയതുമായ തുകകൾ എപ്പോഴും വെവ്വേറെയും തീയതിയുള്ള ഉറവിടത്തോടെ മാത്രവുമാണ് കാണിക്കുന്നത്. |
+| faq.json | Enquiries and this website | അന്വേഷണങ്ങളും ഈ വെബ്സൈറ്റും |
+| faq.json | How long will a reply take? | മറുപടിക്ക് എത്ര സമയമെടുക്കും? |
+| faq.json | Offices aim to reply within 5 working days. If you need to follow up, contact the helpdesk with your reference number. | 5 പ്രവൃത്തി ദിവസത്തിനുള്ളിൽ മറുപടി നൽകാനാണ് ഓഫീസുകളുടെ ലക്ഷ്യം. തുടർന്ന് അന്വേഷിക്കണമെങ്കിൽ നിങ്ങളുടെ റഫറൻസ് നമ്പറുമായി സഹായകേന്ദ്രവുമായി ബന്ധപ്പെടുക. |
+| faq.json | I lost my enquiry reference. What now? | എന്റെ അന്വേഷണ റഫറൻസ് നഷ്ടപ്പെട്ടു. ഇനി എന്ത് ചെയ്യണം? |
+| faq.json | It is in your confirmation email. If you can’t find it, send a new enquiry and mention the date you wrote. | അത് നിങ്ങളുടെ സ്ഥിരീകരണ ഇമെയിലിലുണ്ട്. കണ്ടെത്താനായില്ലെങ്കിൽ, നിങ്ങൾ എഴുതിയ തീയതി സൂചിപ്പിച്ച് പുതിയ ഒരു അന്വേഷണം അയയ്ക്കുക. |
+| faq.json | How do I report an accessibility problem? | ഒരു പ്രാപ്യതാ പ്രശ്നം എങ്ങനെ റിപ്പോർട്ട് ചെയ്യാം? |
+| faq.json | Send a Technical enquiry describing the page and the problem. We aim to fix barriers quickly. | പേജും പ്രശ്നവും വിവരിച്ച് ഒരു സാങ്കേതിക അന്വേഷണം അയയ്ക്കുക. തടസ്സങ്ങൾ വേഗത്തിൽ പരിഹരിക്കാനാണ് ഞങ്ങളുടെ ലക്ഷ്യം. |
+| forms.json | Membership interest | അംഗത്വ താൽപ്പര്യം |
+| forms.json | Volunteering | സന്നദ്ധസേവനം |
+| forms.json | Project support | പദ്ധതി പിന്തുണ |
+| forms.json | Partnership | പങ്കാളിത്തം |
+| forms.json | No province near me | എന്റെ അടുത്ത് പ്രവിശ്യയില്ല |
+| forms.json | Event registration or enquiry | പരിപാടി രജിസ്ട്രേഷൻ അല്ലെങ്കിൽ അന്വേഷണം |
+| forms.json | General enquiry | പൊതു അന്വേഷണം |
+| forms.json | General | പൊതുവായത് |
+| forms.json | Global Helpdesk | ഗ്ലോബൽ സഹായകേന്ദ്രം |
+| forms.json | Questions about the Council, its work or this website’s content. | കൗൺസിൽ, അതിന്റെ പ്രവർത്തനം, ഈ വെബ്സൈറ്റിലെ ഉള്ളടക്കം എന്നിവയെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾ. |
+| forms.json | Membership | അംഗത്വം |
+| forms.json | your Regional Council secretary | നിങ്ങളുടെ മേഖലാ കൗൺസിൽ സെക്രട്ടറി |
+| forms.json | To join, the membership route is quicker, it matches you with your province. | ചേരാൻ അംഗത്വ മാർഗ്ഗമാണ് വേഗം; അത് നിങ്ങളെ നിങ്ങളുടെ പ്രവിശ്യയുമായി ബന്ധിപ്പിക്കും. |
+| forms.json | Media | മാധ്യമം |
+| forms.json | Media and Communications Office | മാധ്യമ-ആശയവിനിമയ ഓഫീസ് |
+| forms.json | Press enquiries, interview requests and permission to use WMC material. | മാധ്യമ അന്വേഷണങ്ങൾ, അഭിമുഖ അഭ്യർത്ഥനകൾ, WMC ഉള്ളടക്കം ഉപയോഗിക്കാനുള്ള അനുമതി. |
+| forms.json | Office of the General Secretary | ജനറൽ സെക്രട്ടറിയുടെ ഓഫീസ് |
+| forms.json | For governments, institutions, businesses and community organisations. | സർക്കാരുകൾ, സ്ഥാപനങ്ങൾ, ബിസിനസുകൾ, സാമൂഹിക സംഘടനകൾ എന്നിവർക്ക്. |
+| forms.json | Technical | സാങ്കേതികം |
+| forms.json | Website Support | വെബ്സൈറ്റ് സഹായം |
+| forms.json | Problems using this website, forms or accessibility barriers. | ഈ വെബ്സൈറ്റോ ഫോമുകളോ ഉപയോഗിക്കുന്നതിലെ പ്രശ്നങ്ങൾ, പ്രാപ്യതാ തടസ്സങ്ങൾ. |
+| forms.json | India, including Kerala Council | ഇന്ത്യ, കേരള കൗൺസിൽ ഉൾപ്പെടെ |
+| forms.json | Not sure | ഉറപ്പില്ല |
+| forms.json | General enquiries | പൊതു അന്വേഷണങ്ങൾ |
+| forms.json | Information, membership, media, website and general questions | വിവരങ്ങൾ, അംഗത്വം, മാധ്യമം, വെബ്സൈറ്റ്, പൊതുവായ ചോദ്യങ്ങൾ |
+| forms.json | Office bearers and forums | ഭാരവാഹികളും ഫോറങ്ങളും |
+| forms.json | Global Chairman, President, General Secretary, Treasurer, office bearers, and the NRK, Women’s, Youth, Health & Medical and Business forums | ഗ്ലോബൽ ചെയർമാൻ, പ്രസിഡന്റ്, ജനറൽ സെക്രട്ടറി, ട്രഷറർ, ഭാരവാഹികൾ, NRK, വനിതാ, യൂത്ത്, ആരോഗ്യ-മെഡിക്കൽ, ബിസിനസ് ഫോറങ്ങൾ |
+| forms.json | Any project | ഏതെങ്കിലും പദ്ധതി |
+| role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |
+| role-groups.json | Co-Convener | കോ-കൺവീനർ |
+| role-groups.json | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |
+| role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |
+| role-groups.json | Region Chairman | മേഖലാ ചെയർമാൻ |
+| role-groups.json | Region President | മേഖലാ പ്രസിഡന്റ് |
+| role-groups.json | Region Secretary | മേഖലാ സെക്രട്ടറി |
+| role-groups.json | Region Treasurer | മേഖലാ ട്രഷറർ |
+| role-groups.json | Region Chairperson | മേഖലാ ചെയർപേഴ്സൺ |
+| role-groups.json | Other office bearers | മറ്റ് ഭാരവാഹികൾ |
+| role-groups.json | Vice President (Org) | വൈസ് പ്രസിഡന്റ് (ഓർഗ്.) |
+| role-groups.json | Executive Committee members | എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗങ്ങൾ |
+| role-groups.json | Executive Committee member | എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം |
+| role-groups.json | Kerala Council committee | കേരള കൗൺസിൽ കമ്മിറ്റി |
+| role-groups.json | Chairperson | ചെയർപേഴ്സൺ |
+| role-groups.json | Vice President (Admin) | വൈസ് പ്രസിഡന്റ് (അഡ്മിൻ) |
+| role-groups.json | Joint Secretary | ജോയിന്റ് സെക്രട്ടറി |
+| role-groups.json | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |
+| role-groups.json | Joint Treasurer | ജോയിന്റ് ട്രഷറർ |
+| role-groups.json | Board Members | ബോർഡ് അംഗങ്ങൾ |
+| role-groups.json | Europe Region Forums | യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ |
+| role-groups.json | Women’s Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |
+| role-groups.json | India Region | ഇന്ത്യ മേഖല |
+| role-groups.json | Vice Chairmen | വൈസ് ചെയർമാൻമാർ |
+| role-groups.json | Joint Secretaries | ജോയിന്റ് സെക്രട്ടറിമാർ |
+| role-groups.json | Middle East Women’s Forum | മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം |
+| role-groups.json | Vice President Admin | വൈസ് പ്രസിഡന്റ് അഡ്മിൻ |
+| role-groups.json | Vice President Org. | വൈസ് പ്രസിഡന്റ് ഓർഗ്. |
+| role-groups.json | Cultural Prog. Coordinator | സാംസ്കാരിക പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Treasurer (from Jan 2024 until Jan 2025, per Malayalam report) | ട്രഷറർ (2024 ജനുവരി മുതൽ 2025 ജനുവരി വരെ, മലയാളം റിപ്പോർട്ട് പ്രകാരം) |
+| role-groups.json | Secretary (from March 2025, per Malayalam report) | സെക്രട്ടറി (2025 മാർച്ച് മുതൽ, മലയാളം റിപ്പോർട്ട് പ്രകാരം) |
+| role-groups.json | Vice President Org | വൈസ് പ്രസിഡന്റ് ഓർഗ്. |
+| role-groups.json | Cultural Forum Coordinator | സാംസ്കാരിക ഫോറം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Chair Person | ചെയർപേഴ്സൺ |
+| role-groups.json | Vice Chair Person | വൈസ് ചെയർപേഴ്സൺ |
+| role-groups.json | Cultural Program Coordinator | സാംസ്കാരിക പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Program Coordinator | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Vice-Chairman | വൈസ് ചെയർമാൻ |
+| role-groups.json | Vice-President | വൈസ് പ്രസിഡന്റ് |
+| role-groups.json | Joint-Secretary | ജോയിന്റ് സെക്രട്ടറി |
+| role-groups.json | Exec. Member | എക്സിക്യൂട്ടീവ് അംഗം |
+| role-groups.json | Executive Member | എക്സിക്യൂട്ടീവ് അംഗം |
+| role-groups.json | Executive Committee Member | എക്സിക്യൂട്ടീവ് കമ്മിറ്റി അംഗം |
+| role-groups.json | Women’s Forum Representative | വനിതാ ഫോറം പ്രതിനിധി |
+| role-groups.json | Youth Wing Coordinator | യുവജന വിഭാഗം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | WMC - Vice Chairman | WMC - വൈസ് ചെയർമാൻ |
+| role-groups.json | EC Member | EC അംഗം |
+| role-groups.json | Patron | രക്ഷാധികാരി |
+| role-groups.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
+| role-groups.json | Global Secretary | ഗ്ലോബൽ സെക്രട്ടറി |
+| role-groups.json | Europe Region Women’s Forum | യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം |
+| role-groups.json | India Region Women’s Forum | ഇന്ത്യ മേഖലാ വനിതാ ഫോറം |
+| role-groups.json | President (2026–28) | പ്രസിഡന്റ് (2026–28) |
+| role-groups.json | Global Youth Forum President | ഗ്ലോബൽ യൂത്ത് ഫോറം പ്രസിഡന്റ് |
+| role-groups.json | Global Youth Forum Secretary | ഗ്ലോബൽ യൂത്ത് ഫോറം സെക്രട്ടറി |
+| role-groups.json | Middle East Youth Forum | മിഡിൽ ഈസ്റ്റ് യൂത്ത് ഫോറം |
+| role-groups.json | Europe Region Youth Forum | യൂറോപ്പ് മേഖലാ യൂത്ത് ഫോറം |
+| role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |
+| role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |
+| role-groups.json | Current | നിലവിലുള്ളത് |
+| roles.json | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |
+| bodies.json | Africa Regional Council | ആഫ്രിക്ക മേഖലാ കൗൺസിൽ |
+| bodies.json | India Regional Council | ഇന്ത്യ മേഖലാ കൗൺസിൽ |
+| bodies.json | Far East & Australia Regional Council | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ കൗൺസിൽ |
+| bodies.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |
+| bodies.json | Business Forum (WMCCI) | ബിസിനസ് ഫോറം (WMCCI) |
+| bodies.json | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |
+| bodies.json | Middle East Region Women’s Forum | മിഡിൽ ഈസ്റ്റ് മേഖലാ വനിതാ ഫോറം |
+| bodies.json | North Texas Province | നോർത്ത് ടെക്സസ് പ്രവിശ്യ |
+| bodies.json | Dallas Province | ഡാളസ് പ്രവിശ്യ |
+| bodies.json | Florida Province | ഫ്ലോറിഡ പ്രവിശ്യ |
+| bodies.json | New York Province | ന്യൂയോർക്ക് പ്രവിശ്യ |
+| bodies.json | Houston Province | ഹ്യൂസ്റ്റൺ പ്രവിശ്യ |
+| bodies.json | Philadelphia Province | ഫിലാഡൽഫിയ പ്രവിശ്യ |
+| bodies.json | California Province | കാലിഫോർണിയ പ്രവിശ്യ |
+| bodies.json | South Jersey Province | സൗത്ത് ജഴ്‌സി പ്രവിശ്യ |
+| bodies.json | North Jersey Province | നോർത്ത് ജഴ്‌സി പ്രവിശ്യ |
+| bodies.json | Sunnyvale Province | സണ്ണിവെയ്ൽ പ്രവിശ്യ |
+| bodies.json | Alberta Province | ആൽബർട്ട പ്രവിശ്യ |
+| bodies.json | Ontario Province | ഒന്റാറിയോ പ്രവിശ്യ |
+| bodies.json | German Province | ജർമ്മൻ പ്രവിശ്യ |
+| bodies.json | Baden Württemberg Province | ബാഡൻ-വ്യൂർട്ടംബർഗ് പ്രവിശ്യ |
+| bodies.json | UK Province | യു.കെ. പ്രവിശ്യ |
+| bodies.json | UK North West Province | യു.കെ. നോർത്ത് വെസ്റ്റ് പ്രവിശ്യ |
+| bodies.json | Belfast Province | ബെൽഫാസ്റ്റ് പ്രവിശ്യ |
+| bodies.json | Ireland Province | അയർലൻഡ് പ്രവിശ്യ |
+| bodies.json | Cork Ireland Province | കോർക്ക് അയർലൻഡ് പ്രവിശ്യ |
+| bodies.json | Sussex Province | സസെക്സ് പ്രവിശ്യ |
+| bodies.json | Abu Dhabi Province | അബുദാബി പ്രവിശ്യ |
+| bodies.json | Sharjah Province | ഷാർജ പ്രവിശ്യ |
+| bodies.json | Ajman Province | അജ്മാൻ പ്രവിശ്യ |
+| bodies.json | Umm Al Quwain Province | ഉമ്മുൽ ഖുവൈൻ പ്രവിശ്യ |
+| bodies.json | Fujairah Province | ഫുജൈറ പ്രവിശ്യ |
+| bodies.json | Ras Al Khaimah Province | റാസൽ ഖൈമ പ്രവിശ്യ |
+| bodies.json | Al Ain Province | അൽ ഐൻ പ്രവിശ്യ |
+| bodies.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |
+| bodies.json | Riyadh Province | റിയാദ് പ്രവിശ്യ |
+| bodies.json | Jeddah Province | ജിദ്ദ പ്രവിശ്യ |
+| bodies.json | Oman Province | ഒമാൻ പ്രവിശ്യ |
+| bodies.json | Dammam Province | ദമ്മാം പ്രവിശ്യ |
+| bodies.json | South Kerala Province | ദക്ഷിണ കേരളം പ്രവിശ്യ |
+| bodies.json | Central Kerala Province | മധ്യ കേരളം പ്രവിശ്യ |
+| bodies.json | North Central Kerala Province | ഉത്തര-മധ്യ കേരളം പ്രവിശ്യ |
+| bodies.json | North Kerala Province | ഉത്തര കേരളം പ്രവിശ്യ |
+| bodies.json | Delhi Province | ഡൽഹി പ്രവിശ്യ |
+| bodies.json | Bangalore Province | ബെംഗളൂരു പ്രവിശ്യ |
+| bodies.json | Mumbai Province | മുംബൈ പ്രവിശ്യ |
+| bodies.json | Mysuru Province | മൈസൂരു പ്രവിശ്യ |
+| bodies.json | Coimbatore Province | കോയമ്പത്തൂർ പ്രവിശ്യ |
+| bodies.json | Dadra and Nagar Haveli & Daman and Diu Province | ദാദ്ര-നഗർ ഹവേലി, ദാമൻ-ദിയു പ്രവിശ്യ |
+| bodies.json | Pollachi Province | പൊള്ളാച്ചി പ്രവിശ്യ |
+| bodies.json | Pune Province | പൂനെ പ്രവിശ്യ |
+| forums.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |
+| forums.json | Women's Forum | വനിതാ ഫോറം |
+| forums.json | Middle East Women’s Forum | മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം |
+| forums.json | Assistance given | നൽകിയ സഹായം |
+| forums.json | Far East & Australia Region Women’s Forum | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ വനിതാ ഫോറം |
+| forums.json | Africa Region Women’s Forum | ആഫ്രിക്ക മേഖലാ വനിതാ ഫോറം |
+| forums.json | America Region Youth Forum | അമേരിക്ക മേഖലാ യൂത്ത് ഫോറം |
+| forums.json | Far East & Australia Region Youth Forum | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ യൂത്ത് ഫോറം |
+| forums.json | Africa Region Youth Forum | ആഫ്രിക്ക മേഖലാ യൂത്ത് ഫോറം |
+| forums.json | Business Forum (WMCCI) | ബിസിനസ് ഫോറം (WMCCI) |
+| governance.json | Dallas 2026 committee | ഡാളസ് 2026 സമിതി |
+| governance.json | By-Laws | ബൈലോ |
+| governance.json | Election Commission (NEC) | തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (NEC) |
+| governance.json | Independent | സ്വതന്ത്രം |
+| governance.json | Affiliate | അഫിലിയേറ്റ് |
+| governance.json | Nomination | നാമനിർദ്ദേശം |
+| governance.json | Election | തിരഞ്ഞെടുപ്പ് |
+| governance.json | Ratification | അംഗീകാരം |
+| governance.json | Unpaid | പ്രതിഫലമില്ലാതെ |
+| governance.json | ARTICLE IV · §II | ആർട്ടിക്കിൾ IV · §II |
+| governance.json | Membership is held at the province | അംഗത്വം പ്രവിശ്യയിലാണ് |
+| governance.json | ARTICLE IV · §VI | ആർട്ടിക്കിൾ IV · §VI |
+| governance.json | One member, one vote | ഒരു അംഗം, ഒരു വോട്ട് |
+| governance.json | ARTICLE XIII · §I | ആർട്ടിക്കിൾ XIII · §I |
+| governance.json | A global conference every even year | എല്ലാ ഇരട്ട വർഷത്തിലും ഒരു ആഗോള സമ്മേളനം |
+| governance.json | ARTICLE II · §III | ആർട്ടിക്കിൾ II · §III |
+| governance.json | The Executive Council is the Board | എക്സിക്യൂട്ടീവ് കൗൺസിലാണ് ബോർഡ് |
+| about.json | A turning point in Trivandrum | തിരുവനന്തപുരത്ത് ഒരു വഴിത്തിരിവ് |
+| about.json | Who we are | ഞങ്ങൾ ആരാണ് |
+| about.json | Forums and partners | ഫോറങ്ങളും പങ്കാളികളും |
+| about.json | Charitable highlights | ജീവകാരുണ്യ പ്രവർത്തനങ്ങളിൽ ചിലത് |
+| about.json | Founded | സ്ഥാപിതം |
+| about.json | Place | സ്ഥലം |
+| about.json | Countries | രാജ്യങ്ങൾ |
+| about.json | Non-sectarian | മതേതരം |
+| about.json | Non-political | രാഷ്ട്രീയേതരം |
+| history.json | Conferences | സമ്മേളനങ്ങൾ |
+| history.json | Projects | പദ്ധതികൾ |
+| history.json | Partnerships | പങ്കാളിത്തങ്ങൾ |
+| history.json | Recognition | അംഗീകാരങ്ങൾ |
+| events.json | Regional conference | മേഖലാ സമ്മേളനം |
+| events.json | Community event | സാമൂഹിക പരിപാടി |
+| events.json | Seminar | സെമിനാർ |
+| press.json | Malayalam | മലയാളം |
+| press.json | English | ഇംഗ്ലീഷ് |
+| press.json | Facebook post | Facebook പോസ്റ്റ് |
+| press.json | Facebook video | Facebook വീഡിയോ |
+| press.json | Instagram reel | Instagram റീൽ |
+| anniversaries.json | WMC records | WMC രേഖകൾ |
+| publications.json | Report · 2026 | റിപ്പോർട്ട് · 2026 |
+| publications.json | Global Executive Committee 2024–2026 | ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കമ്മിറ്റി 2024–2026 |
+| publications.json | India Region | ഇന്ത്യ മേഖല |
+| publications.json | Specialised forums | പ്രത്യേക ഫോറങ്ങൾ |
+| publications.json | Conference planning and roadmap | സമ്മേളന ആസൂത്രണവും രൂപരേഖയും |
+| publications.json | For the record | രേഖയ്ക്കായി |
+| publications.json | Read above | മുകളിൽ വായിക്കുക |
+| publications.json | Copies: {needData} | പകർപ്പുകൾ: {needData} |
+| themes.json | Environment | പരിസ്ഥിതി |
+| videos.json | WMC video 1 | WMC വീഡിയോ 1 |
+| videos.json | WMC video 2 | WMC വീഡിയോ 2 |
+| projects.json | Key handover | താക്കോൽ കൈമാറ്റം |
+| projects.json | Contributions by provinces | പ്രവിശ്യകളുടെ സംഭാവനകൾ |
+| projects.json | Houses | വീടുകൾ |
+| projects.json | Guests who blessed the couples | ദമ്പതികളെ ആശീർവദിച്ച അതിഥികൾ |
+| projects.json | WMC representatives | WMC പ്രതിനിധികൾ |
+| projects.json | Partner | പങ്കാളി |
+| projects.json | Couples | ദമ്പതികൾ |
+| projects.json | Attendance | പങ്കാളിത്തം |
+| projects.json | Online medical and health tourism seminars | ഓൺലൈൻ മെഡിക്കൽ, ആരോഗ്യ ടൂറിസം സെമിനാറുകൾ |
+| projects.json | Helplines | ഹെൽപ്പ്ലൈനുകൾ |
+| projects.json | Province, unit and community work | പ്രവിശ്യ, യൂണിറ്റ്, സാമൂഹിക പ്രവർത്തനങ്ങൾ |
+| projects.json | Future plans | ഭാവി പദ്ധതികൾ |
+| projects.json | Lead | നേതൃത്വം |
+| projects.json | Network | ശൃംഖല |
+| projects.json | Services | സേവനങ്ങൾ |
+| projects.json | Conference sponsors | സമ്മേളന സ്പോൺസർമാർ |
+| projects.json | Facilities | സൗകര്യങ്ങൾ |
+| projects.json | Impact | സ്വാധീനം |
+| projects.json | History | ചരിത്രം |
+| projects.json | Local partner | പ്രാദേശിക പങ്കാളി |
+| projects.json | Trainees | പരിശീലനാർത്ഥികൾ |
+| projects.json | Global Women’s Forum | ഗ്ലോബൽ വനിതാ ഫോറം |
+| projects.json | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |
+| projects.json | Province women’s forums | പ്രവിശ്യാ വനിതാ ഫോറങ്ങൾ |
+| projects.json | Global total, 2024–26 | ആഗോള ആകെ, 2024–26 |
+| projects.json | Who it is for | ആർക്കുവേണ്ടി |
+| projects.json | Education support | വിദ്യാഭ്യാസ സഹായം |
+| projects.json | Youth, wellness and sustainability | യുവജനങ്ങൾ, ക്ഷേമം, സുസ്ഥിരത |
+| projects.json | Culture, awards and environment | സംസ്കാരം, പുരസ്കാരങ്ങൾ, പരിസ്ഥിതി |
+| projects.json | Period | കാലയളവ് |
+| projects.json | Students supported | സഹായം ലഭിച്ച വിദ്യാർത്ഥികൾ |
+| message GetInvolved.f.area | Area the province would cover | പ്രവിശ്യ ഉൾക്കൊള്ളുന്ന പ്രദേശം |
+| message GetInvolved.f.contact | Group contact person | ഗ്രൂപ്പിന്റെ ബന്ധപ്പെടേണ്ട വ്യക്തി |
+| message GetInvolved.f.members | Estimated number of eligible members | യോഗ്യരായ അംഗങ്ങളുടെ ഏകദേശ എണ്ണം |
+| message GetInvolved.f.note | A short note about you and your community | നിങ്ങളെയും നിങ്ങളുടെ സമൂഹത്തെയും കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ് |
+| message GetInvolved.f.skills | How would you like to help? | എങ്ങനെ സഹായിക്കാനാണ് ആഗ്രഹം? |
+| message GetInvolved.f.org | Organisation | സ്ഥാപനം |
+| message GetInvolved.f.proposal | What would you like to do together? | ഒരുമിച്ച് എന്ത് ചെയ്യാനാണ് ആഗ്രഹം? |
+| message GetInvolved.f.project | Project | പദ്ധതി |
+| message GetInvolved.f.message | Message | സന്ദേശം |
+
 ## message not used: placeholder, demo text or designer note ("pending") (18)
 
 | Where | Before | After |

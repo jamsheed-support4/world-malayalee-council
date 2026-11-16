@@ -17,7 +17,9 @@
     "images": "node scripts/optimize-images.ts",
     "need-data": "node scripts/need-data.ts",
     "seo-check": "node scripts/seo-check.ts",
-    "ml-glyphs": "node scripts/ml-glyphs.ts"
+    "ml-glyphs": "node scripts/ml-glyphs.ts",
+    "ml-review": "node scripts/ml-review.ts",
+    "content-audit": "node scripts/content-audit.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.3",

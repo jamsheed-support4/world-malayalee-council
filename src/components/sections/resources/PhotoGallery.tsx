@@ -298,6 +298,7 @@ function PhotoCard({
         <Img
           image={photo.image}
           alt={photo.caption.text}
+          altLang={photo.caption.lang}
           priority={priority}
           sizes="(min-width: 1101px) 290px, (min-width: 860px) 33vw, (min-width: 561px) 50vw, 100vw"
           className="block h-auto min-h-[120px] w-full object-cover"

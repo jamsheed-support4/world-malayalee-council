@@ -29,6 +29,7 @@ export async function HeroBanner({ image, mobile, alt }: HeroBannerProps) {
           image={image}
           art={{ image: mobile, media: "(max-width: 820px)" }}
           alt={alt.en}
+          altLang="en"
           sizes="100vw"
           priority
           className="absolute inset-0 size-full object-cover object-[right_center] max-hero:object-top"

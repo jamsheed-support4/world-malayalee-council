@@ -248,7 +248,7 @@ export function InvolveForm({ routeKey, options }: { routeKey: InvolveKey; optio
         <select autoComplete="country-name" {...common} {...reg}>
           <option value="">{t("GetInvolved.selectCountry")}</option>
           {options.countries.map((c) => (
-            <option key={c.name} value={c.name}>
+            <option key={c.name} value={c.name} lang="en">
               {c.name}
             </option>
           ))}
@@ -341,7 +341,7 @@ export function InvolveForm({ routeKey, options }: { routeKey: InvolveKey; optio
         >
           <option value="">{t("InvolvePage.choose")}</option>
           {states.list.map((s) => (
-            <option key={s} value={s}>
+            <option key={s} value={s} lang="en">
               {s}
             </option>
           ))}

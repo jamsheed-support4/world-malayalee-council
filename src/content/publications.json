@@ -40,7 +40,7 @@
     }
   },
   "biennialReport": {
-    "kicker": { "en": "Report · 2026" },
+    "kicker": { "en": "Report · 2026", "ml": "റിപ്പോർട്ട് · 2026" },
     "title": { "en": "WMC Global Biennial Report 2024–2026" },
     "presentedBy": { "en": "Presented by Christopher Varghese, Global General Secretary" },
     "intro": {
@@ -48,7 +48,10 @@
     },
     "sections": [
       {
-        "title": { "en": "Global Executive Committee 2024–2026" },
+        "title": {
+          "en": "Global Executive Committee 2024–2026",
+          "ml": "ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കമ്മിറ്റി 2024–2026"
+        },
         "open": true,
         "rows": [
           {
@@ -141,7 +144,7 @@
         ]
       },
       {
-        "title": { "en": "India Region" },
+        "title": { "en": "India Region", "ml": "ഇന്ത്യ മേഖല" },
         "intro": {
           "en": "The Global Executive Council restructured the region. A committee of Adv. K.V. Sabu, Adv. M.G. Sreejith and Christopher Varghese travelled across India to set up and revive provinces in Delhi, Mumbai, Dadra and Nagar Haveli and Daman and Diu, Bangalore, Mysore, Pollachi, Coimbatore and Pune. The Biennial Conference at Mercy Hotel, Kochi, was inaugurated by Christopher Varghese, with Dr. P.B. Boss, Raju Partekse from Sri Lanka and Adv. K.P. Sebastian."
         },
@@ -253,7 +256,7 @@
         ]
       },
       {
-        "title": { "en": "Specialised forums" },
+        "title": { "en": "Specialised forums", "ml": "പ്രത്യേക ഫോറങ്ങൾ" },
         "open": false,
         "rows": [
           {
@@ -295,7 +298,7 @@
         ]
       },
       {
-        "title": { "en": "Conference planning and roadmap" },
+        "title": { "en": "Conference planning and roadmap", "ml": "സമ്മേളന ആസൂത്രണവും രൂപരേഖയും" },
         "intro": {
           "en": "A leadership meeting on 17 January 2026, led by Conference Chairman Gopala Pillai and General Convener Johnson Thalachelloor, set the responsibilities for the 15th Global Biennial Conference in the USA."
         },
@@ -343,7 +346,7 @@
           "meta": {
             "en": "No souvenir is recorded for 2024. Mrs. Bhava Rachel (Ajman Province) won the Best Cover Page Design Award at the conference."
           },
-          "action": { "en": "For the record" }
+          "action": { "en": "For the record", "ml": "രേഖയ്ക്കായി" }
         }
       ]
     },
@@ -353,7 +356,7 @@
         {
           "title": { "en": "Global Biennial Report 2024–26" },
           "meta": { "en": "Presented by Christopher Varghese" },
-          "action": { "en": "Read above" }
+          "action": { "en": "Read above", "ml": "മുകളിൽ വായിക്കുക" }
         }
       ]
     },
@@ -381,7 +384,7 @@
           "meta": {
             "en": "Monthly, started in Germany under the Europe Region, before the internet and WhatsApp linked Malayalees worldwide: news, culture and experiences from every corner of the world. Chief Editor for many years: Jolly Thadathil, who calls it one of the proudest achievements of his life."
           },
-          "action": { "en": "Copies: {needData}" }
+          "action": { "en": "Copies: {needData}", "ml": "പകർപ്പുകൾ: {needData}" }
         },
         {
           "title": {

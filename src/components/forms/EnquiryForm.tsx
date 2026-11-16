@@ -297,7 +297,7 @@ export function EnquiryForm({
             >
               <option value="">{t("selectCountry")}</option>
               {options.countries.map((c) => (
-                <option key={c.name} value={c.name}>
+                <option key={c.name} value={c.name} lang="en">
                   {c.name}
                 </option>
               ))}
@@ -311,7 +311,7 @@ export function EnquiryForm({
               <select autoComplete="address-level1" {...field("state")} {...register("state")}>
                 <option value="">{t("select")}</option>
                 {states.list.map((s) => (
-                  <option key={s} value={s}>
+                  <option key={s} value={s} lang="en">
                     {s}
                   </option>
                 ))}

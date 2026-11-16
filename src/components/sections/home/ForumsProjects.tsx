@@ -195,6 +195,7 @@ export async function ProjectsSection({
               <Img
                 image={flagshipImage}
                 alt={locale === "ml" ? (flagshipAlt.ml ?? flagshipAlt.en) : flagshipAlt.en}
+                altLang={locale === "ml" && !flagshipAlt.ml ? "en" : undefined}
                 sizes="(min-width: 1041px) 640px, 92vw"
                 className="block aspect-video h-auto w-full border border-sage-line object-cover"
               />

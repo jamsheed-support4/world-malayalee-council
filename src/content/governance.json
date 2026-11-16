@@ -33,7 +33,7 @@
     {
       "key": "dallas",
       "path": "/governance/dallas-2026-committee",
-      "label": { "en": "Dallas 2026 committee" },
+      "label": { "en": "Dallas 2026 committee", "ml": "ഡാളസ് 2026 സമിതി" },
       "title": { "en": "Dallas 2026 organising committee", "ml": "ഡാളസ് 2026 സംഘാടക സമിതി" },
       "lede": {
         "en": "The Host Committee of the 15th Biennial Global Conference.",
@@ -76,8 +76,8 @@
     {
       "key": "bylaws",
       "path": "/governance/by-laws-versions",
-      "label": { "en": "By-Laws" },
-      "title": { "en": "By-Laws" },
+      "label": { "en": "By-Laws", "ml": "ബൈലോ" },
+      "title": { "en": "By-Laws", "ml": "ബൈലോ" },
       "lede": {
         "en": "The rules the Council is governed by, current version, amendments and archive.",
         "ml": "കൗൺസിലിനെ നിയന്ത്രിക്കുന്ന ചട്ടങ്ങൾ, നിലവിലെ പതിപ്പ്, ഭേദഗതികൾ, ആർക്കൈവ്."
@@ -110,8 +110,8 @@
         "href": "/governance/advisory-board"
       },
       {
-        "title": { "en": "Election Commission (NEC)" },
-        "tag": { "en": "Independent" },
+        "title": { "en": "Election Commission (NEC)", "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (NEC)" },
+        "tag": { "en": "Independent", "ml": "സ്വതന്ത്രം" },
         "affiliate": false,
         "text": {
           "en": "Seven members who review nominations and run elections.",
@@ -122,7 +122,7 @@
       },
       {
         "title": { "en": "IWCC" },
-        "tag": { "en": "Affiliate" },
+        "tag": { "en": "Affiliate", "ml": "അഫിലിയേറ്റ്" },
         "affiliate": true,
         "text": {
           "en": "Indian Worldwide Chamber of Commerce, an independent, non-profit affiliate with its own by-laws and membership.",
@@ -360,7 +360,7 @@
   },
   "steps": [
     {
-      "title": { "en": "Nomination" },
+      "title": { "en": "Nomination", "ml": "നാമനിർദ്ദേശം" },
       "text": {
         "en": "A listed, active member is nominated by a member and seconded by an Executive Council member of their Province; the Province certifies their membership."
       },
@@ -375,7 +375,7 @@
       "source": { "en": "Article IX §II", "ml": "ആർട്ടിക്കിൾ IX §II" }
     },
     {
-      "title": { "en": "Election" },
+      "title": { "en": "Election", "ml": "തിരഞ്ഞെടുപ്പ്" },
       "text": {
         "en": "The Executive Council elects the global and regional officers at the Biennial Conference, as the last item of its agenda.",
         "ml": "ദ്വൈവാർഷിക സമ്മേളനത്തിൽ, അജണ്ടയിലെ അവസാന ഇനമായി, എക്സിക്യൂട്ടീവ് കൗൺസിൽ ആഗോള-മേഖലാ ഭാരവാഹികളെ തിരഞ്ഞെടുക്കുന്നു."
@@ -383,7 +383,7 @@
       "source": { "en": "Article IX §III; Article XIII §II" }
     },
     {
-      "title": { "en": "Ratification" },
+      "title": { "en": "Ratification", "ml": "അംഗീകാരം" },
       "text": {
         "en": "The NEC presents the elected officers to the General Council, which ratifies them by voice vote.",
         "ml": "NEC തിരഞ്ഞെടുക്കപ്പെട്ട ഭാരവാഹികളെ ജനറൽ കൗൺസിലിൽ അവതരിപ്പിക്കുന്നു; ശബ്ദവോട്ടിലൂടെ അംഗീകരിക്കുന്നു."
@@ -416,7 +416,7 @@
       "source": { "en": "Article VIII §X", "ml": "ആർട്ടിക്കിൾ VIII §X" }
     },
     {
-      "title": { "en": "Unpaid" },
+      "title": { "en": "Unpaid", "ml": "പ്രതിഫലമില്ലാതെ" },
       "text": {
         "en": "Executive Council and Cabinet members receive no salary; only approved expenses are reimbursed."
       },
@@ -444,32 +444,38 @@
   },
   "provisions": [
     {
-      "label": { "en": "ARTICLE IV · §II" },
-      "title": { "en": "Membership is held at the province" },
+      "label": { "en": "ARTICLE IV · §II", "ml": "ആർട്ടിക്കിൾ IV · §II" },
+      "title": { "en": "Membership is held at the province", "ml": "അംഗത്വം പ്രവിശ്യയിലാണ്" },
       "text": {
         "en": "You join WMC through a Province, which collects dues for the Region and the Global Council."
       },
       "href": "/governance/by-laws#art-iv-s-ii"
     },
     {
-      "label": { "en": "ARTICLE IV · §VI" },
-      "title": { "en": "One member, one vote" },
+      "label": { "en": "ARTICLE IV · §VI", "ml": "ആർട്ടിക്കിൾ IV · §VI" },
+      "title": { "en": "One member, one vote", "ml": "ഒരു അംഗം, ഒരു വോട്ട്" },
       "text": {
         "en": "Every member votes in person at each General Council. There is no proxy vote."
       },
       "href": "/governance/by-laws#art-iv-s-vi"
     },
     {
-      "label": { "en": "ARTICLE XIII · §I" },
-      "title": { "en": "A global conference every even year" },
+      "label": { "en": "ARTICLE XIII · §I", "ml": "ആർട്ടിക്കിൾ XIII · §I" },
+      "title": {
+        "en": "A global conference every even year",
+        "ml": "എല്ലാ ഇരട്ട വർഷത്തിലും ഒരു ആഗോള സമ്മേളനം"
+      },
       "text": {
         "en": "The Biennial Global Conference is where officers are elected and ratified."
       },
       "href": "/governance/by-laws#art-xiii-s-i"
     },
     {
-      "label": { "en": "ARTICLE II · §III" },
-      "title": { "en": "The Executive Council is the Board" },
+      "label": { "en": "ARTICLE II · §III", "ml": "ആർട്ടിക്കിൾ II · §III" },
+      "title": {
+        "en": "The Executive Council is the Board",
+        "ml": "എക്സിക്യൂട്ടീവ് കൗൺസിലാണ് ബോർഡ്"
+      },
       "text": {
         "en": "WMC's Trustees are known as the Executive Council, which serves as the Board of Trustees."
       },

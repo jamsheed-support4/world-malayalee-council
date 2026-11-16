@@ -3,8 +3,8 @@
     "slug": "women",
     "legacyKey": "women",
     "bodyId": "forum-women",
-    "name": { "en": "Women's Forum ('Snehitha')" },
-    "short": { "en": "Women's Forum" },
+    "name": { "en": "Women's Forum ('Snehitha')", "ml": "വനിതാ ഫോറം ('സ്നേഹിത')" },
+    "short": { "en": "Women's Forum", "ml": "വനിതാ ഫോറം" },
     "core": true,
     "purpose": {
       "en": "Vision: “Social Betterment through Women Empowerment.” About ₹6 lakh in charity in 2024–26, funded entirely by members’ voluntary contributions."
@@ -69,7 +69,7 @@
         "items": []
       },
       {
-        "name": { "en": "Middle East Women’s Forum" },
+        "name": { "en": "Middle East Women’s Forum", "ml": "മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം" },
         "bodyId": "forum-women-middle-east",
         "text": {
           "en": "Charitable projects, career guidance for parents and students, International Women’s Day and UAE National Day events, wellness and awareness programmes, skill development, food festivals, Mazhavillu, Onam and Christmas celebrations, Iftar gatherings and the Kalikkalam family fun day."
@@ -81,7 +81,7 @@
         "name": { "en": "Europe Region Women’s Forum" },
         "bodyId": "forum-women-europe",
         "text": null,
-        "itemsTitle": { "en": "Assistance given" },
+        "itemsTitle": { "en": "Assistance given", "ml": "നൽകിയ സഹായം" },
         "items": [
           {
             "text": {
@@ -122,14 +122,17 @@
         "items": []
       },
       {
-        "name": { "en": "Far East & Australia Region Women’s Forum" },
+        "name": {
+          "en": "Far East & Australia Region Women’s Forum",
+          "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ വനിതാ ഫോറം"
+        },
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
         "items": []
       },
       {
-        "name": { "en": "Africa Region Women’s Forum" },
+        "name": { "en": "Africa Region Women’s Forum", "ml": "ആഫ്രിക്ക മേഖലാ വനിതാ ഫോറം" },
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
@@ -259,21 +262,24 @@
         "items": []
       },
       {
-        "name": { "en": "America Region Youth Forum" },
+        "name": { "en": "America Region Youth Forum", "ml": "അമേരിക്ക മേഖലാ യൂത്ത് ഫോറം" },
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
         "items": []
       },
       {
-        "name": { "en": "Far East & Australia Region Youth Forum" },
+        "name": {
+          "en": "Far East & Australia Region Youth Forum",
+          "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ യൂത്ത് ഫോറം"
+        },
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
         "items": []
       },
       {
-        "name": { "en": "Africa Region Youth Forum" },
+        "name": { "en": "Africa Region Youth Forum", "ml": "ആഫ്രിക്ക മേഖലാ യൂത്ത് ഫോറം" },
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
@@ -566,7 +572,7 @@
     "slug": "business",
     "legacyKey": "business",
     "bodyId": "forum-business",
-    "name": { "en": "Business Forum (WMCCI)" },
+    "name": { "en": "Business Forum (WMCCI)", "ml": "ബിസിനസ് ഫോറം (WMCCI)" },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": {

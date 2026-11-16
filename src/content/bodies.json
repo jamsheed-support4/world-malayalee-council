@@ -59,7 +59,7 @@
   {
     "id": "region-africa",
     "type": "region",
-    "name": { "en": "Africa Regional Council" },
+    "name": { "en": "Africa Regional Council", "ml": "ആഫ്രിക്ക മേഖലാ കൗൺസിൽ" },
     "parentId": "global-council",
     "regionSlug": "africa",
     "provinceSlug": null,
@@ -77,7 +77,7 @@
   {
     "id": "region-india",
     "type": "region",
-    "name": { "en": "India Regional Council" },
+    "name": { "en": "India Regional Council", "ml": "ഇന്ത്യ മേഖലാ കൗൺസിൽ" },
     "parentId": "global-council",
     "regionSlug": "india",
     "provinceSlug": null,
@@ -86,7 +86,10 @@
   {
     "id": "region-far-east-australia",
     "type": "region",
-    "name": { "en": "Far East & Australia Regional Council" },
+    "name": {
+      "en": "Far East & Australia Regional Council",
+      "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ കൗൺസിൽ"
+    },
     "parentId": "global-council",
     "regionSlug": "far-east-australia",
     "provinceSlug": null,
@@ -104,7 +107,7 @@
   {
     "id": "forum-women",
     "type": "forum",
-    "name": { "en": "Women's Forum ('Snehitha')" },
+    "name": { "en": "Women's Forum ('Snehitha')", "ml": "വനിതാ ഫോറം ('സ്നേഹിത')" },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -170,7 +173,7 @@
   {
     "id": "forum-business",
     "type": "forum",
-    "name": { "en": "Business Forum (WMCCI)" },
+    "name": { "en": "Business Forum (WMCCI)", "ml": "ബിസിനസ് ഫോറം (WMCCI)" },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -206,7 +209,7 @@
   {
     "id": "forum-women-america",
     "type": "forum",
-    "name": { "en": "America Region Women’s Forum" },
+    "name": { "en": "America Region Women’s Forum", "ml": "അമേരിക്ക മേഖലാ വനിതാ ഫോറം" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": null,
@@ -233,7 +236,7 @@
   {
     "id": "forum-women-middle-east",
     "type": "forum",
-    "name": { "en": "Middle East Region Women’s Forum" },
+    "name": { "en": "Middle East Region Women’s Forum", "ml": "മിഡിൽ ഈസ്റ്റ് മേഖലാ വനിതാ ഫോറം" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": null,
@@ -242,7 +245,7 @@
   {
     "id": "province-north-texas",
     "type": "province",
-    "name": { "en": "North Texas Province" },
+    "name": { "en": "North Texas Province", "ml": "നോർത്ത് ടെക്സസ് പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "north-texas",
@@ -251,7 +254,7 @@
   {
     "id": "province-dallas",
     "type": "province",
-    "name": { "en": "Dallas Province" },
+    "name": { "en": "Dallas Province", "ml": "ഡാളസ് പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "dallas",
@@ -260,7 +263,7 @@
   {
     "id": "province-florida",
     "type": "province",
-    "name": { "en": "Florida Province" },
+    "name": { "en": "Florida Province", "ml": "ഫ്ലോറിഡ പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "florida",
@@ -269,7 +272,7 @@
   {
     "id": "province-new-york",
     "type": "province",
-    "name": { "en": "New York Province" },
+    "name": { "en": "New York Province", "ml": "ന്യൂയോർക്ക് പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "new-york",
@@ -278,7 +281,7 @@
   {
     "id": "province-houston",
     "type": "province",
-    "name": { "en": "Houston Province" },
+    "name": { "en": "Houston Province", "ml": "ഹ്യൂസ്റ്റൺ പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "houston",
@@ -287,7 +290,7 @@
   {
     "id": "province-philadelphia",
     "type": "province",
-    "name": { "en": "Philadelphia Province" },
+    "name": { "en": "Philadelphia Province", "ml": "ഫിലാഡൽഫിയ പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "philadelphia",
@@ -296,7 +299,7 @@
   {
     "id": "province-california",
     "type": "province",
-    "name": { "en": "California Province" },
+    "name": { "en": "California Province", "ml": "കാലിഫോർണിയ പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "california",
@@ -305,7 +308,7 @@
   {
     "id": "province-south-jersey",
     "type": "province",
-    "name": { "en": "South Jersey Province" },
+    "name": { "en": "South Jersey Province", "ml": "സൗത്ത് ജഴ്‌സി പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "south-jersey",
@@ -314,7 +317,7 @@
   {
     "id": "province-north-jersey",
     "type": "province",
-    "name": { "en": "North Jersey Province" },
+    "name": { "en": "North Jersey Province", "ml": "നോർത്ത് ജഴ്‌സി പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "north-jersey",
@@ -323,7 +326,7 @@
   {
     "id": "province-sunnyvale",
     "type": "province",
-    "name": { "en": "Sunnyvale Province" },
+    "name": { "en": "Sunnyvale Province", "ml": "സണ്ണിവെയ്ൽ പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "sunnyvale",
@@ -332,7 +335,7 @@
   {
     "id": "province-alberta",
     "type": "province",
-    "name": { "en": "Alberta Province" },
+    "name": { "en": "Alberta Province", "ml": "ആൽബർട്ട പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "alberta",
@@ -341,7 +344,7 @@
   {
     "id": "province-ontario",
     "type": "province",
-    "name": { "en": "Ontario Province" },
+    "name": { "en": "Ontario Province", "ml": "ഒന്റാറിയോ പ്രവിശ്യ" },
     "parentId": "region-america",
     "regionSlug": "america",
     "provinceSlug": "ontario",
@@ -350,7 +353,7 @@
   {
     "id": "province-german",
     "type": "province",
-    "name": { "en": "German Province" },
+    "name": { "en": "German Province", "ml": "ജർമ്മൻ പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "german",
@@ -368,7 +371,7 @@
   {
     "id": "province-baden-wurttemberg",
     "type": "province",
-    "name": { "en": "Baden Württemberg Province" },
+    "name": { "en": "Baden Württemberg Province", "ml": "ബാഡൻ-വ്യൂർട്ടംബർഗ് പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "baden-wurttemberg",
@@ -377,7 +380,7 @@
   {
     "id": "province-uk",
     "type": "province",
-    "name": { "en": "UK Province" },
+    "name": { "en": "UK Province", "ml": "യു.കെ. പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "uk",
@@ -386,7 +389,7 @@
   {
     "id": "province-uk-north-west",
     "type": "province",
-    "name": { "en": "UK North West Province" },
+    "name": { "en": "UK North West Province", "ml": "യു.കെ. നോർത്ത് വെസ്റ്റ് പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "uk-north-west",
@@ -395,7 +398,7 @@
   {
     "id": "province-belfast",
     "type": "province",
-    "name": { "en": "Belfast Province" },
+    "name": { "en": "Belfast Province", "ml": "ബെൽഫാസ്റ്റ് പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "belfast",
@@ -404,7 +407,7 @@
   {
     "id": "province-ireland",
     "type": "province",
-    "name": { "en": "Ireland Province" },
+    "name": { "en": "Ireland Province", "ml": "അയർലൻഡ് പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "ireland",
@@ -413,7 +416,7 @@
   {
     "id": "province-cork-ireland",
     "type": "province",
-    "name": { "en": "Cork Ireland Province" },
+    "name": { "en": "Cork Ireland Province", "ml": "കോർക്ക് അയർലൻഡ് പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "cork-ireland",
@@ -422,7 +425,7 @@
   {
     "id": "province-sussex",
     "type": "province",
-    "name": { "en": "Sussex Province" },
+    "name": { "en": "Sussex Province", "ml": "സസെക്സ് പ്രവിശ്യ" },
     "parentId": "region-europe",
     "regionSlug": "europe",
     "provinceSlug": "sussex",
@@ -431,7 +434,7 @@
   {
     "id": "province-abu-dhabi",
     "type": "province",
-    "name": { "en": "Abu Dhabi Province" },
+    "name": { "en": "Abu Dhabi Province", "ml": "അബുദാബി പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "abu-dhabi",
@@ -449,7 +452,7 @@
   {
     "id": "province-sharjah",
     "type": "province",
-    "name": { "en": "Sharjah Province" },
+    "name": { "en": "Sharjah Province", "ml": "ഷാർജ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "sharjah",
@@ -458,7 +461,7 @@
   {
     "id": "province-ajman",
     "type": "province",
-    "name": { "en": "Ajman Province" },
+    "name": { "en": "Ajman Province", "ml": "അജ്മാൻ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "ajman",
@@ -467,7 +470,7 @@
   {
     "id": "province-umm-al-quwain",
     "type": "province",
-    "name": { "en": "Umm Al Quwain Province" },
+    "name": { "en": "Umm Al Quwain Province", "ml": "ഉമ്മുൽ ഖുവൈൻ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "umm-al-quwain",
@@ -476,7 +479,7 @@
   {
     "id": "province-fujairah",
     "type": "province",
-    "name": { "en": "Fujairah Province" },
+    "name": { "en": "Fujairah Province", "ml": "ഫുജൈറ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "fujairah",
@@ -485,7 +488,7 @@
   {
     "id": "province-ras-al-khaimah",
     "type": "province",
-    "name": { "en": "Ras Al Khaimah Province" },
+    "name": { "en": "Ras Al Khaimah Province", "ml": "റാസൽ ഖൈമ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "ras-al-khaimah",
@@ -494,7 +497,7 @@
   {
     "id": "province-al-ain",
     "type": "province",
-    "name": { "en": "Al Ain Province" },
+    "name": { "en": "Al Ain Province", "ml": "അൽ ഐൻ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "al-ain",
@@ -503,7 +506,7 @@
   {
     "id": "province-bahrain",
     "type": "province",
-    "name": { "en": "Bahrain Province" },
+    "name": { "en": "Bahrain Province", "ml": "ബഹ്റൈൻ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "bahrain",
@@ -512,7 +515,7 @@
   {
     "id": "province-riyadh",
     "type": "province",
-    "name": { "en": "Riyadh Province" },
+    "name": { "en": "Riyadh Province", "ml": "റിയാദ് പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "riyadh",
@@ -521,7 +524,7 @@
   {
     "id": "province-jeddah",
     "type": "province",
-    "name": { "en": "Jeddah Province" },
+    "name": { "en": "Jeddah Province", "ml": "ജിദ്ദ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "jeddah",
@@ -530,7 +533,7 @@
   {
     "id": "province-oman",
     "type": "province",
-    "name": { "en": "Oman Province" },
+    "name": { "en": "Oman Province", "ml": "ഒമാൻ പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "oman",
@@ -539,7 +542,7 @@
   {
     "id": "province-dammam",
     "type": "province",
-    "name": { "en": "Dammam Province" },
+    "name": { "en": "Dammam Province", "ml": "ദമ്മാം പ്രവിശ്യ" },
     "parentId": "region-middle-east",
     "regionSlug": "middle-east",
     "provinceSlug": "dammam",
@@ -548,7 +551,7 @@
   {
     "id": "province-south-kerala",
     "type": "province",
-    "name": { "en": "South Kerala Province" },
+    "name": { "en": "South Kerala Province", "ml": "ദക്ഷിണ കേരളം പ്രവിശ്യ" },
     "parentId": "kerala-council",
     "regionSlug": "india",
     "provinceSlug": "south-kerala",
@@ -557,7 +560,7 @@
   {
     "id": "province-central-kerala",
     "type": "province",
-    "name": { "en": "Central Kerala Province" },
+    "name": { "en": "Central Kerala Province", "ml": "മധ്യ കേരളം പ്രവിശ്യ" },
     "parentId": "kerala-council",
     "regionSlug": "india",
     "provinceSlug": "central-kerala",
@@ -566,7 +569,7 @@
   {
     "id": "province-north-central-kerala",
     "type": "province",
-    "name": { "en": "North Central Kerala Province" },
+    "name": { "en": "North Central Kerala Province", "ml": "ഉത്തര-മധ്യ കേരളം പ്രവിശ്യ" },
     "parentId": "kerala-council",
     "regionSlug": "india",
     "provinceSlug": "north-central-kerala",
@@ -575,7 +578,7 @@
   {
     "id": "province-north-kerala",
     "type": "province",
-    "name": { "en": "North Kerala Province" },
+    "name": { "en": "North Kerala Province", "ml": "ഉത്തര കേരളം പ്രവിശ്യ" },
     "parentId": "kerala-council",
     "regionSlug": "india",
     "provinceSlug": "north-kerala",
@@ -584,7 +587,7 @@
   {
     "id": "province-delhi",
     "type": "province",
-    "name": { "en": "Delhi Province" },
+    "name": { "en": "Delhi Province", "ml": "ഡൽഹി പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "delhi",
@@ -593,7 +596,7 @@
   {
     "id": "province-bangalore",
     "type": "province",
-    "name": { "en": "Bangalore Province" },
+    "name": { "en": "Bangalore Province", "ml": "ബെംഗളൂരു പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "bangalore",
@@ -602,7 +605,7 @@
   {
     "id": "province-mumbai",
     "type": "province",
-    "name": { "en": "Mumbai Province" },
+    "name": { "en": "Mumbai Province", "ml": "മുംബൈ പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "mumbai",
@@ -611,7 +614,7 @@
   {
     "id": "province-mysuru",
     "type": "province",
-    "name": { "en": "Mysuru Province" },
+    "name": { "en": "Mysuru Province", "ml": "മൈസൂരു പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "mysuru",
@@ -620,7 +623,7 @@
   {
     "id": "province-coimbatore",
     "type": "province",
-    "name": { "en": "Coimbatore Province" },
+    "name": { "en": "Coimbatore Province", "ml": "കോയമ്പത്തൂർ പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "coimbatore",
@@ -629,7 +632,10 @@
   {
     "id": "province-dadra-and-nagar-haveli-and-daman-and-diu",
     "type": "province",
-    "name": { "en": "Dadra and Nagar Haveli & Daman and Diu Province" },
+    "name": {
+      "en": "Dadra and Nagar Haveli & Daman and Diu Province",
+      "ml": "ദാദ്ര-നഗർ ഹവേലി, ദാമൻ-ദിയു പ്രവിശ്യ"
+    },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "dadra-and-nagar-haveli-and-daman-and-diu",
@@ -638,7 +644,7 @@
   {
     "id": "province-pollachi",
     "type": "province",
-    "name": { "en": "Pollachi Province" },
+    "name": { "en": "Pollachi Province", "ml": "പൊള്ളാച്ചി പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "pollachi",
@@ -647,7 +653,7 @@
   {
     "id": "province-pune",
     "type": "province",
-    "name": { "en": "Pune Province" },
+    "name": { "en": "Pune Province", "ml": "പൂനെ പ്രവിശ്യ" },
     "parentId": "region-india",
     "regionSlug": "india",
     "provinceSlug": "pune",

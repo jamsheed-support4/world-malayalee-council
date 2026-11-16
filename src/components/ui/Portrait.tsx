@@ -42,6 +42,7 @@ export function Portrait({
       <Img
         image={image}
         alt={alt ?? name ?? ""}
+        altLang="en"
         sizes={sizes}
         className={cx("size-full object-cover", imgClassName)}
       />
