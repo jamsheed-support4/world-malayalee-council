@@ -1052,7 +1052,7 @@
     "id": "kerala-council-2026-28-4",
     "bodyId": "kerala-council",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "lissy-biju",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -2672,7 +2672,7 @@
     "id": "province-german-2026-28-2",
     "bodyId": "province-german",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "jens-kumpiluvelil",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -2681,7 +2681,7 @@
     "id": "province-german-2026-28-3",
     "bodyId": "province-german",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "rhythwik-muthachikandy",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -2690,7 +2690,7 @@
     "id": "province-german-2026-28-4",
     "bodyId": "province-german",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "babu-elambasseril",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -2735,7 +2735,7 @@
     "id": "province-german-2024-26-5",
     "bodyId": "province-german",
     "termId": "2024-26",
-    "personId": "babu-elambaseril",
+    "personId": "babu-elambasseril",
     "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
     "place": null,
     "period": null
@@ -2969,7 +2969,7 @@
     "id": "province-baden-wurttemberg-2026-28-2",
     "bodyId": "province-baden-wurttemberg",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "thomson-kaipada",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -2978,7 +2978,7 @@
     "id": "province-baden-wurttemberg-2026-28-3",
     "bodyId": "province-baden-wurttemberg",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "anson-jose-chakiyath",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -2987,7 +2987,7 @@
     "id": "province-baden-wurttemberg-2026-28-4",
     "bodyId": "province-baden-wurttemberg",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "rajesh-sivathanu-pillai",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -3077,7 +3077,7 @@
     "id": "province-uk-2026-28-1",
     "bodyId": "province-uk",
     "termId": "2026-28",
-    "personId": "babu-thomas-thottapillil",
+    "personId": "babu-thottapilly",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": null,
     "period": null
@@ -3086,7 +3086,7 @@
     "id": "province-uk-2026-28-2",
     "bodyId": "province-uk",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "sruthy-gomez",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -3095,7 +3095,7 @@
     "id": "province-uk-2026-28-3",
     "bodyId": "province-uk",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "rahul-manoharan",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -3104,7 +3104,7 @@
     "id": "province-uk-2026-28-4",
     "bodyId": "province-uk",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "saibin-palatty",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -3158,7 +3158,7 @@
     "id": "province-uk-north-west-2026-28-1",
     "bodyId": "province-uk-north-west",
     "termId": "2026-28",
-    "personId": "lidheshraj-thomas",
+    "personId": "sebastian-joseph",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": null,
     "period": null
@@ -3167,7 +3167,7 @@
     "id": "province-uk-north-west-2026-28-2",
     "bodyId": "province-uk-north-west",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "simon-mathew",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -3176,7 +3176,7 @@
     "id": "province-uk-north-west-2026-28-3",
     "bodyId": "province-uk-north-west",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "sajith-thomas",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -3185,16 +3185,17 @@
     "id": "province-uk-north-west-2026-28-4",
     "bodyId": "province-uk-north-west",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "lidheshraj-thomas",
     "position": { "en": "Chairperson" },
     "place": null,
-    "period": null
+    "period": null,
+    "note": { "en": "Founder Member", "ml": "സ്ഥാപക അംഗം" }
   },
   {
     "id": "province-uk-north-west-2024-26-1",
     "bodyId": "province-uk-north-west",
     "termId": "2024-26",
-    "personId": "lidheeshraj-thomas",
+    "personId": "lidheshraj-thomas",
     "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
     "place": null,
     "period": null
@@ -3275,7 +3276,7 @@
     "id": "province-belfast-2026-28-2",
     "bodyId": "province-belfast",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "joby-george",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -3284,7 +3285,7 @@
     "id": "province-belfast-2026-28-3",
     "bodyId": "province-belfast",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "sunny-kattappana",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -3293,7 +3294,7 @@
     "id": "province-belfast-2026-28-4",
     "bodyId": "province-belfast",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "anil-paul-kunnakattu",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -3401,7 +3402,7 @@
     "id": "province-ireland-2026-28-2",
     "bodyId": "province-ireland",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "george-purappanthanam",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -3410,7 +3411,7 @@
     "id": "province-ireland-2026-28-3",
     "bodyId": "province-ireland",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "cyril-thengumpallil",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -3419,7 +3420,7 @@
     "id": "province-ireland-2026-28-4",
     "bodyId": "province-ireland",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "roy-mathew-perayil",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -3527,7 +3528,7 @@
     "id": "province-sussex-2026-28-2",
     "bodyId": "province-sussex",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "subin-philip",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -3536,7 +3537,7 @@
     "id": "province-sussex-2026-28-3",
     "bodyId": "province-sussex",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "maria-varghese",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -3545,7 +3546,7 @@
     "id": "province-sussex-2026-28-4",
     "bodyId": "province-sussex",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "rakesh-d-nair",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -5239,6 +5240,159 @@
     "termId": null,
     "personId": null,
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-brampton-2026-28-1",
+    "bodyId": "province-brampton",
+    "termId": "2026-28",
+    "personId": "sunilkumar-sankunny",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-brampton-2026-28-2",
+    "bodyId": "province-brampton",
+    "termId": "2026-28",
+    "personId": "bindu-sunil",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-brampton-2026-28-3",
+    "bodyId": "province-brampton",
+    "termId": "2026-28",
+    "personId": "sumi-raj",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-brampton-2026-28-4",
+    "bodyId": "province-brampton",
+    "termId": "2026-28",
+    "personId": "joys-augustine",
+    "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-5",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "raju-kunnakattu",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-6",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "antony-thevarpadam",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-7",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "johnson-thengumpallil",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-8",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "thomas-arambankudy",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-9",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "george-kurian-kollamparambil",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-10",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "deepu-sreedhar",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-11",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "jaison-joseph",
+    "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "region-europe-2026-28-12",
+    "bodyId": "region-europe",
+    "termId": "2026-28",
+    "personId": "james-mathew-europe",
+    "position": { "en": "Associate Treasurer", "ml": "അസോസിയേറ്റ് ട്രഷറർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-europe-2026-28-1",
+    "bodyId": "forum-women-europe",
+    "termId": "2026-28",
+    "personId": "liya-cherian",
+    "position": { "en": "Women’s Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-women-europe-2026-28-2",
+    "bodyId": "forum-women-europe",
+    "termId": "2026-28",
+    "personId": "amaya-sony",
+    "position": { "en": "Women’s Forum Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-youth-europe-2026-28-1",
+    "bodyId": "forum-youth-europe",
+    "termId": "2026-28",
+    "personId": "paul-varghese",
+    "position": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "forum-youth-europe-2026-28-2",
+    "bodyId": "forum-youth-europe",
+    "termId": "2026-28",
+    "personId": "alrin-regi",
+    "position": { "en": "Youth Forum Secretary", "ml": "യൂത്ത് ഫോറം സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "global-honorary-2026-28-1",
+    "bodyId": "global-honorary",
+    "termId": "2026-28",
+    "personId": "joseph-mathew",
+    "position": { "en": "Goodwill Ambassador", "ml": "ഗുഡ്‌വിൽ അംബാസഡർ" },
     "place": null,
     "period": null
   }

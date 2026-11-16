@@ -89,8 +89,41 @@ function label(text: string, where: string): LocalizedText {
   return ml ? { en, ml: cleanText(ml, `${where} (ml)`) } : { en };
 }
 
+/**
+ * Figures WMC has changed since the reference was made: the reference value and the new one.
+ * Provinces: Brampton added in November 2026 (scripts/extract/supplied-leadership.ts).
+ */
+const AGREED_STAT_CHANGES: Partial<
+  Record<StatKey, { reference: string; now: string; source?: { reference: string; now: string } }>
+> = {
+  provinces: {
+    reference: "46",
+    now: "47",
+    source: {
+      reference: "45 provinces plus Al Ain",
+      now: "45 provinces plus Al Ain and Brampton",
+    },
+  },
+};
+
+/** The stat's source as the reference shows it, or the agreed new one. */
+function checkSource(key: StatKey, shown: string, expected: string | null, where: string): void {
+  const agreed = AGREED_STAT_CHANGES[key]?.source;
+  if (agreed && shown === agreed.reference && expected === agreed.now) {
+    note("figure source changed by WMC", where, shown, expected);
+    return;
+  }
+  if (shown !== expected)
+    throw new Error(`${where}: source "${shown}" differs from stats.json "${expected}"`);
+}
+
 /** The value is shown as the reference displays it; fails if it no longer matches stats.json. */
 function checkStat(key: StatKey, shown: string, expected: string, where: string): void {
+  const agreed = AGREED_STAT_CHANGES[key];
+  if (agreed && shown === agreed.reference && expected === agreed.now) {
+    note("figure changed by WMC", where, shown, expected);
+    return;
+  }
   if (shown !== expected)
     throw new Error(`${where}: reference shows "${shown}", stats.json gives "${expected}"`);
 }
@@ -222,8 +255,7 @@ export function extractAbout(
           ? `${value} (${first}–${last})`
           : value;
     checkStat(figure.stat, f.value, shown, where);
-    if (stat.source !== f.source)
-      throw new Error(`${where}: source "${f.source}" differs from stats.json "${stat.source}"`);
+    checkSource(figure.stat, f.source, stat.source, where);
     return { label: label(f.label, where), ...figure, value: null, source: null };
   });
 

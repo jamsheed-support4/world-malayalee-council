@@ -137,6 +137,16 @@ export function buildMessages(): { en: Tree; ml: Tree; report: MessagesReport } 
     if (e3 !== e) note("figure computed from the unit records", where, e, e3);
     if (m3 !== m) note("figure computed from the unit records", `${where} (ml)`, m, m3);
     [e, m] = [e3, m3];
+    // The provinces figure on the home map legend comes from stats.json (Brampton was added in
+    // November 2026, scripts/extract/supplied-leadership.ts): the page passes it as {provinces}.
+    const e4 = e.replace(
+      /^Province in the official WMC list \(46\)$/,
+      "Province in the official WMC list ({provinces})",
+    );
+    const m4 = m.replace(/^(WMC ഔദ്യോഗിക പട്ടികയിലെ പ്രവിശ്യ) \(46\)$/, "$1 ({provinces})");
+    if (e4 !== e) note("figure read from stats.json", where, e, e4);
+    if (m4 !== m) note("figure read from stats.json", `${where} (ml)`, m, m4);
+    [e, m] = [e4, m4];
     if (/^\{needData\}$/.test(e) || /^\{needData\}$/.test(m)) {
       drop(where, pair.en, "the whole value is unknown (the page renders <NeedData />)");
       return null;

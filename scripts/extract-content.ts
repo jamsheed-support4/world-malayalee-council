@@ -49,6 +49,13 @@ import { extractResources } from "./extract/resources.ts";
 import { extractHome } from "./extract/home.ts";
 import { extractAbout, extractGovernance } from "./extract/pages.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
+import {
+  BRAMPTON,
+  HONORARY_BODY,
+  SUPPLIED_APPOINTMENTS,
+  SUPPLIED_GROUPS,
+  SUPPLIED_PHOTO_DIR,
+} from "./extract/supplied-leadership.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const CONTENT = join(ROOT, "src", "content");
@@ -290,6 +297,8 @@ type ListOptions = {
   seatPosition?: string;
   /** Photo slots the reference shows for this line, with the lookup it uses there. */
   slots?: PhotoSlotSpec[];
+  /** Person id, for a supplied line whose name another person also has. */
+  personId?: string;
 };
 
 /**
@@ -298,7 +307,9 @@ type ListOptions = {
  */
 function list(g: RoleGroup, o: ListOptions): void {
   const where = `${g.id} · ${o.position}`;
-  const who = person(o.name, where, o.photo);
+  const who: ReturnType<typeof person> = o.personId
+    ? { id: o.personId }
+    : person(o.name, where, o.photo);
   const position = localized(o.position, where);
   const place = localizedOrNull(o.place, where);
   const key = `${o.bodyId}|${o.termId}|${who.id}`;
@@ -1018,6 +1029,114 @@ const affiliates: Affiliate[] = (() => {
     },
   ];
 })();
+
+// ---------------------------------------------------------------- Supplied leadership
+
+// The WMC leadership update of November 2026 (scripts/extract/supplied-leadership.ts),
+// applied on top of the reference's lists. Every change is logged.
+{
+  body(HONORARY_BODY.id, "committee", HONORARY_BODY.name, HONORARY_BODY.parentId);
+
+  // Brampton Province, after Ontario; Brampton is no longer one of Ontario's search terms.
+  const slug = slugify(BRAMPTON.short);
+  const where = `province ${slug}`;
+  body(`province-${slug}`, "province", BRAMPTON.name, `region-${BRAMPTON.region}`, {
+    regionSlug: BRAMPTON.region,
+    provinceSlug: slug,
+  });
+  const ontario = provinces.find((p) => p.slug === BRAMPTON.after);
+  if (!ontario) throw new Error(`Brampton: no province ${BRAMPTON.after}`);
+  const before = ontario.aliases.join(", ");
+  ontario.aliases = ontario.aliases.filter((a) => a !== "brampton");
+  note(
+    "supplied: Brampton is its own province",
+    "province ontario aliases",
+    before,
+    ontario.aliases.join(", "),
+  );
+  provinces.splice(provinces.indexOf(ontario) + 1, 0, {
+    slug,
+    name: localized(BRAMPTON.name, where),
+    short: localized(BRAMPTON.short, where),
+    regionSlug: BRAMPTON.region,
+    councilId: null,
+    country: localized(BRAMPTON.country, where),
+    status: "Active",
+    aliases: [...BRAMPTON.aliases],
+    activities: [],
+    units: [],
+    formedIn2026: false,
+    committeeSource: "supplied",
+    electedOn: null,
+    networkPin: null,
+    homePin: null,
+  });
+  note("supplied: new province", where, "", BRAMPTON.name);
+
+  for (const s of SUPPLIED_GROUPS) group(s.id, s.title, s.shownOn, s.termId);
+
+  const supplied = new Set<string>();
+  for (const a of SUPPLIED_APPOINTMENTS) {
+    const at = `supplied · ${a.groupId} · ${a.position}`;
+    const g = groups.get(a.groupId);
+    if (!g) throw new Error(`${at}: unknown list`);
+    if (a.personId && ![...people.values()].some((p) => p.id === a.personId)) {
+      // Another person has this name: registered under the name and id.
+      people.set(`${a.name} [${a.personId}]`, { id: a.personId, name: a.name, photo: null });
+    }
+    const label = a.seat ?? a.replaces;
+    if (label) {
+      const id = a.personId ?? person(a.name, at).id!;
+      const entry = g.entries.find((e) => {
+        const r = roles.find((x) => x.id === e.roleId)!;
+        return r.position.en === label && (a.replaces || r.personId === null || r.personId === id);
+      });
+      if (!entry) throw new Error(`${at}: no ${a.seat ? "empty " : ""}seat "${label}"`);
+      const role = roles.find((x) => x.id === entry.roleId)!;
+      const previous = role.personId;
+      if (previous !== id) {
+        role.personId = id;
+        delete entry.name;
+        note(
+          a.replaces ? "supplied: seat holder replaced" : "supplied: empty seat filled",
+          `${g.id} · ${label}`,
+          previous ?? "(empty)",
+          id,
+        );
+      }
+      if (a.note) role.note = localized(a.note, at);
+      supplied.add(id);
+    } else {
+      list(g, {
+        bodyId: a.bodyId,
+        termId: g.termId,
+        name: a.name,
+        position: a.position,
+        place: a.place ?? null,
+        ...(a.personId ? { personId: a.personId } : {}),
+        ...(a.note ? { note: localized(a.note, at) } : {}),
+      });
+      const role = roles.find((x) => x.id === g.entries.at(-1)!.roleId)!;
+      note("supplied: post added", `${g.id} · ${a.position}`, "", role.personId!);
+      supplied.add(role.personId!);
+    }
+  }
+
+  // Photos supplied with the update replace any earlier photo of the same person.
+  for (const id of supplied) {
+    const p = [...people.values()].find((x) => x.id === id)!;
+    const file = [".jpg", ".png"]
+      .map((ext) => `${SUPPLIED_PHOTO_DIR}/${id}${ext}`)
+      .find((f) => existsSync(join(ROOT, f)));
+    if (!file) {
+      note("supplied: no photo", `person ${id}`, p.photo ?? "none", p.photo ?? "none");
+      continue;
+    }
+    note("supplied: photo", `person ${id}`, p.photo ?? "none", file);
+    p.photo = file;
+    photoVia.set(id, "supplied by WMC (November 2026)");
+  }
+}
 
 // ---------------------------------------------------------------- Validate and write
 

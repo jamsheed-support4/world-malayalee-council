@@ -275,6 +275,19 @@ Added 12 November 2026, updated 14 November 2026. Status: **launch-day tasks.**
 - **Malayalam pages share English titles and descriptions** where the reference has no Malayalam text (most event, forum and about pages). They are declared as alternates of the English page by hreflang, so the SEO check only requires uniqueness within one language. Malayalam metadata for these pages needs WMC's translations (follow-up 14).
 - **Next.js 16.4.6** (from 16.4.5, with `eslint-config-next`): a backport release (route handler compression, Turbopack dev memory fixes, a Tailwind pin in create-next-app); nothing in it affects a static export.
 
+## 26. Leadership update and Global Leadership page (branch `feature/leadership-directory`, 16 November 2026)
+
+WMC's November 2026 update (44 appointments with photos) is applied by `pnpm extract` from `scripts/extract/supplied-leadership.ts` (decisions listed at the top of that file). The Global Leadership page (`/governance/leadership`) now shows Global Office Bearers, Global Executive Council, Global Cabinet, Global Advisory Board, Other Appointed / Honorary Roles, then every region with its committee, forum wings and provinces, with an "All Leadership" / Global / Regional / Provincial filter. This replaces the reference's three Global Council groups (agreed change). Executive Council and Cabinet membership is derived by `deriveBodies` (`src/lib/data/leadership-bodies.ts`); exceptions go in `bodiesOverride` on the role.
+
+- [ ] **WMC: confirm Executive Council and Cabinet** (`pnpm leadership-report` → `docs/leadership-bodies-report.md`: 83 EC seats, 2 holders unknown; 20 Cabinet seats) before the page goes live.
+- [ ] **Delete the old photo files after the page is confirmed:** `public/images/leadership/` (the 44 600px copies WMC sent; the site uses `source-images/leadership/` originals through `pnpm images`) and `public/images/people/babu-thomas-thottapillil-*` (the merged record's old photo).
+- [ ] **WMC: possibly the same person** (kept separate, not asked yet): Raju Kunnakattu (Europe Region Vice Chairman 2026–28) / Raju Kunnakkatt (Europe Region Vice President 2024–26); Thomson Kaipada (Baden-Württemberg Secretary 2026–28) / Thomson Kalpada (Secretary 2024–26).
+- [ ] **Province page source line:** German, Ireland, Sussex, Baden-Württemberg, UK, Belfast and UK North West now have a full 2026–28 committee, but their pages still say "Source: 2026–28 presidents as supplied by the Global Secretariat; previous term 2024–26" (`committeeSource: "presidents"`). Switching to "supplied" would drop the previous-term line; decide which wording to show.
+- [ ] **Forum pages:** the Women's and Youth Forum pages still list the Europe wings' 2024–26 office bearers; the 2026–28 Europe forum heads (Liya Cherian, Amaya Sony, Paul Varghese, Alrin Regi) show on the Europe region page and the leadership page only. The wing cards have no term labels, so adding them there needs a small design change.
+- [ ] **Leadership page size:** 351 cards (people appear in each section they belong to): 1.76 MB HTML but 38 KB with Brotli; about 5,400 elements, which Lighthouse may flag as a large DOM. Check PageSpeed after deploy; if needed, collapse the Executive Council or provinces behind a "Show all".
+- **Photos:** Johnson Thengumpallil's original is square; the 4:5 card crops it. Sebastian Joseph's photo file says "(Jiji)"; the site shows "Sebastian Joseph" as the existing record does.
+- **Brampton Province:** no map pins (none supplied), status "Active", no activities. The province count is 47 (`stats.json`, About "At a glance" source "45 provinces plus Al Ain and Brampton", home map legend).
+
 ## Done
 
 - **25. Malayalam QA, content audit and reference comparison** (branch `polish/malayalam-qa`, 15 November 2026; closed 16 November 2026):

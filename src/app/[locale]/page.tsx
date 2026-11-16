@@ -163,6 +163,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         mapImage={mapImage}
         regions={regions}
         provinces={provinces}
+        provincesCount={stats.provinces.value}
         helpdesk={contact.emails.helpdesk}
       />
       <ForumsSection forums={forums} />

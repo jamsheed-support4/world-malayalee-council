@@ -1,0 +1,193 @@
+// 2026–28 leadership supplied by WMC after the reference was built (November 2026 update,
+// 44 appointments with photos). Applied by scripts/extract-content.ts after the reference
+// lists, so `pnpm extract` stays the only way src/content/ is made.
+//
+// Decisions confirmed with the project owner, 16 November 2026:
+// - The Women's and Youth Forum names in the update are the Europe Region forums, not the
+//   Global forums (Sindhu Harikrishnan, Salini Binoy, Krishnakiran Kishan and Jithin
+//   Aravindakshan stay as the Global forum office bearers).
+// - Same person, one record: Babu Thottapilly (also "Babu Thomas Thottapillil"), Pradeep Joseph
+//   (also "Pradeep Joseph Thodupuzha"), Babu Elambasseril (also "Babu Elambaseril"),
+//   Lidheshraj Thomas (also "Lidheeshraj (P) Thomas"), Joseph Mathew (German Vice Chairman
+//   2024–26). The spellings are aligned in NAME_ALIGN (scripts/extract/clean.ts).
+// - Different people: Rajesh Sivathanu Pillai is not Global VP Rajesh Pillai; James Mathew
+//   (Europe Associate Treasurer) is not James Mathew (Ajman Treasurer 2024–26).
+// - UK North West 2026–28: Lidheshraj Thomas is Chairman (Founder Member) and Sebastian Joseph
+//   replaces him as President.
+// - Brampton is a new province in the America region (no longer an Ontario search term).
+// - An empty seat keeps its reference label ("Chairperson") when the update fills it.
+// - Photos: originals in source-images/leadership/<person-id>.<ext>; they replace any earlier
+//   photo of the same person (Dhanesh Krishna).
+
+export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
+
+export type SuppliedAppointment = {
+  /** Name as the site shows it (final spelling). */
+  name: string;
+  /** Person id, only where another person has the same name. */
+  personId?: string;
+  /** Position as supplied, used when the line is added to the list. */
+  position: string;
+  bodyId: string;
+  groupId: string;
+  /** Fill the empty seat with this label (the label stays as the reference shows it). */
+  seat?: string;
+  /** Replace the person in the seat with this label. */
+  replaces?: string;
+  note?: string;
+  place?: string;
+};
+
+/** Lists the update adds. Shown on the body's page (`shownOn`), like the reference's lists. */
+export const SUPPLIED_GROUPS = [
+  {
+    id: "province-brampton-2026-28",
+    title: "Provincial committee",
+    shownOn: "province-brampton",
+    termId: "2026-28",
+  },
+  {
+    id: "region-europe-2026-28-forums",
+    title: "Europe Region Forums",
+    shownOn: "region-europe",
+    termId: "2026-28",
+  },
+  {
+    id: "global-honorary-2026-28",
+    title: "Other Appointed / Honorary Roles",
+    shownOn: "global-honorary",
+    termId: "2026-28",
+  },
+] as const;
+
+/** The body that holds honorary posts appointed by the Global Council (Goodwill Ambassador). */
+export const HONORARY_BODY = {
+  id: "global-honorary",
+  name: "Other Appointed / Honorary Roles",
+  parentId: "global-council",
+} as const;
+
+/** Brampton Province, added by WMC in November 2026. Unknown values stay empty or null. */
+export const BRAMPTON = {
+  name: "Brampton Province",
+  short: "Brampton",
+  region: "america",
+  country: "Canada",
+  aliases: ["brampton"],
+  /** Inserted after this province in the list. */
+  after: "ontario",
+} as const;
+
+const P = (slug: string) => ({ bodyId: `province-${slug}`, groupId: `province-${slug}-2026-28` });
+const EUROPE = { bodyId: "region-europe", groupId: "region-europe-2026-28" };
+
+export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
+  // Brampton Province (new)
+  { name: "Sunilkumar Sankunny", position: "Chairman", ...P("brampton") },
+  { name: "Bindu Sunil", position: "President", ...P("brampton") },
+  { name: "Sumi Raj", position: "Secretary", ...P("brampton") },
+  { name: "Joys Augustine", position: "Treasurer", ...P("brampton") },
+  // Ireland Province
+  { name: "Roy Mathew Perayil", position: "Chairman", seat: "Chairperson", ...P("ireland") },
+  { name: "George Purappanthanam", position: "Secretary", seat: "Secretary", ...P("ireland") },
+  { name: "Cyril Thengumpallil", position: "Treasurer", seat: "Treasurer", ...P("ireland") },
+  // German Province
+  { name: "Babu Elambasseril", position: "Chairman", seat: "Chairperson", ...P("german") },
+  { name: "Jens Kumpiluvelil", position: "Secretary", seat: "Secretary", ...P("german") },
+  { name: "Rhythwik Muthachikandy", position: "Treasurer", seat: "Treasurer", ...P("german") },
+  // Sussex Province (President Jeena John is already in the reference)
+  { name: "Rakesh D Nair", position: "Chairman", seat: "Chairperson", ...P("sussex") },
+  { name: "Jeena John", position: "President", seat: "President", ...P("sussex") },
+  { name: "Subin Philip", position: "Secretary", seat: "Secretary", ...P("sussex") },
+  { name: "Maria Varghese", position: "Treasurer", seat: "Treasurer", ...P("sussex") },
+  // Baden-Württemberg Province
+  {
+    name: "Rajesh Sivathanu Pillai",
+    position: "Chairman",
+    seat: "Chairperson",
+    ...P("baden-wurttemberg"),
+  },
+  { name: "Dhanesh Krishna", position: "President", seat: "President", ...P("baden-wurttemberg") },
+  { name: "Thomson Kaipada", position: "Secretary", seat: "Secretary", ...P("baden-wurttemberg") },
+  {
+    name: "Anson Jose Chakiyath",
+    position: "Treasurer",
+    seat: "Treasurer",
+    ...P("baden-wurttemberg"),
+  },
+  // UK Province
+  { name: "Saibin Palatty", position: "Chairman", seat: "Chairperson", ...P("uk") },
+  { name: "Babu Thottapilly", position: "President", seat: "President", ...P("uk") },
+  { name: "Sruthy Gomez", position: "Secretary", seat: "Secretary", ...P("uk") },
+  { name: "Rahul Manoharan", position: "Treasurer", seat: "Treasurer", ...P("uk") },
+  // Belfast Province
+  { name: "Anil Paul Kunnakattu", position: "Chairman", seat: "Chairperson", ...P("belfast") },
+  { name: "Pradeep Joseph", position: "President", seat: "President", ...P("belfast") },
+  { name: "Joby George", position: "Secretary", seat: "Secretary", ...P("belfast") },
+  { name: "Sunny Kattappana", position: "Treasurer", seat: "Treasurer", ...P("belfast") },
+  // UK North West Province
+  {
+    name: "Lidheshraj Thomas",
+    position: "Chairman",
+    seat: "Chairperson",
+    note: "Founder Member",
+    ...P("uk-north-west"),
+  },
+  { name: "Sebastian Joseph", position: "President", replaces: "President", ...P("uk-north-west") },
+  { name: "Simon Mathew", position: "Secretary", seat: "Secretary", ...P("uk-north-west") },
+  { name: "Sajith Thomas", position: "Treasurer", seat: "Treasurer", ...P("uk-north-west") },
+  // Europe Region
+  { name: "Raju Kunnakattu", position: "Vice Chairman", ...EUROPE },
+  { name: "Antony Thevarpadam", position: "Vice Chairman", ...EUROPE },
+  { name: "Johnson Thengumpallil", position: "Vice Chairman", ...EUROPE },
+  { name: "Thomas Arambankudy", position: "Vice President", ...EUROPE },
+  { name: "George Kurian Kollamparambil", position: "Vice President", ...EUROPE },
+  { name: "Deepu Sreedhar", position: "Vice President", ...EUROPE },
+  { name: "Jaison Joseph", position: "Associate Secretary", ...EUROPE },
+  {
+    name: "James Mathew",
+    personId: "james-mathew-europe",
+    position: "Associate Treasurer",
+    ...EUROPE,
+  },
+  // Europe Region Women's and Youth Forums
+  {
+    name: "Liya Cherian",
+    position: "Women’s Forum President",
+    bodyId: "forum-women-europe",
+    groupId: "region-europe-2026-28-forums",
+  },
+  {
+    name: "Amaya Sony",
+    position: "Women’s Forum Secretary",
+    bodyId: "forum-women-europe",
+    groupId: "region-europe-2026-28-forums",
+  },
+  {
+    name: "Paul Varghese",
+    position: "Youth Forum President",
+    bodyId: "forum-youth-europe",
+    groupId: "region-europe-2026-28-forums",
+  },
+  {
+    name: "Alrin Regi",
+    position: "Youth Forum Secretary",
+    bodyId: "forum-youth-europe",
+    groupId: "region-europe-2026-28-forums",
+  },
+  // Honorary
+  {
+    name: "Joseph Mathew",
+    position: "Goodwill Ambassador",
+    bodyId: "global-honorary",
+    groupId: "global-honorary-2026-28",
+  },
+  // Kerala Council
+  {
+    name: "Lissy Biju",
+    position: "Treasurer",
+    seat: "Treasurer",
+    bodyId: "kerala-council",
+    groupId: "kerala-council-2026-28",
+  },
+];

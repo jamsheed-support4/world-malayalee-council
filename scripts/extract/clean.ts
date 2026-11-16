@@ -55,6 +55,13 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // and the Houston Province President 2026–28 are one person (same photo in the reference).
   "Saji B. Pulimoottil": "Saji B Pulimoottil",
   "Saji Pulimmottil": "Saji B Pulimoottil",
+  // Project decision, 16 November 2026 (WMC leadership update, scripts/extract/supplied-leadership.ts):
+  // the UK Province President 2026–28 and the Europe Region General Secretary 2024–26 are one person;
+  // the German Province Chairman 2026–28 and Vice Chairman 2024–26 are one person; the UK North West
+  // Chairman 2024–26 and President (now Chairman) 2026–28 are one person.
+  "Babu Thomas Thottapillil": "Babu Thottapilly",
+  "Babu Elambaseril": "Babu Elambasseril",
+  "Lidheeshraj Thomas": "Lidheshraj Thomas",
 };
 
 const TITLE = /^(?:(?:Prof|Dr|Adv|Mr|Mrs|Shri|Smt)\.?\s+)+/;

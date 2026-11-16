@@ -667,5 +667,23 @@
     "regionSlug": "middle-east",
     "provinceSlug": null,
     "forumSlug": "youth"
+  },
+  {
+    "id": "global-honorary",
+    "type": "committee",
+    "name": { "en": "Other Appointed / Honorary Roles", "ml": "മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ" },
+    "parentId": "global-council",
+    "regionSlug": null,
+    "provinceSlug": null,
+    "forumSlug": null
+  },
+  {
+    "id": "province-brampton",
+    "type": "province",
+    "name": { "en": "Brampton Province", "ml": "ബ്രാംപ്ടൺ പ്രവിശ്യ" },
+    "parentId": "region-america",
+    "regionSlug": "america",
+    "provinceSlug": "brampton",
+    "forumSlug": null
   }
 ]

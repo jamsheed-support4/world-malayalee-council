@@ -75,6 +75,9 @@ function pageOf(bodyId: string, termId: string | null): [string, string] {
     return ["/governance/election-commission", "Governance: Election Commission"];
   if (bodyId === "advisory-board")
     return ["/governance/advisory-board", "Governance: Advisory Board"];
+  // Honorary posts (WMC leadership update, November 2026) appear only on the leadership page.
+  if (bodyId === "global-honorary")
+    return ["/governance/leadership", "Governance: Current leadership"];
   if (bodyId === "dallas-2026-committee")
     return ["/governance/dallas-2026-committee", "Governance: Dallas 2026 committee"];
   // The Kerala Council is a box on the India region page (no page of its own).

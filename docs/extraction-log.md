@@ -7,9 +7,9 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 362 |  | not shown as a total |
-| Roles (seats) | 578 | 125 | not shown as a total |
-| Role lists | 121 |  |  |
+| People (unique) | 387 |  | not shown as a total |
+| Roles (seats) | 595 | 103 | not shown as a total |
+| Role lists | 124 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
 | Global Chairpersons | 10 | 0 | 10 |
@@ -17,23 +17,23 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Dallas 2026 committee | 23 | 1 | 23 rows (inventory: 22 roles) |
 | Election Commission | 7 | 6 | 7 (1 + 6 regional) |
 | Advisory Board | 3 | 0 | 1 card + 2 in text |
-| Regional committees 2026–28 | 16 | 0 | 4 regions × 4 |
+| Regional committees 2026–28 | 24 | 0 | 4 regions × 4 |
 | India other office bearers | 5 | 0 | 4 rows (5 people) |
 | India Executive Committee | 6 | 0 | 6 |
-| Kerala Council 2026–28 | 4 | 1 | 4 |
+| Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 186 | 116 | 46 provinces |
+| Province committees 2026–28 | 190 | 95 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 33 | 1 |  |
 | Regions | 6 |  | 6 |
-| Provinces | 46 |  | 46 |
+| Provinces | 47 |  | 46 |
 | Provinces with Global Network pin | 43 |  | 43 pins in province-coords.json |
 | Provinces with home map pin | 46 |  |  |
 | Province activities | 204 |  |  |
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
-| Bodies | 73 |  |  |
-| People with photo | 87 |  |  |
+| Bodies | 75 |  |  |
+| People with photo | 127 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -62,12 +62,12 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
 | Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
 | Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
-| Messages (per language) | 1296 |  |  |
+| Messages (per language) | 1295 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1520 text fields have Malayalam from the reference dictionary.
+Malayalam: 1553 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (19)
+## name: 2026–28 spelling (22)
 
 | Where | Before | After |
 |---|---|---|
@@ -83,6 +83,9 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | province-north-texas-2024-26 · President | Ancy Thalachelloor | Ancy Thalachalloor |
 | province-california-2024-26 · President | Jacob-Ephrem | Jacob Ephrem |
 | province-alberta-2024-26 · President | Benoy Joseph | Benoy Kurien Joseph |
+| province-german-2024-26 · Vice Chairman | Babu Elambaseril | Babu Elambasseril |
+| province-uk-2026-28 · President | Babu Thomas Thottapillil | Babu Thottapilly |
+| province-uk-north-west-2024-26 · Chairman | Lidheeshraj Thomas | Lidheshraj Thomas |
 | province-jeddah-2024-26 · President | Denson Chacko | Denson |
 | province-south-kerala-2024-26 · President | Sasikumar N | K.N. Sasikumar |
 | province-central-kerala-2024-26 · President | KV Shaji | K.V. Shaji |
@@ -282,6 +285,122 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | forum youth Middle East Youth Forum | (no term) | null |
 
+## supplied: Brampton is its own province (1)
+
+| Where | Before | After |
+|---|---|---|
+| province ontario aliases | toronto, mississauga, brampton, ottawa | toronto, mississauga, ottawa |
+
+## supplied: new province (1)
+
+| Where | Before | After |
+|---|---|---|
+| province brampton |  | Brampton Province |
+
+## supplied: post added (17)
+
+| Where | Before | After |
+|---|---|---|
+| province-brampton-2026-28 · Chairman |  | sunilkumar-sankunny |
+| province-brampton-2026-28 · President |  | bindu-sunil |
+| province-brampton-2026-28 · Secretary |  | sumi-raj |
+| province-brampton-2026-28 · Treasurer |  | joys-augustine |
+| region-europe-2026-28 · Vice Chairman |  | raju-kunnakattu |
+| region-europe-2026-28 · Vice Chairman |  | antony-thevarpadam |
+| region-europe-2026-28 · Vice Chairman |  | johnson-thengumpallil |
+| region-europe-2026-28 · Vice President |  | thomas-arambankudy |
+| region-europe-2026-28 · Vice President |  | george-kurian-kollamparambil |
+| region-europe-2026-28 · Vice President |  | deepu-sreedhar |
+| region-europe-2026-28 · Associate Secretary |  | jaison-joseph |
+| region-europe-2026-28 · Associate Treasurer |  | james-mathew-europe |
+| region-europe-2026-28-forums · Women’s Forum President |  | liya-cherian |
+| region-europe-2026-28-forums · Women’s Forum Secretary |  | amaya-sony |
+| region-europe-2026-28-forums · Youth Forum President |  | paul-varghese |
+| region-europe-2026-28-forums · Youth Forum Secretary |  | alrin-regi |
+| global-honorary-2026-28 · Goodwill Ambassador |  | joseph-mathew |
+
+## supplied: empty seat filled (22)
+
+| Where | Before | After |
+|---|---|---|
+| province-ireland-2026-28 · Chairperson | (empty) | roy-mathew-perayil |
+| province-ireland-2026-28 · Secretary | (empty) | george-purappanthanam |
+| province-ireland-2026-28 · Treasurer | (empty) | cyril-thengumpallil |
+| province-german-2026-28 · Chairperson | (empty) | babu-elambasseril |
+| province-german-2026-28 · Secretary | (empty) | jens-kumpiluvelil |
+| province-german-2026-28 · Treasurer | (empty) | rhythwik-muthachikandy |
+| province-sussex-2026-28 · Chairperson | (empty) | rakesh-d-nair |
+| province-sussex-2026-28 · Secretary | (empty) | subin-philip |
+| province-sussex-2026-28 · Treasurer | (empty) | maria-varghese |
+| province-baden-wurttemberg-2026-28 · Chairperson | (empty) | rajesh-sivathanu-pillai |
+| province-baden-wurttemberg-2026-28 · Secretary | (empty) | thomson-kaipada |
+| province-baden-wurttemberg-2026-28 · Treasurer | (empty) | anson-jose-chakiyath |
+| province-uk-2026-28 · Chairperson | (empty) | saibin-palatty |
+| province-uk-2026-28 · Secretary | (empty) | sruthy-gomez |
+| province-uk-2026-28 · Treasurer | (empty) | rahul-manoharan |
+| province-belfast-2026-28 · Chairperson | (empty) | anil-paul-kunnakattu |
+| province-belfast-2026-28 · Secretary | (empty) | joby-george |
+| province-belfast-2026-28 · Treasurer | (empty) | sunny-kattappana |
+| province-uk-north-west-2026-28 · Chairperson | (empty) | lidheshraj-thomas |
+| province-uk-north-west-2026-28 · Secretary | (empty) | simon-mathew |
+| province-uk-north-west-2026-28 · Treasurer | (empty) | sajith-thomas |
+| kerala-council-2026-28 · Treasurer | (empty) | lissy-biju |
+
+## supplied: seat holder replaced (1)
+
+| Where | Before | After |
+|---|---|---|
+| province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
+
+## supplied: photo (44)
+
+| Where | Before | After |
+|---|---|---|
+| person sunilkumar-sankunny | none | source-images/leadership/sunilkumar-sankunny.jpg |
+| person bindu-sunil | none | source-images/leadership/bindu-sunil.jpg |
+| person sumi-raj | none | source-images/leadership/sumi-raj.jpg |
+| person joys-augustine | none | source-images/leadership/joys-augustine.jpg |
+| person roy-mathew-perayil | none | source-images/leadership/roy-mathew-perayil.jpg |
+| person george-purappanthanam | none | source-images/leadership/george-purappanthanam.jpg |
+| person cyril-thengumpallil | none | source-images/leadership/cyril-thengumpallil.jpg |
+| person babu-elambasseril | none | source-images/leadership/babu-elambasseril.jpg |
+| person jens-kumpiluvelil | none | source-images/leadership/jens-kumpiluvelil.png |
+| person rhythwik-muthachikandy | none | source-images/leadership/rhythwik-muthachikandy.jpg |
+| person rakesh-d-nair | none | source-images/leadership/rakesh-d-nair.jpg |
+| person jeena-john | none | source-images/leadership/jeena-john.jpg |
+| person subin-philip | none | source-images/leadership/subin-philip.jpg |
+| person maria-varghese | none | source-images/leadership/maria-varghese.jpg |
+| person rajesh-sivathanu-pillai | none | source-images/leadership/rajesh-sivathanu-pillai.jpg |
+| person dhanesh-krishna | assets/opt/members/dhanesh-krishna.jpg | source-images/leadership/dhanesh-krishna.jpg |
+| person thomson-kaipada | none | source-images/leadership/thomson-kaipada.jpg |
+| person anson-jose-chakiyath | none | source-images/leadership/anson-jose-chakiyath.jpg |
+| person saibin-palatty | none | source-images/leadership/saibin-palatty.jpg |
+| person babu-thottapilly | none | source-images/leadership/babu-thottapilly.jpg |
+| person sruthy-gomez | none | source-images/leadership/sruthy-gomez.jpg |
+| person rahul-manoharan | none | source-images/leadership/rahul-manoharan.jpg |
+| person anil-paul-kunnakattu | none | source-images/leadership/anil-paul-kunnakattu.jpg |
+| person pradeep-joseph | assets/opt/members/pradeep-joseph.jpg | source-images/leadership/pradeep-joseph.jpg |
+| person joby-george | none | source-images/leadership/joby-george.jpg |
+| person sunny-kattappana | none | source-images/leadership/sunny-kattappana.jpg |
+| person lidheshraj-thomas | assets/opt/members/lidheshraj-thomas.jpg | source-images/leadership/lidheshraj-thomas.jpg |
+| person sebastian-joseph | none | source-images/leadership/sebastian-joseph.jpg |
+| person simon-mathew | none | source-images/leadership/simon-mathew.jpg |
+| person sajith-thomas | none | source-images/leadership/sajith-thomas.jpg |
+| person raju-kunnakattu | none | source-images/leadership/raju-kunnakattu.jpg |
+| person antony-thevarpadam | none | source-images/leadership/antony-thevarpadam.jpg |
+| person johnson-thengumpallil | none | source-images/leadership/johnson-thengumpallil.png |
+| person thomas-arambankudy | none | source-images/leadership/thomas-arambankudy.jpg |
+| person george-kurian-kollamparambil | none | source-images/leadership/george-kurian-kollamparambil.jpg |
+| person deepu-sreedhar | none | source-images/leadership/deepu-sreedhar.jpg |
+| person jaison-joseph | none | source-images/leadership/jaison-joseph.jpg |
+| person james-mathew-europe | none | source-images/leadership/james-mathew-europe.jpg |
+| person liya-cherian | none | source-images/leadership/liya-cherian.jpg |
+| person amaya-sony | none | source-images/leadership/amaya-sony.jpg |
+| person paul-varghese | none | source-images/leadership/paul-varghese.jpg |
+| person alrin-regi | none | source-images/leadership/alrin-regi.jpg |
+| person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
+| person lissy-biju | none | source-images/leadership/lissy-biju.jpg |
+
 ## unknown value in text → {needData} (36)
 
 | Where | Before | After |
@@ -426,12 +545,23 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | home map headquarters | Headquarters at New Jersey (31.2%, 31.26%) | Headquarters at Carrollton, Texas (24.8%, 35.9%); New Jersey shown as "Founded 1995" |
 
-## figure from stats.json or computed (2)
+## figure from stats.json or computed (1)
 
 | Where | Before | After |
 |---|---|---|
-| about who we are organised 3 | Provincial Councils: 46 provinces worldwide | Provincial Councils: {provinces} provinces worldwide |
 | about who we are organised 4 | The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and 20 named units across Kerala | The Kerala Council, under the India Region, with four provinces (South, Central, North Central and North Kerala) and {unitsInKerala} named units across Kerala |
+
+## figure changed by WMC (1)
+
+| Where | Before | After |
+|---|---|---|
+| about fact Provinces | 46 | 47 |
+
+## figure source changed by WMC (1)
+
+| Where | Before | After |
+|---|---|---|
+| about fact Provinces | 45 provinces plus Al Ain | 45 provinces plus Al Ain and Brampton |
 
 ## founder linked to person (6)
 
@@ -460,7 +590,7 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (284)
+## Malayalam draft (awaiting native review) (288)
 
 | Where | Before | After |
 |---|---|---|
@@ -596,7 +726,9 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |
 | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |
 | role-groups.json | Current | നിലവിലുള്ളത് |
+| role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
 | roles.json | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |
+| roles.json | Founder Member | സ്ഥാപക അംഗം |
 | bodies.json | Africa Regional Council | ആഫ്രിക്ക മേഖലാ കൗൺസിൽ |
 | bodies.json | India Regional Council | ഇന്ത്യ മേഖലാ കൗൺസിൽ |
 | bodies.json | Far East & Australia Regional Council | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ കൗൺസിൽ |
@@ -648,6 +780,8 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | bodies.json | Dadra and Nagar Haveli & Daman and Diu Province | ദാദ്ര-നഗർ ഹവേലി, ദാമൻ-ദിയു പ്രവിശ്യ |
 | bodies.json | Pollachi Province | പൊള്ളാച്ചി പ്രവിശ്യ |
 | bodies.json | Pune Province | പൂനെ പ്രവിശ്യ |
+| bodies.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
+| bodies.json | Brampton Province | ബ്രാംപ്ടൺ പ്രവിശ്യ |
 | forums.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |
 | forums.json | Women's Forum | വനിതാ ഫോറം |
 | forums.json | Middle East Women’s Forum | മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം |
@@ -781,6 +915,13 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | home DICT_ML "Need data from WMC" | Need data from WMC |  |
 | wmc-ml-dict.js "Need data from WMC" | Need data from WMC |  |
 
+## figure read from stats.json (2)
+
+| Where | Before | After |
+|---|---|---|
+| home L pvLegend | Province in the official WMC list (46) | Province in the official WMC list ({provinces}) |
+| home L pvLegend (ml) | WMC ഔദ്യോഗിക പട്ടികയിലെ പ്രവിശ്യ (46) | WMC ഔദ്യോഗിക പട്ടികയിലെ പ്രവിശ്യ ({provinces}) |
+
 ## message not used: placeholder, demo text or designer note (poster note) (3)
 
 | Where | Before | After |
@@ -851,6 +992,12 @@ Malayalam: 1520 text fields have Malayalam from the reference dictionary.
 | Where | Before | After |
 |---|---|---|
 | wmc-ml-dict.js "By region" | By region |  |
+
+## Similar names kept as displayed
+
+Not in the inventory's same-person list, so each keeps its own spelling.
+
+- James Mathew / James Mathew
 
 ## person link: exact name in text (batch 2)
 
@@ -934,11 +1081,11 @@ with the content in src/content are left out, so each translation lives in one p
 | home L | 287 | 217 |
 | get involved | 61 | 61 |
 | wmc-ml-nav.js | 52 | 40 |
-| home DICT_ML | 436 | 214 |
+| home DICT_ML | 436 | 213 |
 | wmc-ml-dict.js | 1048 | 642 |
 | wmc-ml.js rules | 23 | 23 |
 
-Written: 1296 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 347. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+Written: 1295 messages per language. Same English as an earlier message: 200. Left out because the Malayalam is stored with the content: 348. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
 
 <details><summary>English texts left out because they are stored with the content</summary>
 
@@ -1022,6 +1169,7 @@ Written: 1296 messages per language. Same English as an earlier message: 201. Le
 - Education Forum
 - NRK Forum
 - Chairman, Advisory Board
+- Goodwill Ambassador
 - North and South America and the Caribbean
 - The continent of Europe
 - All Gulf countries, Israel, Lebanon, Syria, Iraq and Iran

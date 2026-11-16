@@ -42,6 +42,20 @@ export const Body = z
   .strict();
 export type Body = z.infer<typeof Body>;
 
+/**
+ * Leadership bodies a 2026–28 post can count towards. Office Bearers, Executive Council and
+ * Cabinet follow from the post and the By-Laws (`deriveBodies` in src/lib/data/leadership-bodies.ts);
+ * Advisory Board and honorary posts from the body that holds them.
+ */
+export const CouncilBody = z.enum([
+  "office-bearers",
+  "executive-council",
+  "cabinet",
+  "advisory-board",
+  "honorary",
+]);
+export type CouncilBody = z.infer<typeof CouncilBody>;
+
 /** A Role is a person + position + body + term: one seat. */
 export const Role = z
   .object({
@@ -57,6 +71,13 @@ export const Role = z
     period: LocalizedText.nullable(),
     /** Note on the card. null: the reference shows a note here that becomes <NeedData />. */
     note: LocalizedText.nullable().optional(),
+    /** false: shown with a "Without Voting Rights" badge (e.g. IWCC office bearers on the EC). */
+    votingRights: z.boolean().optional(),
+    /** Exceptions to the derived leadership bodies, confirmed with WMC. */
+    bodiesOverride: z
+      .object({ add: z.array(CouncilBody).optional(), remove: z.array(CouncilBody).optional() })
+      .strict()
+      .optional(),
   })
   .strict();
 export type Role = z.infer<typeof Role>;

@@ -62,8 +62,13 @@ export const TermId = z.string().regex(/^\d{4}-\d{2}$/, "Invalid term id");
 /** ISO date with day, month or year precision: 2026, 2026-08 or 2026-08-21. */
 export const PartialDate = z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/, "Invalid date");
 
-/** A link to a reference or public asset. Validated as a path, not fetched. */
-export const AssetPath = z.string().regex(/^(?:\/|assets\/|https:\/\/)\S+$/, "Invalid asset path");
+/**
+ * A link to a reference asset (`assets/…`), a supplied original (`source-images/…`, e.g. the
+ * leadership photos WMC sent in November 2026) or a public file. Validated as a path, not fetched.
+ */
+export const AssetPath = z
+  .string()
+  .regex(/^(?:\/|assets\/|source-images\/|https:\/\/)\S+$/, "Invalid asset path");
 
 /** Position on a map image, as left/top percentages. */
 export const MapPoint = z

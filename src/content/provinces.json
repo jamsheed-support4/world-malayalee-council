@@ -551,7 +551,7 @@
     "councilId": null,
     "country": { "en": "Canada" },
     "status": "Active",
-    "aliases": ["toronto", "mississauga", "brampton", "ottawa"],
+    "aliases": ["toronto", "mississauga", "ottawa"],
     "activities": [
       {
         "text": {
@@ -608,6 +608,23 @@
     "electedOn": null,
     "networkPin": { "x": 30.27, "y": 29 },
     "homePin": { "x": 30.27, "y": 29 }
+  },
+  {
+    "slug": "brampton",
+    "name": { "en": "Brampton Province" },
+    "short": { "en": "Brampton" },
+    "regionSlug": "america",
+    "councilId": null,
+    "country": { "en": "Canada" },
+    "status": "Active",
+    "aliases": ["brampton"],
+    "activities": [],
+    "units": [],
+    "formedIn2026": false,
+    "committeeSource": "supplied",
+    "electedOn": null,
+    "networkPin": null,
+    "homePin": null
   },
   {
     "slug": "german",

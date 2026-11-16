@@ -27,15 +27,15 @@ regenerated.
 
 ## Summary
 
-2888 texts: 855 drafts, 2030 from the reference, 3 English only. Reviewed: 0.
+2907 texts: 873 drafts, 2031 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
 | [Site-wide (header, footer, shared labels)](#site-wide-header-footer-shared-labels) | 17 | 386 | 3 | 0 |
-| [Home](#home) | 24 | 506 | 0 | 0 |
+| [Home](#home) | 24 | 505 | 0 | 0 |
 | [About](#about) | 23 | 149 | 0 | 0 |
-| [Governance and By-Laws](#governance-and-by-laws) | 72 | 196 | 0 | 0 |
-| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 112 | 161 | 0 | 0 |
+| [Governance and By-Laws](#governance-and-by-laws) | 86 | 196 | 0 | 0 |
+| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 116 | 163 | 0 | 0 |
 | [Global Network](#global-network) | 80 | 128 | 0 | 0 |
 | [Forums](#forums) | 33 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
@@ -49,9 +49,9 @@ regenerated.
 
 ## Leftover English on /ml pages
 
-Scanned 217 Malayalam pages in out/ (static HTML, as served). Text inside
+Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-5905 such texts.
+6324 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -846,7 +846,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-c13b8792 | Reference | message Home.pv38 | Mumbai Province | മുംബൈ പ്രവിശ്യ |  |  |
 | M-345d9df0 | Reference | message Home.pv39 | Pollachi Province | പൊള്ളാച്ചി പ്രവിശ്യ |  |  |
 | M-e5261618 | Reference | message Home.pv40 | Mysuru Province | മൈസൂരു പ്രവിശ്യ |  |  |
-| M-c1cdbe5f | Reference | message Home.pvLegend | Province in the official WMC list (46) | WMC ഔദ്യോഗിക പട്ടികയിലെ പ്രവിശ്യ (46) |  |  |
+| M-c1cdbe5f | Reference | message Home.pvLegend | Province in the official WMC list ({provinces}) | WMC ഔദ്യോഗിക പട്ടികയിലെ പ്രവിശ്യ ({provinces}) |  |  |
 | M-54c2943a | Reference | message Home.pc2 | These names appeared on the earlier website but are not on the official 2026–28 office-bearers poster. They stay here until the General Secretary confirms them. | ഈ പേരുകൾ മുൻ വെബ്സൈറ്റിൽ ഉണ്ടായിരുന്നെങ്കിലും ഔദ്യോഗിക 2026–28 ഭാരവാഹി പട്ടികയിൽ ഇല്ല. ജനറൽ സെക്രട്ടറി സ്ഥിരീകരിക്കുന്നതുവരെ ഇവിടെ തുടരും. |  |  |
 | M-036220e3 | Reference | message Home.mem1 | Members | അംഗങ്ങൾ |  |  |
 | M-e0fe7138 | Reference | message Home.pv41 | Coimbatore Province | കോയമ്പത്തൂർ പ്രവിശ്യ |  |  |
@@ -897,7 +897,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-2706b781 | Reference | message Home.byLawsArtX | By-Laws Art. X | ബൈലോ ആർട്ടി. X |  |  |
 | M-5a26abc0 | Reference | message Home.indiaSouthKerala | India (South Kerala) | ഇന്ത്യ (ദക്ഷിണ കേരളം) |  |  |
 | M-95138efb | Reference | message Home.middleEastDubai | Middle East (Dubai) | മിഡിൽ ഈസ്റ്റ് (ദുബായ്) |  |  |
-| M-890232a6 | Reference | message Home.goodwillAmbassador | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | M-e24855e7 | Reference | message Home.southernAlberta | Southern Alberta | സതേൺ ആൽബർട്ട |  |  |
 | M-b559f4ce | Reference | message Home.northwestUk | Northwest UK | നോർത്ത് വെസ്റ്റ് യു.കെ |  |  |
 | M-d05247b9 | Reference | message Home.n9ProvincesKeralaCouncil4 | 9 provinces · Kerala Council: 4 provinces, {unitsInKerala} units | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |  |  |
@@ -1247,7 +1246,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-b55c8850 | Draft | message Metadata.govStructureTitle | Organisation chart: Global, Regional and Provincial Councils \| WMC | സംഘടനാ ചാർട്ട്: ഗ്ലോബൽ, മേഖലാ, പ്രൊവിൻഷ്യൽ കൗൺസിലുകൾ \| WMC |  |  |
 | M-e723c36c | Draft | message Metadata.govStructureDescription | The three-tier structure of the World Malayalee Council, the Kerala Council, and how decisions are made at every level. | വേൾഡ് മലയാളി കൗൺസിലിന്റെ മൂന്ന് തട്ടുള്ള ഘടന, കേരള കൗൺസിൽ, ഓരോ തലത്തിലും തീരുമാനങ്ങൾ എടുക്കുന്ന വിധം. |  |  |
 | M-4724f255 | Draft | message Metadata.govLeadershipTitle | Current leadership: Global Council 2026–28 \| WMC | നിലവിലെ നേതൃത്വം: ഗ്ലോബൽ കൗൺസിൽ 2026–28 \| WMC |  |  |
-| M-c4456dc4 | Draft | message Metadata.govLeadershipDescription | Principal officers, executive and forum office bearers of the World Malayalee Council for 2026–28. | 2026–28 കാലയളവിലെ വേൾഡ് മലയാളി കൗൺസിലിന്റെ പ്രധാന ഭാരവാഹികൾ, എക്സിക്യൂട്ടീവ്, ഫോറം ഭാരവാഹികൾ. |  |  |
+| M-c4456dc4 | Draft | message Metadata.govLeadershipDescription | Global Office Bearers, Executive Council, Cabinet, Advisory Board, honorary roles and regional and provincial leadership of the World Malayalee Council for 2026–28. | 2026–28 കാലയളവിലെ വേൾഡ് മലയാളി കൗൺസിലിന്റെ ഗ്ലോബൽ ഭാരവാഹികൾ, എക്സിക്യൂട്ടീവ് കൗൺസിൽ, കാബിനറ്റ്, ഉപദേശക സമിതി, ഓണററി ചുമതലകൾ, മേഖലാ, പ്രവിശ്യാ നേതൃത്വം. |  |  |
 | M-2d72a610 | Draft | message Metadata.govPastTitle | Past leadership by term \| World Malayalee Council | കാലാവധി അനുസരിച്ച് മുൻ നേതൃത്വം \| വേൾഡ് മലയാളി കൗൺസിൽ |  |  |
 | M-d33c56ad | Draft | message Metadata.govPastDescription | Office bearers of earlier terms of the World Malayalee Council, kept as a historical record. | വേൾഡ് മലയാളി കൗൺസിലിന്റെ മുൻ കാലാവധികളിലെ ഭാരവാഹികൾ, ചരിത്രരേഖയായി സൂക്ഷിക്കുന്നു. |  |  |
 | M-dc8fc1c9 | Draft | message Metadata.govDallasTitle | Dallas 2026 organising committee \| WMC | ഡാളസ് 2026 സംഘാടക സമിതി \| WMC |  |  |
@@ -1276,6 +1275,20 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-0c3b4175 | Draft | message GovernancePage.amendments | Amendments | ഭേദഗതികൾ |  |  |
 | M-f7ccaea5 | Draft | message GovernancePage.archive | Archive | ആർക്കൈവ് |  |  |
 | M-869d8dc2 | Draft | message GovernancePage.byLawsTitle | By-Laws of the World Malayalee Council | വേൾഡ് മലയാളി കൗൺസിലിന്റെ ബൈലോ |  |  |
+| M-f49b252c | Draft | message GovernancePage.filterLabel | Show leadership | നേതൃത്വം കാണിക്കുക |  |  |
+| M-a6296d26 | Draft | message GovernancePage.filterAll | All Leadership | മുഴുവൻ നേതൃത്വം |  |  |
+| M-1c85c602 | Draft | message GovernancePage.filterGlobal | Global | ഗ്ലോബൽ |  |  |
+| M-c81ba401 | Draft | message GovernancePage.filterRegional | Regional | മേഖല |  |  |
+| M-40470994 | Draft | message GovernancePage.filterProvincial | Provincial | പ്രവിശ്യ |  |  |
+| M-4663aeec | Draft | message GovernancePage.officeBearers | Global Office Bearers | ഗ്ലോബൽ ഭാരവാഹികൾ |  |  |
+| M-aa2bc128 | Draft | message GovernancePage.executiveCouncil | Global Executive Council | ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിൽ |  |  |
+| M-a012084a | Draft | message GovernancePage.cabinet | Global Cabinet | ഗ്ലോബൽ കാബിനറ്റ് |  |  |
+| M-e04ba02e | Draft | message GovernancePage.advisoryBoard | Global Advisory Board | ഗ്ലോബൽ ഉപദേശക സമിതി |  |  |
+| M-a0644f27 | Draft | message GovernancePage.honoraryRoles | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
+| M-5267f131 | Draft | message GovernancePage.regionalProvincial | Regional and provincial leadership | മേഖലാ, പ്രവിശ്യാ നേതൃത്വം |  |  |
+| M-76dddb49 | Draft | message GovernancePage.regionalLeadership | Regional leadership | മേഖലാ നേതൃത്വം |  |  |
+| M-20b250e3 | Draft | message GovernancePage.withoutVotingRights | Without Voting Rights | വോട്ടവകാശമില്ലാതെ |  |  |
+| M-92be4505 | Draft | message GovernancePage.levelBadge | {level, select, global {Global} regional {Regional} other {Provincial}} | {level, select, global {ഗ്ലോബൽ} regional {മേഖല} other {പ്രവിശ്യ}} |  |  |
 | M-04809263 | Draft | message ByLawsPage.eyebrow | Governing document | ഭരണരേഖ |  |  |
 | M-3187668e | Draft | message ByLawsPage.title | By-Laws of the World Malayalee Council | വേൾഡ് മലയാളി കൗൺസിലിന്റെ ബൈലോ |  |  |
 | M-c3cda0c1 | Draft | message ByLawsPage.adopted | Adopted by the founding Executive Council of the World Malayalee Convention, New Jersey, 1995. | 1995-ൽ ന്യൂജഴ്‌സിയിൽ വേൾഡ് മലയാളി കൺവെൻഷന്റെ സ്ഥാപക എക്സിക്യൂട്ടീവ് കൗൺസിൽ അംഗീകരിച്ചത്. |  |  |
@@ -1568,6 +1581,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-9f3623de | Draft | bodies.json | Dadra and Nagar Haveli & Daman and Diu Province | ദാദ്ര-നഗർ ഹവേലി, ദാമൻ-ദിയു പ്രവിശ്യ |  |  |
 | C-3b8123fb | Draft | bodies.json | Pollachi Province | പൊള്ളാച്ചി പ്രവിശ്യ |  |  |
 | C-82e44f0c | Draft | bodies.json | Pune Province | പൂനെ പ്രവിശ്യ |  |  |
+| C-07799ae3 | Draft | bodies.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
+| C-bfbd509c | Draft | bodies.json | Brampton Province | ബ്രാംപ്ടൺ പ്രവിശ്യ |  |  |
 | C-76184cf7 | Draft | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
 | C-37f04ce2 | Draft | role-groups.json (3 places) | Co-Convener | കോ-കൺവീനർ |  |  |
 | C-3cac5f24 | Draft | role-groups.json (33 places) | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |  |  |
@@ -1588,8 +1603,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-551a9e40 | Draft | role-groups.json (2 places) | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |  |  |
 | C-cc979178 | Draft | role-groups.json (7 places) | Joint Treasurer | ജോയിന്റ് ട്രഷറർ |  |  |
 | C-572da6d1 | Draft | role-groups.json (4 places) | Board Members | ബോർഡ് അംഗങ്ങൾ |  |  |
-| C-bc44b2e7 | Draft | role-groups.json | Europe Region Forums | യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ |  |  |
-| C-981f3877 | Draft | role-groups.json | Women’s Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
+| C-bc44b2e7 | Draft | role-groups.json (2 places) | Europe Region Forums | യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ |  |  |
+| C-981f3877 | Draft | role-groups.json (2 places) | Women’s Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
 | C-0895ef40 | Draft | role-groups.json | India Region | ഇന്ത്യ മേഖല |  |  |
 | C-0e7e1c6c | Draft | role-groups.json (2 places) | Vice Chairmen | വൈസ് ചെയർമാൻമാർ |  |  |
 | C-d7661e7d | Draft | role-groups.json (2 places) | Joint Secretaries | ജോയിന്റ് സെക്രട്ടറിമാർ |  |  |
@@ -1628,7 +1643,9 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-1cf8146c | Draft | role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |  |  |
 | C-3ec2ac9b | Draft | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-14260f51 | Draft | role-groups.json | Current | നിലവിലുള്ളത് |  |  |
+| C-69c3b2b0 | Draft | role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
 | C-0dc1f40b | Draft | roles.json (10 places) | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |  |  |
+| C-07902939 | Draft | roles.json | Founder Member | സ്ഥാപക അംഗം |  |  |
 | C-6b98d78b | Reference | bodies.json | Global Council | ഗ്ലോബൽ കൗൺസിൽ |  |  |
 | C-aacf3aa5 | Reference | bodies.json | Advisory Board | ഉപദേശക സമിതി |  |  |
 | C-1f87b647 | Reference | bodies.json | Nomination and Election Commission | നാമനിർദ്ദേശ-തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ |  |  |
@@ -1647,16 +1664,16 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-36bc45bd | Reference | bodies.json | Frankfurt Province | ഫ്രാങ്ക്ഫർട്ട് പ്രവിശ്യ |  |  |
 | C-91573a26 | Reference | bodies.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-c595b50e | Reference | role-groups.json | Principal officers | പ്രധാന ഭാരവാഹികൾ |  |  |
-| C-e33536d7 | Reference | role-groups.json (47 places) | Chairman | ചെയർമാൻ |  |  |
+| C-e33536d7 | Reference | role-groups.json (48 places) | Chairman | ചെയർമാൻ |  |  |
 | C-826dccee | Reference | role-groups.json (4 places) | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
-| C-ed1b5604 | Reference | role-groups.json (100 places) | President | പ്രസിഡന്റ് |  |  |
+| C-ed1b5604 | Reference | role-groups.json (101 places) | President | പ്രസിഡന്റ് |  |  |
 | C-c0f4d858 | Reference | role-groups.json (5 places) | Europe – Germany | യൂറോപ്പ് – ജർമ്മനി |  |  |
 | C-041527de | Reference | role-groups.json (10 places) | General Secretary | ജനറൽ സെക്രട്ടറി |  |  |
 | C-39ebcab7 | Reference | role-groups.json (9 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
-| C-62daf3c4 | Reference | role-groups.json (90 places) | Treasurer | ട്രഷറർ |  |  |
+| C-62daf3c4 | Reference | role-groups.json (91 places) | Treasurer | ട്രഷറർ |  |  |
 | C-f48014fb | Reference | role-groups.json (4 places) | America | അമേരിക്ക |  |  |
 | C-dc88a17e | Reference | role-groups.json | Executive | എക്സിക്യൂട്ടീവ് |  |  |
-| C-6de394ed | Reference | role-groups.json (18 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
+| C-6de394ed | Reference | role-groups.json (21 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-23e652e6 | Reference | role-groups.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
 | C-33135ca8 | Reference | role-groups.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
 | C-33c2f98a | Reference | role-groups.json (10 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
@@ -1664,16 +1681,16 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-031702ef | Reference | role-groups.json | Vice President – Administration | വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ |  |  |
 | C-a6b6e06a | Reference | role-groups.json (2 places) | Vice President – Organisation | വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ |  |  |
 | C-41d2cbb6 | Reference | role-groups.json (5 places) | India | ഇന്ത്യ |  |  |
-| C-e694adea | Reference | role-groups.json (4 places) | Associate Secretary | അസോസിയേറ്റ് സെക്രട്ടറി |  |  |
-| C-a2fbe1c6 | Reference | role-groups.json (2 places) | Associate Treasurer | അസോസിയേറ്റ് ട്രഷറർ |  |  |
+| C-e694adea | Reference | role-groups.json (5 places) | Associate Secretary | അസോസിയേറ്റ് സെക്രട്ടറി |  |  |
+| C-a2fbe1c6 | Reference | role-groups.json (3 places) | Associate Treasurer | അസോസിയേറ്റ് ട്രഷറർ |  |  |
 | C-83ffbf3c | Reference | role-groups.json (2 places) | America – New York | അമേരിക്ക – ന്യൂയോർക്ക് |  |  |
 | C-8516d716 | Reference | role-groups.json | Auditor | ഓഡിറ്റർ |  |  |
 | C-fd89a46e | Reference | role-groups.json (2 places) | India – South Kerala | ഇന്ത്യ – ദക്ഷിണ കേരളം |  |  |
 | C-8a7408f0 | Reference | role-groups.json | Forum office bearers | ഫോറം ഭാരവാഹികൾ |  |  |
 | C-8e15a4e3 | Reference | role-groups.json | Women's Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-6c0f6173 | Reference | role-groups.json | Women's Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
-| C-0313352d | Reference | role-groups.json (4 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
-| C-2a2f9190 | Reference | role-groups.json (2 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
+| C-0313352d | Reference | role-groups.json (5 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
+| C-2a2f9190 | Reference | role-groups.json (3 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
 | C-e174b3e0 | Reference | role-groups.json | Global Council 2024–26 | ഗ്ലോബൽ കൗൺസിൽ 2024–26 |  |  |
 | C-e1623185 | Reference | role-groups.json | America – North Texas | അമേരിക്ക – നോർത്ത് ടെക്സസ് |  |  |
 | C-92a1fde6 | Reference | role-groups.json | Vice President – Admin | വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ |  |  |
@@ -1681,7 +1698,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-e2fb832e | Reference | role-groups.json (2 places) | Vice President – Org | വൈസ് പ്രസിഡന്റ് – ഓർഗ്. |  |  |
 | C-2ec9da78 | Reference | role-groups.json (3 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
 | C-e318a938 | Reference | role-groups.json (2 places) | Chief NEC | ചീഫ് NEC |  |  |
-| C-e1d5bac0 | Reference | role-groups.json (3 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
+| C-e1d5bac0 | Reference | role-groups.json (4 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-5a49b19a | Reference | role-groups.json | Global Chairpersons since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ചെയർപേഴ്സൺമാർ |  |  |
 | C-1a0fb583 | Reference | role-groups.json (2 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |
 | C-be55057a | Reference | role-groups.json | Dallas / North Texas | ഡാളസ് / നോർത്ത് ടെക്സസ് |  |  |
@@ -1715,25 +1732,26 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-40e0460b | Reference | role-groups.json | Advisory Board | ഉപദേശക സമിതി |  |  |
 | C-ea087a84 | Reference | role-groups.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-151d208a | Reference | role-groups.json (4 places) | Regional committee | മേഖലാ കമ്മിറ്റി |  |  |
+| C-0ca0ca39 | Reference | role-groups.json (25 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-1e199d55 | Reference | role-groups.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-49f36276 | Reference | role-groups.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-7e646b4a | Reference | role-groups.json (84 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-7e646b4a | Reference | role-groups.json (85 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8f2a3666 | Reference | role-groups.json | America Region | അമേരിക്ക മേഖല |  |  |
-| C-0ca0ca39 | Reference | role-groups.json (22 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-922cdb65 | Reference | role-groups.json | Europe Region | യൂറോപ്പ് മേഖല |  |  |
 | C-cd300700 | Reference | role-groups.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
 | C-4d84207b | Reference | role-groups.json | Kerala Council | കേരള കൗൺസിൽ |  |  |
 | C-f127d5e4 | Reference | role-groups.json | Middle East Region | മിഡിൽ ഈസ്റ്റ് മേഖല |  |  |
-| C-b367ad24 | Reference | role-groups.json (46 places) | Provincial committee | പ്രൊവിൻഷ്യൽ കമ്മിറ്റി |  |  |
-| C-1510b937 | Reference | roles.json (46 places) | Chairman | ചെയർമാൻ |  |  |
+| C-b367ad24 | Reference | role-groups.json (47 places) | Provincial committee | പ്രൊവിൻഷ്യൽ കമ്മിറ്റി |  |  |
+| C-365dcc36 | Reference | role-groups.json | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
+| C-1510b937 | Reference | roles.json (47 places) | Chairman | ചെയർമാൻ |  |  |
 | C-e5d6e624 | Reference | roles.json (4 places) | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
-| C-60ca4078 | Reference | roles.json (95 places) | President | പ്രസിഡന്റ് |  |  |
+| C-60ca4078 | Reference | roles.json (96 places) | President | പ്രസിഡന്റ് |  |  |
 | C-36e2a0ae | Reference | roles.json (5 places) | Europe – Germany | യൂറോപ്പ് – ജർമ്മനി |  |  |
 | C-5737b22a | Reference | roles.json (10 places) | General Secretary | ജനറൽ സെക്രട്ടറി |  |  |
 | C-8985d8a5 | Reference | roles.json (9 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
-| C-fbe5a6c8 | Reference | roles.json (88 places) | Treasurer | ട്രഷറർ |  |  |
+| C-fbe5a6c8 | Reference | roles.json (89 places) | Treasurer | ട്രഷറർ |  |  |
 | C-f6c54806 | Reference | roles.json (4 places) | America | അമേരിക്ക |  |  |
-| C-2f59fa03 | Reference | roles.json (18 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
+| C-2f59fa03 | Reference | roles.json (21 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-168db784 | Reference | roles.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
 | C-fc6182e1 | Reference | roles.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
 | C-c8a5a93c | Reference | roles.json (10 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
@@ -1741,22 +1759,22 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-a757b790 | Reference | roles.json | Vice President – Administration | വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ |  |  |
 | C-fd294e6e | Reference | roles.json (2 places) | Vice President – Organisation | വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ |  |  |
 | C-283f0105 | Reference | roles.json (3 places) | India | ഇന്ത്യ |  |  |
-| C-93d65694 | Reference | roles.json (4 places) | Associate Secretary | അസോസിയേറ്റ് സെക്രട്ടറി |  |  |
-| C-439a8ce5 | Reference | roles.json (2 places) | Associate Treasurer | അസോസിയേറ്റ് ട്രഷറർ |  |  |
+| C-93d65694 | Reference | roles.json (5 places) | Associate Secretary | അസോസിയേറ്റ് സെക്രട്ടറി |  |  |
+| C-439a8ce5 | Reference | roles.json (3 places) | Associate Treasurer | അസോസിയേറ്റ് ട്രഷറർ |  |  |
 | C-099571e0 | Reference | roles.json (2 places) | America – New York | അമേരിക്ക – ന്യൂയോർക്ക് |  |  |
 | C-47655760 | Reference | roles.json | Auditor | ഓഡിറ്റർ |  |  |
 | C-d3be2d79 | Reference | roles.json (2 places) | India – South Kerala | ഇന്ത്യ – ദക്ഷിണ കേരളം |  |  |
 | C-d70fe7be | Reference | roles.json | Women's Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-1cc1f5f0 | Reference | roles.json | Women's Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
-| C-008d2179 | Reference | roles.json (4 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
-| C-2b3ba239 | Reference | roles.json (2 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
+| C-008d2179 | Reference | roles.json (5 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
+| C-2b3ba239 | Reference | roles.json (3 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
 | C-b791bde3 | Reference | roles.json | America – North Texas | അമേരിക്ക – നോർത്ത് ടെക്സസ് |  |  |
 | C-016be3e7 | Reference | roles.json | Vice President – Admin | വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ |  |  |
 | C-46a2e554 | Reference | roles.json | America – South Jersey | അമേരിക്ക – സൗത്ത് ജഴ്‌സി |  |  |
 | C-ca5e9a24 | Reference | roles.json (2 places) | Vice President – Org | വൈസ് പ്രസിഡന്റ് – ഓർഗ്. |  |  |
 | C-d5037a4f | Reference | roles.json (2 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
 | C-819fbd55 | Reference | roles.json (2 places) | Chief NEC | ചീഫ് NEC |  |  |
-| C-69e96a44 | Reference | roles.json (3 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
+| C-69e96a44 | Reference | roles.json (4 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-0d97c62e | Reference | roles.json (2 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |
 | C-74bee517 | Reference | roles.json | Dallas / North Texas | ഡാളസ് / നോർത്ത് ടെക്സസ് |  |  |
 | C-2a5f56cc | Reference | roles.json (7 places) | Global President | ഗ്ലോബൽ പ്രസിഡന്റ് |  |  |
@@ -1787,9 +1805,10 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-97526c50 | Reference | roles.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-d1fab37b | Reference | roles.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-21e9f518 | Reference | roles.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-93e11da5 | Reference | roles.json (80 places) | Secretary | സെക്രട്ടറി |  |  |
-| C-8bc1461f | Reference | roles.json (21 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
+| C-93e11da5 | Reference | roles.json (81 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-8bc1461f | Reference | roles.json (24 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-e8b793a9 | Reference | roles.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
+| C-0b38c599 | Reference | roles.json | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 
 ## Global Network
 
