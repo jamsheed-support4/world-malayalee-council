@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { LocalText, NeedData, Portrait } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
 import type { RoleList } from "@/lib/data";
-import type { Forum, ImageInfo, LocalizedText } from "@/lib/schemas/index.ts";
+import type { Forum, ImageInfo, LocalizedText, Term } from "@/lib/schemas/index.ts";
 import { ItemSection, RoleRows } from "../network/parts";
 import { PillTabs } from "../network/PillTabs";
 
@@ -11,8 +11,10 @@ export type ForumPageProps = {
   forum: Forum;
   /** The forum's own leadership, by term. */
   leadership: RoleList[];
-  /** Leadership of each regional wing, by the wing's body id. */
+  /** Leadership of each regional wing, by the wing's body id, latest term first. */
   wings: Record<string, RoleList[]>;
+  /** Leadership terms, to label a wing's lists when it has more than one term. */
+  terms: Term[];
   /** Province names for the provincial forum cards. */
   provinces: Record<string, { name: LocalizedText; href: string }>;
   president: { name: string | null; image: ImageInfo | null };
@@ -27,6 +29,7 @@ export function ForumPage({
   forum,
   leadership,
   wings,
+  terms,
   provinces,
   president,
   helpdesk,
@@ -74,11 +77,26 @@ export function ForumPage({
             <h3 className="m-0 mb-2 font-display text-[22px] leading-[1.2] font-semibold text-forest">
               <LocalText text={wing.name} />
             </h3>
-            {lists.map((list) => (
-              <div key={list.id} className="mb-3">
-                <RoleRows list={list} layout="stacked" />
-              </div>
-            ))}
+            {lists.map((list) => {
+              const term = terms.find((x) => x.id === list.termId);
+              // With more than one term, each list is labelled, as the leadership box does.
+              const label =
+                lists.length > 1 && term
+                  ? t(term.current ? "wingCurrentTerm" : "wingPreviousTerm", { term: term.label })
+                  : null;
+              return (
+                <div key={list.id} className="mb-3">
+                  {label ? (
+                    <p className="m-0 mt-2 mb-0.5">
+                      <span className="inline-block rounded-full border border-band-rule bg-note-bg px-[9px] py-[5px] text-[11px] leading-none font-bold text-forest">
+                        {label}
+                      </span>
+                    </p>
+                  ) : null}
+                  <RoleRows list={list} layout="stacked" />
+                </div>
+              );
+            })}
             {wing.text ? (
               <p className={PROSE}>
                 <LocalText text={wing.text} />
@@ -235,7 +253,6 @@ export function ForumPage({
                 name={president.name}
                 alt={president.name ?? ""}
                 sizes="96px"
-                imgClassName="object-center"
                 initialsClass=""
               />
             </span>

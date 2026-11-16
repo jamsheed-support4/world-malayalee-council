@@ -178,7 +178,6 @@ export function NecPage({ members, previous }: NecProps) {
                   image={m.image}
                   name={m.name}
                   sizes="48px"
-                  imgClassName="object-[center_20%]"
                   unknownMark="?"
                   initialsClass="text-base leading-none text-gold-pale"
                 />
@@ -255,7 +254,6 @@ export function AdvisoryPage({ chair, previous, former }: AdvisoryProps) {
               image={chair.image}
               name={chair.name}
               sizes="84px"
-              imgClassName="object-[center_20%]"
               initialsClass="text-2xl text-gold-pale"
             />
           </span>

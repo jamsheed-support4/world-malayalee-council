@@ -60,6 +60,28 @@ export const SUPPLIED_GROUPS = [
   },
 ] as const;
 
+/**
+ * The Europe Region forum wings' 2026–28 lists on the Women's and Youth Forum pages. The
+ * posts are the ones added to region-europe-2026-28-forums; `prefix` is dropped from the
+ * supplied position there, as the wing card already names the forum.
+ */
+export const SUPPLIED_FORUM_WINGS = [
+  {
+    id: "forum-women-europe-2026-28",
+    title: "Europe Region Women’s Forum",
+    shownOn: "forum-women",
+    bodyId: "forum-women-europe",
+    prefix: "Women’s Forum ",
+  },
+  {
+    id: "forum-youth-europe-2026-28",
+    title: "Europe Region Youth Forum",
+    shownOn: "forum-youth",
+    bodyId: "forum-youth-europe",
+    prefix: "Youth Forum ",
+  },
+] as const;
+
 /** The body that holds honorary posts appointed by the Global Council (Goodwill Ambassador). */
 export const HONORARY_BODY = {
   id: "global-honorary",

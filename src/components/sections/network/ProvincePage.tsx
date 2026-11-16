@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import type { PictureList, RoleList } from "@/lib/data";
 import { pickText } from "@/lib/localized";
 import type { Province } from "@/lib/schemas/index.ts";
-import { ASIDE_H2, BOX, InfoCard, ItemSection, ProvinceCommittee } from "./parts";
+import { ASIDE_H2, BOX, CommitteeCards, InfoCard, ItemSection } from "./parts";
 
 export type ProvincePageProps = {
   province: Province;
@@ -57,7 +57,10 @@ export function ProvincePage({
     const list = previous?.entries
       .map((e) => `${e.name ?? tc("needData")} (${pickText(e.position, locale)})`)
       .join(", ");
-    history = [list ? t("previousTermLine", { list }) : null, t("presidentsSource")]
+    const source = t(
+      province.committeeSource === "completed" ? "completedCommitteeSource" : "presidentsSource",
+    );
+    history = [list ? t("previousTermLine", { list }) : null, source]
       .filter(Boolean)
       .join(" ");
   }
@@ -125,7 +128,15 @@ export function ProvincePage({
             <p className="m-0 max-w-[92ch] text-[13px] leading-[1.6] text-muted">{history}</p>
           </div>
           {committee ? (
-            <ProvinceCommittee entries={committee.entries} leadNote={t("leadsCommittee")} />
+            <CommitteeCards
+              entries={committee.entries}
+              grid="province"
+              meta={
+                <>
+                  <LocalText text={province.short} /> · {term}
+                </>
+              }
+            />
           ) : (
             <NeedData />
           )}

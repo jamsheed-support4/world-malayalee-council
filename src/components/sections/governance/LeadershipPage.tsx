@@ -85,7 +85,6 @@ function Summary({ card, name, image, term }: CardData) {
           name={name}
           alt=""
           sizes="(min-width: 901px) 270px, (min-width: 621px) 45vw, 96px"
-          imgClassName="object-[center_18%]"
           initialsClass="text-[28px] leading-none text-gold-pale min-[621px]:text-[46px]"
         />
       </span>

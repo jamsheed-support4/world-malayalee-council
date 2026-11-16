@@ -13,6 +13,7 @@ import {
   getPerson,
   getProvince,
   getSiteContact,
+  getTerms,
   type RoleList,
 } from "@/lib/data";
 import { pickText } from "@/lib/localized";
@@ -44,10 +45,11 @@ export default async function Page({ params }: Props) {
   const forum = await getForum((await params).forum);
   if (!forum) notFound();
 
-  const [lists, contact, th] = await Promise.all([
+  const [lists, contact, th, terms] = await Promise.all([
     getForumLeadership(forum.slug),
     getSiteContact(),
     getTranslations("Home"),
+    getTerms(),
   ]);
   // The forum's own lists, by term; the other lists belong to its regional wings.
   const leadership = lists.filter((l) => l.entries.every((e) => e.bodyId === forum.bodyId));
@@ -57,6 +59,9 @@ export default async function Page({ params }: Props) {
     const body = list.entries[0]?.bodyId;
     if (body) (wings[body] ??= []).push(list);
   }
+  // A wing's lists, latest term first (2026–28, then 2024–26); lists without a term last.
+  const start = (l: RoleList) => terms.find((t) => t.id === l.termId)?.start ?? 0;
+  for (const w of Object.values(wings)) w.sort((a, b) => start(b) - start(a));
 
   const provinces = Object.fromEntries(
     await Promise.all(
@@ -100,6 +105,7 @@ export default async function Page({ params }: Props) {
         forum={forum}
         leadership={leadership}
         wings={wings}
+        terms={terms}
         provinces={provinces}
         president={{ name: person?.name ?? null, image: await getImage(person?.photo) }}
         helpdesk={contact.emails.helpdesk}

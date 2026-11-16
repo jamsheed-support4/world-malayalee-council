@@ -37,44 +37,56 @@ function PersonIcon({ className }: { className: string }) {
   );
 }
 
-function PhotoBox({ person, size }: { person: PictureRole; size: "card" | "lead" | "small" }) {
-  const box = {
-    card: "mx-auto mb-3 w-full max-w-[150px]",
-    lead: "w-[78px] flex-none",
-    small: "w-14 flex-none",
-  }[size];
-  const icon = { card: "size-[34px]", lead: "size-[26px]", small: "size-5" }[size];
+/** A committee photo: 4:5, at most 150px wide; the gold person outline when there is none. */
+function PhotoBox({ person }: { person: PictureRole }) {
   return (
-    <span
-      className={`relative grid aspect-[4/5] place-items-center overflow-hidden border border-gold-border bg-pick-hover ${box}`}
-    >
+    <span className="relative mx-auto mb-3 grid aspect-[4/5] w-full max-w-[150px] place-items-center overflow-hidden border border-gold-border bg-pick-hover">
       {person.image ? (
         <Portrait
           image={person.image}
           name={person.name}
           alt={person.name ?? ""}
-          sizes={size === "card" ? "150px" : "80px"}
-          imgClassName="object-[center_18%]"
+          sizes="150px"
           initialsClass=""
         />
       ) : (
-        <PersonIcon className={icon} />
+        <PersonIcon className="size-[34px]" />
       )}
     </span>
   );
 }
 
-/** Photo cards of a committee: role, name and, when given, province. */
-export function CommitteeCards({ entries }: { entries: PictureRole[] }) {
+const CARD_GRID = {
+  // Regional committees: as many 150px columns as fit, one card per row on phones.
+  region:
+    "grid-cols-[repeat(auto-fit,minmax(150px,1fr))] max-[900px]:grid-cols-2 max-[520px]:grid-cols-1",
+  // Provincial committees: the same columns, kept even when a province lists only a few
+  // posts, and two cards per row on phones.
+  province: "grid-cols-[repeat(auto-fill,minmax(150px,1fr))] max-[900px]:grid-cols-2",
+};
+
+/**
+ * Photo cards of a committee: photo, role, name, then the place (when given) and `meta`
+ * (the province and term on a province page).
+ */
+export function CommitteeCards({
+  entries,
+  meta,
+  grid = "region",
+}: {
+  entries: PictureRole[];
+  meta?: ReactNode;
+  grid?: keyof typeof CARD_GRID;
+}) {
   return (
-    <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-[18px] p-0 max-[900px]:grid-cols-2 max-[520px]:grid-cols-1">
+    <ul className={`m-0 grid list-none gap-[18px] p-0 ${CARD_GRID[grid]}`}>
       {entries.map((e) => (
-        <li key={e.roleId} className="text-center">
-          <PhotoBox person={e} size="card" />
+        <li key={e.roleId} className="min-w-0 text-center">
+          <PhotoBox person={e} />
           <p className={ROLE}>
             <LocalText text={e.position} />
           </p>
-          <p className="m-0 text-[15px] leading-[1.35] font-semibold text-ink">
+          <p className="m-0 text-[15px] leading-[1.35] font-semibold text-ink [overflow-wrap:anywhere]">
             <Name name={e.name} className="" />
           </p>
           {e.place ? (
@@ -82,67 +94,14 @@ export function CommitteeCards({ entries }: { entries: PictureRole[] }) {
               <LocalText text={e.place} />
             </p>
           ) : null}
+          {meta ? (
+            <p className="m-0 mt-[3px] text-xs leading-[1.35] font-medium text-gold-muted">
+              {meta}
+            </p>
+          ) : null}
         </li>
       ))}
     </ul>
-  );
-}
-
-const PC_CARD =
-  "flex min-w-0 items-center border border-l-3 border-gold-border border-l-kasavu bg-stripe";
-const PC_ROLE =
-  "m-0 mb-1.5 text-[10.5px] leading-none font-bold tracking-[0.16em] text-gold-text-strong uppercase";
-
-/**
- * The provincial committee as the reference lays it out: the president's card on the left,
- * the others in a grid of equal cards on the right (two columns at 761–900px, one below).
- */
-export function ProvinceCommittee({
-  entries,
-  leadNote,
-}: {
-  entries: PictureRole[];
-  leadNote: string;
-}) {
-  const leadIndex = Math.max(
-    0,
-    entries.findIndex((e) => /^president$/i.test(e.position.en.trim())),
-  );
-  const lead = entries[leadIndex];
-  const rest = entries.filter((_, i) => i !== leadIndex);
-  if (!lead) return null;
-  return (
-    <div className="grid grid-cols-[minmax(260px,1.15fr)_minmax(0,2fr)] items-stretch gap-3 max-[900px]:grid-cols-2 max-[760px]:grid-cols-1">
-      <div className={`${PC_CARD} gap-3.5 p-3.5`}>
-        <PhotoBox person={lead} size="lead" />
-        <div className="min-w-0">
-          <p className={PC_ROLE}>
-            <LocalText text={lead.position} />
-          </p>
-          <p className="m-0 mb-1 text-[17px] leading-[1.3] font-semibold text-ink">
-            <Name name={lead.name} className="" />
-          </p>
-          <p className="m-0 text-[12.5px] leading-[1.4] text-pick-meta">{leadNote}</p>
-        </div>
-      </div>
-      {rest.length ? (
-        <ul className="m-0 grid list-none auto-rows-fr grid-cols-[repeat(auto-fit,minmax(140px,1fr))] content-stretch gap-3 p-0">
-          {rest.map((e) => (
-            <li key={e.roleId} className={`${PC_CARD} gap-3 px-3.5 py-3`}>
-              <PhotoBox person={e} size="small" />
-              <div className="min-w-0">
-                <p className={PC_ROLE}>
-                  <LocalText text={e.position} />
-                </p>
-                <p className="m-0 text-[14.5px] leading-[1.3] font-semibold text-ink [overflow-wrap:anywhere]">
-                  <Name name={e.name} className="" />
-                </p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      ) : null}
-    </div>
   );
 }
 

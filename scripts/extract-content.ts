@@ -53,6 +53,7 @@ import {
   BRAMPTON,
   HONORARY_BODY,
   SUPPLIED_APPOINTMENTS,
+  SUPPLIED_FORUM_WINGS,
   SUPPLIED_GROUPS,
   SUPPLIED_PHOTO_DIR,
 } from "./extract/supplied-leadership.ts";
@@ -1119,6 +1120,28 @@ const affiliates: Affiliate[] = (() => {
       const role = roles.find((x) => x.id === g.entries.at(-1)!.roleId)!;
       note("supplied: post added", `${g.id} · ${a.position}`, "", role.personId!);
       supplied.add(role.personId!);
+    }
+  }
+
+  // Provinces whose president-only list the update made a full committee: their page says so.
+  for (const a of SUPPLIED_APPOINTMENTS) {
+    const p = provinces.find((x) => `province-${x.slug}` === a.bodyId);
+    if (p?.committeeSource !== "presidents") continue;
+    p.committeeSource = "completed";
+    note("supplied: committee completed", `province ${p.slug}`, "presidents", "completed");
+  }
+
+  // The regional forum wings' 2026–28 office bearers, also listed on the forum's page with
+  // the plain title ("President"), as the forum page lists its wings' 2024–26 office bearers.
+  for (const w of SUPPLIED_FORUM_WINGS) {
+    const g = group(w.id, w.title, w.shownOn, "2026-28");
+    for (const a of SUPPLIED_APPOINTMENTS.filter((x) => x.bodyId === w.bodyId)) {
+      const role = roles.find(
+        (r) => r.bodyId === a.bodyId && r.termId === "2026-28" && r.position.en === a.position,
+      );
+      if (!role) throw new Error(`supplied · ${w.id}: no post "${a.position}"`);
+      const title = a.position.replace(w.prefix, "");
+      g.entries.push({ roleId: role.id, position: localized(title, `group ${w.id}`), place: null });
     }
   }
 

@@ -49,7 +49,6 @@ export function ForumsIndex({
                     name={president}
                     alt={president ?? ""}
                     sizes="64px"
-                    imgClassName="object-[center_20%]"
                     initialsClass="text-xl text-gold-light"
                   />
                 </span>

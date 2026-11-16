@@ -4124,5 +4124,41 @@
         "place": null
       }
     ]
+  },
+  {
+    "id": "forum-women-europe-2026-28",
+    "title": { "en": "Europe Region Women’s Forum", "ml": "യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം" },
+    "shownOn": "forum-women",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-women-europe-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "forum-women-europe-2026-28-2",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
+      }
+    ]
+  },
+  {
+    "id": "forum-youth-europe-2026-28",
+    "title": { "en": "Europe Region Youth Forum", "ml": "യൂറോപ്പ് മേഖലാ യൂത്ത് ഫോറം" },
+    "shownOn": "forum-youth",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-youth-europe-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "forum-youth-europe-2026-28-2",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
+      }
+    ]
   }
 ]

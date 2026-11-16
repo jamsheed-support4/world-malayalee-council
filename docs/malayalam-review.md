@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2907 texts: 873 drafts, 2031 from the reference, 3 English only. Reviewed: 0.
+2909 texts: 875 drafts, 2031 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ regenerated.
 | [Governance and By-Laws](#governance-and-by-laws) | 86 | 196 | 0 | 0 |
 | [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 116 | 163 | 0 | 0 |
 | [Global Network](#global-network) | 80 | 128 | 0 | 0 |
-| [Forums](#forums) | 33 | 33 | 0 | 0 |
+| [Forums](#forums) | 35 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
 | [Events](#events) | 19 | 49 | 0 | 0 |
 | [History](#history) | 19 | 110 | 0 | 0 |
@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6324 such texts.
+6518 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -1633,13 +1633,13 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-b464b956 | Draft | role-groups.json | Patron | രക്ഷാധികാരി |  |  |
 | C-75f0fd2f | Draft | role-groups.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-e4a1ca23 | Draft | role-groups.json | Global Secretary | ഗ്ലോബൽ സെക്രട്ടറി |  |  |
-| C-c678a7d2 | Draft | role-groups.json | Europe Region Women’s Forum | യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം |  |  |
+| C-c678a7d2 | Draft | role-groups.json (2 places) | Europe Region Women’s Forum | യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം |  |  |
 | C-838d0b0e | Draft | role-groups.json | India Region Women’s Forum | ഇന്ത്യ മേഖലാ വനിതാ ഫോറം |  |  |
 | C-19d9c341 | Draft | role-groups.json (2 places) | President (2026–28) | പ്രസിഡന്റ് (2026–28) |  |  |
 | C-0840f195 | Draft | role-groups.json | Global Youth Forum President | ഗ്ലോബൽ യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-3c288ccc | Draft | role-groups.json | Global Youth Forum Secretary | ഗ്ലോബൽ യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
 | C-263955f7 | Draft | role-groups.json | Middle East Youth Forum | മിഡിൽ ഈസ്റ്റ് യൂത്ത് ഫോറം |  |  |
-| C-deca430d | Draft | role-groups.json | Europe Region Youth Forum | യൂറോപ്പ് മേഖലാ യൂത്ത് ഫോറം |  |  |
+| C-deca430d | Draft | role-groups.json (2 places) | Europe Region Youth Forum | യൂറോപ്പ് മേഖലാ യൂത്ത് ഫോറം |  |  |
 | C-1cf8146c | Draft | role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |  |  |
 | C-3ec2ac9b | Draft | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-14260f51 | Draft | role-groups.json | Current | നിലവിലുള്ളത് |  |  |
@@ -1666,7 +1666,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-c595b50e | Reference | role-groups.json | Principal officers | പ്രധാന ഭാരവാഹികൾ |  |  |
 | C-e33536d7 | Reference | role-groups.json (48 places) | Chairman | ചെയർമാൻ |  |  |
 | C-826dccee | Reference | role-groups.json (4 places) | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
-| C-ed1b5604 | Reference | role-groups.json (101 places) | President | പ്രസിഡന്റ് |  |  |
+| C-ed1b5604 | Reference | role-groups.json (103 places) | President | പ്രസിഡന്റ് |  |  |
 | C-c0f4d858 | Reference | role-groups.json (5 places) | Europe – Germany | യൂറോപ്പ് – ജർമ്മനി |  |  |
 | C-041527de | Reference | role-groups.json (10 places) | General Secretary | ജനറൽ സെക്രട്ടറി |  |  |
 | C-39ebcab7 | Reference | role-groups.json (9 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
@@ -1735,7 +1735,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-0ca0ca39 | Reference | role-groups.json (25 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-1e199d55 | Reference | role-groups.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-49f36276 | Reference | role-groups.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-7e646b4a | Reference | role-groups.json (85 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-7e646b4a | Reference | role-groups.json (87 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8f2a3666 | Reference | role-groups.json | America Region | അമേരിക്ക മേഖല |  |  |
 | C-922cdb65 | Reference | role-groups.json | Europe Region | യൂറോപ്പ് മേഖല |  |  |
 | C-cd300700 | Reference | role-groups.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
@@ -1869,7 +1869,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-77be360e | Draft | message NetworkPage.fullCommitteeSource | Source: 2026–28 committee as supplied by the Global Secretariat. | ഉറവിടം: ഗ്ലോബൽ സെക്രട്ടേറിയറ്റ് നൽകിയ 2026–28 സമിതി. |  |  |
 | M-efbce423 | Draft | message NetworkPage.firstCommittee | First committee: this province was formed in March–May 2026, so this is its current committee. | ആദ്യ സമിതി: ഈ പ്രവിശ്യ 2026 മാർച്ച്–മേയ് മാസങ്ങളിൽ രൂപീകരിച്ചതിനാൽ ഇതാണ് നിലവിലെ സമിതി. |  |  |
 | M-eb725e22 | Draft | message NetworkPage.presidentsSource | Source: 2026–28 presidents as supplied by the Global Secretariat; previous term 2024–26. | ഉറവിടം: ഗ്ലോബൽ സെക്രട്ടേറിയറ്റ് നൽകിയ 2026–28 പ്രസിഡന്റുമാർ; മുൻ കാലാവധി 2024–26. |  |  |
-| M-8c9b1788 | Draft | message NetworkPage.leadsCommittee | Leads the provincial committee | പ്രൊവിൻഷ്യൽ സമിതിയെ നയിക്കുന്നു |  |  |
+| M-0ce6b9c7 | Draft | message NetworkPage.completedCommitteeSource | Source: 2026–28 committee as supplied by the Global Secretariat; previous term 2024–26. | ഉറവിടം: ഗ്ലോബൽ സെക്രട്ടേറിയറ്റ് നൽകിയ 2026–28 സമിതി; മുൻ കാലാവധി 2024–26. |  |  |
 | M-2a514de9 | Draft | message NetworkPage.provinceSubject | Province enquiry: {name} | പ്രവിശ്യാ അന്വേഷണം: {name} |  |  |
 | M-f337a5c9 | Draft | message NetworkPage.allProvinces | ← All provinces | ← എല്ലാ പ്രവിശ്യകളും |  |  |
 | M-15a6a11b | Draft | message NetworkPage.findTabs | Find or search | കണ്ടെത്തുക അല്ലെങ്കിൽ തിരയുക |  |  |
@@ -2050,6 +2050,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-9c504371 | Draft | message ForumsPage.sourceOther | Source: WMC Forums brief, Nov 2026 | ഉറവിടം: WMC ഫോറം കുറിപ്പ്, നവം. 2026 |  |  |
 | M-47a82a26 | Draft | message ForumsPage.president | President | പ്രസിഡന്റ് |  |  |
 | M-121663fa | Draft | message ForumsPage.activities | Activities | പ്രവർത്തനങ്ങൾ |  |  |
+| M-3fc7d95c | Draft | message ForumsPage.wingCurrentTerm | Current term · {term} | നിലവിലെ കാലാവധി · {term} |  |  |
+| M-f8cf46ac | Draft | message ForumsPage.wingPreviousTerm | Previous term · {term} | മുൻ കാലാവധി · {term} |  |  |
 | C-ace5e3cd | Draft | forums.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |  |  |
 | C-ad22f78b | Draft | forums.json | Women's Forum | വനിതാ ഫോറം |  |  |
 | C-7dafe2cc | Draft | forums.json | Middle East Women’s Forum | മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം |  |  |

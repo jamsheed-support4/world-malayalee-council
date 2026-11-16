@@ -281,7 +281,7 @@
     "fullCommitteeSource": "Source: 2026–28 committee as supplied by the Global Secretariat.",
     "firstCommittee": "First committee: this province was formed in March–May 2026, so this is its current committee.",
     "presidentsSource": "Source: 2026–28 presidents as supplied by the Global Secretariat; previous term 2024–26.",
-    "leadsCommittee": "Leads the provincial committee",
+    "completedCommitteeSource": "Source: 2026–28 committee as supplied by the Global Secretariat; previous term 2024–26.",
     "provinceSubject": "Province enquiry: {name}",
     "allProvinces": "← All provinces",
     "findTabs": "Find or search",
@@ -328,7 +328,9 @@
     "levelNote": " · The Global President and Secretary sit on the Global Executive Council (Art. VII §I)",
     "sourceOther": "Source: WMC Forums brief, Nov 2026",
     "president": "President",
-    "activities": "Activities"
+    "activities": "Activities",
+    "wingCurrentTerm": "Current term · {term}",
+    "wingPreviousTerm": "Previous term · {term}"
   },
   "ImpactPage": {
     "theme": "Theme",

@@ -9,7 +9,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 |---|---|---|---|
 | People (unique) | 387 |  | not shown as a total |
 | Roles (seats) | 595 | 103 | not shown as a total |
-| Role lists | 124 |  |  |
+| Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
 | Global Chairpersons | 10 | 0 | 10 |
@@ -24,7 +24,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
 | Province committees 2026–28 | 190 | 95 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
-| Forum leadership lists | 33 | 1 |  |
+| Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
 | Provinces | 47 |  | 46 |
 | Provinces with Global Network pin | 43 |  | 43 pins in province-coords.json |
@@ -65,7 +65,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1295 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1553 text fields have Malayalam from the reference dictionary.
+Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (22)
 
@@ -351,6 +351,18 @@ Malayalam: 1553 text fields have Malayalam from the reference dictionary.
 | Where | Before | After |
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
+
+## supplied: committee completed (7)
+
+| Where | Before | After |
+|---|---|---|
+| province ireland | presidents | completed |
+| province german | presidents | completed |
+| province sussex | presidents | completed |
+| province baden-wurttemberg | presidents | completed |
+| province uk | presidents | completed |
+| province belfast | presidents | completed |
+| province uk-north-west | presidents | completed |
 
 ## supplied: photo (44)
 
