@@ -130,7 +130,6 @@ export function ProvincePage({
           {committee ? (
             <CommitteeCards
               entries={committee.entries}
-              grid="province"
               meta={
                 <>
                   <LocalText text={province.short} /> · {term}

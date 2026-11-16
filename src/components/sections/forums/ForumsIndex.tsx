@@ -35,9 +35,9 @@ export function ForumsIndex({
         <span className="font-medium text-gold-faint">{tf("byLawsArtIvV")}</span>
       </p>
 
-      <ul className="m-0 mb-10 grid list-none grid-cols-1 gap-4 p-0 min-[761px]:grid-cols-2">
+      <ul className="m-0 mb-10 flex list-none flex-wrap justify-center gap-4 p-0">
         {core.map(({ forum, president, image }) => (
-          <li key={forum.slug}>
+          <li key={forum.slug} className="w-full min-[761px]:w-[calc((100%-16px)/2)]">
             <Link
               href={`/forums/${forum.slug}`}
               className="block h-full border-b-5 border-kasavu bg-forest p-7 text-pale-gold no-underline hover:bg-leaf hover:text-pale-gold max-tablet:p-5"

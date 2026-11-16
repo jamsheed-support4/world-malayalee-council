@@ -45,8 +45,14 @@ const SHOWN_IN: Record<LeadershipLevel | "regions", string> = {
   provincial: "group-data-[show=global]/leaders:hidden group-data-[show=regional]/leaders:hidden",
 };
 
+/**
+ * Cards wrap in centred rows (a section with fewer cards than a row, and the last row of a
+ * longer one, sit in the middle): one per row up to 620px, two up to 900px, then four.
+ */
 const GRID =
-  "grid max-w-[1152px] grid-cols-1 gap-3 min-[621px]:auto-rows-fr min-[621px]:grid-cols-2 min-[621px]:gap-x-6 min-[621px]:gap-y-7 min-[901px]:grid-cols-4";
+  "mx-auto flex max-w-[1152px] flex-wrap justify-center gap-3 min-[621px]:gap-x-6 min-[621px]:gap-y-7";
+/** A card's width in GRID: the column widths of a 1, 2 and 4 column grid. */
+const CELL = "w-full min-[621px]:w-[calc((100%-24px)/2)] min-[901px]:w-[calc((100%-72px)/4)]";
 
 type CardData = {
   card: DirectoryCard;
@@ -139,7 +145,9 @@ function Summary({ card, name, image, term }: CardData) {
 /** A card that does not open: every section except the Global Office Bearers. */
 function StaticCard(props: CardData) {
   return (
-    <article className={cx(LEADER_CARD, LEVEL_STYLE[props.card.appointments[0]!.level].border)}>
+    <article
+      className={cx(LEADER_CARD, CELL, LEVEL_STYLE[props.card.appointments[0]!.level].border)}
+    >
       <div className="flex w-full min-w-0 items-center min-[621px]:flex-col min-[621px]:items-stretch">
         <Summary {...props} />
       </div>
@@ -152,7 +160,7 @@ function OfficeBearerCard(props: CardData & { duties: RoleDutyText[] }) {
   const t = useTranslations("Governance");
   return (
     <LeaderCard
-      className={LEVEL_STYLE.global.border}
+      className={cx(CELL, LEVEL_STYLE.global.border)}
       summary={<Summary {...props} />}
       duty={props.duties.map((duty, i) => (
         <div key={i} className={i ? "mt-2.5" : undefined}>

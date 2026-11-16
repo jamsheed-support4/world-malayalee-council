@@ -56,32 +56,20 @@ function PhotoBox({ person }: { person: PictureRole }) {
   );
 }
 
-const CARD_GRID = {
-  // Regional committees: as many 150px columns as fit, one card per row on phones.
-  region:
-    "grid-cols-[repeat(auto-fit,minmax(150px,1fr))] max-[900px]:grid-cols-2 max-[520px]:grid-cols-1",
-  // Provincial committees: the same columns, kept even when a province lists only a few
-  // posts, and two cards per row on phones.
-  province: "grid-cols-[repeat(auto-fill,minmax(150px,1fr))] max-[900px]:grid-cols-2",
-};
-
 /**
- * Photo cards of a committee: photo, role, name, then the place (when given) and `meta`
- * (the province and term on a province page).
+ * Photo cards of a committee (region, Kerala Council and province pages): photo, role, name,
+ * then the place (when given) and `meta` (the province and term on a province page).
+ * Cards have one width and wrap in centred rows, so a short committee and the last row of
+ * a long one sit in the middle: 160px cards above 640px, two per row on phones.
  */
-export function CommitteeCards({
-  entries,
-  meta,
-  grid = "region",
-}: {
-  entries: PictureRole[];
-  meta?: ReactNode;
-  grid?: keyof typeof CARD_GRID;
-}) {
+export function CommitteeCards({ entries, meta }: { entries: PictureRole[]; meta?: ReactNode }) {
   return (
-    <ul className={`m-0 grid list-none gap-[18px] p-0 ${CARD_GRID[grid]}`}>
+    <ul className="m-0 flex list-none flex-wrap justify-center gap-[18px] p-0">
       {entries.map((e) => (
-        <li key={e.roleId} className="min-w-0 text-center">
+        <li
+          key={e.roleId}
+          className="w-40 min-w-0 text-center max-tablet:w-[calc((100%-18px)/2)]"
+        >
           <PhotoBox person={e} />
           <p className={ROLE}>
             <LocalText text={e.position} />

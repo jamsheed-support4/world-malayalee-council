@@ -15,7 +15,7 @@ import {
   getRegion,
   getRegions,
   getSiteContact,
-  withImages,
+  committeeCards,
 } from "@/lib/data";
 import { pickText } from "@/lib/localized";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -101,7 +101,7 @@ export default async function Page({ params }: Props) {
       <ProvincePage
         province={province}
         countryRegion={countryRegion}
-        committee={current ? await withImages(current) : null}
+        committee={current ? await committeeCards(current) : null}
         previous={previous}
         presidentName={president?.name ?? null}
         term={term.label}
