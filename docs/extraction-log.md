@@ -369,7 +369,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | province uk-north-west | presidents | completed |
 | province frankfurt | presidents | completed |
 
-## supplied: photo (48)
+## supplied: photo (50)
 
 | Where | Before | After |
 |---|---|---|
@@ -421,6 +421,8 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | person george-joseph-choorapoykayil | none | source-images/leadership/george-joseph-choorapoykayil.jpg |
 | person manoj-cherian | none | source-images/leadership/manoj-cherian.jpg |
 | person thomas-johny-devasia | none | source-images/leadership/thomas-johny-devasia.jpg |
+| person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
+| person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 
 ## unknown value in text → {needData} (36)
 

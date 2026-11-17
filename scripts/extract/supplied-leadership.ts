@@ -30,6 +30,13 @@
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
+/**
+ * People whose new photo WMC sent without a change of post (17 November 2026): John Mathai
+ * (Global Chairman) and Dr. P. B. Boss (Global Vice President). The file in SUPPLIED_PHOTO_DIR
+ * is named by person id and replaces the reference photo everywhere the person appears.
+ */
+export const SUPPLIED_PHOTO_ONLY = ["john-mathai", "p-b-boss"] as const;
+
 export type SuppliedAppointment = {
   /** Name as the site shows it (final spelling). */
   name: string;

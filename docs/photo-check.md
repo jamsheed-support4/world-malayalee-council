@@ -16,10 +16,10 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 - People with a photo: 131 of 388
 - Photo slots checked: 135
 - New photo where the reference showed initials: 2
-- Same slot, different photo file: 1
+- Same slot, different photo file: 5
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 52
+- Photos matched by another spelling or the loose lookup: 54
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -34,6 +34,10 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 | Person | Photo now | Reference showed | Where |
 |---|---|---|---|
+| John Mathai | `source-images/leadership/john-mathai.jpg` | `assets/x/opt/leaders/john-mathai-v3.webp` | Home: Global Council (global-council-2026-28-principal-officers) |
+| John Mathai | `source-images/leadership/john-mathai.jpg` | `assets/opt/leaders/john-mathai-v3.jpg` | Governance: Current leadership (global-council-2026-28-principal-officers) |
+| Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | `assets/x/opt/leaders/pb-boss-v2.webp` | Home: Global Council (global-council-2026-28-executive) |
+| Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | `assets/opt/leaders/pb-boss-v2.jpg` | Governance: Current leadership (global-council-2026-28-executive) |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | `assets/opt/members/babu-thomas-thottapillil.jpg` | Global Network: Provincial committee (province-uk-2026-28) |
 
 ## 3. Photo the reference showed but the person now lacks
@@ -74,6 +78,8 @@ Check these first: the photo was found under a different name than the person's 
 
 | Person | Photo | Matched by |
 |---|---|---|
+| John Mathai | `source-images/leadership/john-mathai.jpg` | supplied by WMC (November 2026) |
+| Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | supplied by WMC (November 2026) |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
@@ -148,7 +154,7 @@ but with one photo per person they now follow the person everywhere.
 
 | Person | Photo | Matched by |
 |---|---|---|
-| John Mathai | `assets/x/opt/leaders/john-mathai-v3.webp` | home page photos, name "John Mathai" |
+| John Mathai | `source-images/leadership/john-mathai.jpg` | supplied by WMC (November 2026) |
 | Jolly Thadathil | `assets/x/opt/leaders/jolly-thadathil-v3.webp` | home page photos, name "Jolly Thadathil" |
 | Christopher Varghese | `assets/x/opt/leaders/christopher-varghese-v2.webp` | home page photos, name "Christopher Varghese" |
 | Johnson Thalachelloor | `assets/x/opt/leaders/johnson-thalachelloor-v2.webp` | home page photos, name "Johnson Thalachelloor" |
@@ -157,7 +163,7 @@ but with one photo per person they now follow the person everywhere.
 | Prof. Lalitha Mathew | `assets/x/opt/leaders/lalitha-mathew-v2.webp` | home page photos, name "Prof. Lalitha Mathew" |
 | Gregory Medayil | `assets/x/opt/leaders/gregory-medayil-v2.webp` | home page photos, name "Gregory Medayil" |
 | Rajesh Pillai | `assets/x/opt/leaders/rajesh-pillai-v2.webp` | home page photos, name "Rajesh Pillai" |
-| Dr. P. B. Boss | `assets/x/opt/leaders/pb-boss-v2.webp` | home page photos, name "Dr. P. B. Boss" |
+| Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | supplied by WMC (November 2026) |
 | Smitha Sony | `assets/x/opt/leaders/smitha-sony-v2.webp` | home page photos, name "Smitha Sony" |
 | Prof. Sam Mannikarottu | `assets/x/opt/leaders/sam-mannikarottu-v2.webp` | home page photos, name "Prof. Sam Mannikarottu" |
 | Sasikumar Nair | `assets/x/opt/leaders/sasikumar-nair-v2.webp` | home page photos, name "Sasikumar Nair" |

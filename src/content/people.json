@@ -2,7 +2,7 @@
   {
     "id": "john-mathai",
     "name": "John Mathai",
-    "photo": "assets/x/opt/leaders/john-mathai-v3.webp"
+    "photo": "source-images/leadership/john-mathai.jpg"
   },
   {
     "id": "jolly-thadathil",
@@ -44,7 +44,7 @@
     "name": "Rajesh Pillai",
     "photo": "assets/x/opt/leaders/rajesh-pillai-v2.webp"
   },
-  { "id": "p-b-boss", "name": "Dr. P. B. Boss", "photo": "assets/x/opt/leaders/pb-boss-v2.webp" },
+  { "id": "p-b-boss", "name": "Dr. P. B. Boss", "photo": "source-images/leadership/p-b-boss.jpg" },
   {
     "id": "smitha-sony",
     "name": "Smitha Sony",

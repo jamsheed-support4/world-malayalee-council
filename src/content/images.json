@@ -3082,21 +3082,6 @@
       "webp"
     ]
   },
-  "assets/x/opt/leaders/john-mathai-v3.webp": {
-    "base": "/images/people/john-mathai",
-    "width": 640,
-    "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/x/opt/leaders/johnson-thalachelloor-v2.webp": {
     "base": "/images/people/johnson-thalachelloor",
     "width": 640,
@@ -3146,21 +3131,6 @@
     "base": "/images/people/lalitha-mathew",
     "width": 640,
     "height": 860,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
-  "assets/x/opt/leaders/pb-boss-v2.webp": {
-    "base": "/images/people/p-b-boss",
-    "width": 640,
-    "height": 857,
     "widths": [
       160,
       320,
@@ -3770,6 +3740,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/john-mathai.jpg": {
+    "base": "/images/people/john-mathai",
+    "width": 640,
+    "height": 694,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/johnson-thengumpallil.png": {
     "base": "/images/people/johnson-thengumpallil",
     "width": 640,
@@ -3877,6 +3862,21 @@
   },
   "source-images/leadership/maria-varghese.jpg": {
     "base": "/images/people/maria-varghese",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/p-b-boss.jpg": {
+    "base": "/images/people/p-b-boss",
     "width": 640,
     "height": 857,
     "widths": [

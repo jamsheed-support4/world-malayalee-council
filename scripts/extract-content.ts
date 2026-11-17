@@ -56,6 +56,7 @@ import {
   SUPPLIED_FORUM_WINGS,
   SUPPLIED_GROUPS,
   SUPPLIED_PHOTO_DIR,
+  SUPPLIED_PHOTO_ONLY,
 } from "./extract/supplied-leadership.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -1146,6 +1147,11 @@ const affiliates: Affiliate[] = (() => {
   }
 
   // Photos supplied with the update replace any earlier photo of the same person.
+  for (const id of SUPPLIED_PHOTO_ONLY) {
+    if (![...people.values()].some((x) => x.id === id))
+      throw new Error(`supplied photo: no person "${id}"`);
+    supplied.add(id);
+  }
   for (const id of supplied) {
     const p = [...people.values()].find((x) => x.id === id)!;
     const file = [".jpg", ".png"]
