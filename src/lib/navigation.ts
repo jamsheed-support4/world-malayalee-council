@@ -96,7 +96,7 @@ export const MAIN_NAV: MainNavItem[] = [
             description: "Nav.allRegionsAndProvinces",
           },
           { href: "/global-network/america", label: "Shell.regions" },
-          { href: "/global-network", label: "Shell.provinces" },
+          { href: "/global-network/provinces", label: "Shell.provinces" },
           { href: "/#regions", label: "Nav.worldMap" },
           { href: "/find", label: "Nav.findYourCommunity" },
         ],
