@@ -765,5 +765,10 @@
     "name": "Paul Varghese",
     "photo": "source-images/leadership/paul-varghese.jpg"
   },
-  { "id": "alrin-regi", "name": "Alrin Regi", "photo": "source-images/leadership/alrin-regi.jpg" }
+  { "id": "alrin-regi", "name": "Alrin Regi", "photo": "source-images/leadership/alrin-regi.jpg" },
+  {
+    "id": "jacob-varghese",
+    "name": "Jacob Varghese",
+    "photo": "source-images/leadership/jacob-varghese.jpg"
+  }
 ]

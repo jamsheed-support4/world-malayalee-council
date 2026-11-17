@@ -7,8 +7,8 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 387 |  | not shown as a total |
-| Roles (seats) | 595 | 103 | not shown as a total |
+| People (unique) | 388 |  | not shown as a total |
+| Roles (seats) | 596 | 103 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 190 | 95 | 46 provinces |
+| Province committees 2026–28 | 191 | 95 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 127 |  |  |
+| People with photo | 128 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -65,7 +65,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1295 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1557 text fields have Malayalam from the reference dictionary.
+Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (22)
 
@@ -297,7 +297,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province brampton |  | Brampton Province |
 
-## supplied: post added (17)
+## supplied: post added (18)
 
 | Where | Before | After |
 |---|---|---|
@@ -318,6 +318,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | region-europe-2026-28-forums · Youth Forum President |  | paul-varghese |
 | region-europe-2026-28-forums · Youth Forum Secretary |  | alrin-regi |
 | global-honorary-2026-28 · Goodwill Ambassador |  | joseph-mathew |
+| province-cork-ireland-2026-28 · Secretary |  | jacob-varghese |
 
 ## supplied: empty seat filled (22)
 
@@ -364,7 +365,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | province belfast | presidents | completed |
 | province uk-north-west | presidents | completed |
 
-## supplied: photo (44)
+## supplied: photo (45)
 
 | Where | Before | After |
 |---|---|---|
@@ -412,6 +413,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | person alrin-regi | none | source-images/leadership/alrin-regi.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
 | person lissy-biju | none | source-images/leadership/lissy-biju.jpg |
+| person jacob-varghese | none | source-images/leadership/jacob-varghese.jpg |
 
 ## unknown value in text → {needData} (36)
 

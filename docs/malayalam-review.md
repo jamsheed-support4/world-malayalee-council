@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6518 such texts.
+6522 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -1735,7 +1735,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-0ca0ca39 | Reference | role-groups.json (25 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-1e199d55 | Reference | role-groups.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-49f36276 | Reference | role-groups.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-7e646b4a | Reference | role-groups.json (87 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-7e646b4a | Reference | role-groups.json (88 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8f2a3666 | Reference | role-groups.json | America Region | അമേരിക്ക മേഖല |  |  |
 | C-922cdb65 | Reference | role-groups.json | Europe Region | യൂറോപ്പ് മേഖല |  |  |
 | C-cd300700 | Reference | role-groups.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
@@ -1805,7 +1805,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-97526c50 | Reference | roles.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-d1fab37b | Reference | roles.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-21e9f518 | Reference | roles.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-93e11da5 | Reference | roles.json (81 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-93e11da5 | Reference | roles.json (82 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8bc1461f | Reference | roles.json (24 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-e8b793a9 | Reference | roles.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
 | C-0b38c599 | Reference | roles.json | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |

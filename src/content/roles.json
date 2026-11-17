@@ -5395,5 +5395,14 @@
     "position": { "en": "Goodwill Ambassador", "ml": "ഗുഡ്‌വിൽ അംബാസഡർ" },
     "place": null,
     "period": null
+  },
+  {
+    "id": "province-cork-ireland-2026-28-7",
+    "bodyId": "province-cork-ireland",
+    "termId": "2026-28",
+    "personId": "jacob-varghese",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
   }
 ]

@@ -3665,6 +3665,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/jacob-varghese.jpg": {
+    "base": "/images/people/jacob-varghese",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/jaison-joseph.jpg": {
     "base": "/images/people/jaison-joseph",
     "width": 640,

@@ -18,6 +18,10 @@
 // - An empty seat keeps its reference label ("Chairperson") when the update fills it.
 // - Photos: originals in source-images/leadership/<person-id>.<ext>; they replace any earlier
 //   photo of the same person (Dhanesh Krishna).
+// - Cork Ireland 2026–28 (WMC, 17 November 2026): Secretary Jacob Varghese (no earlier record
+//   on the site; WMC's handover sheet names him as the 2024–26 Secretary, also spelled
+//   "Jacob Varughese"). WMC confirmed the province has no Chairman at present; its list has no
+//   Chairman seat, so nothing is shown for one.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -212,4 +216,6 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     bodyId: "kerala-council",
     groupId: "kerala-council-2026-28",
   },
+  // Cork Ireland Province (17 November 2026)
+  { name: "Jacob Varghese", position: "Secretary", ...P("cork-ireland") },
 ];

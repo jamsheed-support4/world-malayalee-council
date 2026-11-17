@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 127 of 387
+- People with a photo: 128 of 388
 - Photo slots checked: 135
 - New photo where the reference showed initials: 2
 - Same slot, different photo file: 1
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 48
+- Photos matched by another spelling or the loose lookup: 49
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -122,6 +122,7 @@ Check these first: the photo was found under a different name than the person's 
 | Amaya Sony | `source-images/leadership/amaya-sony.jpg` | supplied by WMC (November 2026) |
 | Paul Varghese | `source-images/leadership/paul-varghese.jpg` | supplied by WMC (November 2026) |
 | Alrin Regi | `source-images/leadership/alrin-regi.jpg` | supplied by WMC (November 2026) |
+| Jacob Varghese | `source-images/leadership/jacob-varghese.jpg` | supplied by WMC (November 2026) |
 
 ## 6. Same name with posts in more than one region
 
@@ -271,3 +272,4 @@ but with one photo per person they now follow the person everywhere.
 | Amaya Sony | `source-images/leadership/amaya-sony.jpg` | supplied by WMC (November 2026) |
 | Paul Varghese | `source-images/leadership/paul-varghese.jpg` | supplied by WMC (November 2026) |
 | Alrin Regi | `source-images/leadership/alrin-regi.jpg` | supplied by WMC (November 2026) |
+| Jacob Varghese | `source-images/leadership/jacob-varghese.jpg` | supplied by WMC (November 2026) |

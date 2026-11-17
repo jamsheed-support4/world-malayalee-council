@@ -2535,6 +2535,11 @@
         "roleId": "province-cork-ireland-2026-28-6",
         "position": { "en": "Youth Wing Coordinator", "ml": "യുവജന വിഭാഗം കോ-ഓർഡിനേറ്റർ" },
         "place": null
+      },
+      {
+        "roleId": "province-cork-ireland-2026-28-7",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
       }
     ]
   },
