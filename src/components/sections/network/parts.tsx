@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { LocalText, NeedData, Portrait } from "@/components/ui";
+import { cx } from "@/lib/cx";
 import type { PictureRole, RoleList } from "@/lib/data";
 import type { LocalizedText } from "@/lib/schemas/index.ts";
 import { PersonName } from "../shared/Text";
@@ -59,37 +60,107 @@ function PhotoBox({ person }: { person: PictureRole }) {
 /**
  * Photo cards of a committee (region, Kerala Council and province pages): photo, role, name,
  * then the place (when given) and `meta` (the province and term on a province page).
- * Cards have one width and wrap in centred rows, so a short committee and the last row of
- * a long one sit in the middle: 160px cards above 640px, two per row on phones.
+ * Two per row on phones. Above 640px each card (160px) is centred in an equal-width column,
+ * so the cards spread across the list with equal space between them. The columns per row
+ * follow the list's width (up to 6) and are balanced over the rows (7 cards: 4 + 3, not
+ * 6 + 1); a shorter last row is centred.
  */
 export function CommitteeCards({ entries, meta }: { entries: PictureRole[]; meta?: ReactNode }) {
+  const columns = committeeColumns(entries.length);
   return (
-    <ul className="m-0 flex list-none flex-wrap justify-center gap-[18px] p-0">
-      {entries.map((e) => (
-        <li
-          key={e.roleId}
-          className="w-40 min-w-0 text-center max-tablet:w-[calc((100%-18px)/2)]"
-        >
-          <PhotoBox person={e} />
-          <p className={ROLE}>
-            <LocalText text={e.position} />
-          </p>
-          <p className="m-0 text-[15px] leading-[1.35] font-semibold text-ink [overflow-wrap:anywhere]">
-            <Name name={e.name} className="" />
-          </p>
-          {e.place ? (
-            <p className="m-0 mt-[3px] text-xs leading-[1.35] font-medium text-gold-muted">
-              <LocalText text={e.place} />
-            </p>
-          ) : null}
-          {meta ? (
-            <p className="m-0 mt-[3px] text-xs leading-[1.35] font-medium text-gold-muted">
-              {meta}
-            </p>
-          ) : null}
-        </li>
-      ))}
-    </ul>
+    <div className="@container">
+      <ul className="m-0 flex list-none flex-wrap justify-center gap-[18px] p-0 tablet:gap-x-0">
+        {entries.map((e) => (
+          <li
+            key={e.roleId}
+            className={cx("min-w-0 text-center max-tablet:w-[calc((100%-18px)/2)]", columns)}
+          >
+            <div className="tablet:mx-auto tablet:w-40">
+              <CommitteeCard entry={e} meta={meta} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/**
+ * Column width classes above 640px. A list fits k cards of 160px with at least 24px between
+ * them from 184k − 24px wide (3: 528px, 4: 712px, 5: 896px, 6: 1080px). Written out in full
+ * so Tailwind finds every class.
+ */
+const COLUMN_WIDTHS: Array<{ fits: number; width: Record<number, string> }> = [
+  { fits: 2, width: { 1: "tablet:w-full", 2: "tablet:w-1/2" } },
+  {
+    fits: 3,
+    width: {
+      1: "tablet:@min-[528px]:w-full",
+      2: "tablet:@min-[528px]:w-1/2",
+      3: "tablet:@min-[528px]:w-1/3",
+    },
+  },
+  {
+    fits: 4,
+    width: {
+      1: "tablet:@min-[712px]:w-full",
+      2: "tablet:@min-[712px]:w-1/2",
+      3: "tablet:@min-[712px]:w-1/3",
+      4: "tablet:@min-[712px]:w-1/4",
+    },
+  },
+  {
+    fits: 5,
+    width: {
+      1: "tablet:@min-[896px]:w-full",
+      2: "tablet:@min-[896px]:w-1/2",
+      3: "tablet:@min-[896px]:w-1/3",
+      4: "tablet:@min-[896px]:w-1/4",
+      5: "tablet:@min-[896px]:w-1/5",
+    },
+  },
+  {
+    fits: 6,
+    width: {
+      1: "tablet:@min-[1080px]:w-full",
+      2: "tablet:@min-[1080px]:w-1/2",
+      3: "tablet:@min-[1080px]:w-1/3",
+      4: "tablet:@min-[1080px]:w-1/4",
+      5: "tablet:@min-[1080px]:w-1/5",
+      6: "tablet:@min-[1080px]:w-1/6",
+    },
+  },
+];
+
+/** Cards per row for each list width: as few rows as fit, with the cards spread evenly over them. */
+function committeeColumns(count: number): string {
+  return cx(
+    ...COLUMN_WIDTHS.map(({ fits, width }) => {
+      const rows = Math.ceil(count / fits);
+      return width[Math.max(1, Math.ceil(count / rows))];
+    }),
+  );
+}
+
+function CommitteeCard({ entry: e, meta }: { entry: PictureRole; meta?: ReactNode }) {
+  return (
+    <>
+      <PhotoBox person={e} />
+      <p className={ROLE}>
+        <LocalText text={e.position} />
+      </p>
+      <p className="m-0 text-[15px] leading-[1.35] font-semibold text-ink [overflow-wrap:anywhere]">
+        <Name name={e.name} className="" />
+      </p>
+      {e.place ? (
+        <p className="m-0 mt-[3px] text-xs leading-[1.35] font-medium text-gold-muted">
+          <LocalText text={e.place} />
+        </p>
+      ) : null}
+      {meta ? (
+        <p className="m-0 mt-[3px] text-xs leading-[1.35] font-medium text-gold-muted">{meta}</p>
+      ) : null}
+    </>
   );
 }
 
