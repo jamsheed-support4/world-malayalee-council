@@ -430,7 +430,7 @@
         { "name": "Soman Mullassery", "personId": null },
         { "name": "Jose Puthussery", "personId": null },
         { "name": "Antony Thevarpadam", "personId": null },
-        { "name": "George Choorapoykayil", "personId": null },
+        { "name": "George Choorapoykayil", "personId": "george-joseph-choorapoykayil" },
         { "name": "Mercy Thadathil", "personId": "mercy-thadathil" }
       ],
       "note": {

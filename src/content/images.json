@@ -3635,6 +3635,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/george-joseph-choorapoykayil.jpg": {
+    "base": "/images/people/george-joseph-choorapoykayil",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/george-kurian-kollamparambil.jpg": {
     "base": "/images/people/george-kurian-kollamparambil",
     "width": 640,
@@ -3832,6 +3847,21 @@
   },
   "source-images/leadership/liya-cherian.jpg": {
     "base": "/images/people/liya-cherian",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/manoj-cherian.jpg": {
+    "base": "/images/people/manoj-cherian",
     "width": 640,
     "height": 857,
     "widths": [
@@ -4117,6 +4147,21 @@
   },
   "source-images/leadership/thomas-arambankudy.jpg": {
     "base": "/images/people/thomas-arambankudy",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/thomas-johny-devasia.jpg": {
+    "base": "/images/people/thomas-johny-devasia",
     "width": 640,
     "height": 857,
     "widths": [

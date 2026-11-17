@@ -155,6 +155,14 @@ const ABOUT_PATHS: Record<string, string> = {
  */
 const NOT_LINKED = new Set(["Joseph Mathew", "Antony Thevarpadam"]);
 
+/**
+ * Founder names linked to a person shown with a longer name (confirmed by the project owner,
+ * 17 November 2026). The roll keeps its own spelling.
+ */
+const FOUNDER_ALIASES: Record<string, string> = {
+  "George Choorapoykayil": "George Joseph Choorapoykayil",
+};
+
 /** Words the About page uses for a figure ("Six" Regional Councils). */
 const NUMBER_WORDS: Record<string, string> = { "6": "Six" };
 
@@ -277,7 +285,7 @@ export function extractAbout(
       known === null
         ? null
         : known.split(/,\s*/).map((name) => {
-            const match = byName.get(name) ?? null;
+            const match = byName.get(FOUNDER_ALIASES[name] ?? name) ?? null;
             if (match && NOT_LINKED.has(name)) {
               note("founder not linked (same person not confirmed)", where, name, "plain text");
               return { name, personId: null };

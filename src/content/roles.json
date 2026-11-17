@@ -2816,7 +2816,7 @@
     "id": "province-frankfurt-2026-28-2",
     "bodyId": "province-frankfurt",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "manoj-cherian",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -2825,7 +2825,7 @@
     "id": "province-frankfurt-2026-28-3",
     "bodyId": "province-frankfurt",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "thomas-johny-devasia",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -2834,7 +2834,7 @@
     "id": "province-frankfurt-2026-28-4",
     "bodyId": "province-frankfurt",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "george-joseph-choorapoykayil",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null

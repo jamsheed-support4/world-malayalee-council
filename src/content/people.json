@@ -374,9 +374,21 @@
     "name": "Prof. Dr. Benesh Joseph",
     "photo": "assets/x/opt/members/benesh-joseph-v2.webp"
   },
-  { "id": "george-joseph-choorapoykayil", "name": "George Joseph Choorapoykayil", "photo": null },
-  { "id": "manoj-cherian", "name": "Manoj Cherian", "photo": null },
-  { "id": "thomas-johny-devasia", "name": "Thomas Johny Devasia", "photo": null },
+  {
+    "id": "george-joseph-choorapoykayil",
+    "name": "George Joseph Choorapoykayil",
+    "photo": "source-images/leadership/george-joseph-choorapoykayil.jpg"
+  },
+  {
+    "id": "manoj-cherian",
+    "name": "Manoj Cherian",
+    "photo": "source-images/leadership/manoj-cherian.jpg"
+  },
+  {
+    "id": "thomas-johny-devasia",
+    "name": "Thomas Johny Devasia",
+    "photo": "source-images/leadership/thomas-johny-devasia.jpg"
+  },
   { "id": "arunkumar-a-nair", "name": "Arunkumar A Nair", "photo": null },
   { "id": "sibo-mathew", "name": "Sibo Mathew", "photo": null },
   { "id": "peter-thekkanath", "name": "Peter Thekkanath", "photo": null },

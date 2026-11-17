@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 128 of 388
+- People with a photo: 131 of 388
 - Photo slots checked: 135
 - New photo where the reference showed initials: 2
 - Same slot, different photo file: 1
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 49
+- Photos matched by another spelling or the loose lookup: 52
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -81,6 +81,9 @@ Check these first: the photo was found under a different name than the person's 
 | Lissy Biju | `source-images/leadership/lissy-biju.jpg` | supplied by WMC (November 2026) |
 | Babu Elambasseril | `source-images/leadership/babu-elambasseril.jpg` | supplied by WMC (November 2026) |
 | Joseph Mathew | `source-images/leadership/joseph-mathew.jpg` | supplied by WMC (November 2026) |
+| George Joseph Choorapoykayil | `source-images/leadership/george-joseph-choorapoykayil.jpg` | supplied by WMC (November 2026) |
+| Manoj Cherian | `source-images/leadership/manoj-cherian.jpg` | supplied by WMC (November 2026) |
+| Thomas Johny Devasia | `source-images/leadership/thomas-johny-devasia.jpg` | supplied by WMC (November 2026) |
 | Antony Thevarpadam | `source-images/leadership/antony-thevarpadam.jpg` | supplied by WMC (November 2026) |
 | Dhanesh Krishna | `source-images/leadership/dhanesh-krishna.jpg` | supplied by WMC (November 2026) |
 | Anson Jose Chakiyath | `source-images/leadership/anson-jose-chakiyath.jpg` | supplied by WMC (November 2026) |
@@ -204,6 +207,9 @@ but with one photo per person they now follow the person everywhere.
 | Babu Elambasseril | `source-images/leadership/babu-elambasseril.jpg` | supplied by WMC (November 2026) |
 | Joseph Mathew | `source-images/leadership/joseph-mathew.jpg` | supplied by WMC (November 2026) |
 | Prof. Dr. Benesh Joseph | `assets/x/opt/members/benesh-joseph-v2.webp` | Global Network photos, name "Prof. Dr. Benesh Joseph" |
+| George Joseph Choorapoykayil | `source-images/leadership/george-joseph-choorapoykayil.jpg` | supplied by WMC (November 2026) |
+| Manoj Cherian | `source-images/leadership/manoj-cherian.jpg` | supplied by WMC (November 2026) |
+| Thomas Johny Devasia | `source-images/leadership/thomas-johny-devasia.jpg` | supplied by WMC (November 2026) |
 | Antony Thevarpadam | `source-images/leadership/antony-thevarpadam.jpg` | supplied by WMC (November 2026) |
 | Dhanesh Krishna | `source-images/leadership/dhanesh-krishna.jpg` | supplied by WMC (November 2026) |
 | Anson Jose Chakiyath | `source-images/leadership/anson-jose-chakiyath.jpg` | supplied by WMC (November 2026) |

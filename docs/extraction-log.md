@@ -8,7 +8,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
 | People (unique) | 388 |  | not shown as a total |
-| Roles (seats) | 596 | 103 | not shown as a total |
+| Roles (seats) | 596 | 100 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 191 | 95 | 46 provinces |
+| Province committees 2026–28 | 191 | 92 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 128 |  |  |
+| People with photo | 131 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -320,7 +320,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | global-honorary-2026-28 · Goodwill Ambassador |  | joseph-mathew |
 | province-cork-ireland-2026-28 · Secretary |  | jacob-varghese |
 
-## supplied: empty seat filled (22)
+## supplied: empty seat filled (25)
 
 | Where | Before | After |
 |---|---|---|
@@ -346,6 +346,9 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | province-uk-north-west-2026-28 · Secretary | (empty) | simon-mathew |
 | province-uk-north-west-2026-28 · Treasurer | (empty) | sajith-thomas |
 | kerala-council-2026-28 · Treasurer | (empty) | lissy-biju |
+| province-frankfurt-2026-28 · Chairperson | (empty) | george-joseph-choorapoykayil |
+| province-frankfurt-2026-28 · Secretary | (empty) | manoj-cherian |
+| province-frankfurt-2026-28 · Treasurer | (empty) | thomas-johny-devasia |
 
 ## supplied: seat holder replaced (1)
 
@@ -353,7 +356,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
 
-## supplied: committee completed (7)
+## supplied: committee completed (8)
 
 | Where | Before | After |
 |---|---|---|
@@ -364,8 +367,9 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | province uk | presidents | completed |
 | province belfast | presidents | completed |
 | province uk-north-west | presidents | completed |
+| province frankfurt | presidents | completed |
 
-## supplied: photo (45)
+## supplied: photo (48)
 
 | Where | Before | After |
 |---|---|---|
@@ -414,6 +418,9 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
 | person lissy-biju | none | source-images/leadership/lissy-biju.jpg |
 | person jacob-varghese | none | source-images/leadership/jacob-varghese.jpg |
+| person george-joseph-choorapoykayil | none | source-images/leadership/george-joseph-choorapoykayil.jpg |
+| person manoj-cherian | none | source-images/leadership/manoj-cherian.jpg |
+| person thomas-johny-devasia | none | source-images/leadership/thomas-johny-devasia.jpg |
 
 ## unknown value in text → {needData} (36)
 
@@ -577,7 +584,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | about fact Provinces | 45 provinces plus Al Ain | 45 provinces plus Al Ain and Brampton |
 
-## founder linked to person (6)
+## founder linked to person (7)
 
 | Where | Before | After |
 |---|---|---|
@@ -586,6 +593,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | about founder First Global Vice President – Administration | Andrew Pappachen | andrew-pappachen |
 | about founder Germany Province pioneers | Thomas Arambankudy | thomas-arambankudy |
 | about founder Germany Province pioneers | Jolly Thadathil | jolly-thadathil |
+| about founder Germany Province pioneers | George Choorapoykayil | george-joseph-choorapoykayil |
 | about founder Germany Province pioneers | Mercy Thadathil | mercy-thadathil |
 
 ## founder not linked (same person not confirmed) (2)

@@ -22,6 +22,11 @@
 //   on the site; WMC's handover sheet names him as the 2024–26 Secretary, also spelled
 //   "Jacob Varughese"). WMC confirmed the province has no Chairman at present; its list has no
 //   Chairman seat, so nothing is shown for one.
+// - Frankfurt 2026–28 (WMC, 17 November 2026): Chairman George Joseph Choorapoykayil, Secretary
+//   Manoj Cherian, Treasurer Thomas Johny Devasia fill the empty seats. Confirmed as the same
+//   people as the 2024–26 Frankfurt office bearers of the same names (one record each). The
+//   About page's Germany pioneer "George Choorapoykayil" is linked to George Joseph
+//   Choorapoykayil (FOUNDER_ALIASES in scripts/extract/pages.ts).
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -218,4 +223,13 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   },
   // Cork Ireland Province (17 November 2026)
   { name: "Jacob Varghese", position: "Secretary", ...P("cork-ireland") },
+  // Frankfurt Province (17 November 2026; President Benesh Joseph is already in the reference)
+  {
+    name: "George Joseph Choorapoykayil",
+    position: "Chairman",
+    seat: "Chairperson",
+    ...P("frankfurt"),
+  },
+  { name: "Manoj Cherian", position: "Secretary", seat: "Secretary", ...P("frankfurt") },
+  { name: "Thomas Johny Devasia", position: "Treasurer", seat: "Treasurer", ...P("frankfurt") },
 ];
