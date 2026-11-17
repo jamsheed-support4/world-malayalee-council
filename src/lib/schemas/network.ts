@@ -64,9 +64,11 @@ export const Province = z
     formedIn2026: z.boolean(),
     /**
      * Where the 2026–28 committee list comes from: the full committee as supplied by the
-     * Global Secretariat, the first committee of a province formed in 2026, or the president only.
+     * Global Secretariat, the first committee of a province formed in 2026, the president only,
+     * or the president completed by the November 2026 update into a full committee (the
+     * previous term is still shown).
      */
-    committeeSource: z.enum(["supplied", "first", "presidents"]),
+    committeeSource: z.enum(["supplied", "first", "presidents", "completed"]),
     /** Date the 2026–28 committee was elected, when the reference gives it. */
     electedOn: PartialDate.nullable(),
     /** Pin on the Global Network map; null where the reference has none. */

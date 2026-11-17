@@ -1,6 +1,12 @@
 import { setRequestLocale } from "next-intl/server";
 import { LeadershipPage } from "@/components/sections/governance/LeadershipPage";
-import { getCurrentTerm, getImage, getLeadership, getRoleDuty, getSiteContact } from "@/lib/data";
+import {
+  getCurrentTerm,
+  getImage,
+  getLeadershipDirectory,
+  getRoleDuty,
+  getSiteContact,
+} from "@/lib/data";
 import { GovernanceFrame } from "@/components/sections/governance/GovernanceFrame";
 import { messageMetadata, pageLocale } from "@/lib/seo/page";
 
@@ -11,22 +17,26 @@ export function generateMetadata({ params }: PageProps<"/[locale]/governance/lea
 export default async function Page({ params }: PageProps<"/[locale]/governance/leadership">) {
   setRequestLocale(await pageLocale(params));
   const [term, contact] = await Promise.all([getCurrentTerm(), getSiteContact()]);
-  const groups = await Promise.all(
-    (await getLeadership(term.id)).map(async (group) => ({
-      ...group,
-      entries: await Promise.all(
-        group.entries.map(async (e) => ({
-          ...e,
-          image: await getImage(e.photo),
-          duty: await getRoleDuty(e.position.en),
-        })),
-      ),
-    })),
-  );
+  const directory = await getLeadershipDirectory(term.id);
+  const [images, duties] = await Promise.all([
+    Promise.all(
+      Object.values(directory.people).map(async (p) => [p.id, await getImage(p.photo)] as const),
+    ).then(Object.fromEntries),
+    Promise.all(
+      directory.officeBearers
+        .flatMap((c) => c.appointments)
+        .map(async (a) => [a.roleId, await getRoleDuty(a.designation.en)] as const),
+    ).then(Object.fromEntries),
+  ]);
 
   return (
     <GovernanceFrame page="leaders">
-      <LeadershipPage groups={groups} term={term.label} email={contact.emails.globalNrk} />
+      <LeadershipPage
+        directory={directory}
+        images={images}
+        duties={duties}
+        email={contact.emails.globalNrk}
+      />
     </GovernanceFrame>
   );
 }

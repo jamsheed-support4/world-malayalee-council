@@ -3,8 +3,20 @@ import { Affiliate, Forum } from "./forums.ts";
 import { Province, Region } from "./network.ts";
 import { Body, Person, Role, RoleGroup, Term } from "./people.ts";
 
-/** Expected record counts, as the reference displays them. */
-export const ORGANISATION_COUNTS = { regions: 6, provinces: 46, forums: 9 } as const;
+/**
+ * Expected record counts, as the reference displays them, plus Brampton Province
+ * (added by WMC in November 2026, scripts/extract/supplied-leadership.ts).
+ */
+export const ORGANISATION_COUNTS = { regions: 6, provinces: 47, forums: 9 } as const;
+
+/**
+ * Names that two different people have (confirmed with WMC). Any other repeated name
+ * fails validation, so a second spelling of one person is never created by accident.
+ */
+export const SHARED_NAMES: ReadonlySet<string> = new Set([
+  // Ajman Province Treasurer 2024–26 and Europe Region Associate Treasurer 2026–28.
+  "James Mathew",
+]);
 
 function duplicates(values: string[]): string[] {
   const seen = new Set<string>();
@@ -42,7 +54,7 @@ export const Organisation = z
 
     const unique: Array<[string, string[]]> = [
       ["person id", data.people.map((p) => p.id)],
-      ["person name", data.people.map((p) => p.name)],
+      ["person name", data.people.map((p) => p.name).filter((n) => !SHARED_NAMES.has(n))],
       ["term id", data.terms.map((t) => t.id)],
       ["body id", data.bodies.map((b) => b.id)],
       ["role id", data.roles.map((r) => r.id)],

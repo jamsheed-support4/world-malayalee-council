@@ -13,7 +13,7 @@ import {
   getRegions,
   getSiteContact,
   getStat,
-  withImages,
+  committeeCards,
 } from "@/lib/data";
 import { isFallback, pickText } from "@/lib/localized";
 import type { Region } from "@/lib/schemas/index.ts";
@@ -87,9 +87,9 @@ export default async function Page({ params }: Props) {
         region={region}
         title={title}
         provinces={provinces}
-        committee={main ? await withImages(main) : null}
+        committee={main ? await committeeCards(main) : null}
         otherLists={current.filter((l) => l !== main)}
-        kerala={keralaList ? await withImages(keralaList) : null}
+        kerala={keralaList ? await committeeCards(keralaList) : null}
         former={former}
         term={term.label}
         helpdesk={contact.emails.helpdesk}

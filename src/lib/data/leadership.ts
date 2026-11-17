@@ -1,5 +1,9 @@
 import type { LocalizedText, Role, RoleGroup } from "@/lib/schemas/index.ts";
+import { buildLeadershipDirectory, type LeadershipDirectory } from "./leadership-directory.ts";
 import { index, organisation } from "./load.ts";
+
+export * from "./leadership-directory.ts";
+export { GLOBAL_OFFICE_BEARER_ORDER, UNIT_ROLE_ORDER } from "./leadership-bodies.ts";
 
 /** One line of a leadership list, with the person resolved. */
 export type ListedRole = {
@@ -87,4 +91,9 @@ export async function getAdvisoryBoard(): Promise<RoleList[]> {
 /** Every post a person holds or held, across all bodies and terms. */
 export async function getRolesForPerson(personId: string): Promise<Role[]> {
   return organisation.roles.filter((r) => r.personId === personId);
+}
+
+/** The Global Leadership page for a term (see buildLeadershipDirectory). */
+export async function getLeadershipDirectory(termId: string): Promise<LeadershipDirectory> {
+  return buildLeadershipDirectory(organisation, termId);
 }

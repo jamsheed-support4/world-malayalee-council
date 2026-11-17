@@ -591,6 +591,46 @@
         "roleId": "region-europe-2026-28-4",
         "position": { "en": "Region Treasurer", "ml": "മേഖലാ ട്രഷറർ" },
         "place": { "en": "Sussex Province, UK" }
+      },
+      {
+        "roleId": "region-europe-2026-28-5",
+        "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-6",
+        "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-7",
+        "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-8",
+        "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-9",
+        "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-10",
+        "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-11",
+        "position": { "en": "Associate Secretary", "ml": "അസോസിയേറ്റ് സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "region-europe-2026-28-12",
+        "position": { "en": "Associate Treasurer", "ml": "അസോസിയേറ്റ് ട്രഷറർ" },
+        "place": null
       }
     ]
   },
@@ -2495,6 +2535,11 @@
         "roleId": "province-cork-ireland-2026-28-6",
         "position": { "en": "Youth Wing Coordinator", "ml": "യുവജന വിഭാഗം കോ-ഓർഡിനേറ്റർ" },
         "place": null
+      },
+      {
+        "roleId": "province-cork-ireland-2026-28-7",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
       }
     ]
   },
@@ -4012,6 +4057,111 @@
       {
         "roleId": "forum-tourism-past-1",
         "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": null
+      }
+    ]
+  },
+  {
+    "id": "province-brampton-2026-28",
+    "title": { "en": "Provincial committee", "ml": "പ്രൊവിൻഷ്യൽ കമ്മിറ്റി" },
+    "shownOn": "province-brampton",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "province-brampton-2026-28-1",
+        "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
+        "place": null
+      },
+      {
+        "roleId": "province-brampton-2026-28-2",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "province-brampton-2026-28-3",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "province-brampton-2026-28-4",
+        "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
+        "place": null
+      }
+    ]
+  },
+  {
+    "id": "region-europe-2026-28-forums",
+    "title": { "en": "Europe Region Forums", "ml": "യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ" },
+    "shownOn": "region-europe",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-women-europe-2026-28-1",
+        "position": { "en": "Women’s Forum President", "ml": "വനിതാ ഫോറം പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "forum-women-europe-2026-28-2",
+        "position": { "en": "Women’s Forum Secretary", "ml": "വനിതാ ഫോറം സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "forum-youth-europe-2026-28-1",
+        "position": { "en": "Youth Forum President", "ml": "യൂത്ത് ഫോറം പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "forum-youth-europe-2026-28-2",
+        "position": { "en": "Youth Forum Secretary", "ml": "യൂത്ത് ഫോറം സെക്രട്ടറി" },
+        "place": null
+      }
+    ]
+  },
+  {
+    "id": "global-honorary-2026-28",
+    "title": { "en": "Other Appointed / Honorary Roles", "ml": "മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ" },
+    "shownOn": "global-honorary",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "global-honorary-2026-28-1",
+        "position": { "en": "Goodwill Ambassador", "ml": "ഗുഡ്‌വിൽ അംബാസഡർ" },
+        "place": null
+      }
+    ]
+  },
+  {
+    "id": "forum-women-europe-2026-28",
+    "title": { "en": "Europe Region Women’s Forum", "ml": "യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം" },
+    "shownOn": "forum-women",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-women-europe-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "forum-women-europe-2026-28-2",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
+      }
+    ]
+  },
+  {
+    "id": "forum-youth-europe-2026-28",
+    "title": { "en": "Europe Region Youth Forum", "ml": "യൂറോപ്പ് മേഖലാ യൂത്ത് ഫോറം" },
+    "shownOn": "forum-youth",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-youth-europe-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "forum-youth-europe-2026-28-2",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
         "place": null
       }
     ]

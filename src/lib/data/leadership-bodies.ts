@@ -1,0 +1,129 @@
+// Which leadership bodies a 2026–28 post counts towards (Global Office Bearers, Executive
+// Council, Cabinet, Advisory Board, honorary). The By-Laws rules live here and only here;
+// `Role.bodiesOverride` records exceptions WMC confirms. Pure functions: no data access.
+import type { Body, CouncilBody, Role } from "../schemas/index.ts";
+
+/** Display order of the Global Office Bearers. Posts of the same rank keep the data order. */
+export const GLOBAL_OFFICE_BEARER_ORDER = [
+  "Chairman",
+  "Vice Chairman",
+  "President",
+  "Vice President",
+  "General Secretary",
+  "Associate Secretary",
+  "Treasurer",
+  "Associate Treasurer",
+] as const;
+
+/** Display order of posts within a region, council or province. */
+export const UNIT_ROLE_ORDER = [
+  "Chairman",
+  "Vice Chairman",
+  "President",
+  "Vice President",
+  "Secretary",
+  "Associate Secretary",
+  "Treasurer",
+  "Associate Treasurer",
+] as const;
+
+export type Rank = (typeof GLOBAL_OFFICE_BEARER_ORDER)[number] | (typeof UNIT_ROLE_ORDER)[number];
+
+/**
+ * The rank of a post, for ordering and for the rules below. The label shown is never changed:
+ * "Region Chairperson" ranks as Chairman, "Vice President – Organisation" as Vice President,
+ * "Women's Forum Secretary" as Secretary. Unknown posts (Auditor, Executive Member) are null.
+ */
+export function rankOf(position: string): Rank | null {
+  const p = position
+    .replace(/[’']/g, "'")
+    .replace(/^(?:Global |Region |Regional )/i, "")
+    .replace(/^(?:Global )?(?:Women's|Youth) Forum /i, "")
+    .trim()
+    .toLowerCase();
+  if (/^vice[ -]?chair\s?(?:man|person|woman)?\b/.test(p)) return "Vice Chairman";
+  if (/^chair\s?(?:man|person|woman)?$/.test(p)) return "Chairman";
+  if (/^vice presidents?\b/.test(p)) return "Vice President";
+  if (/^president$/.test(p)) return "President";
+  if (/^general secretary$/.test(p)) return "General Secretary";
+  if (/^associate secretar(?:y|ies)$/.test(p)) return "Associate Secretary";
+  if (/^secretary$/.test(p)) return "Secretary";
+  if (/^associate treasurer$/.test(p)) return "Associate Treasurer";
+  if (/^treasurer$/.test(p)) return "Treasurer";
+  return null;
+}
+
+/** Index in an order list; unknown ranks sort after every known one. */
+export function rankIndex(order: readonly string[], rank: Rank | null): number {
+  const i = rank ? order.indexOf(rank) : -1;
+  return i === -1 ? order.length : i;
+}
+
+// Body ids for posts the By-Laws name but the data does not hold yet. When WMC supplies them,
+// add the bodies with these ids (or prefixes) and the rules apply.
+const SPECIAL_PROJECTS = /^special-projects?(?:-|$)/;
+const COORDINATION_COUNCIL = /^coordination-council-/;
+const IWCC = "iwcc";
+
+export type DerivedBodies = { bodies: CouncilBody[]; votingRights: boolean };
+
+/**
+ * The By-Laws rules (Art. VII, as WMC's chairman summarised them, 16 November 2026):
+ *
+ * Executive Council: Global Office Bearers; Special Projects / Programmes Chairpersons appointed
+ * by the Global EC; Global Women's and Youth Forum President and Secretary; Regional
+ * Chairpersons, Presidents, Secretaries and Treasurers; Kerala Council President, Secretary and
+ * Chairperson; Chairpersons and Secretaries of other Coordination Councils; Provincial
+ * Presidents; IWCC Chairperson, President and Secretary (without voting rights).
+ *
+ * Cabinet: Global President, Vice Presidents, General Secretary, Associate Secretary, Treasurer;
+ * Regional Presidents, Secretaries and Treasurers; Kerala Council President; Secretaries of
+ * other Coordination Councils. Never the Global Chairman or Vice Chairmen for their title alone.
+ *
+ * Advisory Board and honorary posts count only towards their own body. Regional Vice Chairmen,
+ * Vice Presidents and Associates, regional forums, and provincial posts other than President
+ * count towards no body.
+ */
+export function deriveBodies(role: Role, body: Body): DerivedBodies {
+  const rank = rankOf(role.position.en);
+  const set = new Set<CouncilBody>();
+  let votingRights = true;
+  const is = (...ranks: Rank[]) => rank !== null && ranks.includes(rank);
+
+  if (body.id === "global-council") {
+    // Every Global Council post of the term is an Office Bearer (the Auditor too: "Associate
+    // Treasurers and Other EC-Approved Office Bearers").
+    set.add("office-bearers").add("executive-council");
+    if (is("President", "Vice President", "General Secretary", "Associate Secretary", "Treasurer"))
+      set.add("cabinet");
+  } else if (body.id === "advisory-board") {
+    set.add("advisory-board");
+  } else if (body.id === "global-honorary") {
+    set.add("honorary");
+  } else if (body.type === "forum" && body.regionSlug === null) {
+    // The Global Women's and Youth Forums; regional forum wings have a region.
+    if (is("President", "Secretary")) set.add("executive-council");
+  } else if (body.id === "kerala-council") {
+    if (is("Chairman", "President", "Secretary")) set.add("executive-council");
+    if (is("President")) set.add("cabinet");
+  } else if (body.type === "region") {
+    if (is("Chairman", "President", "Secretary", "Treasurer")) set.add("executive-council");
+    if (is("President", "Secretary", "Treasurer")) set.add("cabinet");
+  } else if (body.type === "province") {
+    if (is("President")) set.add("executive-council");
+  } else if (SPECIAL_PROJECTS.test(body.id)) {
+    if (is("Chairman")) set.add("executive-council");
+  } else if (COORDINATION_COUNCIL.test(body.id)) {
+    if (is("Chairman", "Secretary")) set.add("executive-council");
+    if (is("Secretary")) set.add("cabinet");
+  } else if (body.id === IWCC) {
+    if (is("Chairman", "President", "Secretary")) {
+      set.add("executive-council");
+      votingRights = false;
+    }
+  }
+
+  for (const b of role.bodiesOverride?.add ?? []) set.add(b);
+  for (const b of role.bodiesOverride?.remove ?? []) set.delete(b);
+  return { bodies: [...set], votingRights: role.votingRights ?? votingRights };
+}

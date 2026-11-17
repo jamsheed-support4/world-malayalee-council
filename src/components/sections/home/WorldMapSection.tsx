@@ -67,6 +67,8 @@ type WorldMapProps = {
   mapImage: ImageInfo;
   regions: Region[];
   provinces: Province[];
+  /** Provinces in the official list, as stats.json shows it. */
+  provincesCount: string | null;
   helpdesk: string;
 };
 
@@ -76,6 +78,7 @@ export async function WorldMapSection({
   mapImage,
   regions,
   provinces,
+  provincesCount,
   helpdesk,
 }: WorldMapProps) {
   const [t, tc, tp, locale, enMessages] = await Promise.all([
@@ -275,7 +278,7 @@ export async function WorldMapSection({
             </li>
             <li className={legend}>
               <span className="size-2.5 rounded-full border-[1.5px] border-white bg-action shadow-[0_0_0_1.5px_var(--color-action)]" />
-              {t("pvLegend")}
+              {provincesCount ? t("pvLegend", { provinces: provincesCount }) : <NeedData />}
             </li>
             <li className={legend}>
               <span className="size-[9px] rounded-full bg-watermark" />

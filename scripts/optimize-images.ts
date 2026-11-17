@@ -4,7 +4,8 @@
 //
 // Collects every image path used in src/content/*.json (people photos, journey landmarks,
 // gallery, press clippings, publication covers) plus the fixed shell/home images below,
-// finds the best original in reference/assets/ (same file name, largest pixel size), and
+// finds the best original in reference/assets/ (same file name, largest pixel size; originals
+// WMC supplied later are read as they are from source-images/), and
 // writes public/images/<group>/<name>-<width>.{avif,webp}. Portraits are named by person id.
 // The manifest src/content/images.json maps each content path to its variants; <Img>
 // reads it through the data layer. Outputs are committed; a rerun skips images whose
@@ -70,10 +71,10 @@ const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-/** Every "assets/....(png|jpg|jpeg|webp)" string in a JSON tree. */
+/** Every "assets/…" or "source-images/…" image path (png, jpg, jpeg, webp) in a JSON tree. */
 function collect(tree: unknown, out: Set<string>): void {
   if (typeof tree === "string") {
-    if (/^assets\/\S+\.(png|jpe?g|webp)$/i.test(tree)) out.add(tree);
+    if (/^(?:assets|source-images)\/\S+\.(png|jpe?g|webp)$/i.test(tree)) out.add(tree);
   } else if (Array.isArray(tree)) tree.forEach((v) => collect(v, out));
   else if (tree && typeof tree === "object") Object.values(tree).forEach((v) => collect(v, out));
 }
@@ -113,7 +114,13 @@ function candidates(path: string): string[] {
 }
 
 async function bestSource(path: string): Promise<{ file: string; width: number; height: number }> {
-  const files = [join(REFERENCE, path), ...candidates(path)].filter(existsSync);
+  // Originals WMC supplied after the reference (source-images/leadership/<person-id>.jpg)
+  // are used as they are.
+  const files = (
+    path.startsWith("source-images/")
+      ? [join(ROOT, path)]
+      : [join(REFERENCE, path), ...candidates(path)]
+  ).filter(existsSync);
   if (files.length === 0) throw new Error(`Missing source for ${path}`);
   let best: { file: string; width: number; height: number } | null = null;
   for (const file of new Set(files)) {

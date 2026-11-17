@@ -19,7 +19,8 @@
     "seo-check": "node scripts/seo-check.ts",
     "ml-glyphs": "node scripts/ml-glyphs.ts",
     "ml-review": "node scripts/ml-review.ts",
-    "content-audit": "node scripts/content-audit.ts"
+    "content-audit": "node scripts/content-audit.ts",
+    "leadership-report": "node scripts/leadership-bodies-report.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.3",

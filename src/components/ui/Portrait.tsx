@@ -22,19 +22,20 @@ type PortraitProps = {
   initialsClass: string;
   /** Shown when there is no name (the reference shows "?"). */
   unknownMark?: string;
-  imgClassName?: string;
   /** Alt text; defaults to the name. Pass "" when the name is written next to the photo. */
   alt?: string;
 };
 
-/** A leader's photo, or their initials when the reference has no photo. Fills its parent. */
+/**
+ * A leader's photo, or their initials when the reference has no photo. Fills its parent:
+ * the photo is cropped to the frame (cover, centre top), whatever its own shape.
+ */
 export function Portrait({
   image,
   name,
   sizes,
   initialsClass,
   unknownMark = "",
-  imgClassName = "object-top",
   alt,
 }: PortraitProps) {
   if (image)
@@ -44,7 +45,8 @@ export function Portrait({
         alt={alt ?? name ?? ""}
         altLang="en"
         sizes={sizes}
-        className={cx("size-full object-cover", imgClassName)}
+        pictureClassName="block size-full"
+        className="size-full object-cover object-top"
       />
     );
   return (
