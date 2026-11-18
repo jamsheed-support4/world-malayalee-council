@@ -10,7 +10,7 @@ import type {
   RoleDutyText,
 } from "@/lib/data";
 import { cx } from "@/lib/cx";
-import type { ImageInfo } from "@/lib/schemas/index.ts";
+import type { ImageInfo, LocalizedText } from "@/lib/schemas/index.ts";
 import { PersonName } from "../shared/Text";
 import { LeaderCard } from "./LeaderCard";
 import { LeadershipFilter } from "./LeadershipFilter";
@@ -189,9 +189,53 @@ type LeadershipProps = {
   duties: Record<string, RoleDutyText>;
   /** Designation email for office bearers. */
   email: string;
+  /** Short region names by slug ("Europe"), for the "On this page" links. */
+  regionNames: Record<string, LocalizedText>;
 };
 
-export function LeadershipPage({ directory, images, duties, email }: LeadershipProps) {
+/** A region's anchor on the page: its slug ("europe"), or the council's id ("kerala-council"). */
+const regionAnchor = (id: string) => id.replace(/^region-/, "");
+
+/**
+ * "On this page" links under the filter. Each link hides with its section (SHOWN_IN), so the
+ * filter shows only the global links or only the region links. Phones: the label on its own
+ * line, then the links in one row that scrolls sideways, each 44px tall.
+ */
+function JumpLinks({
+  label,
+  links,
+}: {
+  label: string;
+  links: Array<{ href: string; text: ReactNode; shownIn: string }>;
+}) {
+  return (
+    <nav
+      aria-labelledby="leaders-jump"
+      className="mb-9 border-y border-gold-border py-3.5 nav:flex nav:items-baseline nav:gap-6 max-nav:pt-3 max-nav:pb-0"
+    >
+      <p
+        id="leaders-jump"
+        className="m-0 flex-none text-xs leading-none font-semibold tracking-[0.14em] whitespace-nowrap text-gold-muted uppercase max-nav:mb-0.5"
+      >
+        {label}
+      </p>
+      <ul className="m-0 flex list-none flex-wrap gap-x-6 gap-y-2 p-0 max-nav:-mx-1 max-nav:flex-nowrap max-nav:gap-x-1 max-nav:overflow-x-auto max-nav:px-1 max-nav:[scrollbar-width:thin]">
+        {links.map((l) => (
+          <li key={l.href} className={cx("flex-none", l.shownIn)}>
+            <a
+              href={l.href}
+              className="inline-flex border-b-2 border-transparent pb-0.5 text-sm leading-[1.3] font-semibold whitespace-nowrap text-ink no-underline hover:border-kasavu hover:text-forest max-nav:min-h-11 max-nav:items-center max-nav:px-2 max-nav:pb-0"
+            >
+              {l.text}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+export function LeadershipPage({ directory, images, duties, email, regionNames }: LeadershipProps) {
   const t = useTranslations("Governance");
   const tg = useTranslations("GovernancePage");
   const tc = useTranslations("Common");
@@ -231,6 +275,22 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
       </div>
     ));
   };
+  /** "On this page": the four Global sections, then every region shown. */
+  const jumpLinks: Array<{ href: string; text: ReactNode; shownIn: string }> = [
+    ...(
+      [
+        ["office-bearers", tg("jumpOfficeBearers")],
+        ["executive-council", tg("jumpExecutiveCouncil")],
+        ["cabinet", tg("jumpCabinet")],
+        ["standalone-positions", tg("standalonePositions")],
+      ] as const
+    ).map(([id, text]) => ({ href: `#${id}`, text, shownIn: SHOWN_IN.global })),
+    ...directory.regions.map((r) => ({
+      href: `#${regionAnchor(r.id)}`,
+      text: <LocalText text={regionNames[regionAnchor(r.id)] ?? r.name} />,
+      shownIn: SHOWN_IN.regions,
+    })),
+  ];
   const count = (n: number) => (
     <span className="font-sans text-[13px] leading-none font-semibold text-gold-pale">
       {tg("peopleCount", { count: n })}
@@ -273,6 +333,7 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
           { value: "provincial", label: tg("filterProvincial") },
         ]}
       >
+        <JumpLinks label={tg("onThisPage")} links={jumpLinks} />
         {globalSection("office-bearers", tg("officeBearers"), directory.officeBearers, true)}
         {globalSection("executive-council", tg("executiveCouncil"), directory.executiveCouncil)}
         {globalSection("cabinet", tg("cabinet"), directory.cabinet)}
@@ -289,7 +350,7 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
             {tg("regionalProvincial")}
           </h2>
           {directory.regions.map((r) => (
-            <RegionBlock key={r.id} id={r.id} title={<LocalText text={r.name} />}>
+            <RegionBlock key={r.id} id={regionAnchor(r.id)} title={<LocalText text={r.name} />}>
               {r.regional.length ? (
                 <div className={cx("mb-8", SHOWN_IN.regional)}>
                   <SubHeading level="regional" count={count(r.regional.length)}>
@@ -329,9 +390,9 @@ function RegionBlock({
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={`region-${id}`} className="mb-10">
+    <section aria-labelledby={id} className="mb-10">
       <h3
-        id={`region-${id}`}
+        id={id}
         className="m-0 mb-5 bg-forest px-4 py-2.5 font-display text-2xl leading-[1.15] font-semibold text-white"
       >
         {title}

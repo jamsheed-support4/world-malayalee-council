@@ -4,6 +4,7 @@ import {
   getCurrentTerm,
   getImage,
   getLeadershipDirectory,
+  getRegions,
   getRoleDuty,
   getSiteContact,
 } from "@/lib/data";
@@ -16,7 +17,11 @@ export function generateMetadata({ params }: PageProps<"/[locale]/governance/lea
 
 export default async function Page({ params }: PageProps<"/[locale]/governance/leadership">) {
   setRequestLocale(await pageLocale(params));
-  const [term, contact] = await Promise.all([getCurrentTerm(), getSiteContact()]);
+  const [term, contact, regions] = await Promise.all([
+    getCurrentTerm(),
+    getSiteContact(),
+    getRegions(),
+  ]);
   const directory = await getLeadershipDirectory(term.id);
   const [images, duties] = await Promise.all([
     Promise.all(
@@ -36,6 +41,7 @@ export default async function Page({ params }: PageProps<"/[locale]/governance/l
         images={images}
         duties={duties}
         email={contact.emails.globalNrk}
+        regionNames={Object.fromEntries(regions.map((r) => [r.slug, r.name]))}
       />
     </GovernanceFrame>
   );
