@@ -127,7 +127,7 @@ export function EventList({ events, past }: { events: EventRow[]; past: boolean 
               </p>
               <Link
                 href={`/events/${e.slug}`}
-                className="block font-display text-[23px] leading-[1.25] font-semibold text-forest no-underline hover:text-gold-text hover:underline"
+                className="tap block font-display text-[23px] leading-[1.25] font-semibold text-forest no-underline hover:text-gold-text hover:underline"
               >
                 <LocalText text={e.title} />
               </Link>
@@ -140,7 +140,7 @@ export function EventList({ events, past }: { events: EventRow[]; past: boolean 
             </div>
             <Link
               href={`/events/${e.slug}`}
-              className="text-[13.5px] leading-none font-semibold whitespace-nowrap text-action no-underline hover:text-gold-text hover:underline"
+              className="tap text-[13.5px] leading-none font-semibold whitespace-nowrap text-action no-underline hover:text-gold-text hover:underline"
             >
               {past ? t("ctaPast") : t("ctaOpen")}
             </Link>

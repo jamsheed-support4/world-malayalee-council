@@ -16,7 +16,7 @@ import { PrecisionValue } from "../shared/Precision";
 import { TokenText } from "../shared/Text";
 
 const BACK =
-  "mt-[18px] inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline";
+  "tap mt-[18px] inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline";
 
 /** "Undated historical initiatives": known work without an established start date. */
 export function UndatedBox({

@@ -30,7 +30,7 @@ export async function AboutFrame({ page, children }: { page: string; children: R
       <SectionTabs pages={pages} current={page} label={t("aboutPages")} numbered />
       <Container className="pt-12 pb-[72px]">{children}</Container>
       <Container className="pb-14 print:hidden">
-        <nav className="flex flex-wrap justify-between gap-3.5 border-t border-gold-border pt-5 text-[15px] leading-[1.3] font-semibold">
+        <nav className="flex flex-wrap justify-between gap-3.5 border-t border-gold-border pt-5 text-[15px] leading-[1.3] font-semibold [&_a]:tap">
           {prev ? (
             <Link href={prev.path}>
               <span aria-hidden="true">← </span>

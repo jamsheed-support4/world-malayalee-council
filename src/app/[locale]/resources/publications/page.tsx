@@ -102,7 +102,7 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/pu
                   <a
                     href={pdf}
                     download="WMC-Souvenir-2026.pdf"
-                    className="inline-block rounded-[5px] bg-action px-[18px] py-[13px] text-sm leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white"
+                    className="inline-block rounded-[5px] bg-action px-[18px] py-[13px] text-sm max-nav:py-[15px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white"
                   >
                     {tc("downloadPdf")}
                   </a>
@@ -110,7 +110,7 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/pu
                     href={pdf}
                     target="_blank"
                     rel="noopener"
-                    className="inline-block rounded-[5px] border border-rule bg-white px-[18px] py-3 text-sm leading-none font-semibold text-forest no-underline hover:bg-cream-soft"
+                    className="inline-block rounded-[5px] border border-rule bg-white px-[18px] py-3 text-sm max-nav:py-[14px] leading-none font-semibold text-forest no-underline hover:bg-cream-soft"
                   >
                     {t("openNewTab")}
                   </a>
@@ -118,7 +118,7 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/pu
                 </div>
               ) : null}
               <details className="mx-0 mt-4 mb-0 border-t border-rule-faint pt-3">
-                <summary className="cursor-pointer text-sm leading-[1.4] font-semibold text-action">
+                <summary className="cursor-pointer text-sm leading-[1.4] font-semibold text-action max-nav:py-3">
                   {t("whatsInside")}
                 </summary>
                 <p className="mx-0 mt-2.5 mb-2 text-sm leading-[1.55] text-body">
@@ -171,7 +171,7 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/pu
         </p>
         {report.sections.map((s) => (
           <details key={s.title.en} open={s.open} className="border-t border-gold-border py-3">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-display text-[21px] leading-[1.25] font-semibold text-forest [&::-webkit-details-marker]:hidden">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-display text-[21px] max-nav:py-[9px] leading-[1.25] font-semibold text-forest [&::-webkit-details-marker]:hidden">
               <LocalText text={s.title} />
               <span
                 aria-hidden="true"
@@ -233,13 +233,13 @@ export default async function Page({ params }: PageProps<"/[locale]/resources/pu
                     >
                       {pickText(i.title, locale)}
                     </strong>
-                    <span className="text-[12.5px] leading-[1.4] text-meta">
+                    <span className="text-[12.5px] leading-[1.4] text-meta max-nav:text-base">
                       <LocalText text={i.meta} />
                     </span>
                   </span>
                   <span
                     className={cx(
-                      "text-[13px] leading-[1.3] font-medium",
+                      "text-[13px] leading-[1.3] font-medium [&_a]:tap",
                       pale ? "text-gold-pale" : "text-action",
                     )}
                   >

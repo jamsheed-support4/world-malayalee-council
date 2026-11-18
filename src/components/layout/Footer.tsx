@@ -24,7 +24,10 @@ const SOCIAL_ICONS: Record<SocialNetwork, ReactNode> = {
 
 const COLUMN_HEADING =
   "m-0 mb-[18px] text-xs leading-none font-bold tracking-[0.16em] text-foot-gold uppercase";
-const COLUMN_LINK = "text-[15.5px] leading-[1.35] font-medium text-foot-text hover:text-gold-light";
+// 900px and below: each link is a 44px row (text plus padding), with no gap between rows.
+const COLUMN_LINK =
+  "text-[15.5px] leading-[1.35] font-medium text-foot-text hover:text-gold-light max-nav:py-[11.5px]";
+const COLUMN_LIST = "flex flex-col gap-[13px] max-nav:gap-0";
 
 /** Social icons. Links appear once WMC supplies the URLs; until then the icons show with <NeedData />. */
 function Social({ social }: { social: SiteContact["social"] }) {
@@ -123,7 +126,7 @@ export function Footer({
 
           <nav aria-label={t("Shell.regions")} className="min-w-0">
             <p className={COLUMN_HEADING}>{t("Shell.regions")}</p>
-            <div className="flex flex-col gap-[13px]">
+            <div className={COLUMN_LIST}>
               {FOOTER_REGIONS.map((r) => {
                 const name = regionName.get(r.slug);
                 const label = r.label
@@ -142,7 +145,7 @@ export function Footer({
 
           <nav aria-label={t("Home.ft3")} className="min-w-0">
             <p className={COLUMN_HEADING}>{t("Home.ft3")}</p>
-            <div className="flex flex-col gap-[13px]">
+            <div className={COLUMN_LIST}>
               {FOOTER_COUNCIL.map((link) => (
                 <Link key={link.label} href={link.href} className={COLUMN_LINK}>
                   {t(link.label)}
@@ -153,13 +156,13 @@ export function Footer({
 
           <div className="min-w-0">
             <p className={COLUMN_HEADING}>{t("Home.ft9")}</p>
-            <div className="flex flex-col gap-[13px]">
+            <div className={COLUMN_LIST}>
               <a href={`tel:${contact.phone.tel}`} className={`${COLUMN_LINK} wrap-anywhere`}>
                 {contact.phone.display}
               </a>
               <a
                 href={`mailto:${contact.emails.helpdesk}`}
-                className="text-foot-mail hover:text-gold-light"
+                className="text-foot-mail hover:text-gold-light max-nav:py-[11px]"
               >
                 {contact.emails.helpdesk}
               </a>
@@ -169,7 +172,7 @@ export function Footer({
               >
                 {contact.emails.globalNrk}
               </a>
-              <p className="m-0 mt-0.5 text-[13.5px] leading-[1.6] text-foot-soft">
+              <p className="m-0 mt-0.5 text-[13.5px] leading-[1.6] text-foot-soft max-nav:mt-2">
                 {t("Home.ft11")}
                 <br />
                 {t("Home.ft12")}
@@ -186,13 +189,13 @@ export function Footer({
             </p>
             <nav
               aria-label={t("Home.ft14")}
-              className="flex flex-wrap items-center gap-x-[22px] gap-y-2.5 text-[13.5px] leading-none font-semibold"
+              className="flex flex-wrap items-center gap-x-[22px] gap-y-2.5 text-[13.5px] leading-none font-semibold max-nav:-mx-2 max-nav:gap-x-1 max-nav:gap-y-0"
             >
               {FOOTER_POLICIES.map((link) => (
                 <Link
                   key={link.label}
                   href={link.href}
-                  className="text-foot-text hover:text-gold-light"
+                  className="text-foot-text hover:text-gold-light max-nav:inline-flex max-nav:min-h-11 max-nav:min-w-11 max-nav:items-center max-nav:justify-center max-nav:px-2"
                 >
                   {t(link.label)}
                 </Link>

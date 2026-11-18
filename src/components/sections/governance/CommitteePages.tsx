@@ -142,7 +142,10 @@ export function DallasPage({ list, dallas }: DallasProps) {
           <SourceLine className="mt-2.5" href="/governance/by-laws#art-xiii">
             {t("byLawsArticleXiiiV")}
           </SourceLine>
-          <Link href="/#journey" className="mt-3.5 inline-block text-sm leading-none font-semibold">
+          <Link
+            href="/#journey"
+            className="tap mt-3.5 inline-block text-sm leading-none font-semibold"
+          >
             {t("seeTheConferenceInThe")}
           </Link>
         </section>

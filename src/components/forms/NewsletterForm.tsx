@@ -75,7 +75,7 @@ export function NewsletterForm({ helpdesk }: { helpdesk: string }) {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="cursor-pointer rounded-md border-0 bg-pink px-5 py-[13px] text-[15px] leading-none font-semibold text-white hover:bg-pink-hover disabled:cursor-wait disabled:opacity-80"
+          className="cursor-pointer rounded-md border-0 bg-pink px-5 py-[13px] text-[15px] max-nav:py-[14.5px] leading-none font-semibold text-white hover:bg-pink-hover disabled:cursor-wait disabled:opacity-80"
         >
           {isSubmitting ? t("nlSending") : th("subscribe")}
         </button>
@@ -83,7 +83,7 @@ export function NewsletterForm({ helpdesk }: { helpdesk: string }) {
       <div aria-hidden="true" className="absolute -left-[9999px] size-px overflow-hidden">
         <input tabIndex={-1} autoComplete="off" {...register("company")} />
       </div>
-      <label className="flex items-start gap-2.5 text-[13.5px] leading-normal text-body">
+      <label className="flex items-start gap-2.5 max-nav:min-h-11 text-[13.5px] leading-normal text-body">
         <input
           type="checkbox"
           aria-invalid={errors.consent ? true : undefined}

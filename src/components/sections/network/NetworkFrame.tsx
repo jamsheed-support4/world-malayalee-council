@@ -75,7 +75,7 @@ export function NetworkFrame({
                     href={item.href}
                     aria-current={current ? "page" : undefined}
                     className={cx(
-                      "flex-none rounded-full px-4 py-2 text-[13.5px] leading-none font-semibold whitespace-nowrap no-underline",
+                      "flex-none rounded-full px-4 py-2 text-[13.5px] leading-none font-semibold whitespace-nowrap no-underline max-nav:inline-flex max-nav:min-h-11 max-nav:items-center",
                       current
                         ? "bg-forest text-white shadow-[inset_0_-3px_0_var(--color-kasavu)] hover:text-white"
                         : "text-forest hover:bg-toggle-bg hover:text-forest",

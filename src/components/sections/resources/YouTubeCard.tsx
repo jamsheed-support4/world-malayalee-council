@@ -65,7 +65,7 @@ export function YouTubeCard({
           href={`https://youtu.be/${id}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-[13px] leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
+          className="tap text-[13px] leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
         >
           {t("watchOnYoutube")}
         </a>

@@ -42,7 +42,7 @@ export function ProjectDetail({ project, theme, more }: ProjectDetailProps) {
         </span>
         <Link
           href={`/impact/themes/${theme.slug}`}
-          className="text-[12.5px] leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
+          className="tap text-[12.5px] leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
         >
           <LocalText text={theme.name} />
         </Link>
@@ -181,7 +181,7 @@ export function ProjectDetail({ project, theme, more }: ProjectDetailProps) {
             </p>
             <Link
               href="/get-involved/support-a-project"
-              className="inline-block rounded-[5px] bg-kasavu px-4 py-3 text-sm leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest hover:no-underline"
+              className="inline-block rounded-[5px] bg-kasavu px-4 py-3 text-sm max-nav:py-[15px] leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest hover:no-underline"
             >
               {t("supportThisProject")}
             </Link>
@@ -198,7 +198,7 @@ export function ProjectDetail({ project, theme, more }: ProjectDetailProps) {
                 <li key={m.slug}>
                   <Link
                     href={`/impact/${m.slug}`}
-                    className="text-sm leading-[1.35] font-semibold text-action no-underline hover:text-gold-text hover:underline"
+                    className="tap text-sm leading-[1.35] font-semibold text-action no-underline hover:text-gold-text hover:underline"
                   >
                     <LocalText text={m.name} />
                   </Link>

@@ -48,7 +48,7 @@ export default async function Page({ params }: PageProps<"/[locale]/contact">) {
                   <span className="block text-[12.5px] leading-[1.4] text-desc">{text(o.for)}</span>
                   <a
                     href={`mailto:${o.email}`}
-                    className="mt-[3px] block text-[13.5px] leading-[1.4] font-semibold break-all text-action no-underline hover:text-gold-text hover:underline"
+                    className="tap mt-[3px] block text-[13.5px] leading-[1.4] font-semibold break-all text-action no-underline hover:text-gold-text hover:underline"
                   >
                     {o.email}
                   </a>
@@ -64,7 +64,7 @@ export default async function Page({ params }: PageProps<"/[locale]/contact">) {
             <h2 className="m-0 mb-2 font-display text-[21px] leading-[1.15] font-semibold text-forest">
               {t("beforeTitle")}
             </h2>
-            <ul className="m-0 list-disc pl-[18px] text-sm leading-[1.7] text-body">
+            <ul className="m-0 list-disc pl-[18px] text-sm leading-[1.7] text-body max-nav:[&_a]:inline-block max-nav:[&_a]:py-[10.5px]">
               <li>
                 <Link href="/faq">{t("beforeFaq")}</Link>
               </li>

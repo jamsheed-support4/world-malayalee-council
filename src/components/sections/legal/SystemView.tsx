@@ -88,13 +88,13 @@ export function SystemView({
         {action}
         <Link
           href="/"
-          className="rounded-[5px] bg-action px-[22px] py-3.5 text-[15px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white hover:no-underline"
+          className="rounded-[5px] bg-action px-[22px] py-3.5 text-[15px] max-nav:py-[14.5px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white hover:no-underline"
         >
           {t("home")}
         </Link>
         <Link
           href="/contact"
-          className="rounded-[5px] border border-watermark bg-white px-[22px] py-[13px] text-[15px] leading-none font-semibold text-forest no-underline hover:bg-note-bg hover:text-forest hover:no-underline"
+          className="rounded-[5px] border border-watermark bg-white px-[22px] py-[13px] text-[15px] max-nav:py-[13.5px] leading-none font-semibold text-forest no-underline hover:bg-note-bg hover:text-forest hover:no-underline"
         >
           {t("contact")}
         </Link>
@@ -108,7 +108,7 @@ export function SystemView({
           >
             {pickText(page.tipsTitle, locale)}
           </Sub>
-          <ul className="m-0 list-disc pl-[18px] text-[14.5px] leading-[1.7] text-body">
+          <ul className="m-0 list-disc pl-[18px] text-[14.5px] leading-[1.7] text-body [&_a]:tap">
             {page.tips.map((tip) => (
               <li key={tip.en} lang={lang(tip)}>
                 <TokenText text={tip} />
@@ -120,10 +120,10 @@ export function SystemView({
           <Sub className="m-0 mb-2 font-display text-xl leading-[1.2] font-semibold text-forest">
             {t("popular")}
           </Sub>
-          <ul className="m-0 grid list-none gap-1.5 p-0 text-[14.5px] leading-[1.4] font-semibold">
+          <ul className="m-0 grid list-none gap-1.5 p-0 text-[14.5px] leading-[1.4] font-semibold max-nav:gap-0">
             {popular.map((p) => (
               <li key={p.path}>
-                <Link href={p.path} lang={lang(p.label)}>
+                <Link href={p.path} lang={lang(p.label)} className="block max-nav:py-3">
                   {pickText(p.label, locale)} →
                 </Link>
               </li>

@@ -1,6 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { Button, Img } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
+import { cx } from "@/lib/cx";
 import { JOIN_LINK, SEARCH_LINK } from "@/lib/navigation";
 import type { ImageInfo } from "@/lib/schemas/index.ts";
 import { HeaderBehaviour } from "./HeaderBehaviour";
@@ -26,22 +27,22 @@ function Brand({ logo }: { logo: ImageInfo }) {
     <Link
       href="/"
       aria-label={t("Shell.homeLink", { name, tagline })}
-      className="block flex-none no-underline max-sm:min-w-0 max-sm:flex-auto"
+      className="flex min-h-11 flex-none items-center no-underline max-sm:min-w-0 max-sm:flex-auto"
     >
-      <span className="flex items-center gap-[clamp(10px,1.1vw,18px)] group-data-compact/head:gap-[clamp(8px,0.8vw,12px)] max-sm:gap-2">
+      <span className="flex items-center gap-[clamp(10px,1.1vw,18px)] compact:group-data-compact/head:gap-[clamp(8px,0.8vw,12px)] max-sm:gap-2">
         <Img
           image={logo}
           alt=""
           sizes="104px"
           priority
           pictureClassName="contents"
-          className="block h-auto w-[clamp(64px,6.4vw,104px)] flex-none group-data-compact/head:w-[clamp(48px,4.4vw,70px)] group-data-expand/head:origin-[30%_50%] group-data-expand/head:animate-logo-in max-compact:w-[46px] max-sm:w-[38px] motion-reduce:animate-none"
+          className="block h-auto w-[clamp(64px,6.4vw,104px)] flex-none compact:group-data-compact/head:w-[clamp(48px,4.4vw,70px)] group-data-expand/head:origin-[30%_50%] group-data-expand/head:animate-logo-in max-compact:w-[46px] max-sm:w-[38px] motion-reduce:animate-none"
         />
         <span className="flex min-w-0 flex-col items-start gap-[clamp(5px,0.5vw,8px)] group-data-compact/head:gap-0">
           {/* The wordmark is the logo: it stays in English on Malayalam pages. */}
           <span
             lang="en"
-            className="font-wordmark text-[clamp(19px,1.85vw,30px)] leading-[0.92] font-bold tracking-[0.01em] whitespace-nowrap text-wordmark uppercase group-data-compact/head:text-[clamp(18px,1.6vw,26px)] max-compact:text-base max-sm:text-[13px] max-sm:leading-[1.05] max-xs:text-xs"
+            className="font-wordmark text-[clamp(19px,1.85vw,30px)] leading-[0.92] font-bold tracking-[0.01em] whitespace-nowrap text-wordmark uppercase compact:group-data-compact/head:text-[clamp(18px,1.6vw,26px)] max-compact:text-base max-sm:text-[13px] max-sm:leading-[1.05] max-xs:text-xs"
           >
             {t("Shell.wordmarkTop")}
             <br />
@@ -74,14 +75,20 @@ export function Header({ args, logo }: { args: MenuArgs; logo: ImageInfo }) {
         <Button
           href={JOIN_LINK.href}
           size="header"
-          className="flex-none max-compact:px-3 max-compact:py-[9px] max-compact:text-[13.5px] max-sm:px-[11px] max-sm:py-2 max-sm:text-[12.5px] max-sm:whitespace-nowrap max-xs:px-[9px] max-xs:py-[7px] max-xs:text-xs"
+          className={cx(
+            "tap flex-none max-compact:px-3 max-compact:py-[9px] max-compact:text-[13.5px] max-sm:px-[11px] max-sm:py-2 max-sm:text-[12.5px] max-sm:whitespace-nowrap max-xs:px-[9px] max-xs:py-[7px] max-xs:text-xs",
+            // "WMC-യിൽ ചേരുക" is twice as wide as "Join WMC": at 400px and below it goes on two
+            // lines so the wordmark keeps its room.
+            locale === "ml" &&
+              "max-xs:max-w-[76px] max-xs:text-center max-xs:leading-[1.15] max-xs:whitespace-normal",
+          )}
         >
           {t(JOIN_LINK.label)}
         </Button>
         <Link
           href={SEARCH_LINK.href}
           aria-label={t(SEARCH_LINK.label)}
-          className="grid size-8 flex-none place-items-center text-forest hover:text-action max-compact:size-[34px] max-xs:hidden"
+          className="tap grid size-8 flex-none place-items-center text-forest hover:text-action max-compact:size-[34px] max-xs:hidden"
         >
           <SearchIcon />
         </Link>

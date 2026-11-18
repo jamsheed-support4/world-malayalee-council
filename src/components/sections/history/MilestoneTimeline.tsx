@@ -52,7 +52,7 @@ export function MilestoneTimeline({
               aria-pressed={on}
               onClick={() => setCategory(c.slug)}
               className={cx(
-                "cursor-pointer rounded-full border px-[13px] py-2 text-[13px] leading-none font-semibold whitespace-nowrap",
+                "cursor-pointer rounded-full border px-[13px] py-2 text-[13px] max-nav:py-[14.5px] leading-none font-semibold whitespace-nowrap",
                 on
                   ? "border-forest bg-forest text-white"
                   : "border-chip-line-soft bg-white text-forest hover:border-forest",
@@ -99,7 +99,7 @@ export function MilestoneTimeline({
               </p>
               <Link
                 href={`/history/milestones/${m.id}`}
-                className="block font-display text-2xl leading-[1.2] font-semibold text-forest no-underline hover:text-gold-text hover:underline"
+                className="tap block font-display text-2xl leading-[1.2] font-semibold text-forest no-underline hover:text-gold-text hover:underline"
               >
                 <LocalText text={m.title} />
               </Link>

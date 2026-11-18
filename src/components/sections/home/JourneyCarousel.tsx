@@ -4,7 +4,7 @@ import useEmblaCarousel from "embla-carousel-react";
 import { useCallback, useEffect, useState, type ReactNode } from "react";
 
 const BUTTON =
-  "absolute top-[calc(36px+(var(--jw)-24px)/2)] z-[3] grid size-10 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-rule bg-white/95 text-forest shadow-[0_4px_14px_rgb(4_61_50/0.12)] hover:border-kasavu hover:bg-white disabled:cursor-default disabled:opacity-40 max-tablet:hidden";
+  "absolute top-[calc(36px+(var(--jw)-24px)/2)] z-[3] grid size-10 -translate-y-1/2 max-nav:size-11 cursor-pointer place-items-center rounded-full border border-rule bg-white/95 text-forest shadow-[0_4px_14px_rgb(4_61_50/0.12)] hover:border-kasavu hover:bg-white disabled:cursor-default disabled:opacity-40 max-tablet:hidden";
 
 /**
  * Conference stops in a horizontal carousel (5, 4 or 3 per view by width). At 640px and

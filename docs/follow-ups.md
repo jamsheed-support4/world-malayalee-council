@@ -290,6 +290,18 @@ WMC's November 2026 update (44 appointments with photos) is applied by `pnpm ext
 - [ ] **WMC: Baden-Württemberg Chairman 2024–26** is linked to `rajesh-pillai` (the Global VP, Umm Al Quwain) because the handover sheet and the reference give the same name "Rajesh Pillai". The 2026–28 Chairman is `rajesh-sivathanu-pillai`. Owner confirming with WMC which person held the 2024–26 post; not changed.
 - **Brampton Province:** no map pins (none supplied), status "Active", no activities. The province count is 47 (`stats.json`, About "At a glance" source "45 provinces plus Al Ain and Brampton", home map legend).
 
+## 27. Mobile check (18 November 2026)
+
+`pnpm build`, then `pnpm mobile-audit` checks every exported page (436, English and Malayalam) at 320, 375, 390 and 768px: sideways scrolling, elements wider than the screen, text cut off or spilling out of its box, overlapping text, tap targets under 44px, body text and form fields under 16px, stretched images. It opens accordions and `<details>` first, then tests the header at each width (hamburger opens and closes by button, Escape and a press outside; every section expands; every menu link fits, is 44px tall and leads to an existing page; a link navigates; the language switch; the Contact dropdown from 641px; the wordmark clear of Join WMC at the top and scrolled). Results in `screenshots/mobile/summary.txt` and `report.json`, a full-page shot of every page at 375px in `screenshots/mobile/` (git-ignored; `pnpm screenshots` keeps that folder).
+
+Rules now in place (900px and below unless noted):
+
+- **Tap targets 44px.** Buttons, chips and pill tabs get more padding (`max-nav:py-…`, `max-nav:min-h-11`); stacked link lists (footer columns, menu sub-links, legal contents, 404 links) are 44px rows. Small text links use the `tap` utility (`src/app/globals.css`): an invisible 44×44px box on `::after`, so they look the same. Not for absolutely positioned elements or links inside a sideways-scrolling row (the box would add a scrollbar).
+- **Reading text 16px.** Paragraphs, list items, descriptions, table cells and text boxes set in 12–15.5px go to 16px (unlayered rule in `globals.css`, uppercase eyebrows excluded); form fields are 16px up to 900px (was 640px), so iOS does not zoom into them on tablets.
+- **Long words wrap**: `overflow-wrap: break-word` on the body; headings, `strong`, `dd`, `dt` and `summary` may break inside a word on phones (one Malayalam word at heading size can be wider than 320px).
+- [ ] **Kept small on purpose, check with the owner:** secondary small print stays at its design size on phones: "Source: …" lines (11–12px), date · venue meta lines (11–13px), the pink role label on leader cards (12px), the home hero kicker "Our heritage. Our people. Our future." (12px), the address lines under the contact form (11.5px) and the Our Story "At a glance" source (11.5px). The audit lists them as "body-text-under-16px" (22 groups). Raise them too if WMC wants every line at 16px.
+- Known audit notes, not bugs: the home FAQ "+" turns 45° when open and reads as a 2–9px spill; the phone code and number share one row on the membership forms ("field-not-full-width"); the home Focus card texts read as cut at 375px only during the full-page screenshot (they are not cut in a normal check).
+
 ## Done
 
 - **25. Malayalam QA, content audit and reference comparison** (branch `polish/malayalam-qa`, 15 November 2026; closed 16 November 2026):

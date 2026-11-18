@@ -93,7 +93,7 @@ export default async function Page({ params }: Props) {
         </div>
         <Link
           href="/news"
-          className="mt-[18px] inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
+          className="tap mt-[18px] inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
         >
           {tn("allWmcNews")}
         </Link>

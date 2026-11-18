@@ -162,7 +162,7 @@ export function ProvincePage({
             <section className="bg-forest p-5 text-pale-gold">
               <Link
                 href={register}
-                className="block rounded-[5px] bg-kasavu px-4 py-[13px] text-center text-[14.5px] leading-[1.2] font-bold text-forest no-underline hover:bg-gold-light hover:text-forest"
+                className="block rounded-[5px] bg-kasavu px-4 py-[13px] max-nav:py-[14px] text-center text-[14.5px] leading-[1.2] font-bold text-forest no-underline hover:bg-gold-light hover:text-forest"
               >
                 {tg("registerYourInterestInThis")}
               </Link>
@@ -184,7 +184,7 @@ export function ProvincePage({
             <h2 className={`${ASIDE_H2} mb-2`}>{t("contact")}</h2>
             <a
               href={`mailto:${helpdesk}?subject=${encodeURIComponent(t("provinceSubject", { name: province.name.en }))}`}
-              className="text-sm leading-[1.4] font-semibold text-action hover:text-gold-text"
+              className="tap text-sm leading-[1.4] font-semibold text-action hover:text-gold-text"
             >
               {tg("contactViaOfficialRouteHelpdesk")}
             </a>

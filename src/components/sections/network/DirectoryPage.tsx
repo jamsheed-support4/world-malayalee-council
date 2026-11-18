@@ -136,7 +136,7 @@ export function DirectoryPage({ regions, provinces, stats, helpdesk }: Directory
         </p>
         <Link
           href="/get-involved/start-a-province"
-          className="inline-block rounded-[5px] bg-action px-[18px] py-[13px] text-sm leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white"
+          className="inline-block rounded-[5px] bg-action px-[18px] py-[13px] text-sm max-nav:py-[15px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white"
         >
           {tc("tellUsAboutYourCommunity")}
         </Link>

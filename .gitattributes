@@ -1,0 +1,13 @@
+# Text files are stored and checked out with LF line endings, whatever the OS
+# (Prettier writes LF), so line endings never show up as changes.
+* text=auto eol=lf
+
+# Binary files: never touched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico binary
+*.pdf binary
+*.woff2 binary

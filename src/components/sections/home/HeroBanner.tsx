@@ -20,7 +20,7 @@ export async function HeroBanner({ image, mobile, alt }: HeroBannerProps) {
   ]);
   const ml = locale === "ml";
   const cta =
-    "rounded-[5px] font-semibold leading-[1.2] no-underline transition-colors text-[min(0.98vw,15.5px)] px-[min(1.6vw,25px)] py-[min(0.95vw,15px)] max-hero:px-[18px] max-hero:py-3 max-hero:text-[14.5px]";
+    "rounded-[5px] font-semibold leading-[1.2] no-underline transition-colors text-[min(0.98vw,15.5px)] px-[min(1.6vw,25px)] py-[min(0.95vw,15px)] max-hero:px-[18px] max-hero:py-[13.5px] max-hero:text-[14.5px]";
 
   return (
     <section id="top" className="bg-cream">
@@ -73,7 +73,7 @@ export async function HeroBanner({ image, mobile, alt }: HeroBannerProps) {
           >
             {t("heroSub")}
           </p>
-          <p className="m-0 mb-[min(1.8vw,28px)] max-w-[84%] text-[min(1.22vw,19px)] leading-[1.55] text-ink max-hero:mb-4 max-hero:max-w-none max-hero:text-[15.5px] max-hero:leading-normal max-hero:[@media(max-height:700px)]:hidden">
+          <p className="m-0 mb-[min(1.8vw,28px)] max-w-[84%] text-[min(1.22vw,19px)] leading-[1.55] text-ink max-hero:mb-4 max-hero:max-w-none max-hero:text-base max-hero:leading-normal max-hero:[@media(max-height:700px)]:hidden">
             {t("heroVision")}
           </p>
           <div className="flex flex-wrap gap-[min(1.25vw,18px)] max-hero:flex-col max-hero:items-start max-hero:gap-2.5">

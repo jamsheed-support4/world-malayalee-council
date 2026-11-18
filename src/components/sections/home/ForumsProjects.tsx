@@ -83,7 +83,7 @@ export async function ForumsSection({ forums }: { forums: Forum[] }) {
                 </p>
                 <Link
                   href={`/forums/${f.slug}`}
-                  className="mt-3.5 inline-block text-sm leading-none font-semibold text-link"
+                  className="tap mt-3.5 inline-block text-sm leading-none font-semibold text-link"
                 >
                   {t("open")} <span aria-hidden="true">→</span>
                 </Link>
@@ -114,7 +114,7 @@ export async function ForumsSection({ forums }: { forums: Forum[] }) {
                 </div>
                 <Link
                   href={`/forums/${f.slug}`}
-                  className="flex-none text-[13px] leading-none font-semibold text-link"
+                  className="tap flex-none text-[13px] leading-none font-semibold text-link"
                 >
                   {t("open")}
                   <span className="sr-only">
@@ -208,7 +208,10 @@ export async function ProjectsSection({
             </p>
             <h3 className="m-0 mb-3.5 font-display text-[clamp(28px,3.2vw,36px)] leading-[1.05] font-semibold text-utility">
               {flagship.slug ? (
-                <Link href={`/impact/${flagship.slug}`} className="text-utility hover:text-pink">
+                <Link
+                  href={`/impact/${flagship.slug}`}
+                  className="tap text-utility hover:text-pink"
+                >
                   {t("mangalyamMassWeddingFor25")}
                 </Link>
               ) : (
@@ -255,7 +258,7 @@ export async function ProjectsSection({
                 <article key={p.id} className="border-t border-line py-5">
                   <h3 className="m-0 mb-1.5 font-display text-[23px] leading-[1.08] font-semibold text-utility">
                     {p.slug ? (
-                      <Link href={`/impact/${p.slug}`} className="text-utility hover:text-pink">
+                      <Link href={`/impact/${p.slug}`} className="tap text-utility hover:text-pink">
                         <LocalText text={p.name} />
                       </Link>
                     ) : (

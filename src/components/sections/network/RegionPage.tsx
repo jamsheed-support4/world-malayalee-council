@@ -251,7 +251,7 @@ export function RegionPage({
             <h2 className={`${ASIDE_H2} mb-2`}>{t("contact")}</h2>
             <a
               href={`mailto:${helpdesk}?subject=${encodeURIComponent(t("regionSubject", { region: title }))}`}
-              className="text-sm leading-[1.4] font-semibold text-action hover:text-gold-text"
+              className="tap text-sm leading-[1.4] font-semibold text-action hover:text-gold-text"
             >
               {t("contactRegion", { region: title })}
             </a>

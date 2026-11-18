@@ -20,7 +20,7 @@ export function SouvenirViewerToggle() {
       aria-expanded={open}
       aria-controls="souvenir-viewer"
       onClick={() => setOpen(!open)}
-      className="cursor-pointer rounded-[5px] border border-rule bg-white px-[18px] py-3 text-sm leading-none font-semibold text-forest hover:bg-cream-soft"
+      className="cursor-pointer rounded-[5px] border border-rule bg-white px-[18px] py-3 text-sm max-nav:py-[14px] leading-none font-semibold text-forest hover:bg-cream-soft"
     >
       {open ? t("closeViewer") : t("openViewer")}
     </button>

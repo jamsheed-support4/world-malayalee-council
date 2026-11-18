@@ -216,7 +216,7 @@ export function SiteSearch({
                 aria-pressed={on}
                 onClick={() => setType(tab.key)}
                 className={cx(
-                  "cursor-pointer rounded-full border px-[13px] py-2 text-[13px] leading-none font-semibold",
+                  "cursor-pointer rounded-full border px-[13px] py-2 text-[13px] max-nav:py-[14.5px] leading-none font-semibold",
                   on
                     ? "border-forest bg-forest text-white"
                     : "border-chip-line-soft bg-white text-forest hover:border-kasavu",
@@ -291,7 +291,7 @@ export function SiteSearch({
             <button
               type="button"
               onClick={more}
-              className="mt-5 cursor-pointer rounded-[5px] border border-watermark bg-white px-[18px] py-3 text-[14.5px] leading-none font-semibold text-forest hover:bg-cream"
+              className="mt-5 cursor-pointer rounded-[5px] border border-watermark bg-white px-[18px] py-3 text-[14.5px] max-nav:py-[14px] leading-none font-semibold text-forest hover:bg-cream"
             >
               {ts("more")}
             </button>

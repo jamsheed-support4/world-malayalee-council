@@ -370,7 +370,7 @@ export async function WorldMapSection({
                             </span>
                             <Link
                               href={`/global-network/${r.slug}/${p.slug}`}
-                              className="text-ink hover:text-pink"
+                              className="tap text-ink hover:text-pink"
                             >
                               <LocalText text={p.short} />
                             </Link>
@@ -381,7 +381,7 @@ export async function WorldMapSection({
                   ) : null}
                   <Link
                     href={`/global-network/${r.slug}`}
-                    className="text-[13px] leading-none font-semibold text-leaf"
+                    className="tap text-[13px] leading-none font-semibold text-leaf"
                   >
                     {t("exploreRegion")}
                   </Link>

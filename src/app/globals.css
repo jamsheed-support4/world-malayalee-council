@@ -174,14 +174,15 @@
   body {
     @apply bg-cream font-sans text-ink antialiased;
   }
+}
 
-  /* Stops iOS zooming into form fields on phones. */
-  @media (width < 40.0625rem) {
-    input,
-    select,
-    textarea {
-      font-size: 16px;
-    }
+/* Stops iOS zooming into form fields on phones and tablets (hamburger widths). Unlayered, so
+   it wins over the size utilities on the fields. */
+@media (width < 56.3125rem) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
   }
 }
 
@@ -256,6 +257,90 @@
     [lang="en"] *
   ) {
   letter-spacing: 0 !important;
+}
+
+/* Reading text is at least 16px on phones and tablets (900px and below). Paragraphs, list
+   items and table cells set in the small sizes (12-15.5px) go up to 16px; uppercase eyebrows
+   and labels keep their design size. Unlayered, so it wins over the size utilities. */
+@media (width < 56.3125rem) {
+  :is(p, li, dd, td, blockquote, figcaption, div, span.block):is(
+      .text-xs,
+      .text-sm,
+      .text-\[12px\],
+      .text-\[12\.5px\],
+      .text-\[13px\],
+      .text-\[13\.5px\],
+      .text-\[14px\],
+      .text-\[14\.5px\],
+      .text-\[15px\],
+      .text-\[15\.5px\]
+    ):not(.uppercase),
+  /* Text that takes its small size from the list, box or label around it. */
+  :is(ul, ol, dl, div, label):is(
+      .text-xs,
+      .text-sm,
+      .text-\[12px\],
+      .text-\[12\.5px\],
+      .text-\[13px\],
+      .text-\[13\.5px\],
+      .text-\[14px\],
+      .text-\[14\.5px\],
+      .text-\[15px\],
+      .text-\[15\.5px\]
+    ):not(.uppercase)
+    > :is(li, dd, span:not([class])),
+  /* ...and list items and descriptions further down that set no size of their own. */
+  :is(ul, ol, dl, div, label):is(
+      .text-xs,
+      .text-sm,
+      .text-\[12px\],
+      .text-\[12\.5px\],
+      .text-\[13px\],
+      .text-\[13\.5px\],
+      .text-\[14px\],
+      .text-\[14\.5px\],
+      .text-\[15px\],
+      .text-\[15\.5px\]
+    ):not(.uppercase)
+    :is(li, dd):not(
+      [class*="text-["],
+      .text-xs,
+      .text-sm,
+      .text-base,
+      .text-lg,
+      .text-xl,
+      .text-2xl,
+      .text-3xl
+    ) {
+    font-size: 16px;
+  }
+}
+
+/* Long words (Malayalam compounds, emails, long names) wrap instead of being cut off by their
+   box. Headings on phones may break inside a word as a last resort, because one Malayalam
+   word at heading size can be wider than a 320px screen. */
+body {
+  overflow-wrap: break-word;
+}
+@media (width < 40.0625rem) {
+  :is(h1, h2, h3, h4, h5, h6, dt, dd, strong, summary) {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Tap area of at least 44x44px around a small link or button without changing how it looks:
+   an invisible box centred on the element. Not for elements that are absolutely positioned. */
+@utility tap {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
 }
 
 /* Long home sections (council, map, journey): the browser skips their layout, paint and

@@ -89,7 +89,7 @@ export function FoundersPage({ founders, foundingBodies }: FoundersProps) {
           </p>
           <EnquiryLink
             topic="general"
-            className="inline-block rounded-[5px] border border-rule bg-white px-3.5 py-[11px] text-[13.5px] leading-none font-semibold text-forest no-underline hover:bg-cream"
+            className="inline-block rounded-[5px] border border-rule bg-white px-3.5 py-[11px] text-[13.5px] max-nav:py-[14.5px] leading-none font-semibold text-forest no-underline hover:bg-cream"
           >
             {t("shareARecord")}
           </EnquiryLink>

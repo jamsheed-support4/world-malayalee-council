@@ -111,7 +111,7 @@ export function SocialEmbed({ post }: { post: SocialPost }) {
         href={post.url}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center justify-between gap-2.5 border-t border-rule-soft px-3.5 py-[11px] text-[13px] leading-[1.2] font-semibold text-action no-underline hover:text-gold-text hover:underline"
+        className="flex items-center justify-between gap-2.5 border-t border-rule-soft px-3.5 py-[11px] max-nav:py-[14px] text-[13px] leading-[1.2] font-semibold text-action no-underline hover:text-gold-text hover:underline"
       >
         {t("openOn", { platform: post.platform })}
         <span aria-hidden="true">↗</span>

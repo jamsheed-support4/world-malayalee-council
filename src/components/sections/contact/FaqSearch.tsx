@@ -88,7 +88,7 @@ export function FaqSearch({ groups }: { groups: FaqGroup[] }) {
               onClick={() => setTopic(g.slug)}
               lang={g.title ? lang(g.title) : undefined}
               className={cx(
-                "cursor-pointer rounded-full border px-[13px] py-2 text-[13px] leading-none font-semibold",
+                "cursor-pointer rounded-full border px-[13px] py-2 text-[13px] max-nav:py-[14.5px] leading-none font-semibold",
                 on
                   ? "border-forest bg-forest text-white"
                   : "border-chip-line-soft bg-white text-forest hover:border-kasavu",

@@ -93,7 +93,7 @@ export function ForumsIndex({
             <strong className="font-display text-[21px] leading-[1.2] font-semibold text-forest">
               <LocalText text={forum.name} />
             </strong>
-            <span className="text-[14.5px] leading-normal text-body">
+            <span className="text-[14.5px] leading-normal text-body max-nav:text-base">
               <LocalText text={forum.purpose} />
             </span>
             <span className="text-[13.5px] leading-[1.35] font-medium text-ink">
@@ -116,7 +116,7 @@ export function ForumsIndex({
             </span>
             <Link
               href={`/forums/${forum.slug}`}
-              className="text-[13.5px] leading-none font-semibold whitespace-nowrap text-action hover:text-gold-text"
+              className="tap text-[13.5px] leading-none font-semibold whitespace-nowrap text-action hover:text-gold-text"
             >
               {t("openForum")}
             </Link>

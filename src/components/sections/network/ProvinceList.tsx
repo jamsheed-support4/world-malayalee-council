@@ -37,7 +37,7 @@ export function ProvinceList({ regions }: { regions: PickerRegion[] }) {
               </h3>
               <Link
                 href={r.href}
-                className="flex-none text-[13px] leading-none font-semibold text-action no-underline hover:text-gold-text"
+                className="tap flex-none text-[13px] leading-none font-semibold text-action no-underline hover:text-gold-text"
               >
                 {t("regionLink")}
               </Link>

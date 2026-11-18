@@ -59,7 +59,7 @@ export async function FocusAreas() {
               key={title}
               tabIndex={0}
               className={cx(
-                "group flex min-w-0 flex-col gap-2.5 border-band-rule px-[18px] py-[22px]",
+                "group flex min-w-0 flex-col gap-2.5 border-band-rule px-[18px] py-[22px] max-sm:px-3",
                 i % 2 !== 0 && "max-tablet:border-l",
                 i % 3 !== 0 && "tablet:max-wide:border-l",
                 i > 0 && "wide:border-l",
@@ -69,7 +69,7 @@ export async function FocusAreas() {
               <h3 className="m-0 font-display text-[21px] leading-[1.1] font-semibold text-utility">
                 {t(title)}
               </h3>
-              <p className="m-0 max-h-0 overflow-hidden font-serif text-sm leading-normal text-body opacity-0 transition-[max-height,opacity] duration-200 group-focus-within:max-h-[120px] group-focus-within:opacity-100 group-hover:max-h-[120px] group-hover:opacity-100 pointer-coarse:max-h-[120px] pointer-coarse:opacity-100 [@media(hover:none)]:max-h-[120px] [@media(hover:none)]:opacity-100">
+              <p className="m-0 max-h-0 overflow-hidden font-serif text-sm leading-normal text-body opacity-0 transition-[max-height,opacity] duration-200 motion-reduce:transition-none group-focus-within:max-h-[240px] group-focus-within:opacity-100 group-hover:max-h-[240px] group-hover:opacity-100 pointer-coarse:max-h-[240px] pointer-coarse:opacity-100 [@media(hover:none)]:max-h-[240px] [@media(hover:none)]:opacity-100">
                 {t(desc)}
               </p>
             </div>

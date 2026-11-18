@@ -127,7 +127,7 @@ export function ContactForm({ options }: { options: FormOptions }) {
             reset(BLANK_CONTACT);
             setSent(null);
           }}
-          className="cursor-pointer rounded-[5px] border border-watermark bg-white px-[18px] py-3 text-[14.5px] leading-none font-semibold text-forest hover:bg-cream"
+          className="cursor-pointer rounded-[5px] border border-watermark bg-white px-[18px] py-3 text-[14.5px] max-nav:py-[14px] leading-none font-semibold text-forest hover:bg-cream"
         >
           {t("again")}
         </button>
@@ -165,7 +165,7 @@ export function ContactForm({ options }: { options: FormOptions }) {
                 key={c.key}
                 lang={isFallback(c.label, locale) ? "en" : undefined}
                 className={cx(
-                  "flex cursor-pointer items-center gap-2 rounded-md border-[1.5px] px-[13px] py-2.5 text-sm leading-none font-semibold has-focus-visible:outline-2 has-focus-visible:outline-kasavu",
+                  "flex cursor-pointer items-center gap-2 rounded-md border-[1.5px] px-[13px] py-2.5 max-nav:py-[14px] text-sm leading-none font-semibold has-focus-visible:outline-2 has-focus-visible:outline-kasavu",
                   on
                     ? "border-action bg-mint text-forest"
                     : "border-closed-line bg-white text-body",
@@ -271,7 +271,7 @@ export function ContactForm({ options }: { options: FormOptions }) {
       <Honeypot field={register("website")} label={t("website")} />
 
       <div>
-        <label className="flex items-start gap-2.5 text-sm leading-normal text-body">
+        <label className="flex items-start gap-2.5 max-nav:min-h-11 text-sm leading-normal text-body">
           <input
             type="checkbox"
             className="mt-[3px] accent-action"

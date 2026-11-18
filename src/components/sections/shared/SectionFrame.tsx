@@ -53,7 +53,7 @@ export function SectionFrame({
           <Kicker className="mb-3 text-xs font-semibold tracking-[0.2em] text-gold-light">
             <Link
               href={section.href}
-              className="text-gold-light no-underline hover:text-gold-light hover:underline"
+              className="tap text-gold-light no-underline hover:text-gold-light hover:underline"
             >
               {section.label}
             </Link>

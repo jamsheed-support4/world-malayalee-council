@@ -182,7 +182,7 @@ export function EventPage({ event, past }: { event: Event; past: boolean }) {
               </p>
               <EnquiryLink
                 topic="event"
-                className="inline-block rounded-[5px] bg-kasavu px-4 py-3 text-sm leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest hover:no-underline"
+                className="inline-block rounded-[5px] bg-kasavu px-4 py-3 text-sm max-nav:py-[15px] leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest hover:no-underline"
               >
                 {tc("registerInterest")}
               </EnquiryLink>

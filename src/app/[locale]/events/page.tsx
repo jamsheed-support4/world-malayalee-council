@@ -33,7 +33,7 @@ export default async function Page({ params }: PageProps<"/[locale]/events">) {
           </p>
           <Link
             href="/events/past"
-            className="text-[14.5px] leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
+            className="tap text-[14.5px] leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
           >
             {t("seePast")}
           </Link>

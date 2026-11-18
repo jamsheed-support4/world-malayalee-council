@@ -23,7 +23,7 @@ export function FilterSelect({ label, allLabel, options, value, onChange }: Filt
       aria-label={label}
       value={value}
       onChange={(e) => onChange(e.target.value)}
-      className="max-w-full min-w-0 rounded-md border border-sage-line bg-white p-2.5 text-base leading-[1.2] text-ink tablet:text-[14.5px]"
+      className="max-w-full min-w-0 rounded-md border border-sage-line bg-white p-2.5 text-base max-nav:py-3 leading-[1.2] text-ink tablet:text-[14.5px]"
     >
       <option value="">{allLabel}</option>
       {options.map((o) => (

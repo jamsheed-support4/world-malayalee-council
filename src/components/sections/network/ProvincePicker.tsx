@@ -166,7 +166,7 @@ export function ProvincePicker({
                 pointing.current = false;
               },
               className: cx(
-                "flex flex-none cursor-pointer items-center gap-[7px] rounded-full border px-3.5 py-2 text-[13px] leading-none font-semibold whitespace-nowrap text-white no-underline hover:text-white",
+                "flex flex-none cursor-pointer items-center gap-[7px] rounded-full border px-3.5 py-2 text-[13px] max-nav:min-h-11 leading-none font-semibold whitespace-nowrap text-white no-underline hover:text-white",
                 on ? "border-kasavu bg-white/14" : "border-chip-line bg-transparent",
               ),
             };
@@ -224,7 +224,7 @@ export function ProvincePicker({
                 {region ? (
                   <Link
                     href={region.href}
-                    className="text-[14.5px] leading-none font-semibold text-action no-underline hover:text-gold-text"
+                    className="tap text-[14.5px] leading-none font-semibold text-action no-underline hover:text-gold-text"
                     onClick={() => setOpen("")}
                   >
                     {t("openRegionPage", { region: pickText(region.name, locale) })}
@@ -344,7 +344,7 @@ export function ProvincePicker({
               if (query.trim()) setOpen("search");
             }}
             placeholder={tg("searchProvinceCountryOrCity")}
-            className="w-full rounded-full border border-gold-light/60 bg-white/6 py-2.5 pr-3.5 pl-[38px] text-base leading-[1.2] text-white outline-kasavu placeholder:text-white/55 tablet:text-[13.5px]"
+            className="w-full rounded-full border border-gold-light/60 bg-white/6 py-2.5 max-nav:py-3 pr-3.5 pl-[38px] text-base leading-[1.2] text-white outline-kasavu placeholder:text-white/55 tablet:text-[13.5px]"
           />
         </label>
       </div>

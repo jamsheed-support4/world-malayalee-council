@@ -90,7 +90,7 @@ export function NewsletterPageForm({
         <button
           type="button"
           onClick={() => setPending(null)}
-          className="cursor-pointer border-0 bg-transparent p-0 text-sm leading-none font-semibold text-action underline hover:text-gold-text"
+          className="tap cursor-pointer border-0 bg-transparent p-0 text-sm leading-none font-semibold text-action underline hover:text-gold-text"
         >
           {t("differentEmail")}
         </button>
@@ -166,7 +166,7 @@ export function NewsletterPageForm({
         </label>
       </div>
       <Honeypot field={register("website")} label={t("website")} />
-      <label className="flex items-start gap-2.5 text-sm leading-normal text-body">
+      <label className="flex items-start gap-2.5 max-nav:min-h-11 text-sm leading-normal text-body">
         <input
           type="checkbox"
           aria-invalid={errors.consent ? true : undefined}
@@ -264,7 +264,7 @@ export function UnsubscribeForm({ helpdesk }: { helpdesk: string }) {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="cursor-pointer rounded-[5px] border-0 bg-forest px-[22px] py-3.5 text-[15px] leading-none font-semibold text-white hover:bg-action disabled:cursor-wait disabled:opacity-80"
+          className="cursor-pointer rounded-[5px] border-0 bg-forest px-[22px] py-3.5 text-[15px] max-nav:py-[14.5px] leading-none font-semibold text-white hover:bg-action disabled:cursor-wait disabled:opacity-80"
         >
           {t("unsubSubmit")}
         </button>

@@ -204,7 +204,7 @@ export function InvolveForm({ routeKey, options }: { routeKey: InvolveKey; optio
         <button
           type="button"
           onClick={again}
-          className="cursor-pointer rounded-[5px] border border-rule bg-white px-4 py-3 text-sm leading-none font-semibold text-forest hover:bg-cream"
+          className="cursor-pointer rounded-[5px] border border-rule bg-white px-4 py-3 text-sm max-nav:py-[14px] leading-none font-semibold text-forest hover:bg-cream"
         >
           {t("GetInvolved.again")}
         </button>
@@ -396,7 +396,7 @@ export function InvolveForm({ routeKey, options }: { routeKey: InvolveKey; optio
                 <li key={n}>{t(`GetInvolved.cats${n}`)}</li>
               ))}
             </ul>
-            <label className="flex items-start gap-2.5 text-[14.5px] leading-[1.45] font-semibold text-forest">
+            <label className="flex items-start gap-2.5 max-nav:min-h-11 text-[14.5px] leading-[1.45] font-semibold text-forest">
               <input
                 type="checkbox"
                 aria-invalid={errors.eligible ? true : undefined}
@@ -466,7 +466,7 @@ export function InvolveForm({ routeKey, options }: { routeKey: InvolveKey; optio
               ) : null}
               <span
                 id={`${id}-province-help`}
-                className="text-[12.5px] leading-normal font-normal text-desc"
+                className="text-[12.5px] leading-normal font-normal text-desc max-nav:text-base"
               >
                 {t("GetInvolved.provinceHelp")}
               </span>
@@ -483,7 +483,7 @@ export function InvolveForm({ routeKey, options }: { routeKey: InvolveKey; optio
         <Honeypot field={register("website")} />
 
         <div>
-          <label className="flex items-start gap-2.5 text-[13.5px] leading-[1.55] text-body">
+          <label className="flex items-start gap-2.5 max-nav:min-h-11 text-[13.5px] leading-[1.55] text-body">
             <input
               type="checkbox"
               aria-invalid={errors.consent ? true : undefined}
@@ -552,7 +552,7 @@ function FormLanguageSwitch() {
             hrefLang={l}
             aria-current={on ? "true" : undefined}
             className={cx(
-              "rounded-full px-3 py-[7px] text-[12.5px] leading-none font-semibold no-underline",
+              "rounded-full px-3 py-[7px] text-[12.5px] leading-none font-semibold no-underline max-nav:py-4",
               on ? "bg-forest text-white hover:text-white" : "text-forest hover:text-forest",
               l === "ml" && "mlw-host font-ml",
             )}

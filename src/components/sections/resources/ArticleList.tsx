@@ -46,7 +46,7 @@ export function ArticleList({ articles }: { articles: ArticleCard[] }) {
               aria-pressed={filter === key}
               onClick={() => setFilter(key)}
               className={cx(
-                "cursor-pointer rounded-full border border-forest px-3.5 py-2 text-[13px] leading-none font-semibold",
+                "cursor-pointer rounded-full border border-forest px-3.5 py-2 text-[13px] max-nav:py-[14.5px] leading-none font-semibold",
                 filter === key ? "bg-forest text-white" : "bg-white text-forest",
               )}
             >

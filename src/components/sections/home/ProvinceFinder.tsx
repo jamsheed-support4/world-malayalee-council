@@ -17,7 +17,7 @@ export type FinderProvince = {
 export type FinderTerritory = { region: string; terms: string[] };
 
 const ACTION =
-  "inline-block rounded-[5px] bg-action px-[18px] py-3 text-sm leading-none font-semibold text-white no-underline hover:bg-forest";
+  "inline-block rounded-[5px] bg-action px-[18px] py-3 text-sm max-nav:py-[15px] leading-none font-semibold text-white no-underline hover:bg-forest";
 
 /** "Find your province": searches the official province list by place, city or province name. */
 export function ProvinceFinder({

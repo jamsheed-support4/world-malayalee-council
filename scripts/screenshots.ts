@@ -700,11 +700,12 @@ async function main() {
     console.error(`screenshots: no page matches ${only.join(", ") || "(all)"}`);
     process.exit(1);
   }
-  // A full run starts clean (keeping the reference cache); a partial run keeps other pages' shots.
+  // A full run starts clean (keeping the reference cache and the mobile audit's shots); a
+  // partial run keeps other pages' shots.
   mkdirSync(OUT_DIR, { recursive: true });
   if (!only.length)
     for (const entry of readdirSync(OUT_DIR))
-      if (entry !== "reference-cache")
+      if (entry !== "reference-cache" && entry !== "mobile")
         rmSync(join(OUT_DIR, entry), { recursive: true, force: true });
 
   const servers = await Promise.all([

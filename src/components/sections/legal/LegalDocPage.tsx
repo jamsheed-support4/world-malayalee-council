@@ -85,7 +85,7 @@ export async function LegalDocPage({ docKey }: { docKey: LegalDocKey }) {
               <li key={s.id}>
                 <a
                   href={`#${s.id}`}
-                  className="-ml-0.5 block border-l-2 border-transparent py-[7px] pl-3.5 text-sm leading-[1.35] font-medium text-body no-underline hover:border-kasavu hover:text-forest hover:no-underline"
+                  className="-ml-0.5 block border-l-2 border-transparent py-[7px] max-nav:py-[13px] pl-3.5 text-sm leading-[1.35] font-medium text-body no-underline hover:border-kasavu hover:text-forest hover:no-underline"
                 >
                   {i + 1}. <span lang={lang(s.title)}>{pickText(s.title, locale)}</span>
                 </a>

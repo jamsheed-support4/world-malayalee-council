@@ -283,7 +283,7 @@ export function ForumPage({
           </p>
           <a
             href={`mailto:${helpdesk}?subject=${encodeURIComponent(forum.name.en)}`}
-            className="inline-block rounded-[5px] bg-kasavu px-3.5 py-[11px] text-[13.5px] leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest"
+            className="inline-block rounded-[5px] bg-kasavu px-3.5 py-[11px] text-[13.5px] max-nav:py-[15.5px] leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest"
           >
             {tc("contactViaOfficialRoute")}
           </a>

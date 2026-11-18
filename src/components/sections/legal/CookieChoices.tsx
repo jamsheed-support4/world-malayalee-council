@@ -120,7 +120,7 @@ export function CookieChoices({ categories }: { categories: CookieCategory[] }) 
         <button
           type="button"
           onClick={() => save({ ...all(false), ...choices }, "savedChoices")}
-          className="cursor-pointer rounded-[5px] border-0 bg-action px-5 py-[13px] text-[14.5px] leading-none font-semibold text-white hover:bg-forest"
+          className="cursor-pointer rounded-[5px] border-0 bg-action px-5 py-[13px] text-[14.5px] max-nav:py-[15px] leading-none font-semibold text-white hover:bg-forest"
         >
           {t("save")}
         </button>
@@ -134,7 +134,7 @@ export function CookieChoices({ categories }: { categories: CookieCategory[] }) 
             key={key}
             type="button"
             onClick={() => save(all(value), key)}
-            className="cursor-pointer rounded-[5px] border border-action bg-white px-[18px] py-3 text-[14.5px] leading-none font-semibold text-forest hover:bg-cream"
+            className="cursor-pointer rounded-[5px] border border-action bg-white px-[18px] py-3 text-[14.5px] max-nav:py-[14px] leading-none font-semibold text-forest hover:bg-cream"
           >
             {label}
           </button>

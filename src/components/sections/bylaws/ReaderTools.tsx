@@ -112,7 +112,7 @@ export function ReaderTools({ items, children }: { items: ContentsItem[]; childr
               <button
                 type="button"
                 onClick={() => search("")}
-                className="cursor-pointer border-0 bg-transparent p-0 text-[13px] leading-none font-semibold text-action"
+                className="tap cursor-pointer border-0 bg-transparent p-0 text-[13px] leading-none font-semibold text-action"
               >
                 {t("clear")}
               </button>

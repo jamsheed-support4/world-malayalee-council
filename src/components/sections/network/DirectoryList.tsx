@@ -29,7 +29,7 @@ export type DirectoryProvince = {
 
 const STATUSES: ProvinceStatus[] = ["Active", "Inactive", "Under formation", "Proposed"];
 const FIELD =
-  "min-w-0 rounded-md border border-sage-line bg-white px-3 py-[11px] text-base leading-[1.2] text-ink tablet:text-[14.5px]";
+  "min-w-0 rounded-md border border-sage-line bg-white px-3 py-[11px] text-base max-nav:py-3 leading-[1.2] text-ink tablet:text-[14.5px]";
 
 /** "Where we are": the searchable Region → Country → Province directory. */
 export function DirectoryList({
@@ -181,7 +181,10 @@ export function DirectoryList({
         <section key={r.slug} className="mb-[22px] border border-gold-border bg-white">
           <header className="flex flex-wrap items-baseline justify-between gap-2.5 bg-forest px-[18px] py-3.5 text-white">
             <h2 className="m-0 font-display text-2xl leading-[1.1] font-semibold">
-              <Link href={`/global-network/${r.slug}`} className="text-white hover:text-gold-light">
+              <Link
+                href={`/global-network/${r.slug}`}
+                className="tap text-white hover:text-gold-light"
+              >
                 {t("regionalCouncil", { region: pickText(r.name, locale) })}
               </Link>
             </h2>
@@ -216,12 +219,12 @@ export function DirectoryList({
                 {g.rows.map((p) => (
                   <li
                     key={p.slug}
-                    className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-row-line px-4 py-2 min-[901px]:grid-cols-[minmax(0,1.5fr)_110px_auto]"
+                    className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-row-line px-4 py-2 min-[901px]:grid-cols-[minmax(0,1.5fr)_110px_auto] max-tablet:grid-cols-1 max-tablet:gap-1"
                   >
                     <span>
                       <Link
                         href={`/global-network/${p.regionSlug}/${p.slug}`}
-                        className="block text-[15px] leading-[1.25] font-semibold text-ink hover:text-action"
+                        className="tap block text-[15px] leading-[1.25] font-semibold text-ink hover:text-action"
                       >
                         <LocalText text={p.name} />
                       </Link>
@@ -235,7 +238,7 @@ export function DirectoryList({
                     </span>
                     <a
                       href={`mailto:${helpdesk}?subject=${encodeURIComponent(t("contactSubject", { name: p.name.en, region: pickText(r.name, "en") }))}`}
-                      className="text-[13px] leading-[1.2] font-semibold whitespace-nowrap text-action hover:text-gold-text max-[400px]:whitespace-normal"
+                      className="tap text-[13px] leading-[1.2] font-semibold whitespace-nowrap text-action hover:text-gold-text max-tablet:justify-self-start max-tablet:whitespace-normal"
                     >
                       {tc("contactViaOfficialRoute")}
                     </a>

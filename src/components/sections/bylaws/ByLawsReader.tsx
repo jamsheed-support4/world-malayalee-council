@@ -68,7 +68,7 @@ function ArticleText({ article }: { article: Article }) {
       <header className="mb-[30px] grid grid-cols-[auto_minmax(0,1fr)] items-end gap-[22px]">
         <span
           aria-hidden="true"
-          className="font-display text-[clamp(64px,7vw,92px)] leading-[0.8] font-semibold text-kasavu"
+          className="font-display text-[clamp(64px,7vw,92px)] leading-[0.8] max-sm:text-[44px] font-semibold text-kasavu"
         >
           {article.num}
         </span>
@@ -107,7 +107,7 @@ function ArticleText({ article }: { article: Article }) {
       ))}
       <a
         href="#bylaws-top"
-        className="inline-flex items-center gap-2 text-[13px] leading-none font-semibold text-gold-muted print:hidden"
+        className="tap inline-flex items-center gap-2 text-[13px] leading-none font-semibold text-gold-muted print:hidden"
       >
         <span aria-hidden="true">↑</span> {t("backToTop")}
       </a>
@@ -178,7 +178,7 @@ export function ByLawsReader({ bylaws, summary, pdf, provisions }: ReaderProps) 
             <a
               href={pdf}
               download="WMC-By-Laws.pdf"
-              className="inline-flex items-center rounded-[5px] bg-action px-4 py-[11px] text-sm leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white print:hidden"
+              className="inline-flex items-center rounded-[5px] bg-action px-4 py-[11px] text-sm max-nav:py-[15px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white print:hidden"
             >
               {tc("downloadPdf")}
             </a>
@@ -219,7 +219,7 @@ export function ByLawsReader({ bylaws, summary, pdf, provisions }: ReaderProps) 
                 <span className="font-display text-[23px] leading-[1.15] font-semibold text-forest">
                   <LocalText text={p.title} />
                 </span>
-                <span className="font-serif text-[14.5px] leading-[1.55] text-ink-soft">
+                <span className="font-serif text-[14.5px] leading-[1.55] text-ink-soft max-nav:text-base">
                   <LocalText text={p.text} />
                 </span>
               </Link>
@@ -236,7 +236,7 @@ export function ByLawsReader({ bylaws, summary, pdf, provisions }: ReaderProps) 
           <a
             key={a.id}
             href={`#${a.id}`}
-            className="flex-none rounded-full border border-band-rule bg-white px-3 py-2 font-display text-sm leading-none font-semibold text-forest no-underline"
+            className="flex-none rounded-full border border-band-rule bg-white px-3 py-2 max-nav:min-w-11 max-nav:py-[14px] max-nav:text-center font-display text-sm leading-none font-semibold text-forest no-underline"
           >
             {a.num}
           </a>
@@ -330,7 +330,7 @@ export function ByLawsReader({ bylaws, summary, pdf, provisions }: ReaderProps) 
                 <a
                   href={pdf}
                   download="WMC-By-Laws.pdf"
-                  className="text-sm leading-none font-semibold"
+                  className="tap text-sm leading-none font-semibold"
                 >
                   {t("downloadOriginal")} <span aria-hidden="true">→</span>
                 </a>

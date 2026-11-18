@@ -79,14 +79,14 @@ export function ByLawsVersionsPage({ articles, pdf, byLaws }: ByLawsVersionsProp
         <div className="mt-auto flex flex-wrap gap-2.5">
           <Link
             href="/governance/by-laws"
-            className="inline-flex items-center rounded-[5px] bg-action px-[18px] py-[13px] text-sm leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white"
+            className="inline-flex items-center rounded-[5px] bg-action px-[18px] py-[13px] text-sm max-nav:py-[15px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white"
           >
             {t("readOnline")}
           </Link>
           <a
             href={pdf}
             download="WMC-By-Laws.pdf"
-            className="inline-flex items-center rounded-[5px] border border-rule bg-white px-[18px] py-3 text-sm leading-none font-semibold text-forest no-underline hover:bg-cream"
+            className="inline-flex items-center rounded-[5px] border border-rule bg-white px-[18px] py-3 text-sm max-nav:py-[14px] leading-none font-semibold text-forest no-underline hover:bg-cream"
           >
             {tc("downloadPdf")}
           </a>

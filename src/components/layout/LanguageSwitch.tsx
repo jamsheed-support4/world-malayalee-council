@@ -13,7 +13,7 @@ const STYLES = {
   // Utility bar: small square pills, the active one pale gold.
   bar: {
     group: "flex items-center gap-0.5 rounded-md border border-pale-gold/28 p-px",
-    item: "rounded px-[9px] py-1 text-xs leading-none font-semibold",
+    item: "tap rounded px-[9px] py-1 text-xs leading-none font-semibold",
     /** Font size of the items in px (text-xs), for the Malayalam label image. */
     size: 12,
     on: "bg-pale-gold text-utility",
@@ -22,7 +22,7 @@ const STYLES = {
   // Footer: round pill, the active one gold.
   footer: {
     group: "flex gap-0.5 rounded-full border border-foot-text/28 p-[3px]",
-    item: "rounded-full px-4 py-2 text-[13px] leading-none font-semibold",
+    item: "tap rounded-full px-4 py-2 text-[13px] leading-none font-semibold",
     size: 13,
     on: "bg-foot-gold text-foot-ink",
     off: "text-foot-text hover:bg-pale-gold/14",

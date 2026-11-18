@@ -52,7 +52,7 @@ const LABEL = "mb-[7px] block text-[13px] leading-none font-semibold text-forest
 const KICKER = "m-0 mb-1.5 text-xs leading-none font-semibold tracking-[0.16em] uppercase";
 const TITLE = "m-0 mb-3 font-display text-[32px] leading-[1.08] font-semibold text-forest";
 const BUTTON =
-  "cursor-pointer rounded-[5px] border-0 bg-action px-[22px] py-3.5 text-[15px] leading-none font-semibold text-white hover:bg-forest disabled:cursor-wait disabled:opacity-80";
+  "cursor-pointer rounded-[5px] border-0 bg-action px-[22px] py-3.5 text-[15px] max-nav:py-[14.5px] leading-none font-semibold text-white hover:bg-forest disabled:cursor-wait disabled:opacity-80";
 
 /** The enquiry form inside the dialog (reference `submitEnquiry`). */
 export function EnquiryForm({

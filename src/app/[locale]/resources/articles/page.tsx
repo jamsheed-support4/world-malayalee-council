@@ -65,7 +65,7 @@ export default async function Page({ params }: Props) {
       </ClientMessages>
       <EnquiryLink
         topic="general"
-        className="mt-5 inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
+        className="tap mt-5 inline-block text-sm leading-none font-semibold text-action no-underline hover:text-gold-text hover:underline"
       >
         {tr("proposeAnArticle")}
       </EnquiryLink>

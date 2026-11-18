@@ -58,7 +58,7 @@ export function MobileNav({ args, label }: { args: MenuArgs; label: string }) {
         ref={triggerRef}
         data-menu-toggle=""
         aria-label={t(open ? "Shell.closeMenu" : "Shell.openMenu")}
-        className="group inline-flex size-[42px] flex-none cursor-pointer items-center justify-center rounded-md border border-rule bg-white p-0 text-forest"
+        className="group inline-flex size-11 flex-none cursor-pointer items-center justify-center rounded-md border border-rule bg-white p-0 text-forest"
       >
         <span className="grid gap-[5px]">
           <span
@@ -74,7 +74,7 @@ export function MobileNav({ args, label }: { args: MenuArgs; label: string }) {
       <Collapsible.Content asChild>
         <nav
           aria-label={label}
-          className="absolute top-full right-0 left-0 z-80 max-h-[calc(100vh-150px)] overflow-y-auto border-t border-b-3 border-t-rule-soft border-b-kasavu bg-white pt-1 pb-2.5 shadow-panel"
+          className="absolute top-full right-0 left-0 z-80 max-h-[calc(100dvh-150px)] overflow-y-auto border-t border-b-3 border-t-rule-soft border-b-kasavu bg-white pt-1 pb-2.5 shadow-panel"
         >
           <Accordion.Root type="single" collapsible>
             {MAIN_NAV.map((item) =>
@@ -103,7 +103,7 @@ export function MobileNav({ args, label }: { args: MenuArgs; label: string }) {
                             key={link.label}
                             href={link.href}
                             onClick={close}
-                            className="block py-2.5 text-[15px] leading-[1.3] font-semibold text-ink hover:text-action"
+                            className="flex min-h-11 items-center py-2.5 text-[15px] leading-[1.3] font-semibold text-ink hover:text-action"
                           >
                             {text(link).label}
                           </Link>

@@ -35,7 +35,7 @@ export function PillTabs({
             key={tab.id}
             value={tab.id}
             className={cx(
-              "cursor-pointer rounded-full px-[18px] py-2.5 text-sm leading-none font-semibold whitespace-nowrap",
+              "cursor-pointer rounded-full px-[18px] py-2.5 text-sm leading-none font-semibold whitespace-nowrap max-nav:py-[15px]",
               variant === "outline"
                 ? "border border-gold-border bg-white text-forest hover:border-kasavu data-[state=active]:border-forest data-[state=active]:bg-forest data-[state=active]:text-white"
                 : "border-0 bg-transparent text-forest data-[state=active]:bg-forest data-[state=active]:text-white",

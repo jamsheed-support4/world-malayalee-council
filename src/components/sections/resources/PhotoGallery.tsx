@@ -151,7 +151,7 @@ export function PhotoGallery({ albums }: { albums: GalleryAlbum[] }) {
               setCount(STEP);
             }}
             aria-label={t("filterByAlbum")}
-            className="max-w-[min(78vw,420px)] cursor-pointer appearance-none truncate rounded-full border border-rule bg-white select-chevron bg-[length:11px_8px] bg-[position:right_15px_center] bg-no-repeat py-[9px] pr-[38px] pl-4 text-base leading-[1.2] font-semibold text-forest shadow-[0_1px_4px_rgb(4_61_50/0.06)] outline-kasavu hover:border-kasavu tablet:text-sm"
+            className="max-w-[min(78vw,420px)] cursor-pointer appearance-none truncate max-nav:min-h-11 rounded-full border border-rule bg-white select-chevron bg-[length:11px_8px] bg-[position:right_15px_center] bg-no-repeat py-[9px] pr-[38px] pl-4 text-base leading-[1.2] font-semibold text-forest shadow-[0_1px_4px_rgb(4_61_50/0.06)] outline-kasavu hover:border-kasavu tablet:text-sm"
           >
             <option value="">{t("allAlbums", { count: allPhotos })}</option>
             {albums.map((a) => (

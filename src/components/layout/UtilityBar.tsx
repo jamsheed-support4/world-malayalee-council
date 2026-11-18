@@ -48,13 +48,13 @@ export function UtilityBar({ contact }: { contact: SiteContact }) {
         <div className="flex flex-none items-center gap-[18px] max-desktop:gap-3.5 max-tablet:min-w-0 max-tablet:flex-auto max-tablet:justify-between max-tablet:gap-3">
           <LanguageSwitch variant="bar" />
           <Divider className="max-sm:hidden" />
-          <Link href={FAQ_LINK.href} className="text-mint hover:text-gold-light max-sm:hidden">
+          <Link href={FAQ_LINK.href} className="tap text-mint hover:text-gold-light max-sm:hidden">
             {t(FAQ_LINK.label)}
           </Link>
           <ContactMenu />
           <Link
             href={CONTACT_MENU.href}
-            className="flex min-h-10 items-center text-mint hover:text-gold-light tablet:hidden"
+            className="tap flex min-h-10 items-center text-mint hover:text-gold-light tablet:hidden"
           >
             {t(CONTACT_MENU.label)}
           </Link>

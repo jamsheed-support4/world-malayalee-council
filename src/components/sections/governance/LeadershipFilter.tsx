@@ -34,7 +34,7 @@ export function LeadershipFilter({ label, options, children }: LeadershipFilterP
             aria-pressed={show === o.value}
             onClick={() => setShow(o.value)}
             className={cx(
-              "cursor-pointer rounded-full border-0 px-[18px] py-2.5 text-sm leading-none font-semibold whitespace-nowrap",
+              "cursor-pointer rounded-full border-0 px-[18px] py-2.5 text-sm max-nav:py-[15px] leading-none font-semibold whitespace-nowrap",
               show === o.value
                 ? "bg-forest text-white"
                 : "bg-transparent text-forest hover:bg-white",

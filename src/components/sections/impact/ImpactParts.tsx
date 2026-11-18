@@ -38,7 +38,7 @@ export function OutcomesNote() {
   const tp = useTranslations("ImpactPage");
   return (
     <details className="mb-[26px] border border-notice-line bg-note-bg px-4 py-3">
-      <summary className="cursor-pointer text-sm leading-[1.4] font-bold text-notice-text">
+      <summary className="cursor-pointer text-sm leading-[1.4] font-bold max-nav:py-3 text-notice-text">
         {t("howWeReportOutcomes")}
       </summary>
       <ul className="m-0 mt-2.5 list-disc pl-[18px] text-sm leading-[1.7] text-ink-soft">

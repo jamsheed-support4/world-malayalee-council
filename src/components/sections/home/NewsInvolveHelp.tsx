@@ -63,7 +63,7 @@ export async function NewsEvents({ news, events }: { news: NewsItem[]; events: E
             >
               {t("newsroom")}
             </h2>
-            <Link href="/news" className="text-sm leading-none font-semibold text-link">
+            <Link href="/news" className="tap text-sm leading-none font-semibold text-link">
               {t("allNews")}
             </Link>
           </div>
@@ -84,7 +84,7 @@ export async function NewsEvents({ news, events }: { news: NewsItem[]; events: E
                 <h3 className="m-0 mb-1.5 font-serif text-[21px] leading-[1.35] font-normal">
                   <Link
                     href={`/news/${n.year}/${n.slug}`}
-                    className="text-ink-deep hover:text-pink"
+                    className="tap text-ink-deep hover:text-pink"
                   >
                     <LocalText text={n.title} />
                   </Link>
@@ -101,7 +101,7 @@ export async function NewsEvents({ news, events }: { news: NewsItem[]; events: E
             <h2 className="m-0 font-display text-[clamp(25px,3.2vw,32px)] leading-[1.04] font-semibold text-utility">
               {t("upcoming")}
             </h2>
-            <Link href="/events" className="text-sm leading-none font-semibold text-link">
+            <Link href="/events" className="tap text-sm leading-none font-semibold text-link">
               {t("allEvents")}
             </Link>
           </div>
@@ -112,7 +112,7 @@ export async function NewsEvents({ news, events }: { news: NewsItem[]; events: E
                   {eventDate(e, locale) ?? <NeedData />}
                 </p>
                 <h3 className="m-0 mb-1.5 font-display text-2xl leading-[1.08] font-semibold">
-                  <Link href={`/events/${e.slug}`} className="text-utility hover:text-pink">
+                  <Link href={`/events/${e.slug}`} className="tap text-utility hover:text-pink">
                     <LocalText text={e.title} />
                   </Link>
                 </h3>
@@ -267,7 +267,7 @@ export async function ChannelsNewsletter({ contact }: { contact: SiteContact }) 
                     <a
                       href={url}
                       rel="me noopener"
-                      className="inline-flex rounded-md border border-sage-line px-4 py-3 text-sm leading-none font-semibold text-utility"
+                      className="inline-flex rounded-md border border-sage-line px-4 py-3 max-nav:py-[14px] text-sm leading-none font-semibold text-utility"
                     >
                       {SOCIAL_NAME[network]}
                     </a>
@@ -295,7 +295,7 @@ export async function ChannelsNewsletter({ contact }: { contact: SiteContact }) 
 /** Helpdesk contacts and four common questions. */
 export async function HelpPolicies({ contact }: { contact: SiteContact }) {
   const t = await getTranslations("Home");
-  const link = "text-[15px] leading-normal font-medium text-action";
+  const link = "tap text-[15px] leading-normal font-medium text-action";
   return (
     <section className="border-t border-rule-faint bg-cream py-[88px] max-tablet:py-16">
       <Container
@@ -325,7 +325,7 @@ export async function HelpPolicies({ contact }: { contact: SiteContact }) {
           </h2>
           {(["1", "2", "3", "4"] as const).map((n) => (
             <details key={n} className="group border-t border-line py-4">
-              <summary className="flex cursor-pointer list-none justify-between gap-4 text-[17px] leading-[1.4] font-semibold text-forest [&::-webkit-details-marker]:hidden">
+              <summary className="flex cursor-pointer list-none justify-between gap-4 text-[17px] max-nav:py-2.5 leading-[1.4] font-semibold text-forest [&::-webkit-details-marker]:hidden">
                 {t(`q${n}`)}
                 <span
                   aria-hidden="true"

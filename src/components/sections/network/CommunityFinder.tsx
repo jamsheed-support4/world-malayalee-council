@@ -30,7 +30,7 @@ export type FinderRegion = {
 type Suggestion = { label: string; kind: "kindProvince" | "kindCountry" | "kindPlace" };
 
 const ACTION =
-  "inline-block rounded-[5px] bg-action px-[18px] py-3 text-sm leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white";
+  "inline-block rounded-[5px] bg-action px-[18px] py-3 text-sm max-nav:py-[15px] leading-none font-semibold text-white no-underline hover:bg-forest hover:text-white";
 
 const titleCase = (s: string) => s.replace(/\b[a-z]/g, (c) => c.toUpperCase());
 
@@ -94,13 +94,13 @@ export function CommunityFinder({
       >
         <span
           aria-current="page"
-          className="rounded-full bg-forest px-[18px] py-2.5 text-sm leading-none font-semibold text-white"
+          className="rounded-full bg-forest px-[18px] py-2.5 text-sm max-nav:py-[15px] leading-none font-semibold text-white"
         >
           {tn("findYourCommunity")}
         </span>
         <Link
           href="/search"
-          className="rounded-full px-[18px] py-2.5 text-sm leading-none font-semibold text-forest no-underline hover:bg-white"
+          className="rounded-full px-[18px] py-2.5 text-sm leading-none font-semibold text-forest no-underline max-nav:py-[15px] hover:bg-white"
         >
           {tg("searchTheWholeSite")}
         </Link>

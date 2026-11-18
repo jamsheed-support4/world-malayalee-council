@@ -14,6 +14,7 @@
     "extract": "node scripts/extract-content.ts",
     "validate": "node scripts/validate-content.ts",
     "screenshots": "node scripts/screenshots.ts",
+    "mobile-audit": "node scripts/mobile-audit.ts",
     "images": "node scripts/optimize-images.ts",
     "need-data": "node scripts/need-data.ts",
     "seo-check": "node scripts/seo-check.ts",

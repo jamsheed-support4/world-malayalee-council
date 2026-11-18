@@ -39,7 +39,7 @@ export async function OverviewBand({ stats }: { stats: Stats }) {
       </p>
       <p className="m-0 text-[13.5px] leading-[1.55] font-medium text-muted">{t("foundedLine")}</p>
       <p className={MORE}>
-        <Link href="/about/our-story" className="text-leaf">
+        <Link href="/about/our-story" className="tap text-leaf">
           {t("aboutWmc")}
         </Link>
       </p>
@@ -53,7 +53,7 @@ export async function OverviewBand({ stats }: { stats: Stats }) {
         {t("weWorkThroughSecularismAnd")}
       </p>
       <p className={MORE}>
-        <Link href="/about/objectives-and-values" className="text-leaf">
+        <Link href="/about/objectives-and-values" className="tap text-leaf">
           {t("allFiveObjectives")}
         </Link>
       </p>

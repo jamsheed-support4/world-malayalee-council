@@ -12,7 +12,7 @@ type ChartViewsProps = {
 };
 
 const TRIGGER =
-  "cursor-pointer rounded-full border-0 bg-transparent px-[18px] py-2.5 text-sm leading-none font-semibold text-forest data-[state=active]:bg-forest data-[state=active]:text-white";
+  "cursor-pointer rounded-full border-0 bg-transparent px-[18px] py-2.5 text-sm max-nav:py-[15px] leading-none font-semibold text-forest data-[state=active]:bg-forest data-[state=active]:text-white";
 
 /** The organisation chart's two views: Structure and How decisions are made. */
 export function ChartViews({

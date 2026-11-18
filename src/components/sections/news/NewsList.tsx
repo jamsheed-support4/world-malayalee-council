@@ -97,7 +97,7 @@ export function NewsList({ items }: { items: NewsRow[] }) {
             <NewsPills region={n.region} type={n.type} forum={n.forum} className="mb-1.5" />
             <Link
               href={n.path}
-              className="block font-display text-2xl leading-[1.25] font-semibold text-forest no-underline hover:text-gold-text hover:underline"
+              className="tap block font-display text-2xl leading-[1.25] font-semibold text-forest no-underline hover:text-gold-text hover:underline"
             >
               <LocalText text={n.title} />
             </Link>

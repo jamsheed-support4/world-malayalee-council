@@ -81,7 +81,7 @@ export default async function Page({ params }: Props) {
       <article className="mx-auto max-w-[760px] border border-t-4 border-gold-border border-t-kasavu bg-white p-[clamp(22px,4vw,44px)]">
         <Link
           href="/resources/articles"
-          className={`${BACK} mb-[18px] inline-block text-action hover:text-gold-text`}
+          className={`${BACK} tap mb-[18px] inline-block text-action hover:text-gold-text`}
         >
           {t("allArticles")}
         </Link>
@@ -128,7 +128,7 @@ export default async function Page({ params }: Props) {
         </p>
         <Link
           href="/resources/articles"
-          className={`${BACK} mt-4 inline-block rounded-[5px] bg-action px-[18px] py-3 text-white hover:bg-forest hover:text-white`}
+          className={`${BACK} mt-4 inline-block rounded-[5px] bg-action px-[18px] py-3 text-white max-nav:py-[15px] hover:bg-forest hover:text-white`}
         >
           {t("backToAll")}
         </Link>
