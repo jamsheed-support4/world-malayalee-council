@@ -40,10 +40,11 @@ export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 /**
  * People whose new photo WMC sent without a change of post (17 November 2026): John Mathai
  * (Global Chairman) and Dr. P. B. Boss (Global Vice President); Joseph Mathew, whose photo came
- * with the Goodwill Ambassador post WMC withdrew on 18 November 2026. The file in SUPPLIED_PHOTO_DIR
+ * with the Goodwill Ambassador post WMC withdrew on 18 November 2026; Gopala Pillai (Advisory Board
+ * Chairman), new photo 18 November 2026. The file in SUPPLIED_PHOTO_DIR
  * is named by person id and replaces the reference photo everywhere the person appears.
  */
-export const SUPPLIED_PHOTO_ONLY = ["john-mathai", "p-b-boss", "joseph-mathew"] as const;
+export const SUPPLIED_PHOTO_ONLY = ["john-mathai", "p-b-boss", "joseph-mathew", "gopala-pillai"] as const;
 
 export type SuppliedAppointment = {
   /** Name as the site shows it (final spelling). */

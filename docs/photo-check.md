@@ -19,7 +19,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 - Same slot, different photo file: 5
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 55
+- Photos matched by another spelling or the loose lookup: 56
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -80,6 +80,7 @@ Check these first: the photo was found under a different name than the person's 
 |---|---|---|
 | John Mathai | `source-images/leadership/john-mathai.jpg` | supplied by WMC (November 2026) |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | supplied by WMC (November 2026) |
+| Gopala Pillai | `source-images/leadership/gopala-pillai.jpg` | supplied by WMC (November 2026) |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
 | Andrew Pappachen | `source-images/leadership/andrew-pappachen.jpg` | supplied by WMC (November 2026) |
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
@@ -172,7 +173,7 @@ but with one photo per person they now follow the person everywhere.
 | Salini Binoy | `assets/x/opt/leaders/salini-binoy.webp` | home page photos, name "Salini Binoy" |
 | Krishnakiran Kishan | `assets/x/opt/leaders/krishnakiran-kishan-v2.webp` | home page photos, name "Krishnakiran Kishan" |
 | Jithin Aravindakshan | `assets/x/opt/leaders/jithin-aravindakshan.webp` | home page photos, name "Jithin Aravindakshan" |
-| Gopala Pillai | `assets/opt/leaders/gopala-pillai.webp` | home page photos, name "Gopala Pillai" |
+| Gopala Pillai | `source-images/leadership/gopala-pillai.jpg` | supplied by WMC (November 2026) |
 | Mercy Thadathil | `assets/opt/members/mercy-thadathil.jpg` | Global Network photos, name "Mercy Thadathil" |
 | Pinto Kannampally | `assets/opt/members/pinto-kannampally.jpg` | Global Network photos, name "Pinto Kannampally" |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |

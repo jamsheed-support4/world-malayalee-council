@@ -631,21 +631,6 @@
       "webp"
     ]
   },
-  "assets/opt/leaders/gopala-pillai.webp": {
-    "base": "/images/people/gopala-pillai",
-    "width": 640,
-    "height": 640,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/opt/leaders/james-john.webp": {
     "base": "/images/people/james-john",
     "width": 640,
@@ -3637,6 +3622,21 @@
   },
   "source-images/leadership/george-purappanthanam.jpg": {
     "base": "/images/people/george-purappanthanam",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/gopala-pillai.jpg": {
+    "base": "/images/people/gopala-pillai",
     "width": 640,
     "height": 857,
     "widths": [
