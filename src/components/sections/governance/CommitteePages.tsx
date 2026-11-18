@@ -172,7 +172,7 @@ export function NecPage({ members, previous }: NecProps) {
             <li
               key={m.roleId}
               className={cx(
-                "grid grid-cols-[48px_minmax(0,1fr)_auto] items-center gap-3 border bg-white px-3.5 py-3",
+                "grid grid-cols-[48px_minmax(0,1fr)_auto] items-center gap-3 border bg-white px-3.5 py-3 max-tablet:grid-cols-[48px_minmax(0,1fr)] max-tablet:gap-y-2",
                 m.name ? "border-kasavu" : "border-rule-faint",
               )}
             >
@@ -198,7 +198,7 @@ export function NecPage({ members, previous }: NecProps) {
                   {m.name ? <PersonName>{m.name}</PersonName> : <NeedData />}
                 </span>
               </span>
-              <span className="rounded-full bg-mint px-2 py-1 text-[11px] leading-none font-semibold text-forest">
+              <span className="rounded-full bg-mint px-2 py-1 text-[11px] leading-none font-semibold text-forest max-tablet:col-start-2 max-tablet:justify-self-start max-tablet:leading-[1.3]">
                 {m.place ? <LocalText text={m.place} /> : m.note === null ? <NeedData /> : null}
               </span>
             </li>
@@ -274,7 +274,7 @@ export function AdvisoryPage({ chair, previous, former }: AdvisoryProps) {
             ) : null}
           </span>
         </div>
-        <dl className="m-0 grid grid-cols-3 gap-2.5 text-center">
+        <dl className="m-0 grid grid-cols-3 gap-2.5 text-center max-nav:grid-cols-[repeat(auto-fit,minmax(140px,1fr))]">
           {figures.map(([label, value]) => (
             <div key={label} className="bg-cream-soft px-1.5 py-3">
               <dt className="text-xs leading-[1.3] font-medium text-muted">{label}</dt>

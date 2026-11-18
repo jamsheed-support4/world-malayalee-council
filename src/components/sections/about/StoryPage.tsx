@@ -195,9 +195,9 @@ export function StoryPage({ story, stats, years }: StoryProps) {
                 <li key={anchor(i)}>
                   <a
                     href={`#${anchor(i)}`}
-                    className="-ml-0.5 grid grid-cols-[auto_minmax(0,1fr)] items-baseline gap-x-2.5 gap-y-0.5 border-l-2 border-transparent py-[7px] max-nav:py-[13px] pl-3 text-ink no-underline hover:border-kasavu hover:bg-cream-soft"
+                    className="-ml-0.5 grid grid-cols-[auto_minmax(0,1fr)] items-baseline max-sm:grid-cols-1 gap-x-2.5 gap-y-0.5 border-l-2 border-transparent py-[7px] max-nav:py-[13px] pl-3 text-ink no-underline hover:border-kasavu hover:bg-cream-soft"
                   >
-                    <span className="text-[11px] leading-[1.3] font-bold whitespace-nowrap text-gold-text">
+                    <span className="text-[11px] leading-[1.3] font-bold whitespace-nowrap text-gold-text max-sm:whitespace-normal">
                       <LocalText text={s.when} />
                     </span>
                     <span className="text-[13.5px] leading-[1.35] font-medium text-forest">

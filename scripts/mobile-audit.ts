@@ -193,6 +193,17 @@ function checkPage(): Issue[] {
       const block = ["P", "LI", "DD", "TD", "BLOCKQUOTE"].includes(el.tagName);
       if (size < 16 && (block ? text.length > 30 : text.length > 90))
         issues.push({ type: "body-text-under-16px", el: label(el), detail: `${size}px` });
+      // Squeezed: long text in a box only a few characters wide (words then break letter by
+      // letter, which no spill check sees).
+      if (text.length > 12 && r.width < size * 4 && s.display !== "inline")
+        issues.push({
+          type: "text-squeezed",
+          el: label(el),
+          detail: `${Math.round(r.width)}px wide`,
+        });
+      // Small print: at least 12px (uppercase eyebrows keep their design size).
+      if (size < 12 && s.textTransform !== "uppercase")
+        issues.push({ type: "small-print-under-12px", el: label(el), detail: `${size}px` });
       if (el.getClientRects().length === 1) textBoxes.push({ el, r });
     }
 

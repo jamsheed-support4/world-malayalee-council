@@ -70,7 +70,7 @@ export function ByLawsVersionsPage({ articles, pdf, byLaws }: ByLawsVersionsProp
       <Card as="section" top={4} className={PANEL}>
         <Kicker className={KICKER}>{t("currentVersion")}</Kicker>
         <h2 className={H2}>{tg("byLawsTitle")}</h2>
-        <dl className="m-0 mb-[18px] grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2.5 text-[14.5px] leading-[1.4]">
+        <dl className="m-0 mb-[18px] grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2.5 max-nav:grid-cols-1 max-nav:gap-y-0.5 max-nav:[&>dt:not(:first-child)]:mt-2 text-[14.5px] leading-[1.4]">
           <dt className="text-muted">{t("approvedBy")}</dt>
           <dd className="m-0">{t("executiveCouncilArticleXviii")}</dd>
           <dt className="text-muted">{tc("articles")}</dt>

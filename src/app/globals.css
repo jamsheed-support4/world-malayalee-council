@@ -150,7 +150,8 @@
   --breakpoint-xs: 25.0625rem; /* 401px */
   --breakpoint-sm: 30.0625rem; /* 481px */
   --breakpoint-compact: 32.5625rem; /* 521px */
-  --breakpoint-tag: 35.0625rem; /* 561px: tagline pill shows */
+  --breakpoint-tag: 35.0625rem; /* 561px: two-column form rows, photo gallery filter */
+  --breakpoint-tagline: 42.5625rem; /* 681px: header tagline pill shows (12px; narrower headers have no room) */
   --breakpoint-tablet: 40.0625rem; /* 641px: leaves the phone layout (640 and below) */
   --breakpoint-news: 43.8125rem; /* 701px: news rows get their date column (700 and below: stacked) */
   --breakpoint-hero: 51.3125rem; /* 821px: home hero text beside the image (820 and below: stacked) */
@@ -313,6 +314,20 @@
       .text-3xl
     ) {
     font-size: 16px;
+  }
+}
+
+/* Small print (sources, dates and venues, captions, badges) is at least 12px on phones and
+   tablets: the 10.5-11.5px sizes go up to 12px. Uppercase eyebrows keep their design size. */
+@media (width < 56.3125rem) {
+  :is(
+    .text-\[10\.5px\],
+    .text-\[11px\],
+    .text-\[11\.5px\],
+    .max-tablet\:text-\[11px\],
+    .max-tablet\:text-\[11\.5px\]
+  ):not(.uppercase) {
+    font-size: 12px;
   }
 }
 

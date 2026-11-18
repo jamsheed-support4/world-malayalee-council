@@ -48,7 +48,7 @@ function Brand({ logo }: { logo: ImageInfo }) {
             <br />
             {t("Shell.wordmarkBottom")}
           </span>
-          <span className="rounded-full bg-tag px-2.5 py-1 text-[clamp(9px,0.72vw,11.5px)] leading-none font-semibold whitespace-nowrap text-white group-data-compact/head:hidden max-tag:hidden">
+          <span className="rounded-full bg-tag px-2.5 py-1 text-[clamp(9px,0.72vw,11.5px)] max-nav:text-xs leading-none font-semibold whitespace-nowrap text-white group-data-compact/head:hidden max-tagline:hidden">
             {tagline}
           </span>
         </span>
@@ -79,8 +79,9 @@ export function Header({ args, logo }: { args: MenuArgs; logo: ImageInfo }) {
             "tap flex-none max-compact:px-3 max-compact:py-[9px] max-compact:text-[13.5px] max-sm:px-[11px] max-sm:py-2 max-sm:text-[12.5px] max-sm:whitespace-nowrap max-xs:px-[9px] max-xs:py-[7px] max-xs:text-xs",
             // "WMC-യിൽ ചേരുക" is twice as wide as "Join WMC": at 400px and below it goes on two
             // lines so the wordmark keeps its room.
+            // It also keeps the compact size up to 640px: at full size the header is 535px wide.
             locale === "ml" &&
-              "max-xs:max-w-[76px] max-xs:text-center max-xs:leading-[1.15] max-xs:whitespace-normal",
+              "max-tablet:px-3 max-tablet:py-[9px] max-tablet:text-[13.5px] max-xs:max-w-[76px] max-xs:text-center max-xs:leading-[1.15] max-xs:whitespace-normal",
           )}
         >
           {t(JOIN_LINK.label)}
