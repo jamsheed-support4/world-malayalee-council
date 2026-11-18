@@ -1,6 +1,6 @@
 import type { ImageInfo, Province, Region } from "@/lib/schemas/index.ts";
 import { getImage } from "./images.ts";
-import { rankIndex, rankOf, UNIT_ROLE_ORDER } from "./leadership-bodies.ts";
+import { rankIndex, UNIT_ROLE_ORDER, unitRankOf } from "./leadership-bodies.ts";
 import { getRoleLists, type RoleList } from "./leadership.ts";
 import { index, organisation } from "./load.ts";
 
@@ -58,17 +58,19 @@ export type PictureList = Omit<RoleList, "entries"> & { entries: PictureRole[] }
 
 /**
  * A committee as photo cards (region, Kerala Council and province pages): every photo
- * resolved, posts in UNIT_ROLE_ORDER (Chairperson ranks as Chairman, so it comes first);
+ * resolved, posts in UNIT_ROLE_ORDER, the CPST order (Chairperson ranks as Chairman);
  * posts of the same rank, and posts outside the order, keep the list's order.
  */
 export async function committeeCards(list: RoleList): Promise<PictureList> {
-  const rank = (position: string) => rankIndex(UNIT_ROLE_ORDER, rankOf(position));
+  const rank = (position: string) => rankIndex(UNIT_ROLE_ORDER, unitRankOf(position));
   const entries = list.entries
     .map((e, i) => ({ e, i, r: rank(e.position.en) }))
     .sort((a, b) => a.r - b.r || a.i - b.i)
     .map(({ e }) => e);
   return {
     ...list,
-    entries: await Promise.all(entries.map(async (e) => ({ ...e, image: await getImage(e.photo) }))),
+    entries: await Promise.all(
+      entries.map(async (e) => ({ ...e, image: await getImage(e.photo) })),
+    ),
   };
 }

@@ -15,15 +15,21 @@ export const GLOBAL_OFFICE_BEARER_ORDER = [
   "Associate Treasurer",
 ] as const;
 
-/** Display order of posts within a region, council or province. */
+/**
+ * Display order of posts within a region, Kerala Council or province (the CPST order, owner's
+ * request 18 November 2026): Chairman, President, Secretary, Treasurer, then Vice Chairmen,
+ * Vice Presidents, Associate / Joint Secretaries, Associate / Joint Treasurers. Rank posts with
+ * `unitRankOf`. Other posts (forum representatives, coordinators, members) come after, and posts
+ * of the same rank keep the data order.
+ */
 export const UNIT_ROLE_ORDER = [
   "Chairman",
-  "Vice Chairman",
   "President",
-  "Vice President",
   "Secretary",
-  "Associate Secretary",
   "Treasurer",
+  "Vice Chairman",
+  "Vice President",
+  "Associate Secretary",
   "Associate Treasurer",
 ] as const;
 
@@ -51,6 +57,23 @@ export function rankOf(position: string): Rank | null {
   if (/^associate treasurer$/.test(p)) return "Associate Treasurer";
   if (/^treasurer$/.test(p)) return "Treasurer";
   return null;
+}
+
+/**
+ * The rank of a post inside a region, council or province, for ordering by UNIT_ROLE_ORDER only
+ * (the body rules use `rankOf`). Also reads the spellings committees use: "Joint Secretary" and
+ * "Joint Treasurer" as Associate, "General Secretary" as Secretary, "Vice-President", "WMC -
+ * Vice Chairman", and a note in brackets ("Treasurer (from Jan 2024 …)", "Vice President (Org)").
+ */
+export function unitRankOf(position: string): Rank | null {
+  const rank = rankOf(
+    position
+      .replace(/\s*\(.*\)\s*$/, "")
+      .replace(/^WMC\s*[-–]\s*/i, "")
+      .replace(/\bvice-/i, "vice ")
+      .replace(/^joint[ -]/i, "associate "),
+  );
+  return rank === "General Secretary" ? "Secretary" : rank;
 }
 
 /** Index in an order list; unknown ranks sort after every known one. */

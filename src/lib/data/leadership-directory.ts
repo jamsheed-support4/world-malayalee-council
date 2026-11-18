@@ -16,6 +16,7 @@ import {
   rankIndex,
   rankOf,
   UNIT_ROLE_ORDER,
+  unitRankOf,
 } from "./leadership-bodies.ts";
 
 export type LeadershipLevel = "global" | "regional" | "provincial";
@@ -151,8 +152,14 @@ export function buildLeadershipDirectory(
   const rank = (e: Entry, order: readonly string[]) => rankIndex(order, rankOf(e.role.position.en));
   const officeBearerSort = (x: Entry, y: Entry) =>
     rank(x, GLOBAL_OFFICE_BEARER_ORDER) - rank(y, GLOBAL_OFFICE_BEARER_ORDER) || data(x) - data(y);
-  const unitSort = (x: Entry, y: Entry) =>
-    rank(x, UNIT_ROLE_ORDER) - rank(y, UNIT_ROLE_ORDER) || data(x) - data(y);
+  // Regions, Kerala Council and provinces: the CPST order (unitRankOf reads Joint, General
+  // Secretary and the other committee spellings). Posts in a forum wing (Women's Forum
+  // President, Youth Forum Secretary) are "other posts": after the committee, in data order.
+  const unitRank = (e: Entry) =>
+    e.body.type === "forum"
+      ? UNIT_ROLE_ORDER.length
+      : rankIndex(UNIT_ROLE_ORDER, unitRankOf(e.role.position.en));
+  const unitSort = (x: Entry, y: Entry) => unitRank(x) - unitRank(y) || data(x) - data(y);
 
   /** Global posts first (office bearers, then forum heads), then regions and provinces in page order. */
   const position = (e: Entry) =>
