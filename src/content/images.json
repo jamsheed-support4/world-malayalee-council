@@ -631,21 +631,6 @@
       "webp"
     ]
   },
-  "assets/opt/leaders/andrew-pappachen.webp": {
-    "base": "/images/people/andrew-pappachen",
-    "width": 640,
-    "height": 640,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/opt/leaders/gopala-pillai.webp": {
     "base": "/images/people/gopala-pillai",
     "width": 640,
@@ -3457,6 +3442,21 @@
   },
   "source-images/leadership/amaya-sony.jpg": {
     "base": "/images/people/amaya-sony",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/andrew-pappachen.jpg": {
+    "base": "/images/people/andrew-pappachen",
     "width": 640,
     "height": 857,
     "widths": [

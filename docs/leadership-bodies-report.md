@@ -18,14 +18,17 @@ Treasurer; Regional Presidents, Secretaries and Treasurers; Kerala Council Presi
 of other Coordination Councils. The Global Chairman and Vice Chairmen are not in the Cabinet by
 title alone.
 
-Not in either: Advisory Board, honorary posts (Goodwill Ambassador), Regional Vice Chairmen, Vice
-Presidents and Associates, regional Women's and Youth Forums, and provincial posts other than
-President.
+**Standalone positions** (WMC, 18 November 2026): the Advisory Board Chairman, the Global
+Goodwill Ambassador and the Auditor are not Global Office Bearers and are in neither the Executive
+Council nor the Cabinet. The page shows them in a section of their own.
+
+Not in either: standalone positions, Regional Vice Chairmen, Vice Presidents and Associates,
+regional Women's and Youth Forums, and provincial posts other than President.
 
 The site has no Special Projects / Programmes Chairpersons, other Coordination Councils or IWCC
 office bearers yet, so none are listed.
 
-## Executive Council (83 seats, of which 2 holders are not known yet)
+## Executive Council (82 seats, of which 2 holders are not known yet)
 
 | No. | Name | Post | Region / province | Level | Note |
 | --- | --- | --- | --- | --- | --- |
@@ -41,77 +44,76 @@ office bearers yet, so none are listed.
 | 10 | Smitha Sony | Associate Secretary | America | Global |  |
 | 11 | Johnson Thalachelloor | Treasurer | America | Global |  |
 | 12 | Prof. Sam Mannikarottu | Associate Treasurer | America – New York | Global |  |
-| 13 | Sasikumar Nair | Auditor | India – South Kerala | Global |  |
-| 14 | Sindhu Harikrishnan | Women's Forum President | Middle East – Umm Al Quwain | Global |  |
-| 15 | Salini Binoy | Women's Forum Secretary | Middle East – Umm Al Quwain | Global |  |
-| 16 | Krishnakiran Kishan | Youth Forum President | Middle East – Sharjah | Global |  |
-| 17 | Jithin Aravindakshan | Youth Forum Secretary | Middle East – Umm Al Quwain | Global |  |
-| 18 | Johny Kunnumpuram | Region Chairman | America Regional Council | Regional |  |
-| 19 | Pinto Kannampally | Region President | America Regional Council | Regional |  |
-| 20 | Anish James | Region Secretary | America Regional Council | Regional |  |
-| 21 | Nivin Wilfred | Region Treasurer | America Regional Council | Regional |  |
-| 22 | Ancy Thalachalloor | President | North Texas Province, America Regional Council | Provincial |  |
-| 23 | Prince Samuel | President | Dallas Province, America Regional Council | Provincial |  |
-| 24 | Reshma Puthen | President | Florida Province, America Regional Council | Provincial |  |
-| 25 | Dolamma Panicker | President | New York Province, America Regional Council | Provincial |  |
-| 26 | Saji B Pulimoottil | President | Houston Province, America Regional Council | Provincial |  |
-| 27 | Ninan Mathai | President | Philadelphia Province, America Regional Council | Provincial |  |
-| 28 | Jacob Ephrem | President | California Province, America Regional Council | Provincial |  |
-| 29 | John Samson | President | South Jersey Province, America Regional Council | Provincial |  |
-| 30 | Bobby Thomas | President | North Jersey Province, America Regional Council | Provincial |  |
-| 31 | Manu Danny | President | Sunnyvale Province, America Regional Council | Provincial |  |
-| 32 | Benoy Kurien Joseph | President | Alberta Province, America Regional Council | Provincial |  |
-| 33 | Davis Fernandez | President | Ontario Province, America Regional Council | Provincial |  |
-| 34 | Bindu Sunil | President | Brampton Province, America Regional Council | Provincial |  |
-| 35 | Jolly M Padayattil | Region Chairman | Europe Regional Council | Regional |  |
-| 36 | Mercy Thadathil | Region President | Europe Regional Council | Regional |  |
-| 37 | Jose Kumbiluvelil | Region Secretary | Europe Regional Council | Regional |  |
-| 38 | Sam David Mathew | Region Treasurer | Europe Regional Council | Regional |  |
-| 39 | Libin Karuvallil | President | German Province, Europe Regional Council | Provincial |  |
-| 40 | Prof. Dr. Benesh Joseph | President | Frankfurt Province, Europe Regional Council | Provincial |  |
-| 41 | Dhanesh Krishna | President | Baden Württemberg Province, Europe Regional Council | Provincial |  |
-| 42 | Babu Thottapilly | President | UK Province, Europe Regional Council | Provincial |  |
-| 43 | Sebastian Joseph | President | UK North West Province, Europe Regional Council | Provincial |  |
-| 44 | Pradeep Joseph | President | Belfast Province, Europe Regional Council | Provincial |  |
-| 45 | Shybu Joseph | President | Ireland Province, Europe Regional Council | Provincial |  |
-| 46 | Lijo Joseph | President | Cork Ireland Province, Europe Regional Council | Provincial |  |
-| 47 | Jeena John | President | Sussex Province, Europe Regional Council | Provincial |  |
-| 48 | Shine Chandrasenan | Region Chairman | Middle East Regional Council | Regional |  |
-| 49 | Daies Idiculla | Region President | Middle East Regional Council | Regional |  |
-| 50 | Johnson Baby | Region Secretary | Middle East Regional Council | Regional |  |
-| 51 | Harikrishnan | Region Treasurer | Middle East Regional Council | Regional |  |
-| 52 | A.M. Shareef | President | Abu Dhabi Province, Middle East Regional Council | Provincial |  |
-| 53 | Paulson Antony | President | Dubai Province, Middle East Regional Council | Provincial |  |
-| 54 | Jeeja Kishan | President | Sharjah Province, Middle East Regional Council | Provincial |  |
-| 55 | Thomas Oommen | President | Ajman Province, Middle East Regional Council | Provincial |  |
-| 56 | Thulaseedharan Pillai | President | Umm Al Quwain Province, Middle East Regional Council | Provincial |  |
-| 57 | Zareena | President | Fujairah Province, Middle East Regional Council | Provincial |  |
-| 58 | Anil Thalavady | President | Ras Al Khaimah Province, Middle East Regional Council | Provincial |  |
-| 59 | **Need data from WMC** | President | Al Ain Province, Middle East Regional Council | Provincial |  |
-| 60 | Babu Thangalathil | President | Bahrain Province, Middle East Regional Council | Provincial |  |
-| 61 | Jayakumar Balakrishna | President | Riyadh Province, Middle East Regional Council | Provincial |  |
-| 62 | Denson | President | Jeddah Province, Middle East Regional Council | Provincial |  |
-| 63 | Deepu John | President | Oman Province, Middle East Regional Council | Provincial |  |
-| 64 | JC Menon | President | Dammam Province, Middle East Regional Council | Provincial |  |
-| 65 | Adv. K.V. Sabu | Region Chairperson | India Regional Council | Regional |  |
-| 66 | Adv. M.G. Sreejith | Region President | India Regional Council | Regional |  |
-| 67 | Dr. R.K. Nair | Region Secretary | India Regional Council | Regional |  |
-| 68 | Ginnymon Thomas | Region Treasurer | India Regional Council | Regional |  |
-| 69 | Casius C. Issac | President | Delhi Province, India Regional Council | Provincial |  |
-| 70 | Moby K Babu | President | Bangalore Province, India Regional Council | Provincial |  |
-| 71 | Jinu Jacob | President | Mumbai Province, India Regional Council | Provincial |  |
-| 72 | K.A. Varghese | President | Mysuru Province, India Regional Council | Provincial |  |
-| 73 | Ganesh | President | Coimbatore Province, India Regional Council | Provincial |  |
-| 74 | Sajeev C Nair | President | Dadra and Nagar Haveli & Daman and Diu Province, India Regional Council | Provincial |  |
-| 75 | Nazrudhin | President | Pollachi Province, India Regional Council | Provincial |  |
-| 76 | **Need data from WMC** | President | Pune Province, India Regional Council | Provincial |  |
-| 77 | Prasad Kuzhikkala | Chairperson | Kerala Council | Regional |  |
-| 78 | Dr. Sankar Iyer | President | Kerala Council | Regional |  |
-| 79 | Adv. Asha Paul | Secretary | Kerala Council | Regional |  |
-| 80 | K.N. Sasikumar | President | South Kerala Province, Kerala Council | Provincial |  |
-| 81 | K.V. Shaji | President | Central Kerala Province, Kerala Council | Provincial |  |
-| 82 | Kesavan V | President | North Central Kerala Province, Kerala Council | Provincial |  |
-| 83 | Swapnalekha | President | North Kerala Province, Kerala Council | Provincial |  |
+| 13 | Sindhu Harikrishnan | Women's Forum President | Middle East – Umm Al Quwain | Global |  |
+| 14 | Salini Binoy | Women's Forum Secretary | Middle East – Umm Al Quwain | Global |  |
+| 15 | Krishnakiran Kishan | Youth Forum President | Middle East – Sharjah | Global |  |
+| 16 | Jithin Aravindakshan | Youth Forum Secretary | Middle East – Umm Al Quwain | Global |  |
+| 17 | Johny Kunnumpuram | Region Chairman | America Regional Council | Regional |  |
+| 18 | Pinto Kannampally | Region President | America Regional Council | Regional |  |
+| 19 | Anish James | Region Secretary | America Regional Council | Regional |  |
+| 20 | Nivin Wilfred | Region Treasurer | America Regional Council | Regional |  |
+| 21 | Ancy Thalachalloor | President | North Texas Province, America Regional Council | Provincial |  |
+| 22 | Prince Samuel | President | Dallas Province, America Regional Council | Provincial |  |
+| 23 | Reshma Puthen | President | Florida Province, America Regional Council | Provincial |  |
+| 24 | Dolamma Panicker | President | New York Province, America Regional Council | Provincial |  |
+| 25 | Saji B Pulimoottil | President | Houston Province, America Regional Council | Provincial |  |
+| 26 | Ninan Mathai | President | Philadelphia Province, America Regional Council | Provincial |  |
+| 27 | Jacob Ephrem | President | California Province, America Regional Council | Provincial |  |
+| 28 | John Samson | President | South Jersey Province, America Regional Council | Provincial |  |
+| 29 | Bobby Thomas | President | North Jersey Province, America Regional Council | Provincial |  |
+| 30 | Manu Danny | President | Sunnyvale Province, America Regional Council | Provincial |  |
+| 31 | Benoy Kurien Joseph | President | Alberta Province, America Regional Council | Provincial |  |
+| 32 | Davis Fernandez | President | Ontario Province, America Regional Council | Provincial |  |
+| 33 | Bindu Sunil | President | Brampton Province, America Regional Council | Provincial |  |
+| 34 | Jolly M Padayattil | Region Chairman | Europe Regional Council | Regional |  |
+| 35 | Mercy Thadathil | Region President | Europe Regional Council | Regional |  |
+| 36 | Jose Kumbiluvelil | Region Secretary | Europe Regional Council | Regional |  |
+| 37 | Sam David Mathew | Region Treasurer | Europe Regional Council | Regional |  |
+| 38 | Libin Karuvallil | President | German Province, Europe Regional Council | Provincial |  |
+| 39 | Prof. Dr. Benesh Joseph | President | Frankfurt Province, Europe Regional Council | Provincial |  |
+| 40 | Dhanesh Krishna | President | Baden Württemberg Province, Europe Regional Council | Provincial |  |
+| 41 | Babu Thottapilly | President | UK Province, Europe Regional Council | Provincial |  |
+| 42 | Sebastian Joseph | President | UK North West Province, Europe Regional Council | Provincial |  |
+| 43 | Pradeep Joseph | President | Belfast Province, Europe Regional Council | Provincial |  |
+| 44 | Shybu Joseph | President | Ireland Province, Europe Regional Council | Provincial |  |
+| 45 | Lijo Joseph | President | Cork Ireland Province, Europe Regional Council | Provincial |  |
+| 46 | Jeena John | President | Sussex Province, Europe Regional Council | Provincial |  |
+| 47 | Shine Chandrasenan | Region Chairman | Middle East Regional Council | Regional |  |
+| 48 | Daies Idiculla | Region President | Middle East Regional Council | Regional |  |
+| 49 | Johnson Baby | Region Secretary | Middle East Regional Council | Regional |  |
+| 50 | Harikrishnan | Region Treasurer | Middle East Regional Council | Regional |  |
+| 51 | A.M. Shareef | President | Abu Dhabi Province, Middle East Regional Council | Provincial |  |
+| 52 | Paulson Antony | President | Dubai Province, Middle East Regional Council | Provincial |  |
+| 53 | Jeeja Kishan | President | Sharjah Province, Middle East Regional Council | Provincial |  |
+| 54 | Thomas Oommen | President | Ajman Province, Middle East Regional Council | Provincial |  |
+| 55 | Thulaseedharan Pillai | President | Umm Al Quwain Province, Middle East Regional Council | Provincial |  |
+| 56 | Zareena | President | Fujairah Province, Middle East Regional Council | Provincial |  |
+| 57 | Anil Thalavady | President | Ras Al Khaimah Province, Middle East Regional Council | Provincial |  |
+| 58 | **Need data from WMC** | President | Al Ain Province, Middle East Regional Council | Provincial |  |
+| 59 | Babu Thangalathil | President | Bahrain Province, Middle East Regional Council | Provincial |  |
+| 60 | Jayakumar Balakrishna | President | Riyadh Province, Middle East Regional Council | Provincial |  |
+| 61 | Denson | President | Jeddah Province, Middle East Regional Council | Provincial |  |
+| 62 | Deepu John | President | Oman Province, Middle East Regional Council | Provincial |  |
+| 63 | JC Menon | President | Dammam Province, Middle East Regional Council | Provincial |  |
+| 64 | Adv. K.V. Sabu | Region Chairperson | India Regional Council | Regional |  |
+| 65 | Adv. M.G. Sreejith | Region President | India Regional Council | Regional |  |
+| 66 | Dr. R.K. Nair | Region Secretary | India Regional Council | Regional |  |
+| 67 | Ginnymon Thomas | Region Treasurer | India Regional Council | Regional |  |
+| 68 | Casius C. Issac | President | Delhi Province, India Regional Council | Provincial |  |
+| 69 | Moby K Babu | President | Bangalore Province, India Regional Council | Provincial |  |
+| 70 | Jinu Jacob | President | Mumbai Province, India Regional Council | Provincial |  |
+| 71 | K.A. Varghese | President | Mysuru Province, India Regional Council | Provincial |  |
+| 72 | Ganesh | President | Coimbatore Province, India Regional Council | Provincial |  |
+| 73 | Sajeev C Nair | President | Dadra and Nagar Haveli & Daman and Diu Province, India Regional Council | Provincial |  |
+| 74 | Nazrudhin | President | Pollachi Province, India Regional Council | Provincial |  |
+| 75 | **Need data from WMC** | President | Pune Province, India Regional Council | Provincial |  |
+| 76 | Prasad Kuzhikkala | Chairperson | Kerala Council | Regional |  |
+| 77 | Dr. Sankar Iyer | President | Kerala Council | Regional |  |
+| 78 | Adv. Asha Paul | Secretary | Kerala Council | Regional |  |
+| 79 | K.N. Sasikumar | President | South Kerala Province, Kerala Council | Provincial |  |
+| 80 | K.V. Shaji | President | Central Kerala Province, Kerala Council | Provincial |  |
+| 81 | Kesavan V | President | North Central Kerala Province, Kerala Council | Provincial |  |
+| 82 | Swapnalekha | President | North Kerala Province, Kerala Council | Provincial |  |
 
 ## Cabinet (20 seats)
 
@@ -137,3 +139,11 @@ office bearers yet, so none are listed.
 | 18 | Dr. R.K. Nair | Region Secretary | India Regional Council | Regional |  |
 | 19 | Ginnymon Thomas | Region Treasurer | India Regional Council | Regional |  |
 | 20 | Dr. Sankar Iyer | President | Kerala Council | Regional |  |
+
+## Standalone positions (3 seats)
+
+| No. | Name | Post | Region / province | Level | Note |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Gopala Pillai | Chairman, Advisory Board | America | Global |  |
+| 2 | Andrew Pappachen | Global Goodwill Ambassador | Other Appointed / Honorary Roles | Global |  |
+| 3 | Sasikumar Nair | Auditor | India – South Kerala | Global |  |

@@ -1,5 +1,5 @@
 // Which leadership bodies a 2026–28 post counts towards (Global Office Bearers, Executive
-// Council, Cabinet, Advisory Board, honorary). The By-Laws rules live here and only here;
+// Council, Cabinet, or a standalone position outside all three). The By-Laws rules live here and only here;
 // `Role.bodiesOverride` records exceptions WMC confirms. Pure functions: no data access.
 import type { Body, CouncilBody, Role } from "../schemas/index.ts";
 
@@ -59,6 +59,9 @@ export function rankIndex(order: readonly string[], rank: Rank | null): number {
   return i === -1 ? order.length : i;
 }
 
+/** The Global Auditor: a standalone position, not an Office Bearer (WMC, 18 November 2026). */
+const isAuditor = (position: string) => /^(?:global )?auditor$/i.test(position.trim());
+
 // Body ids for posts the By-Laws name but the data does not hold yet. When WMC supplies them,
 // add the bodies with these ids (or prefixes) and the rules apply.
 const SPECIAL_PROJECTS = /^special-projects?(?:-|$)/;
@@ -80,7 +83,9 @@ export type DerivedBodies = { bodies: CouncilBody[]; votingRights: boolean };
  * Regional Presidents, Secretaries and Treasurers; Kerala Council President; Secretaries of
  * other Coordination Councils. Never the Global Chairman or Vice Chairmen for their title alone.
  *
- * Advisory Board and honorary posts count only towards their own body. Regional Vice Chairmen,
+ * Standalone positions (WMC, 18 November 2026): the Advisory Board, honorary posts (Goodwill
+ * Ambassador) and the Global Auditor are outside the Office Bearers, Executive Council and
+ * Cabinet, and are shown in a section of their own. Regional Vice Chairmen,
  * Vice Presidents and Associates, regional forums, and provincial posts other than President
  * count towards no body.
  */
@@ -90,16 +95,15 @@ export function deriveBodies(role: Role, body: Body): DerivedBodies {
   let votingRights = true;
   const is = (...ranks: Rank[]) => rank !== null && ranks.includes(rank);
 
-  if (body.id === "global-council") {
-    // Every Global Council post of the term is an Office Bearer (the Auditor too: "Associate
-    // Treasurers and Other EC-Approved Office Bearers").
+  if (body.id === "global-council" && isAuditor(role.position.en)) {
+    set.add("standalone");
+  } else if (body.id === "global-council") {
+    // Every other Global Council post of the term is an Office Bearer.
     set.add("office-bearers").add("executive-council");
     if (is("President", "Vice President", "General Secretary", "Associate Secretary", "Treasurer"))
       set.add("cabinet");
-  } else if (body.id === "advisory-board") {
-    set.add("advisory-board");
-  } else if (body.id === "global-honorary") {
-    set.add("honorary");
+  } else if (body.id === "advisory-board" || body.id === "global-honorary") {
+    set.add("standalone");
   } else if (body.type === "forum" && body.regionSlug === null) {
     // The Global Women's and Youth Forums; regional forum wings have a region.
     if (is("President", "Secretary")) set.add("executive-council");

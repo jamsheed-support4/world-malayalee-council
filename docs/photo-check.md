@@ -19,7 +19,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 - Same slot, different photo file: 5
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 54
+- Photos matched by another spelling or the loose lookup: 55
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -81,6 +81,7 @@ Check these first: the photo was found under a different name than the person's 
 | John Mathai | `source-images/leadership/john-mathai.jpg` | supplied by WMC (November 2026) |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | supplied by WMC (November 2026) |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
+| Andrew Pappachen | `source-images/leadership/andrew-pappachen.jpg` | supplied by WMC (November 2026) |
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | supplied by WMC (November 2026) |
@@ -177,7 +178,7 @@ but with one photo per person they now follow the person everywhere.
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
 | Babu Thangalathil | `assets/x/opt/members/babu-thangalathil-v3.jpg` | Global Network photos, name "Babu Thangalathil" |
 | James John | `assets/opt/leaders/james-john.webp` | home page photos, name "James John" |
-| Andrew Pappachen | `assets/opt/leaders/andrew-pappachen.webp` | home page photos, name "Andrew Pappachen" |
+| Andrew Pappachen | `source-images/leadership/andrew-pappachen.jpg` | supplied by WMC (November 2026) |
 | Ninan Mathai | `assets/opt/members/ninan-mathai.jpg` | Global Network photos, name "Ninan Mathai" |
 | Jolly M Padayattil | `assets/opt/members/jolly-padayattil.jpg` | Global Network photos, name "Jolly M Padayattil" |
 | Adv. M.G. Sreejith | `assets/opt/members/mg-sreejith.jpg` | Global Network photos, name "Adv. M.G. Sreejith" |

@@ -58,8 +58,8 @@ export type LeadershipDirectory = {
   officeBearers: DirectoryCard[];
   executiveCouncil: DirectoryCard[];
   cabinet: DirectoryCard[];
-  advisoryBoard: DirectoryCard[];
-  honorary: DirectoryCard[];
+  /** Posts outside the three bodies: Advisory Board Chairman, Goodwill Ambassador, Auditor. */
+  standalone: DirectoryCard[];
   regions: DirectoryRegion[];
 };
 
@@ -170,11 +170,15 @@ export function buildLeadershipDirectory(
     if (lx === 1) return data(x) - data(y);
     return rx - ry || px - py || unitSort(x, y);
   };
+  // Standalone positions in WMC's order: Advisory Board, honorary posts, then the Auditor.
+  const STANDALONE_ORDER = ["advisory-board", "global-honorary", "global-council"];
+  const standaloneSort = (x: Entry, y: Entry) =>
+    STANDALONE_ORDER.indexOf(x.body.id) - STANDALONE_ORDER.indexOf(y.body.id) || data(x) - data(y);
   const section = (name: CouncilBody) =>
     toCards(
       entries
         .filter((e) => e.a.bodies.includes(name))
-        .sort(sectionSort)
+        .sort(name === "standalone" ? standaloneSort : sectionSort)
         .map((e) => e.a),
     );
 
@@ -205,8 +209,7 @@ export function buildLeadershipDirectory(
     officeBearers: section("office-bearers"),
     executiveCouncil: section("executive-council"),
     cabinet: section("cabinet"),
-    advisoryBoard: section("advisory-board"),
-    honorary: section("honorary"),
+    standalone: section("standalone"),
   };
   const people: Record<string, Person> = {};
   const all = [

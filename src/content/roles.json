@@ -4402,7 +4402,7 @@
     "bodyId": "province-jeddah",
     "termId": "2024-26",
     "personId": "abdulla-manjeri",
-    "position": { "en": "Global Goodwill Ambassador" },
+    "position": { "en": "Global Goodwill Ambassador", "ml": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ" },
     "place": null,
     "period": null
   },
@@ -5391,8 +5391,8 @@
     "id": "global-honorary-2026-28-1",
     "bodyId": "global-honorary",
     "termId": "2026-28",
-    "personId": "joseph-mathew",
-    "position": { "en": "Goodwill Ambassador", "ml": "ഗുഡ്‌വിൽ അംബാസഡർ" },
+    "personId": "andrew-pappachen",
+    "position": { "en": "Global Goodwill Ambassador", "ml": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ" },
     "place": null,
     "period": null
   },

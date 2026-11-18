@@ -27,15 +27,23 @@
 //   people as the 2024–26 Frankfurt office bearers of the same names (one record each). The
 //   About page's Germany pioneer "George Choorapoykayil" is linked to George Joseph
 //   Choorapoykayil (FOUNDER_ALIASES in scripts/extract/pages.ts).
+// - Global Leadership corrections (WMC, 18 November 2026): the Global Goodwill Ambassador is
+//   Andrew Pappachen, the same person as the past Global Chairperson and President (one record;
+//   his new photo replaces the earlier one). Joseph Mathew is not the Goodwill Ambassador; he
+//   keeps his record and his 2024–26 German Vice Chairman post, and his supplied photo
+//   (SUPPLIED_PHOTO_ONLY). The Advisory Board Chairman (Gopala Pillai), the Goodwill Ambassador
+//   and the Auditor (Sasikumar Nair) are standalone positions, outside the Office Bearers,
+//   Executive Council and Cabinet (rule in src/lib/data/leadership-bodies.ts).
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
 /**
  * People whose new photo WMC sent without a change of post (17 November 2026): John Mathai
- * (Global Chairman) and Dr. P. B. Boss (Global Vice President). The file in SUPPLIED_PHOTO_DIR
+ * (Global Chairman) and Dr. P. B. Boss (Global Vice President); Joseph Mathew, whose photo came
+ * with the Goodwill Ambassador post WMC withdrew on 18 November 2026. The file in SUPPLIED_PHOTO_DIR
  * is named by person id and replaces the reference photo everywhere the person appears.
  */
-export const SUPPLIED_PHOTO_ONLY = ["john-mathai", "p-b-boss"] as const;
+export const SUPPLIED_PHOTO_ONLY = ["john-mathai", "p-b-boss", "joseph-mathew"] as const;
 
 export type SuppliedAppointment = {
   /** Name as the site shows it (final spelling). */
@@ -98,7 +106,7 @@ export const SUPPLIED_FORUM_WINGS = [
   },
 ] as const;
 
-/** The body that holds honorary posts appointed by the Global Council (Goodwill Ambassador). */
+/** The body that holds honorary posts appointed by the Global Council (Global Goodwill Ambassador). */
 export const HONORARY_BODY = {
   id: "global-honorary",
   name: "Other Appointed / Honorary Roles",
@@ -213,10 +221,10 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     bodyId: "forum-youth-europe",
     groupId: "region-europe-2026-28-forums",
   },
-  // Honorary
+  // Honorary (18 November 2026)
   {
-    name: "Joseph Mathew",
-    position: "Goodwill Ambassador",
+    name: "Andrew Pappachen",
+    position: "Global Goodwill Ambassador",
     bodyId: "global-honorary",
     groupId: "global-honorary-2026-28",
   },

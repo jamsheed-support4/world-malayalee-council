@@ -263,8 +263,7 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
         {globalSection("office-bearers", tg("officeBearers"), directory.officeBearers, true)}
         {globalSection("executive-council", tg("executiveCouncil"), directory.executiveCouncil)}
         {globalSection("cabinet", tg("cabinet"), directory.cabinet)}
-        {globalSection("advisory-board", tg("advisoryBoard"), directory.advisoryBoard)}
-        {globalSection("honorary-roles", tg("honoraryRoles"), directory.honorary)}
+        {globalSection("standalone-positions", tg("standalonePositions"), directory.standalone)}
 
         <section
           aria-labelledby="regional-provincial"

@@ -27,15 +27,15 @@ regenerated.
 
 ## Summary
 
-2909 texts: 875 drafts, 2031 from the reference, 3 English only. Reviewed: 0.
+2908 texts: 875 drafts, 2030 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
 | [Site-wide (header, footer, shared labels)](#site-wide-header-footer-shared-labels) | 17 | 386 | 3 | 0 |
-| [Home](#home) | 24 | 505 | 0 | 0 |
+| [Home](#home) | 24 | 506 | 0 | 0 |
 | [About](#about) | 23 | 149 | 0 | 0 |
-| [Governance and By-Laws](#governance-and-by-laws) | 86 | 196 | 0 | 0 |
-| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 116 | 163 | 0 | 0 |
+| [Governance and By-Laws](#governance-and-by-laws) | 85 | 196 | 0 | 0 |
+| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 117 | 161 | 0 | 0 |
 | [Global Network](#global-network) | 80 | 128 | 0 | 0 |
 | [Forums](#forums) | 35 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6522 such texts.
+6530 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -897,6 +897,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-2706b781 | Reference | message Home.byLawsArtX | By-Laws Art. X | ബൈലോ ആർട്ടി. X |  |  |
 | M-5a26abc0 | Reference | message Home.indiaSouthKerala | India (South Kerala) | ഇന്ത്യ (ദക്ഷിണ കേരളം) |  |  |
 | M-95138efb | Reference | message Home.middleEastDubai | Middle East (Dubai) | മിഡിൽ ഈസ്റ്റ് (ദുബായ്) |  |  |
+| M-890232a6 | Reference | message Home.goodwillAmbassador | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | M-e24855e7 | Reference | message Home.southernAlberta | Southern Alberta | സതേൺ ആൽബർട്ട |  |  |
 | M-b559f4ce | Reference | message Home.northwestUk | Northwest UK | നോർത്ത് വെസ്റ്റ് യു.കെ |  |  |
 | M-d05247b9 | Reference | message Home.n9ProvincesKeralaCouncil4 | 9 provinces · Kerala Council: 4 provinces, {unitsInKerala} units | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |  |  |
@@ -1283,8 +1284,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-4663aeec | Draft | message GovernancePage.officeBearers | Global Office Bearers | ഗ്ലോബൽ ഭാരവാഹികൾ |  |  |
 | M-aa2bc128 | Draft | message GovernancePage.executiveCouncil | Global Executive Council | ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിൽ |  |  |
 | M-a012084a | Draft | message GovernancePage.cabinet | Global Cabinet | ഗ്ലോബൽ കാബിനറ്റ് |  |  |
-| M-e04ba02e | Draft | message GovernancePage.advisoryBoard | Global Advisory Board | ഗ്ലോബൽ ഉപദേശക സമിതി |  |  |
-| M-a0644f27 | Draft | message GovernancePage.honoraryRoles | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
+| M-43a1c807 | Draft | message GovernancePage.standalonePositions | Standalone Positions | സ്വതന്ത്ര പദവികൾ |  |  |
 | M-5267f131 | Draft | message GovernancePage.regionalProvincial | Regional and provincial leadership | മേഖലാ, പ്രവിശ്യാ നേതൃത്വം |  |  |
 | M-76dddb49 | Draft | message GovernancePage.regionalLeadership | Regional leadership | മേഖലാ നേതൃത്വം |  |  |
 | M-20b250e3 | Draft | message GovernancePage.withoutVotingRights | Without Voting Rights | വോട്ടവകാശമില്ലാതെ |  |  |
@@ -1631,7 +1631,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-dec0a9ca | Draft | role-groups.json | WMC - Vice Chairman | WMC - വൈസ് ചെയർമാൻ |  |  |
 | C-7dbc0eb5 | Draft | role-groups.json (4 places) | EC Member | EC അംഗം |  |  |
 | C-b464b956 | Draft | role-groups.json | Patron | രക്ഷാധികാരി |  |  |
-| C-75f0fd2f | Draft | role-groups.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
+| C-75f0fd2f | Draft | role-groups.json (2 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-e4a1ca23 | Draft | role-groups.json | Global Secretary | ഗ്ലോബൽ സെക്രട്ടറി |  |  |
 | C-c678a7d2 | Draft | role-groups.json (2 places) | Europe Region Women’s Forum | യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം |  |  |
 | C-838d0b0e | Draft | role-groups.json | India Region Women’s Forum | ഇന്ത്യ മേഖലാ വനിതാ ഫോറം |  |  |
@@ -1646,6 +1646,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-69c3b2b0 | Draft | role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
 | C-0dc1f40b | Draft | roles.json (10 places) | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |  |  |
 | C-07902939 | Draft | roles.json | Founder Member | സ്ഥാപക അംഗം |  |  |
+| C-675efa85 | Draft | roles.json (2 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-6b98d78b | Reference | bodies.json | Global Council | ഗ്ലോബൽ കൗൺസിൽ |  |  |
 | C-aacf3aa5 | Reference | bodies.json | Advisory Board | ഉപദേശക സമിതി |  |  |
 | C-1f87b647 | Reference | bodies.json | Nomination and Election Commission | നാമനിർദ്ദേശ-തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ |  |  |
@@ -1742,7 +1743,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-4d84207b | Reference | role-groups.json | Kerala Council | കേരള കൗൺസിൽ |  |  |
 | C-f127d5e4 | Reference | role-groups.json | Middle East Region | മിഡിൽ ഈസ്റ്റ് മേഖല |  |  |
 | C-b367ad24 | Reference | role-groups.json (47 places) | Provincial committee | പ്രൊവിൻഷ്യൽ കമ്മിറ്റി |  |  |
-| C-365dcc36 | Reference | role-groups.json | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-1510b937 | Reference | roles.json (47 places) | Chairman | ചെയർമാൻ |  |  |
 | C-e5d6e624 | Reference | roles.json (4 places) | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
 | C-60ca4078 | Reference | roles.json (96 places) | President | പ്രസിഡന്റ് |  |  |
@@ -1808,7 +1808,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-93e11da5 | Reference | roles.json (82 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8bc1461f | Reference | roles.json (24 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-e8b793a9 | Reference | roles.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
-| C-0b38c599 | Reference | roles.json | Goodwill Ambassador | ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 
 ## Global Network
 

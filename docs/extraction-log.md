@@ -62,10 +62,10 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
 | Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
 | Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
-| Messages (per language) | 1295 |  |  |
+| Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1559 text fields have Malayalam from the reference dictionary.
+Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (22)
 
@@ -317,7 +317,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | region-europe-2026-28-forums · Women’s Forum Secretary |  | amaya-sony |
 | region-europe-2026-28-forums · Youth Forum President |  | paul-varghese |
 | region-europe-2026-28-forums · Youth Forum Secretary |  | alrin-regi |
-| global-honorary-2026-28 · Goodwill Ambassador |  | joseph-mathew |
+| global-honorary-2026-28 · Global Goodwill Ambassador |  | andrew-pappachen |
 | province-cork-ireland-2026-28 · Secretary |  | jacob-varghese |
 
 ## supplied: empty seat filled (25)
@@ -369,7 +369,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | province uk-north-west | presidents | completed |
 | province frankfurt | presidents | completed |
 
-## supplied: photo (50)
+## supplied: photo (51)
 
 | Where | Before | After |
 |---|---|---|
@@ -415,7 +415,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | person amaya-sony | none | source-images/leadership/amaya-sony.jpg |
 | person paul-varghese | none | source-images/leadership/paul-varghese.jpg |
 | person alrin-regi | none | source-images/leadership/alrin-regi.jpg |
-| person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
+| person andrew-pappachen | assets/opt/leaders/andrew-pappachen.webp | source-images/leadership/andrew-pappachen.jpg |
 | person lissy-biju | none | source-images/leadership/lissy-biju.jpg |
 | person jacob-varghese | none | source-images/leadership/jacob-varghese.jpg |
 | person george-joseph-choorapoykayil | none | source-images/leadership/george-joseph-choorapoykayil.jpg |
@@ -423,6 +423,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | person thomas-johny-devasia | none | source-images/leadership/thomas-johny-devasia.jpg |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
+| person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
 
 ## unknown value in text → {needData} (36)
 
@@ -614,7 +615,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (288)
+## Malayalam draft (awaiting native review) (289)
 
 | Where | Before | After |
 |---|---|---|
@@ -753,6 +754,7 @@ Malayalam: 1559 text fields have Malayalam from the reference dictionary.
 | role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
 | roles.json | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |
 | roles.json | Founder Member | സ്ഥാപക അംഗം |
+| roles.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
 | bodies.json | Africa Regional Council | ആഫ്രിക്ക മേഖലാ കൗൺസിൽ |
 | bodies.json | India Regional Council | ഇന്ത്യ മേഖലാ കൗൺസിൽ |
 | bodies.json | Far East & Australia Regional Council | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ കൗൺസിൽ |
@@ -1105,11 +1107,11 @@ with the content in src/content are left out, so each translation lives in one p
 | home L | 287 | 217 |
 | get involved | 61 | 61 |
 | wmc-ml-nav.js | 52 | 40 |
-| home DICT_ML | 436 | 213 |
+| home DICT_ML | 436 | 214 |
 | wmc-ml-dict.js | 1048 | 642 |
 | wmc-ml.js rules | 23 | 23 |
 
-Written: 1295 messages per language. Same English as an earlier message: 200. Left out because the Malayalam is stored with the content: 348. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+Written: 1296 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 347. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
 
 <details><summary>English texts left out because they are stored with the content</summary>
 
@@ -1193,7 +1195,6 @@ Written: 1295 messages per language. Same English as an earlier message: 200. Le
 - Education Forum
 - NRK Forum
 - Chairman, Advisory Board
-- Goodwill Ambassador
 - North and South America and the Caribbean
 - The continent of Europe
 - All Gulf countries, Israel, Lebanon, Syria, Iraq and Iran

@@ -184,6 +184,7 @@ export const ML_CONTENT_DRAFTS: Readonly<Record<string, Readonly<Record<string, 
   "roles.json": {
     "Global Chairperson": "ഗ്ലോബൽ ചെയർപേഴ്സൺ",
     "Founder Member": "സ്ഥാപക അംഗം",
+    "Global Goodwill Ambassador": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ",
   },
   "bodies.json": {
     // WMC leadership update, November 2026.
@@ -531,8 +532,7 @@ export const DRAFT_MESSAGE_KEYS: readonly string[] = [
   "GovernancePage.officeBearers",
   "GovernancePage.executiveCouncil",
   "GovernancePage.cabinet",
-  "GovernancePage.advisoryBoard",
-  "GovernancePage.honoraryRoles",
+  "GovernancePage.standalonePositions",
   "GovernancePage.regionalProvincial",
   "GovernancePage.regionalLeadership",
   "GovernancePage.withoutVotingRights",

@@ -79,9 +79,12 @@ Treasurer; Regional Presidents, Secretaries and Treasurers; Kerala Council Presi
 of other Coordination Councils. The Global Chairman and Vice Chairmen are not in the Cabinet by
 title alone.
 
-Not in either: Advisory Board, honorary posts (Goodwill Ambassador), Regional Vice Chairmen, Vice
-Presidents and Associates, regional Women's and Youth Forums, and provincial posts other than
-President.
+**Standalone positions** (WMC, 18 November 2026): the Advisory Board Chairman, the Global
+Goodwill Ambassador and the Auditor are not Global Office Bearers and are in neither the Executive
+Council nor the Cabinet. The page shows them in a section of their own.
+
+Not in either: standalone positions, Regional Vice Chairmen, Vice Presidents and Associates,
+regional Women's and Youth Forums, and provincial posts other than President.
 
 The site has no Special Projects / Programmes Chairpersons, other Coordination Councils or IWCC
 office bearers yet, so none are listed.
@@ -93,6 +96,10 @@ ${table(dir.executiveCouncil)}
 ## Cabinet (${count(dir.cabinet)})
 
 ${table(dir.cabinet)}
+
+## Standalone positions (${count(dir.standalone)})
+
+${table(dir.standalone)}
 `;
 
 writeFileSync(join(ROOT, "docs", "leadership-bodies-report.md"), doc);

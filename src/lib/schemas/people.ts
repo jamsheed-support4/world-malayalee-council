@@ -45,15 +45,9 @@ export type Body = z.infer<typeof Body>;
 /**
  * Leadership bodies a 2026–28 post can count towards. Office Bearers, Executive Council and
  * Cabinet follow from the post and the By-Laws (`deriveBodies` in src/lib/data/leadership-bodies.ts);
- * Advisory Board and honorary posts from the body that holds them.
+ * standalone posts (Advisory Board, honorary posts, the Auditor) are outside all three.
  */
-export const CouncilBody = z.enum([
-  "office-bearers",
-  "executive-council",
-  "cabinet",
-  "advisory-board",
-  "honorary",
-]);
+export const CouncilBody = z.enum(["office-bearers", "executive-council", "cabinet", "standalone"]);
 export type CouncilBody = z.infer<typeof CouncilBody>;
 
 /** A Role is a person + position + body + term: one seat. */
