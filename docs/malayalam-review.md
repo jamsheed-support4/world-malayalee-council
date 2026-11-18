@@ -1284,7 +1284,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-4663aeec | Draft | message GovernancePage.officeBearers | Global Office Bearers | ഗ്ലോബൽ ഭാരവാഹികൾ |  |  |
 | M-aa2bc128 | Draft | message GovernancePage.executiveCouncil | Global Executive Council | ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിൽ |  |  |
 | M-a012084a | Draft | message GovernancePage.cabinet | Global Cabinet | ഗ്ലോബൽ കാബിനറ്റ് |  |  |
-| M-43a1c807 | Draft | message GovernancePage.standalonePositions | Standalone Positions | സ്വതന്ത്ര പദവികൾ |  |  |
+| M-43a1c807 | Draft | message GovernancePage.standalonePositions | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
 | M-5267f131 | Draft | message GovernancePage.regionalProvincial | Regional and provincial leadership | മേഖലാ, പ്രവിശ്യാ നേതൃത്വം |  |  |
 | M-76dddb49 | Draft | message GovernancePage.regionalLeadership | Regional leadership | മേഖലാ നേതൃത്വം |  |  |
 | M-20b250e3 | Draft | message GovernancePage.withoutVotingRights | Without Voting Rights | വോട്ടവകാശമില്ലാതെ |  |  |

@@ -18,11 +18,12 @@ Treasurer; Regional Presidents, Secretaries and Treasurers; Kerala Council Presi
 of other Coordination Councils. The Global Chairman and Vice Chairmen are not in the Cabinet by
 title alone.
 
-**Standalone positions** (WMC, 18 November 2026): the Advisory Board Chairman, the Global
-Goodwill Ambassador and the Auditor are not Global Office Bearers and are in neither the Executive
-Council nor the Cabinet. The page shows them in a section of their own.
+**Other Appointed / Honorary Roles** (WMC, 18 November 2026): the Advisory Board Chairman, the
+Global Goodwill Ambassador and the Auditor are not Global Office Bearers and are in neither the
+Executive Council nor the Cabinet. The page shows them in a section of their own, "Other
+Appointed / Honorary Roles" (the wording of the chairman's By-Laws note).
 
-Not in either: standalone positions, Regional Vice Chairmen, Vice Presidents and Associates,
+Not in either: Other Appointed / Honorary Roles, Regional Vice Chairmen, Vice Presidents and Associates,
 regional Women's and Youth Forums, and provincial posts other than President.
 
 The site has no Special Projects / Programmes Chairpersons, other Coordination Councils or IWCC
@@ -140,7 +141,7 @@ office bearers yet, so none are listed.
 | 19 | Ginnymon Thomas | Region Treasurer | India Regional Council | Regional |  |
 | 20 | Dr. Sankar Iyer | President | Kerala Council | Regional |  |
 
-## Standalone positions (3 seats)
+## Other Appointed / Honorary Roles (3 seats)
 
 | No. | Name | Post | Region / province | Level | Note |
 | --- | --- | --- | --- | --- | --- |
