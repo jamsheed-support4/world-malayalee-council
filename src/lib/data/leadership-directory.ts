@@ -15,6 +15,7 @@ import {
   GLOBAL_OFFICE_BEARER_ORDER,
   rankIndex,
   rankOf,
+  UNIT_LEAD_RANKS,
   UNIT_ROLE_ORDER,
   unitRankOf,
 } from "./leadership-bodies.ts";
@@ -43,12 +44,20 @@ export type Appointment = {
 /** One card: a person (or an unknown holder) and their posts that belong in the section. */
 export type DirectoryCard = { key: string; personId: string | null; appointments: Appointment[] };
 
-export type DirectoryProvince = { id: string; name: LocalizedText; cards: DirectoryCard[] };
+/** `lead`: how many cards at the start hold a Chairman, President, Secretary or Treasurer post. */
+export type DirectoryProvince = {
+  id: string;
+  name: LocalizedText;
+  cards: DirectoryCard[];
+  lead: number;
+};
 export type DirectoryRegion = {
   id: string;
   name: LocalizedText;
   /** The region's (or Kerala Council's) committee, other office bearers and forum wings. */
   regional: DirectoryCard[];
+  /** How many `regional` cards at the start are the committee's CPST posts. */
+  regionalLead: number;
   provinces: DirectoryProvince[];
 };
 
@@ -160,6 +169,12 @@ export function buildLeadershipDirectory(
       ? UNIT_ROLE_ORDER.length
       : rankIndex(UNIT_ROLE_ORDER, unitRankOf(e.role.position.en));
   const unitSort = (x: Entry, y: Entry) => unitRank(x) - unitRank(y) || data(x) - data(y);
+  /** Cards from sorted committee entries, and how many CPST cards come first. */
+  const unitCards = (list: Entry[]) => {
+    const cards = toCards(list.map((e) => e.a));
+    const lead = new Set(list.filter((e) => unitRank(e) < UNIT_LEAD_RANKS).map((e) => e.a.roleId));
+    return { cards, lead: cards.filter((c) => lead.has(c.appointments[0]!.roleId)).length };
+  };
 
   /** Global posts first (office bearers, then forum heads), then regions and provinces in page order. */
   const position = (e: Entry) =>
@@ -197,19 +212,16 @@ export function buildLeadershipDirectory(
           e.region?.id === id &&
           (e.body.id === id || e.body.type === "forum"),
       )
-      .sort(unitSort)
-      .map((e) => e.a);
+      .sort(unitSort);
     const provinces = provinceOrder.flatMap((pid) => {
       const p = body(pid);
       if (regionOf(p)?.id !== id) return [];
-      const list = entries
-        .filter((e) => e.body.id === pid)
-        .sort(unitSort)
-        .map((e) => e.a);
-      return list.length ? [{ id: pid, name: p.name, cards: toCards(list) }] : [];
+      const list = entries.filter((e) => e.body.id === pid).sort(unitSort);
+      return list.length ? [{ id: pid, name: p.name, ...unitCards(list) }] : [];
     });
     if (!regional.length && !provinces.length) return [];
-    return [{ id, name: body(id).name, regional: toCards(regional), provinces }];
+    const { cards, lead } = unitCards(regional);
+    return [{ id, name: body(id).name, regional: cards, regionalLead: lead, provinces }];
   });
 
   const sections = {

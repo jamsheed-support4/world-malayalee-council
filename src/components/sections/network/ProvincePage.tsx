@@ -60,9 +60,7 @@ export function ProvincePage({
     const source = t(
       province.committeeSource === "completed" ? "completedCommitteeSource" : "presidentsSource",
     );
-    history = [list ? t("previousTermLine", { list }) : null, source]
-      .filter(Boolean)
-      .join(" ");
+    history = [list ? t("previousTermLine", { list }) : null, source].filter(Boolean).join(" ");
   }
 
   const source =
@@ -101,7 +99,9 @@ export function ProvincePage({
         <InfoCard label={t("status")} note={tc("sourceLabel", { source })}>
           <Badge status={province.status} className="text-[11.5px]" />
         </InfoCard>
-        <InfoCard label={tg("areaCovered")}>{area ? <span lang="en">{area}</span> : <NeedData />}</InfoCard>
+        <InfoCard label={tg("areaCovered")}>
+          {area ? <span lang="en">{area}</span> : <NeedData />}
+        </InfoCard>
       </div>
 
       {intro ? (
@@ -130,6 +130,7 @@ export function ProvincePage({
           {committee ? (
             <CommitteeCards
               entries={committee.entries}
+              lead={committee.lead}
               meta={
                 <>
                   <LocalText text={province.short} /> · {term}

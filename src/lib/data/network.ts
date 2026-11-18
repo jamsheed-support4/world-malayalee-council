@@ -1,6 +1,6 @@
 import type { ImageInfo, Province, Region } from "@/lib/schemas/index.ts";
 import { getImage } from "./images.ts";
-import { rankIndex, UNIT_ROLE_ORDER, unitRankOf } from "./leadership-bodies.ts";
+import { rankIndex, UNIT_LEAD_RANKS, UNIT_ROLE_ORDER, unitRankOf } from "./leadership-bodies.ts";
 import { getRoleLists, type RoleList } from "./leadership.ts";
 import { index, organisation } from "./load.ts";
 
@@ -54,7 +54,8 @@ export async function getKeralaCouncil(term: string): Promise<RoleList[]> {
 
 /** A leadership line with its photo resolved, for the photo cards. */
 export type PictureRole = RoleList["entries"][number] & { image: ImageInfo | null };
-export type PictureList = Omit<RoleList, "entries"> & { entries: PictureRole[] };
+/** `lead`: how many entries at the start are Chairman, President, Secretary or Treasurer posts. */
+export type PictureList = Omit<RoleList, "entries"> & { entries: PictureRole[]; lead: number };
 
 /**
  * A committee as photo cards (region, Kerala Council and province pages): every photo
@@ -63,12 +64,13 @@ export type PictureList = Omit<RoleList, "entries"> & { entries: PictureRole[] }
  */
 export async function committeeCards(list: RoleList): Promise<PictureList> {
   const rank = (position: string) => rankIndex(UNIT_ROLE_ORDER, unitRankOf(position));
-  const entries = list.entries
+  const ranked = list.entries
     .map((e, i) => ({ e, i, r: rank(e.position.en) }))
-    .sort((a, b) => a.r - b.r || a.i - b.i)
-    .map(({ e }) => e);
+    .sort((a, b) => a.r - b.r || a.i - b.i);
+  const entries = ranked.map(({ e }) => e);
   return {
     ...list,
+    lead: ranked.filter(({ r }) => r < UNIT_LEAD_RANKS).length,
     entries: await Promise.all(
       entries.map(async (e) => ({ ...e, image: await getImage(e.photo) })),
     ),

@@ -65,22 +65,47 @@ function PhotoBox({ person }: { person: PictureRole }) {
  * follow the list's width (up to 6) and are balanced over the rows (7 cards: 4 + 3, not
  * 6 + 1); a shorter last row is centred.
  */
-export function CommitteeCards({ entries, meta }: { entries: PictureRole[]; meta?: ReactNode }) {
-  const columns = committeeColumns(entries.length);
+/**
+ * A committee's photo cards in two groups: first the `lead` cards (Chairman, President,
+ * Secretary, Treasurer) on a row of their own, centred and evenly spaced even when more would
+ * fit; then, after a clear gap, every other post. With no lead cards, or only lead cards, one
+ * group. Same card size in both (two per row on phones, so the four lead cards take two rows).
+ */
+export function CommitteeCards({
+  entries,
+  lead = 0,
+  meta,
+}: {
+  entries: PictureRole[];
+  lead?: number;
+  meta?: ReactNode;
+}) {
+  const groups = [entries.slice(0, lead), entries.slice(lead)].filter((g) => g.length);
   return (
     <div className="@container">
-      <ul className="m-0 flex list-none flex-wrap justify-center gap-[18px] p-0 tablet:gap-x-0">
-        {entries.map((e) => (
-          <li
-            key={e.roleId}
-            className={cx("min-w-0 text-center max-tablet:w-[calc((100%-18px)/2)]", columns)}
+      {groups.map((group, i) => {
+        const columns = committeeColumns(group.length);
+        return (
+          <ul
+            key={i}
+            className={cx(
+              "m-0 flex list-none flex-wrap justify-center gap-[18px] p-0 tablet:gap-x-0",
+              i > 0 && "mt-10",
+            )}
           >
-            <div className="tablet:mx-auto tablet:w-40">
-              <CommitteeCard entry={e} meta={meta} />
-            </div>
-          </li>
-        ))}
-      </ul>
+            {group.map((e) => (
+              <li
+                key={e.roleId}
+                className={cx("min-w-0 text-center max-tablet:w-[calc((100%-18px)/2)]", columns)}
+              >
+                <div className="tablet:mx-auto tablet:w-40">
+                  <CommitteeCard entry={e} meta={meta} />
+                </div>
+              </li>
+            ))}
+          </ul>
+        );
+      })}
     </div>
   );
 }

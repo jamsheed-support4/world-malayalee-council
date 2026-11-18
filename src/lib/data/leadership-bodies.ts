@@ -33,6 +33,12 @@ export const UNIT_ROLE_ORDER = [
   "Associate Treasurer",
 ] as const;
 
+/**
+ * The first four ranks of UNIT_ROLE_ORDER (Chairman, President, Secretary, Treasurer): committee
+ * cards show these as their own group, on a row of their own, before the other posts.
+ */
+export const UNIT_LEAD_RANKS = 4;
+
 export type Rank = (typeof GLOBAL_OFFICE_BEARER_ORDER)[number] | (typeof UNIT_ROLE_ORDER)[number];
 
 /**

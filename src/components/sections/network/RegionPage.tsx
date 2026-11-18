@@ -88,7 +88,7 @@ export function RegionPage({
           ) : null}
         </div>
         {committee ? (
-          <CommitteeCards entries={committee.entries} />
+          <CommitteeCards entries={committee.entries} lead={committee.lead} />
         ) : (
           <p className="m-0 text-sm">
             <NeedData />
@@ -160,7 +160,7 @@ export function RegionPage({
               {t("keralaNote")}
             </p>
           </div>
-          <CommitteeCards entries={kerala.entries} />
+          <CommitteeCards entries={kerala.entries} lead={kerala.lead} />
         </section>
       ) : null}
 

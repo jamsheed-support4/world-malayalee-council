@@ -218,6 +218,19 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
       )}
     </div>
   );
+  /**
+   * A region's or province's cards in two groups: the `lead` cards (Chairman, President,
+   * Secretary, Treasurer) on a row of their own, then, after a clear gap, the other posts.
+   * One group when either is empty.
+   */
+  const committeeGrid = (cards: DirectoryCard[], lead: number) => {
+    const groups = [cards.slice(0, lead), cards.slice(lead)].filter((g) => g.length);
+    return groups.map((group, i) => (
+      <div key={i} className={cx(i > 0 && "mt-10")}>
+        {grid(group)}
+      </div>
+    ));
+  };
   const count = (n: number) => (
     <span className="font-sans text-[13px] leading-none font-semibold text-gold-pale">
       {tg("peopleCount", { count: n })}
@@ -282,7 +295,7 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
                   <SubHeading level="regional" count={count(r.regional.length)}>
                     {tg("regionalLeadership")}
                   </SubHeading>
-                  {grid(r.regional)}
+                  {committeeGrid(r.regional, r.regionalLead)}
                 </div>
               ) : null}
               {r.provinces.map((p) => (
@@ -290,7 +303,7 @@ export function LeadershipPage({ directory, images, duties, email }: LeadershipP
                   <SubHeading level="provincial" count={count(p.cards.length)}>
                     <LocalText text={p.name} />
                   </SubHeading>
-                  {grid(p.cards)}
+                  {committeeGrid(p.cards, p.lead)}
                 </div>
               ))}
             </RegionBlock>
