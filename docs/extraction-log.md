@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 131 |  |  |
+| People with photo | 134 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -67,7 +67,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (22)
+## name: 2026–28 spelling (23)
 
 | Where | Before | After |
 |---|---|---|
@@ -91,6 +91,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | province-central-kerala-2024-26 · President | KV Shaji | K.V. Shaji |
 | province-north-central-kerala-2024-26 · President | V Kesavan (Supdt of Police Retd) | Kesavan V (Supdt of Police Retd) |
 | province-north-kerala-2024-26 · President | Swapna Lekha KT | Swapnalekha |
+| province-mumbai-2026-28 · President | Jinu Jacob | Jinu M Jacob |
 | forum-women-2024-26 · Global President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Mannikarottu |
 
@@ -369,7 +370,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | province uk-north-west | presidents | completed |
 | province frankfurt | presidents | completed |
 
-## supplied: photo (52)
+## supplied: photo (56)
 
 | Where | Before | After |
 |---|---|---|
@@ -425,6 +426,10 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
 | person gopala-pillai | assets/opt/leaders/gopala-pillai.webp | source-images/leadership/gopala-pillai.jpg |
+| person p-c-cherian | none | source-images/leadership/p-c-cherian.jpg |
+| person jinu-jacob | assets/opt/members/jinu-jacob.jpg | source-images/leadership/jinu-m-jacob.jpg |
+| person shiju-thomas | none | source-images/leadership/shiju-thomas.jpg |
+| person benny-abraham | none | source-images/leadership/benny-abraham.jpg |
 
 ## unknown value in text → {needData} (36)
 

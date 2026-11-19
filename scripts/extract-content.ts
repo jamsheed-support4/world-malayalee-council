@@ -57,6 +57,7 @@ import {
   SUPPLIED_GROUPS,
   SUPPLIED_PHOTO_DIR,
   SUPPLIED_PHOTO_ONLY,
+  SUPPLIED_PHOTO_FILE,
 } from "./extract/supplied-leadership.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -200,6 +201,9 @@ const sightings: Sighting[] = [];
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
 const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
 
+/** Person ids kept when the displayed name changed (WMC, 19 November 2026). */
+const PERSON_ID: Record<string, string> = { "Jinu M Jacob": "jinu-jacob" };
+
 /**
  * Photos set by project decision, overriding the reference's lookup. null: no photo (initials).
  * Anil Thalavady: the reference maps him to anil-placheril.jpg, which is probably Anil Placheril,
@@ -228,7 +232,7 @@ function person(
     SAME_PERSON[shownName] ?? (joins ? shownName.replace(/\s+\([^)]*\)$/, "") : shownName);
   let p = people.get(name);
   if (!p) {
-    let id = slugify(nameCore(name));
+    let id = PERSON_ID[name] ?? slugify(nameCore(name));
     for (let n = 2; [...people.values()].some((x) => x.id === id); n++)
       id = `${slugify(nameCore(name))}-${n}`;
     const override = Object.hasOwn(PHOTO_OVERRIDES, name) ? PHOTO_OVERRIDES[name] : undefined;
@@ -1155,7 +1159,7 @@ const affiliates: Affiliate[] = (() => {
   for (const id of supplied) {
     const p = [...people.values()].find((x) => x.id === id)!;
     const file = [".jpg", ".png"]
-      .map((ext) => `${SUPPLIED_PHOTO_DIR}/${id}${ext}`)
+      .map((ext) => `${SUPPLIED_PHOTO_DIR}/${SUPPLIED_PHOTO_FILE[id] ?? id}${ext}`)
       .find((f) => existsSync(join(ROOT, f)));
     if (!file) {
       note("supplied: no photo", `person ${id}`, p.photo ?? "none", p.photo ?? "none");

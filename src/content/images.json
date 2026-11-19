@@ -907,20 +907,6 @@
       "webp"
     ]
   },
-  "assets/opt/members/jinu-jacob.jpg": {
-    "base": "/images/people/jinu-jacob",
-    "width": 480,
-    "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/opt/members/john-samson.jpg": {
     "base": "/images/people/john-samson",
     "width": 480,
@@ -3530,6 +3516,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/benny-abraham.jpg": {
+    "base": "/images/people/benny-abraham",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/bindu-sunil.jpg": {
     "base": "/images/people/bindu-sunil",
     "width": 640,
@@ -3725,6 +3726,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/jinu-m-jacob.jpg": {
+    "base": "/images/people/jinu-jacob",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/joby-george.jpg": {
     "base": "/images/people/joby-george",
     "width": 640,
@@ -3890,6 +3906,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/p-c-cherian.jpg": {
+    "base": "/images/people/p-c-cherian",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/paul-varghese.jpg": {
     "base": "/images/people/paul-varghese",
     "width": 640,
@@ -4042,6 +4073,21 @@
   },
   "source-images/leadership/sebastian-joseph.jpg": {
     "base": "/images/people/sebastian-joseph",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/shiju-thomas.jpg": {
+    "base": "/images/people/shiju-thomas",
     "width": 640,
     "height": 857,
     "widths": [

@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 131 of 388
+- People with a photo: 134 of 388
 - Photo slots checked: 135
-- New photo where the reference showed initials: 2
-- Same slot, different photo file: 5
+- New photo where the reference showed initials: 5
+- Same slot, different photo file: 6
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 56
+- Photos matched by another spelling or the loose lookup: 60
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -28,6 +28,9 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 | Person | Photo | Where | Name there | Photo matched by |
 |---|---|---|---|---|
 | Jeena John | `source-images/leadership/jeena-john.jpg` | Global Network: Provincial committee (province-sussex-2026-28) | Jeena John | supplied by WMC (November 2026) |
+| P C Cherian | `source-images/leadership/p-c-cherian.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | P C Cherian | supplied by WMC (November 2026) |
+| Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | Shiju Thomas | supplied by WMC (November 2026) |
+| Benny Abraham | `source-images/leadership/benny-abraham.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | Benny Abraham | supplied by WMC (November 2026) |
 | E.A. Hakkim | `assets/x/opt/members/ea-hakkim-v3.jpg` | Forum page: president photo (forum-nrk) | E.A. Hakkim | Global Network photos, name "E.A. Hakkim" |
 
 ## 2. Same slot, different photo file
@@ -39,6 +42,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | `assets/x/opt/leaders/pb-boss-v2.webp` | Home: Global Council (global-council-2026-28-executive) |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | `assets/opt/leaders/pb-boss-v2.jpg` | Governance: Current leadership (global-council-2026-28-executive) |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | `assets/opt/members/babu-thomas-thottapillil.jpg` | Global Network: Provincial committee (province-uk-2026-28) |
+| Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | `assets/opt/members/jinu-jacob.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) |
 
 ## 3. Photo the reference showed but the person now lacks
 
@@ -104,6 +108,10 @@ Check these first: the photo was found under a different name than the person's 
 | Roy Mathew Perayil | `source-images/leadership/roy-mathew-perayil.jpg` | supplied by WMC (November 2026) |
 | Jeena John | `source-images/leadership/jeena-john.jpg` | supplied by WMC (November 2026) |
 | Anil Placheril | `assets/opt/members/anil-placheril.jpg` | project decision (docs/follow-ups.md item 1) |
+| P C Cherian | `source-images/leadership/p-c-cherian.jpg` | supplied by WMC (November 2026) |
+| Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |
+| Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | supplied by WMC (November 2026) |
+| Benny Abraham | `source-images/leadership/benny-abraham.jpg` | supplied by WMC (November 2026) |
 | Sooraj Lal T.S. | `assets/opt/leaders/sooraj-lal.webp` | photo given in the list |
 | Raju Kunnakattu | `source-images/leadership/raju-kunnakattu.jpg` | supplied by WMC (November 2026) |
 | Sunilkumar Sankunny | `source-images/leadership/sunilkumar-sankunny.jpg` | supplied by WMC (November 2026) |
@@ -250,7 +258,10 @@ but with one photo per person they now follow the person everywhere.
 | Swapnalekha | `assets/opt/members/swapnalekha.jpg` | Global Network photos, name "Swapnalekha" |
 | Casius C. Issac | `assets/opt/members/casius-c-issac.jpg` | Global Network photos, name "Casius C. Issac" |
 | Moby K Babu | `assets/opt/members/moby-k-babu.jpg` | Global Network photos, name "Moby K Babu" |
-| Jinu Jacob | `assets/opt/members/jinu-jacob.jpg` | Global Network photos, name "Jinu Jacob" |
+| P C Cherian | `source-images/leadership/p-c-cherian.jpg` | supplied by WMC (November 2026) |
+| Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |
+| Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | supplied by WMC (November 2026) |
+| Benny Abraham | `source-images/leadership/benny-abraham.jpg` | supplied by WMC (November 2026) |
 | K.A. Varghese | `assets/opt/members/k-a-varghese.jpg` | Global Network photos, name "K.A. Varghese" |
 | Ganesh | `assets/opt/members/ganesh.jpg` | Global Network photos, name "Ganesh" |
 | Sajeev C Nair | `assets/x/opt/members/sajeev-c-nair.webp` | Global Network photos, name "Sajeev C Nair" |

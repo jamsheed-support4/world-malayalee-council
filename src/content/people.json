@@ -610,10 +610,26 @@
   { "id": "moby-k-babu", "name": "Moby K Babu", "photo": "assets/opt/members/moby-k-babu.jpg" },
   { "id": "k-m-stanly", "name": "Dr. K. M. Stanly", "photo": null },
   { "id": "chinson-cherian", "name": "Chinson Cherian", "photo": null },
-  { "id": "p-c-cherian", "name": "P C Cherian", "photo": null },
-  { "id": "jinu-jacob", "name": "Jinu Jacob", "photo": "assets/opt/members/jinu-jacob.jpg" },
-  { "id": "shiju-thomas", "name": "Shiju Thomas", "photo": null },
-  { "id": "benny-abraham", "name": "Benny Abraham", "photo": null },
+  {
+    "id": "p-c-cherian",
+    "name": "P C Cherian",
+    "photo": "source-images/leadership/p-c-cherian.jpg"
+  },
+  {
+    "id": "jinu-jacob",
+    "name": "Jinu M Jacob",
+    "photo": "source-images/leadership/jinu-m-jacob.jpg"
+  },
+  {
+    "id": "shiju-thomas",
+    "name": "Shiju Thomas",
+    "photo": "source-images/leadership/shiju-thomas.jpg"
+  },
+  {
+    "id": "benny-abraham",
+    "name": "Benny Abraham",
+    "photo": "source-images/leadership/benny-abraham.jpg"
+  },
   { "id": "subin-roy", "name": "Subin Roy", "photo": null },
   { "id": "k-a-varghese", "name": "K.A. Varghese", "photo": "assets/opt/members/k-a-varghese.jpg" },
   { "id": "joji", "name": "Joji", "photo": null },

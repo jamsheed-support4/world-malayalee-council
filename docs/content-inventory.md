@@ -86,7 +86,7 @@ What counts as "the same person": the reference itself treats the two spellings 
 | Sibin Abraham | Sibin K Abraham (Cork Ireland 2024–26) | Same photo |
 | Benoy Kurien Joseph | Benoy Joseph (Alberta 2024–26) | Same post (Alberta President) |
 | Jacob Ephrem | Jacob-Ephrem (California 2024–26) | Same post (California President) |
-| Jinu Jacob | Jinu M Jacob (Mumbai 2024–26) | Same post (Mumbai President) |
+| Jinu M Jacob | Jinu Jacob (2026–28 list) | Same post (Mumbai President). WMC, 19 November 2026: shown as "Jinu M Jacob"; person id stays `jinu-jacob` |
 | Casius C. Issac | Casius (Delhi 2024–26) | Same post (Delhi President) |
 | Denson | Denson Chacko (Jeddah 2024–26) | Same post (Jeddah President) |
 | Swapnalekha | Swapna Lekha KT (North Kerala 2024–26) | Same post (North Kerala President) |

@@ -41,10 +41,25 @@ export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
  * People whose new photo WMC sent without a change of post (17 November 2026): John Mathai
  * (Global Chairman) and Dr. P. B. Boss (Global Vice President); Joseph Mathew, whose photo came
  * with the Goodwill Ambassador post WMC withdrew on 18 November 2026; Gopala Pillai (Advisory Board
- * Chairman), new photo 18 November 2026. The file in SUPPLIED_PHOTO_DIR
- * is named by person id and replaces the reference photo everywhere the person appears.
+ * Chairman), new photo 18 November 2026; the Mumbai Province 2026–28 office bearers P C Cherian
+ * (Chairman), Jinu M Jacob (President), Shiju Thomas (Secretary) and Benny Abraham (Treasurer),
+ * photos 19 November 2026 (same people and seats as the reference). The file in SUPPLIED_PHOTO_DIR
+ * is named by person id (or SUPPLIED_PHOTO_FILE) and replaces the reference photo everywhere the
+ * person appears.
  */
-export const SUPPLIED_PHOTO_ONLY = ["john-mathai", "p-b-boss", "joseph-mathew", "gopala-pillai"] as const;
+export const SUPPLIED_PHOTO_ONLY = [
+  "john-mathai",
+  "p-b-boss",
+  "joseph-mathew",
+  "gopala-pillai",
+  "p-c-cherian",
+  "jinu-jacob",
+  "shiju-thomas",
+  "benny-abraham",
+] as const;
+
+/** Supplied photo files not named by person id. */
+export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = { "jinu-jacob": "jinu-m-jacob" };
 
 export type SuppliedAppointment = {
   /** Name as the site shows it (final spelling). */

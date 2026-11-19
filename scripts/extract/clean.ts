@@ -44,7 +44,9 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   "Sibin K Abraham": "Sibin Abraham",
   "Benoy Joseph": "Benoy Kurien Joseph",
   "Jacob-Ephrem": "Jacob Ephrem",
-  "Jinu M Jacob": "Jinu Jacob",
+  // WMC, 19 November 2026: the Mumbai Province President is shown as "Jinu M Jacob" (WMC's
+  // spelling), not the reference 2026–28 list's "Jinu Jacob". Person id stays jinu-jacob.
+  "Jinu Jacob": "Jinu M Jacob",
   Casius: "Casius C. Issac",
   "Denson Chacko": "Denson",
   "Swapna Lekha KT": "Swapnalekha",

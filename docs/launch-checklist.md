@@ -16,7 +16,7 @@ Prepared 17 November 2026 for the WMC leadership and the IT team, from the curre
 
 - **Missing information:** 134 items still show “Need data from WMC” in red, on 48 pages. Most of them (95) are provincial office bearers. They are grouped by region below, and the full list is in Appendix A.
 - **Leadership:** the Executive Council (83 seats) and Cabinet (20 seats) lists are ready for WMC to confirm ([leadership-bodies-report.md](leadership-bodies-report.md)).
-- **Photos:** 33 of the 158 people listed for 2026–28 have no photo yet (Appendix B).
+- **Photos:** 30 of the 158 people listed for 2026–28 have no photo yet (Appendix B).
 - **Malayalam:** 2,906 Malayalam texts are waiting for review. 875 of them were newly written for this site and 2,031 come from the original design. None has been reviewed yet.
 - **Links:** 0 broken links among 19,905 internal links and images on 438 pages. 12 of 13 external links work, and one news site blocks automated checks.
 - **Forms:** none of the 10 forms is connected yet. A visitor who submits a form is asked to email the helpdesk instead, and nothing is sent.
@@ -70,7 +70,7 @@ Everything in Part A needs an answer, a decision or material from WMC. Until an 
 | A-19 | 3. Names, designations, photos and council details | Baden-Württemberg Chairman 2024–26 is listed as “Rajesh Pillai” and linked to the Global Vice President Rajesh Pillai (Umm Al Quwain). The 2026–28 Chairman, Rajesh Sivathanu Pillai, is a different person | Baden-Württemberg Province page (previous term) | Confirm which person held the 2024–26 post | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-20 | 3. Names, designations, photos and council details | Thomson Kaipada (Baden-Württemberg Secretary 2026–28) and Thomson Kalpada (Secretary 2024–26): kept as two people | Baden-Württemberg Province page | Confirm whether this is one person, and the correct spelling | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-21 | 3. Names, designations, photos and council details | Raju Kunnakattu (Europe Region Vice Chairman 2026–28; Arts & Cultural Forum Secretary 2024–26) and Raju Kunnakkatt (Europe Region Vice President 2024–26); a third spelling “Raju Kunnakkattu” appears in WMC’s handover sheet | Europe Region page; Arts & Cultural Forum page | Confirm whether this is one person, and the correct spelling | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
-| A-22 | 3. Names, designations, photos and council details | 33 of the 158 people listed for 2026–28 have no photo (8 India Region office bearers, 2 India forum presidents, 23 provincial office bearers; names in Appendix B) | Global Leadership; region and province pages | Send a portrait photo of each (head and shoulders, upright) | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
+| A-22 | 3. Names, designations, photos and council details | 30 of the 158 people listed for 2026–28 have no photo (8 India Region office bearers, 2 India forum presidents, 20 provincial office bearers; names in Appendix B) | Global Leadership; region and province pages | Send a portrait photo of each (head and shoulders, upright) | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-23 | 3. Names, designations, photos and council details | Office phone +1 214 684 3449 is shown on every page | Footer of every page | Confirm it is an office line, not a personal number | WMC Global Secretariat | TBD | Launch blocker | Waiting for WMC |
 | A-24 | 3. Names, designations, photos and council details | Brampton Province (new, America Region): the page shows status Active, area covered “Brampton”, no map location and no activities | Global Network: Brampton Province | Confirm these details; send the map location and any activities | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-25 | 3. Names, designations, photos and council details | Dallas 2026 host committee: the General Secretary, Treasurer and Hospitality/Venue names | Governance: Dallas 2026 committee | Send the names | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
@@ -132,7 +132,7 @@ Everything in Part A needs an answer, a decision or material from WMC. Until an 
 | # | Category | Item | Page/Location | Required action | Responsible | Target date | Priority | Status |
 |---|---|---|---|---|---|---|---|---|
 | B-07 | 3. Names, designations, photos and council details | Apply the name and identity answers (A-19 to A-21, A-26 to A-28) | scripts/extract/clean.ts (`NAME_ALIGN`), scripts/extract-content.ts (`PHOTO_OVERRIDES`) | Merge or rename records as WMC confirms, run `pnpm extract` | IT – Jamsheed | TBD | Before launch | Blocked (needs Part A answers) |
-| B-08 | 3. Names, designations, photos and council details | Add photos as WMC sends them (A-22): 33 people show the standard placeholder | source-images/leadership/ | Save as `<person-id>.jpg`, crop to 4:5, run `pnpm extract` and `pnpm images` | IT – Jamsheed | TBD | Before launch | Blocked (needs A-22) |
+| B-08 | 3. Names, designations, photos and council details | Add photos as WMC sends them (A-22): 30 people show the standard placeholder | source-images/leadership/ | Save as `<person-id>.jpg`, crop to 4:5, run `pnpm extract` and `pnpm images` | IT – Jamsheed | TBD | Before launch | Blocked (needs A-22) |
 | B-09 | 3. Names, designations, photos and council details | Unused photo files: public/images/leadership/ (44 files WMC sent at 600px; the site uses the originals) and public/images/people/babu-thomas-thottapillil-* (6 files, merged record) | public/images/ | Delete after the Global Leadership page is signed off | IT – Jamsheed | TBD | Before launch | Open |
 | B-10 | 3. Names, designations, photos and council details | Placeholder images check | Whole site | Checked 17 November 2026: no stock or prototype placeholder images in use; missing portraits use the one standard placeholder (initials or gold outline). The mismatched gallery album is A-33 | IT – Jamsheed | TBD | Before launch | Done (17 Nov 2026) |
 
@@ -336,7 +336,7 @@ From `pnpm need-data` (docs/need-data-report.md), 17 November 2026: 134 items on
 
 ## Appendix B: 2026–28 office bearers without a photo
 
-33 people. Their cards show the standard placeholder (initials or a gold outline).
+30 people. Their cards show the standard placeholder (initials or a gold outline).
 
 | # | Name | Post 2026–28 |
 |---|---|---|
@@ -363,16 +363,13 @@ From `pnpm need-data` (docs/need-data-report.md), 17 November 2026: 134 items on
 | 21 | Narayanan Nambiar | Chairman, Bangalore Province |
 | 22 | Dr. K. M. Stanly | Secretary, Bangalore Province |
 | 23 | Chinson Cherian | Treasurer, Bangalore Province |
-| 24 | P C Cherian | Chairman, Mumbai Province |
-| 25 | Shiju Thomas | Secretary, Mumbai Province |
-| 26 | Benny Abraham | Treasurer, Mumbai Province |
-| 27 | Subin Roy | Chairman, Mysuru Province |
-| 28 | Joji | Secretary, Mysuru Province |
-| 29 | Nandu | Treasurer, Mysuru Province |
-| 30 | Gunasekharan | Chairman, Coimbatore Province |
-| 31 | Selven | Secretary, Coimbatore Province |
-| 32 | Kumar | Treasurer, Coimbatore Province |
-| 33 | Nazrudhin | President, Pollachi Province |
+| 24 | Subin Roy | Chairman, Mysuru Province |
+| 25 | Joji | Secretary, Mysuru Province |
+| 26 | Nandu | Treasurer, Mysuru Province |
+| 27 | Gunasekharan | Chairman, Coimbatore Province |
+| 28 | Selven | Secretary, Coimbatore Province |
+| 29 | Kumar | Treasurer, Coimbatore Province |
+| 30 | Nazrudhin | President, Pollachi Province |
 
 ## Appendix C: Check details
 
