@@ -67,7 +67,7 @@ export function ProvincePage({
     province.status === "Inactive"
       ? tg("regionalCouncilRecords")
       : tg("officialWmcProvinceList2026");
-  const area = province.aliases.slice(0, 5).join(", ");
+  const area = (province.areas.length ? province.areas : province.aliases.slice(0, 5)).join(", ");
   const register = `/get-involved/membership?region=${province.regionSlug}&province=${province.slug}`;
   const intro = [
     presidentName ? t("presidentIntro", { name: presidentName }) : null,

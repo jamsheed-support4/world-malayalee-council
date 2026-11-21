@@ -48,6 +48,13 @@ import { ML_CONTENT_DRAFTS, ML_MESSAGE_DRAFTS } from "./extract/ml-drafts.ts";
 import { extractResources } from "./extract/resources.ts";
 import { extractHome } from "./extract/home.ts";
 import { extractAbout, extractGovernance } from "./extract/pages.ts";
+import {
+  AREA_SEARCH_SPELLINGS,
+  EUROPE_ACTIVITIES,
+  EUROPE_AREAS,
+  EUROPE_INTRO,
+  EUROPE_REGION,
+} from "./extract/supplied-europe.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 import {
   BRAMPTON,
@@ -201,8 +208,11 @@ const sightings: Sighting[] = [];
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
 const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
 
-/** Person ids kept when the displayed name changed (WMC, 19 November 2026). */
-const PERSON_ID: Record<string, string> = { "Jinu M Jacob": "jinu-jacob" };
+/** Person ids kept when the displayed name changed (WMC, 19 and 21 November 2026). */
+const PERSON_ID: Record<string, string> = {
+  "Jinu M Jacob": "jinu-jacob",
+  "Jose Kumpiluvelil": "jose-kumbiluvelil",
+};
 
 /**
  * Photos set by project decision, overriding the reference's lookup. null: no photo (initials).
@@ -894,6 +904,7 @@ const provinces: Province[] = NET.provinces.map((p) => {
       .split(",")
       .map((a) => a.trim())
       .filter(Boolean),
+    areas: [],
     activities: activities(p.acts, where),
     units: KERALA_UNITS.get(p.short) ?? [],
     formedIn2026: isNew,
@@ -1069,6 +1080,7 @@ const affiliates: Affiliate[] = (() => {
     country: localized(BRAMPTON.country, where),
     status: "Active",
     aliases: [...BRAMPTON.aliases],
+    areas: [],
     activities: [],
     units: [],
     formedIn2026: false,
@@ -1168,6 +1180,45 @@ const affiliates: Affiliate[] = (() => {
     note("supplied: photo", `person ${id}`, p.photo ?? "none", file);
     p.photo = file;
     photoVia.set(id, "supplied by WMC (November 2026)");
+  }
+}
+
+// ---------------------------------------------------------------- Supplied Europe Region
+
+// WMC corrections and updates for the Europe Region, 21 November 2026
+// (scripts/extract/supplied-europe.ts). Every change is logged.
+{
+  const region = regions.find((r) => r.slug === EUROPE_REGION);
+  if (!region?.intro) throw new Error("Europe region: no intro");
+  if (region.intro.en !== EUROPE_INTRO.before)
+    throw new Error(`Europe region intro changed in the reference: ${region.intro.en}`);
+  note("supplied: Europe Region description", `region ${EUROPE_REGION} intro`, region.intro.en, EUROPE_INTRO.en);
+  region.intro = localized(EUROPE_INTRO.en, `region ${EUROPE_REGION} intro`);
+
+  for (const [slug, areas] of Object.entries(EUROPE_AREAS)) {
+    const p = provinces.find((x) => x.slug === slug);
+    if (!p || p.regionSlug !== EUROPE_REGION) throw new Error(`Europe areas: no province ${slug}`);
+    note("supplied: area covered", `province ${slug} areas`, p.aliases.slice(0, 5).join(", "), areas.join(", "));
+    p.areas = [...areas];
+  }
+  // The areas are search terms of their province only.
+  const terms = (area: string) => [area.toLowerCase(), ...(AREA_SEARCH_SPELLINGS[area] ?? [])];
+  for (const p of provinces.filter((x) => x.regionSlug === EUROPE_REGION)) {
+    const before = p.aliases.join(", ");
+    const elsewhere = new Set(
+      Object.entries(EUROPE_AREAS)
+        .filter(([slug]) => slug !== p.slug)
+        .flatMap(([, areas]) => areas.flatMap(terms)),
+    );
+    const own = p.areas.flatMap(terms);
+    p.aliases = [...new Set([...p.aliases.filter((a) => !elsewhere.has(a) || own.includes(a)), ...own])];
+    note("supplied: area search terms", `province ${p.slug} aliases`, before, p.aliases.join(", "));
+  }
+
+  for (const text of EUROPE_ACTIVITIES) {
+    const where = `region ${EUROPE_REGION} activity ${region.activities.length + 1}`;
+    region.activities.push({ text: localized(text, where), attribution: null });
+    note("supplied: region activity", where, "", text);
   }
 }
 

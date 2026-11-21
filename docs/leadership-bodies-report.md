@@ -68,7 +68,7 @@ office bearers yet, so none are listed.
 | 33 | Bindu Sunil | President | Brampton Province, America Regional Council | Provincial |  |
 | 34 | Jolly M Padayattil | Region Chairman | Europe Regional Council | Regional |  |
 | 35 | Mercy Thadathil | Region President | Europe Regional Council | Regional |  |
-| 36 | Jose Kumbiluvelil | Region Secretary | Europe Regional Council | Regional |  |
+| 36 | Jose Kumpiluvelil | Region Secretary | Europe Regional Council | Regional |  |
 | 37 | Sam David Mathew | Region Treasurer | Europe Regional Council | Regional |  |
 | 38 | Libin Karuvallil | President | German Province, Europe Regional Council | Provincial |  |
 | 39 | Prof. Dr. Benesh Joseph | President | Frankfurt Province, Europe Regional Council | Provincial |  |
@@ -102,7 +102,7 @@ office bearers yet, so none are listed.
 | 67 | Ginnymon Thomas | Region Treasurer | India Regional Council | Regional |  |
 | 68 | Casius C. Issac | President | Delhi Province, India Regional Council | Provincial |  |
 | 69 | Moby K Babu | President | Bangalore Province, India Regional Council | Provincial |  |
-| 70 | Jinu Jacob | President | Mumbai Province, India Regional Council | Provincial |  |
+| 70 | Jinu M Jacob | President | Mumbai Province, India Regional Council | Provincial |  |
 | 71 | K.A. Varghese | President | Mysuru Province, India Regional Council | Provincial |  |
 | 72 | Ganesh | President | Coimbatore Province, India Regional Council | Provincial |  |
 | 73 | Sajeev C Nair | President | Dadra and Nagar Haveli & Daman and Diu Province, India Regional Council | Provincial |  |
@@ -131,7 +131,7 @@ office bearers yet, so none are listed.
 | 9 | Anish James | Region Secretary | America Regional Council | Regional |  |
 | 10 | Nivin Wilfred | Region Treasurer | America Regional Council | Regional |  |
 | 11 | Mercy Thadathil | Region President | Europe Regional Council | Regional |  |
-| 12 | Jose Kumbiluvelil | Region Secretary | Europe Regional Council | Regional |  |
+| 12 | Jose Kumpiluvelil | Region Secretary | Europe Regional Council | Regional |  |
 | 13 | Sam David Mathew | Region Treasurer | Europe Regional Council | Regional |  |
 | 14 | Daies Idiculla | Region President | Middle East Regional Council | Regional |  |
 | 15 | Johnson Baby | Region Secretary | Middle East Regional Council | Regional |  |

@@ -99,8 +99,8 @@
     "territory": { "en": "The continent of Europe." },
     "territoryShort": { "en": "The continent of Europe", "ml": "യൂറോപ്പ് ഭൂഖണ്ഡം" },
     "intro": {
-      "en": "The Europe Regional Council co-ordinates the provinces from Ireland and the United Kingdom to Germany, where WMC’s first province was formed in 1995.",
-      "ml": "അയർലൻഡ്, യു.കെ. മുതൽ ജർമ്മനി വരെയുള്ള പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് ജർമ്മനിയിലാണ്."
+      "en": "The Europe Regional Council co-ordinates WMC’s provinces across all the countries of Europe. Its first and main province is in Germany, where WMC’s first province was formed in 1995.",
+      "ml": "യൂറോപ്പിലെ എല്ലാ രാജ്യങ്ങളിലുമുള്ള WMC പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു. മേഖലയുടെ ആദ്യത്തേതും പ്രധാനവുമായ പ്രവിശ്യ ജർമ്മനിയിലാണ്; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് അവിടെയാണ്."
     },
     "countries": [{ "en": "Other countries of Europe", "ml": "യൂറോപ്പിലെ മറ്റ് രാജ്യങ്ങൾ" }],
     "places": [
@@ -211,6 +211,18 @@
           "en": "Region worked with central and state governments on projects including waste management plants in Kerala."
         },
         "attribution": "Jolly M Padayattil, President, Europe Region"
+      },
+      {
+        "text": {
+          "en": "Women's Day celebration on 8 March 2025, with Health Minister Veena George and Smt. Daleema MLA as chief guests."
+        },
+        "attribution": null
+      },
+      {
+        "text": {
+          "en": "Meeting at Cheru Resmi Centre, Poonthura, Trivandrum, on 10 August 2025 to welcome WMC members. Jolly Thadathil, Mercy Thadathil and Sasikumar were honoured with a Ponnada, and the Europe Region donated a cheque of ₹1 lakh to the ongoing Poonthura project."
+        },
+        "attribution": null
       }
     ]
   },

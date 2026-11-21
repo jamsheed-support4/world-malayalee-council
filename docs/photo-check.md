@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 134 of 388
+- People with a photo: 134 of 387
 - Photo slots checked: 135
 - New photo where the reference showed initials: 5
 - Same slot, different photo file: 6
 - Photo the reference showed but the person now lacks: 1
-- People merged from different spellings: 18
-- Photos matched by another spelling or the loose lookup: 60
+- People merged from different spellings: 19
+- Photos matched by another spelling or the loose lookup: 61
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -61,6 +61,7 @@ docs/content-inventory.md §2A; brackets such as "(late)" stay in the list that 
 | Sasikumar Nair | **Sasikumar Nair**: global-council-2026-28-executive<br>**Sasikumar R Nair**: global-council-2024-26, dallas-2026-committee |
 | Jolly M Padayattil | **Jolly M Padayattil**: dallas-2026-committee, region-europe-2026-28<br>**Jolly M. Padayattil**: region-europe-2024-26-europe-region |
 | Ancy Thalachalloor | **Ancy Thalachelloor**: dallas-2026-committee, province-north-texas-2024-26<br>**Ancy Thalachalloor**: province-north-texas-2026-28 |
+| Jose Kumpiluvelil | **Jose Kumbiluvelil**: region-europe-2026-28<br>**Jose Kumpiluvelil**: province-german-2024-26 |
 | Dr. R.K. Nair | **Dr. R.K. Nair**: region-india-2026-28<br>**R.K. Nair**: region-india-2024-26-india-region |
 | Ginnymon Thomas | **Ginnymon Thomas**: region-india-2026-28<br>**Ginnymon V. Thomas**: region-india-2024-26-india-region |
 | K.V. Shaji | **K.V. Shaji**: region-india-2026-28-other, province-central-kerala-2026-28<br>**KV Shaji**: province-central-kerala-2024-26 |
@@ -87,6 +88,7 @@ Check these first: the photo was found under a different name than the person's 
 | Gopala Pillai | `source-images/leadership/gopala-pillai.jpg` | supplied by WMC (November 2026) |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
 | Andrew Pappachen | `source-images/leadership/andrew-pappachen.jpg` | supplied by WMC (November 2026) |
+| Jose Kumpiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | supplied by WMC (November 2026) |
@@ -157,6 +159,7 @@ but with one photo per person they now follow the person everywhere.
 
 | Person | Photo | Matched by |
 |---|---|---|
+| Jose Kumpiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
 | Paulson Antony | `assets/opt/members/ka-paulson.jpg` | Global Network photos, name "Paulson Antony" |
 | James Mathew | `source-images/leadership/james-mathew-europe.jpg` | supplied by WMC (November 2026) |
 
@@ -195,7 +198,7 @@ but with one photo per person they now follow the person everywhere.
 | Ancy Thalachalloor | `assets/opt/members/ancy-thalachalloor.jpg` | Global Network photos, name "Ancy Thalachalloor" |
 | Johny Kunnumpuram | `assets/opt/members/johny-kunnumpuram.jpg` | Global Network photos, name "Johny Kunnumpuram" |
 | Nivin Wilfred | `assets/opt/members/nivin-wilfred.jpg` | Global Network photos, name "Nivin Wilfred" |
-| Jose Kumbiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
+| Jose Kumpiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
 | Sam David Mathew | `assets/opt/members/sam-david-mathew.jpg` | Global Network photos, name "Sam David Mathew" |
 | Adv. K.V. Sabu | `assets/opt/members/kv-sabu.jpg` | Global Network photos, name "Adv. K.V. Sabu" |
 | Dr. R.K. Nair | `assets/x/opt/members/r-k-nair-v2.webp` | Global Network photos, name "Dr. R.K. Nair" |

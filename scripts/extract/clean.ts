@@ -47,6 +47,10 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // WMC, 19 November 2026: the Mumbai Province President is shown as "Jinu M Jacob" (WMC's
   // spelling), not the reference 2026–28 list's "Jinu Jacob". Person id stays jinu-jacob.
   "Jinu Jacob": "Jinu M Jacob",
+  // WMC, 21 November 2026: "Jose Kumpiluvelil" everywhere. Project decision the same day: the
+  // Europe Region Secretary 2026–28 and the German Province President 2024–26 are one person.
+  // Person id stays jose-kumbiluvelil.
+  "Jose Kumbiluvelil": "Jose Kumpiluvelil",
   Casius: "Casius C. Issac",
   "Denson Chacko": "Denson",
   "Swapna Lekha KT": "Swapnalekha",

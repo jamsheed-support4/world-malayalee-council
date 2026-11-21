@@ -55,8 +55,10 @@ export const Province = z
     councilId: Slug.nullable(),
     country: LocalizedText,
     status: ProvinceStatus,
-    /** Search terms (cities, districts) used by the finder; the first five are shown as the area. */
+    /** Search terms (cities, districts) used by the finder; the first five are shown as the area when `areas` is empty. */
     aliases: z.array(SafeText),
+    /** Area covered as WMC gave it (shown on the province page); empty where WMC has not. */
+    areas: z.array(SafeText),
     activities: z.array(Activity),
     /** Named Provincial Units (Kerala Council provinces); the units count is computed from these. */
     units: z.array(SafeText),

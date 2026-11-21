@@ -12,6 +12,11 @@
  * Long prose (legal, projects, provinces, events, news, articles, By-Laws) is not drafted.
  */
 export const ML_CONTENT_DRAFTS: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  // WMC Europe Region update, 21 November 2026 (scripts/extract/supplied-europe.ts).
+  "regions.json": {
+    "The Europe Regional Council co-ordinates WMC’s provinces across all the countries of Europe. Its first and main province is in Germany, where WMC’s first province was formed in 1995.":
+      "യൂറോപ്പിലെ എല്ലാ രാജ്യങ്ങളിലുമുള്ള WMC പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു. മേഖലയുടെ ആദ്യത്തേതും പ്രധാനവുമായ പ്രവിശ്യ ജർമ്മനിയിലാണ്; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് അവിടെയാണ്.",
+  },
   "faq.json": {
     "What is the World Malayalee Council?": "എന്താണ് വേൾഡ് മലയാളി കൗൺസിൽ?",
     "A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress.":

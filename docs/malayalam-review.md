@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2912 texts: 879 drafts, 2030 from the reference, 3 English only. Reviewed: 0.
+2912 texts: 880 drafts, 2029 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ regenerated.
 | [About](#about) | 23 | 149 | 0 | 0 |
 | [Governance and By-Laws](#governance-and-by-laws) | 89 | 196 | 0 | 0 |
 | [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 117 | 161 | 0 | 0 |
-| [Global Network](#global-network) | 80 | 128 | 0 | 0 |
+| [Global Network](#global-network) | 81 | 127 | 0 | 0 |
 | [Forums](#forums) | 35 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
 | [Events](#events) | 19 | 49 | 0 | 0 |
@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6530 such texts.
+6533 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -1897,6 +1897,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-ef08daa3 | Draft | message NetworkPage.fullCommitteeSourceElected | Source: 2026–28 committee as supplied by the Global Secretariat (elected {date}). | ഉറവിടം: ഗ്ലോബൽ സെക്രട്ടേറിയറ്റ് നൽകിയ 2026–28 സമിതി (തിരഞ്ഞെടുത്തത് {date}). |  |  |
 | M-113a47c5 | Draft | message NetworkPage.pickerHelp | Hover a region to browse its provinces, or search by name | ഒരു മേഖലയുടെ മുകളിൽ ഹോവർ ചെയ്ത് അതിലെ പ്രവിശ്യകൾ കാണുക, അല്ലെങ്കിൽ പേര് ഉപയോഗിച്ച് തിരയുക |  |  |
 | M-4997652b | Draft | message NetworkPage.allProvincesLede | {provinces} provinces across {regions} Regional Councils. Choose one to see its committee, units and activities. | {regions} മേഖലാ കൗൺസിലുകളിലായി {provinces} പ്രവിശ്യകൾ. സമിതി, യൂണിറ്റുകൾ, പ്രവർത്തനങ്ങൾ എന്നിവ കാണാൻ ഒന്ന് തിരഞ്ഞെടുക്കുക. |  |  |
+| C-ecdd338c | Draft | regions.json | The Europe Regional Council co-ordinates WMC’s provinces across all the countries of Europe. Its first and main province is in Germany, where WMC’s first province was formed in 1995. | യൂറോപ്പിലെ എല്ലാ രാജ്യങ്ങളിലുമുള്ള WMC പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു. മേഖലയുടെ ആദ്യത്തേതും പ്രധാനവുമായ പ്രവിശ്യ ജർമ്മനിയിലാണ്; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് അവിടെയാണ്. |  |  |
 | M-9d8a0265 | Reference | message GlobalNetwork.inactive | Inactive | നിഷ്ക്രിയം |  |  |
 | M-358ad263 | Reference | message GlobalNetwork.proposed | Proposed | നിർദ്ദിഷ്ടം |  |  |
 | M-7d258d4d | Reference | message GlobalNetwork.theDirectoryBelowLists | . The directory below lists | . താഴെയുള്ള ഡയറക്ടറിയിൽ |  |  |
@@ -2008,7 +2009,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-eab61357 | Reference | regions.json | Europe | യൂറോപ്പ് |  |  |
 | C-22278bf3 | Reference | regions.json | Europe Regional Council | യൂറോപ്പ് മേഖലാ കൗൺസിൽ |  |  |
 | C-8a9561a7 | Reference | regions.json | The continent of Europe | യൂറോപ്പ് ഭൂഖണ്ഡം |  |  |
-| C-7e133ab5 | Reference | regions.json | The Europe Regional Council co-ordinates the provinces from Ireland and the United Kingdom to Germany, where WMC’s first province was formed in 1995. | അയർലൻഡ്, യു.കെ. മുതൽ ജർമ്മനി വരെയുള്ള പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് ജർമ്മനിയിലാണ്. |  |  |
 | C-eaef6d18 | Reference | regions.json | Other countries of Europe | യൂറോപ്പിലെ മറ്റ് രാജ്യങ്ങൾ |  |  |
 | C-cf4810d6 | Reference | regions.json | Africa | ആഫ്രിക്ക |  |  |
 | C-d58a0023 | Reference | regions.json | All countries of Africa | ആഫ്രിക്കയിലെ എല്ലാ രാജ്യങ്ങളും |  |  |

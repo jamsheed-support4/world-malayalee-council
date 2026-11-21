@@ -7,7 +7,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 388 |  | not shown as a total |
+| People (unique) | 387 |  | not shown as a total |
 | Roles (seats) | 596 | 100 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
@@ -65,9 +65,9 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1557 text fields have Malayalam from the reference dictionary.
+Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (23)
+## name: 2026–28 spelling (24)
 
 | Where | Before | After |
 |---|---|---|
@@ -75,6 +75,7 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | global-council-2024-26 · Women’s Forum President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | dallas-2026-committee · Global Treasurer | Sasikumar R Nair | Sasikumar Nair |
 | dallas-2026-committee · Cultural Committee Coordinator | Ancy Thalachelloor | Ancy Thalachalloor |
+| region-europe-2026-28 · Region Secretary | Jose Kumbiluvelil | Jose Kumpiluvelil |
 | region-america-2024-26-america-region · Treasurer | Saji B. Pulimoottil | Saji B Pulimoottil |
 | region-europe-2024-26-europe-region · President | Jolly M. Padayattil | Jolly M Padayattil |
 | region-india-2024-26-india-region · Secretary | R.K. Nair | Dr. R.K. Nair |
@@ -431,6 +432,44 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | person shiju-thomas | none | source-images/leadership/shiju-thomas.jpg |
 | person benny-abraham | none | source-images/leadership/benny-abraham.jpg |
 
+## supplied: Europe Region description (1)
+
+| Where | Before | After |
+|---|---|---|
+| region europe intro | The Europe Regional Council co-ordinates the provinces from Ireland and the United Kingdom to Germany, where WMC’s first province was formed in 1995. | The Europe Regional Council co-ordinates WMC’s provinces across all the countries of Europe. Its first and main province is in Germany, where WMC’s first province was formed in 1995. |
+
+## supplied: area covered (8)
+
+| Where | Before | After |
+|---|---|---|
+| province german areas | berlin, munich, cologne, hamburg, germany | Düsseldorf, Cologne, Dortmund, Essen |
+| province baden-wurttemberg areas | baden wurttemberg, stuttgart, karlsruhe, heidelberg, baden-wurttemberg | Tübingen, Stuttgart, Karlsruhe, Heidelberg |
+| province belfast areas | uk, northern ireland | Northern Ireland |
+| province ireland areas | dublin, galway, limerick | Dublin, Galway |
+| province cork-ireland areas | munster, cork | Limerick, Waterford |
+| province uk areas | uk, england, london, birmingham, united kingdom | Birmingham, Manchester, Liverpool |
+| province sussex areas | brighton, crawley, east sussex, west sussex | Brighton, Crawley, East and West Sussex |
+| province uk-north-west areas | uk, manchester, liverpool, preston, northwest uk | Preston, Chester |
+
+## supplied: area search terms (7)
+
+| Where | Before | After |
+|---|---|---|
+| province german aliases | berlin, munich, cologne, hamburg, germany | berlin, munich, cologne, hamburg, germany, düsseldorf, dusseldorf, duesseldorf, dortmund, essen |
+| province baden-wurttemberg aliases | baden wurttemberg, stuttgart, karlsruhe, heidelberg, baden-wurttemberg | baden wurttemberg, stuttgart, karlsruhe, heidelberg, baden-wurttemberg, tübingen, tubingen, tuebingen |
+| province uk aliases | uk, england, london, birmingham, united kingdom, england, stoke | uk, england, london, birmingham, united kingdom, stoke, manchester, liverpool |
+| province uk-north-west aliases | uk, manchester, liverpool, preston, northwest uk | uk, preston, northwest uk, chester |
+| province ireland aliases | dublin, galway, limerick | dublin, galway |
+| province cork-ireland aliases | munster, cork | munster, cork, limerick, waterford |
+| province sussex aliases | brighton, crawley, east sussex, west sussex | brighton, crawley, east sussex, west sussex, east and west sussex |
+
+## supplied: region activity (2)
+
+| Where | Before | After |
+|---|---|---|
+| region europe activity 14 |  | Women's Day celebration on 8 March 2025, with Health Minister Veena George and Smt. Daleema MLA as chief guests. |
+| region europe activity 15 |  | Meeting at Cheru Resmi Centre, Poonthura, Trivandrum, on 10 August 2025 to welcome WMC members. Jolly Thadathil, Mercy Thadathil and Sasikumar were honoured with a Ponnada, and the Europe Region donated a cheque of ₹1 lakh to the ongoing Poonthura project. |
+
 ## unknown value in text → {needData} (36)
 
 | Where | Before | After |
@@ -621,10 +660,11 @@ Malayalam: 1557 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (289)
+## Malayalam draft (awaiting native review) (290)
 
 | Where | Before | After |
 |---|---|---|
+| regions.json | The Europe Regional Council co-ordinates WMC’s provinces across all the countries of Europe. Its first and main province is in Germany, where WMC’s first province was formed in 1995. | യൂറോപ്പിലെ എല്ലാ രാജ്യങ്ങളിലുമുള്ള WMC പ്രവിശ്യകളെ യൂറോപ്പ് മേഖലാ കൗൺസിൽ ഏകോപിപ്പിക്കുന്നു. മേഖലയുടെ ആദ്യത്തേതും പ്രധാനവുമായ പ്രവിശ്യ ജർമ്മനിയിലാണ്; 1995-ൽ WMC-യുടെ ആദ്യ പ്രവിശ്യ രൂപീകരിച്ചത് അവിടെയാണ്. |
 | faq.json | What is the World Malayalee Council? | എന്താണ് വേൾഡ് മലയാളി കൗൺസിൽ? |
 | faq.json | A global, non-sectarian and non-political organisation that unites Malayalees for cultural, social, educational and economic progress. | സാംസ്കാരിക, സാമൂഹിക, വിദ്യാഭ്യാസ, സാമ്പത്തിക പുരോഗതിക്കായി മലയാളികളെ ഒന്നിപ്പിക്കുന്ന, മതേതരവും രാഷ്ട്രീയേതരവുമായ ഒരു ആഗോള സംഘടന. |
 | faq.json | By-Laws, Article III | ബൈലോ, ആർട്ടിക്കിൾ III |

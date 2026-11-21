@@ -8,6 +8,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["texas", "plano", "frisco", "fort worth", "denton", "mckinney"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -116,6 +117,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["texas", "dfw", "irving", "garland", "richardson", "carrollton"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -152,6 +154,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["miami", "orlando", "tampa", "jacksonville", "fort lauderdale"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -204,6 +207,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["nyc", "manhattan", "queens", "brooklyn", "long island", "yonkers"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -262,6 +266,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["texas", "sugar land", "katy", "pearland"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -292,6 +297,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["pennsylvania", "pa"],
+    "areas": [],
     "activities": [
       {
         "text": { "en": "Held province meetings every month without break during 2024-2026." },
@@ -348,6 +354,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["los angeles", "san diego", "sacramento", "san jose", "la"],
+    "areas": [],
     "activities": [
       { "text": { "en": "Annual Onam Festival organized." }, "attribution": null },
       {
@@ -377,6 +384,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["new jersey", "nj", "cherry hill", "camden"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -394,6 +402,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["new jersey", "nj", "newark", "jersey city", "paterson"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -440,6 +449,7 @@
     "country": { "en": "United States" },
     "status": "Active",
     "aliases": ["california", "bay area", "san francisco", "santa clara"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -480,6 +490,7 @@
     "country": { "en": "Canada" },
     "status": "Active",
     "aliases": ["alberta", "calgary", "lethbridge", "southern alberta"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -552,6 +563,7 @@
     "country": { "en": "Canada" },
     "status": "Active",
     "aliases": ["toronto", "mississauga", "ottawa"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -618,6 +630,7 @@
     "country": { "en": "Canada" },
     "status": "Active",
     "aliases": ["brampton"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -634,7 +647,19 @@
     "councilId": null,
     "country": { "en": "Germany" },
     "status": "Active",
-    "aliases": ["berlin", "munich", "cologne", "hamburg", "germany"],
+    "aliases": [
+      "berlin",
+      "munich",
+      "cologne",
+      "hamburg",
+      "germany",
+      "düsseldorf",
+      "dusseldorf",
+      "duesseldorf",
+      "dortmund",
+      "essen"
+    ],
+    "areas": ["Düsseldorf", "Cologne", "Dortmund", "Essen"],
     "activities": [
       {
         "text": {
@@ -695,6 +720,7 @@
     "country": { "en": "Germany" },
     "status": "Active",
     "aliases": ["hesse", "wiesbaden", "mainz"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -711,7 +737,17 @@
     "councilId": null,
     "country": { "en": "Germany" },
     "status": "Active",
-    "aliases": ["baden wurttemberg", "stuttgart", "karlsruhe", "heidelberg", "baden-wurttemberg"],
+    "aliases": [
+      "baden wurttemberg",
+      "stuttgart",
+      "karlsruhe",
+      "heidelberg",
+      "baden-wurttemberg",
+      "tübingen",
+      "tubingen",
+      "tuebingen"
+    ],
+    "areas": ["Tübingen", "Stuttgart", "Karlsruhe", "Heidelberg"],
     "activities": [
       {
         "text": {
@@ -783,7 +819,17 @@
     "councilId": null,
     "country": { "en": "United Kingdom" },
     "status": "Active",
-    "aliases": ["uk", "england", "london", "birmingham", "united kingdom", "england", "stoke"],
+    "aliases": [
+      "uk",
+      "england",
+      "london",
+      "birmingham",
+      "united kingdom",
+      "stoke",
+      "manchester",
+      "liverpool"
+    ],
+    "areas": ["Birmingham", "Manchester", "Liverpool"],
     "activities": [
       {
         "text": {
@@ -831,7 +877,8 @@
     "councilId": null,
     "country": { "en": "United Kingdom" },
     "status": "Active",
-    "aliases": ["uk", "manchester", "liverpool", "preston", "northwest uk"],
+    "aliases": ["uk", "preston", "northwest uk", "chester"],
+    "areas": ["Preston", "Chester"],
     "activities": [
       {
         "text": {
@@ -868,6 +915,7 @@
     "country": { "en": "United Kingdom" },
     "status": "Active",
     "aliases": ["uk", "northern ireland"],
+    "areas": ["Northern Ireland"],
     "activities": [
       {
         "text": {
@@ -901,7 +949,8 @@
     "councilId": null,
     "country": { "en": "Ireland" },
     "status": "Active",
-    "aliases": ["dublin", "galway", "limerick"],
+    "aliases": ["dublin", "galway"],
+    "areas": ["Dublin", "Galway"],
     "activities": [
       {
         "text": {
@@ -961,7 +1010,8 @@
     "councilId": null,
     "country": { "en": "Ireland" },
     "status": "Active",
-    "aliases": ["munster", "cork"],
+    "aliases": ["munster", "cork", "limerick", "waterford"],
+    "areas": ["Limerick", "Waterford"],
     "activities": [
       {
         "text": {
@@ -1017,7 +1067,8 @@
     "councilId": null,
     "country": { "en": "United Kingdom" },
     "status": "Active",
-    "aliases": ["brighton", "crawley", "east sussex", "west sussex"],
+    "aliases": ["brighton", "crawley", "east sussex", "west sussex", "east and west sussex"],
+    "areas": ["Brighton", "Crawley", "East and West Sussex"],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -1035,6 +1086,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae", "al ain"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1089,6 +1141,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1153,6 +1206,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1229,6 +1283,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1301,6 +1356,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1359,6 +1415,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1417,6 +1474,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["uae", "rak"],
+    "areas": [],
     "activities": [
       {
         "text": { "en": "WMC RAK Province inaugurated 8 June 2025, adding around 120 families." },
@@ -1457,6 +1515,7 @@
     "country": { "en": "United Arab Emirates", "ml": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്" },
     "status": "Active",
     "aliases": ["al ain", "alain", "abu dhabi emirate", "uae"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -1474,6 +1533,7 @@
     "country": { "en": "Bahrain" },
     "status": "Active",
     "aliases": ["manama"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1536,6 +1596,7 @@
     "country": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
     "status": "Active",
     "aliases": ["ksa"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1578,6 +1639,7 @@
     "country": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
     "status": "Active",
     "aliases": ["ksa", "makkah", "mecca"],
+    "areas": [],
     "activities": [
       {
         "text": { "en": "Jeddah Province (chapter) officially began functioning on 1 March 2024." },
@@ -1618,6 +1680,7 @@
     "country": { "en": "Oman" },
     "status": "Active",
     "aliases": ["muscat", "salalah", "sohar"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -1635,6 +1698,7 @@
     "country": { "en": "Saudi Arabia", "ml": "സൗദി അറേബ്യ" },
     "status": "Active",
     "aliases": ["ksa", "khobar", "al khobar", "dhahran"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -1652,6 +1716,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["kerala", "thiruvananthapuram", "trivandrum", "kollam", "pathanamthitta"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1713,6 +1778,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["kerala", "kochi", "ernakulam", "kottayam", "alappuzha", "idukki"],
+    "areas": [],
     "activities": [
       {
         "text": { "en": "Province covers Alappuzha, Ernakulam, Kottayam and Idukki districts." },
@@ -1767,6 +1833,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["kerala", "thrissur", "palakkad", "north central"],
+    "areas": [],
     "activities": [
       {
         "text": {
@@ -1819,6 +1886,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["kerala", "kozhikode", "calicut", "kannur", "kasaragod", "wayanad", "malappuram"],
+    "areas": [],
     "activities": [
       {
         "text": { "en": "Province covers Kozhikode, Wayanad, Kannur and Kasaragod districts." },
@@ -1871,6 +1939,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["new delhi", "ncr", "noida", "gurgaon", "gurugram"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": true,
@@ -1888,6 +1957,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["bengaluru", "karnataka"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": true,
@@ -1905,6 +1975,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["bombay", "maharashtra", "thane", "navi mumbai"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": true,
@@ -1922,6 +1993,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["mysuru", "karnataka", "mysore"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": true,
@@ -1939,6 +2011,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["coimbatore", "tiruppur", "tamil nadu"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": true,
@@ -1956,6 +2029,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["silvassa", "daman", "diu", "dadra", "nagar haveli", "daddar"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": true,
@@ -1973,6 +2047,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["tamil nadu", "coimbatore"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
@@ -1990,6 +2065,7 @@
     "country": { "en": "India", "ml": "ഇന്ത്യ" },
     "status": "Active",
     "aliases": ["pune", "pimpri", "chinchwad", "maharashtra"],
+    "areas": [],
     "activities": [],
     "units": [],
     "formedIn2026": false,
