@@ -505,11 +505,19 @@
   { "id": "jerome-thomas", "name": "Jerome Thomas", "photo": null },
   { "id": "binoy-pillai", "name": "Binoy Pillai", "photo": null },
   { "id": "jeeja-kishan", "name": "Jeeja Kishan", "photo": "assets/opt/members/jeeja-kishan.jpg" },
-  { "id": "mohan-george", "name": "Mohan George", "photo": null },
-  { "id": "mansoor-rasic", "name": "Mansoor Rasic", "photo": null },
+  {
+    "id": "mohan-george",
+    "name": "Georgy Mohan",
+    "photo": "source-images/leadership/georgy-mohan.jpg"
+  },
+  {
+    "id": "mansoor-rasic",
+    "name": "Mansoor Rasic",
+    "photo": "source-images/leadership/mansoor-rasic.jpg"
+  },
   { "id": "subin-kumar", "name": "Subin Kumar", "photo": null },
   { "id": "madhusoodhanan", "name": "Madhusoodhanan", "photo": null },
-  { "id": "roy-simon", "name": "Roy Simon", "photo": null },
+  { "id": "roy-simon", "name": "Roy Simon", "photo": "source-images/leadership/roy-simon.jpg" },
   {
     "id": "thomas-oommen",
     "name": "Thomas Oommen",

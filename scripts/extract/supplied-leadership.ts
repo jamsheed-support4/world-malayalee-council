@@ -34,6 +34,11 @@
 //   (SUPPLIED_PHOTO_ONLY). The Advisory Board Chairman (Gopala Pillai), the Goodwill Ambassador
 //   and the Auditor (Sasikumar Nair) are standalone positions, outside the Office Bearers,
 //   Executive Council and Cabinet (rule in src/lib/data/leadership-bodies.ts).
+// - Sharjah 2026–28 (WMC, 23 November 2026): Chairman Roy Simon, Secretary Mansoor Rasic,
+//   Treasurer Georgy Mohan fill the empty seats (President Jeeja Kishan is already in the
+//   reference). Confirmed as the same people as the 2024–26 Sharjah Vice President Roy Simon,
+//   Secretary Mansoor Rasic and Chairman "Mohan George" (one record each; "Georgy Mohan" is
+//   shown everywhere, NAME_ALIGN in scripts/extract/clean.ts).
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -59,7 +64,10 @@ export const SUPPLIED_PHOTO_ONLY = [
 ] as const;
 
 /** Supplied photo files not named by person id. */
-export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = { "jinu-jacob": "jinu-m-jacob" };
+export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = {
+  "jinu-jacob": "jinu-m-jacob",
+  "mohan-george": "georgy-mohan",
+};
 
 export type SuppliedAppointment = {
   /** Name as the site shows it (final spelling). */
@@ -263,4 +271,8 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   },
   { name: "Manoj Cherian", position: "Secretary", seat: "Secretary", ...P("frankfurt") },
   { name: "Thomas Johny Devasia", position: "Treasurer", seat: "Treasurer", ...P("frankfurt") },
+  // Sharjah Province (23 November 2026; President Jeeja Kishan is already in the reference)
+  { name: "Roy Simon", position: "Chairman", seat: "Chairperson", ...P("sharjah") },
+  { name: "Mansoor Rasic", position: "Secretary", seat: "Secretary", ...P("sharjah") },
+  { name: "Georgy Mohan", position: "Treasurer", seat: "Treasurer", ...P("sharjah") },
 ];

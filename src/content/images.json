@@ -3636,6 +3636,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/georgy-mohan.jpg": {
+    "base": "/images/people/mohan-george",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/gopala-pillai.jpg": {
     "base": "/images/people/gopala-pillai",
     "width": 640,
@@ -3876,6 +3891,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/mansoor-rasic.jpg": {
+    "base": "/images/people/mansoor-rasic",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/maria-varghese.jpg": {
     "base": "/images/people/maria-varghese",
     "width": 640,
@@ -4028,6 +4058,21 @@
   },
   "source-images/leadership/roy-mathew-perayil.jpg": {
     "base": "/images/people/roy-mathew-perayil",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/roy-simon.jpg": {
+    "base": "/images/people/roy-simon",
     "width": 640,
     "height": 857,
     "widths": [

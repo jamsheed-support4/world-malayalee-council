@@ -3672,7 +3672,7 @@
     "id": "province-sharjah-2026-28-2",
     "bodyId": "province-sharjah",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "mansoor-rasic",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -3681,7 +3681,7 @@
     "id": "province-sharjah-2026-28-3",
     "bodyId": "province-sharjah",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "mohan-george",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -3690,7 +3690,7 @@
     "id": "province-sharjah-2026-28-4",
     "bodyId": "province-sharjah",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "roy-simon",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null

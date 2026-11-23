@@ -208,10 +208,11 @@ const sightings: Sighting[] = [];
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
 const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
 
-/** Person ids kept when the displayed name changed (WMC, 19 and 21 November 2026). */
+/** Person ids kept when the displayed name changed (WMC, 19, 21 and 23 November 2026). */
 const PERSON_ID: Record<string, string> = {
   "Jinu M Jacob": "jinu-jacob",
   "Jose Kumpiluvelil": "jose-kumbiluvelil",
+  "Georgy Mohan": "mohan-george",
 };
 
 /**

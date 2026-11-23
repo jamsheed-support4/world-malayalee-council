@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 134 of 387
+- People with a photo: 137 of 387
 - Photo slots checked: 135
 - New photo where the reference showed initials: 5
 - Same slot, different photo file: 6
 - Photo the reference showed but the person now lacks: 1
-- People merged from different spellings: 19
-- Photos matched by another spelling or the loose lookup: 61
+- People merged from different spellings: 20
+- Photos matched by another spelling or the loose lookup: 64
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -72,6 +72,7 @@ docs/content-inventory.md §2A; brackets such as "(late)" stay in the list that 
 | Benoy Kurien Joseph | **Benoy Kurien Joseph**: province-alberta-2026-28<br>**Benoy Joseph**: province-alberta-2024-26 |
 | Babu Elambasseril | **Babu Elambaseril**: province-german-2024-26<br>**Babu Elambasseril**: supplied |
 | Lidheshraj Thomas | **Lidheshraj Thomas**: province-uk-north-west-2026-28, supplied<br>**Lidheeshraj Thomas**: province-uk-north-west-2024-26 |
+| Georgy Mohan | **Mohan George**: province-sharjah-2024-26<br>**Georgy Mohan**: supplied |
 | Denson | **Denson**: province-jeddah-2026-28<br>**Denson Chacko**: province-jeddah-2024-26 |
 | K.N. Sasikumar | **K.N. Sasikumar**: province-south-kerala-2026-28<br>**Sasikumar N**: province-south-kerala-2024-26 |
 | Kesavan V | **Kesavan V**: province-north-central-kerala-2026-28<br>**V Kesavan (Supdt of Police Retd)**: province-north-central-kerala-2024-26 |
@@ -109,6 +110,9 @@ Check these first: the photo was found under a different name than the person's 
 | Sunny Kattappana | `source-images/leadership/sunny-kattappana.jpg` | supplied by WMC (November 2026) |
 | Roy Mathew Perayil | `source-images/leadership/roy-mathew-perayil.jpg` | supplied by WMC (November 2026) |
 | Jeena John | `source-images/leadership/jeena-john.jpg` | supplied by WMC (November 2026) |
+| Georgy Mohan | `source-images/leadership/georgy-mohan.jpg` | supplied by WMC (November 2026) |
+| Mansoor Rasic | `source-images/leadership/mansoor-rasic.jpg` | supplied by WMC (November 2026) |
+| Roy Simon | `source-images/leadership/roy-simon.jpg` | supplied by WMC (November 2026) |
 | Anil Placheril | `assets/opt/members/anil-placheril.jpg` | project decision (docs/follow-ups.md item 1) |
 | P C Cherian | `source-images/leadership/p-c-cherian.jpg` | supplied by WMC (November 2026) |
 | Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |
@@ -249,6 +253,9 @@ but with one photo per person they now follow the person everywhere.
 | E.A. Hakkim | `assets/x/opt/members/ea-hakkim-v3.jpg` | Global Network photos, name "E.A. Hakkim" |
 | Paulson Antony | `assets/opt/members/ka-paulson.jpg` | Global Network photos, name "Paulson Antony" |
 | Jeeja Kishan | `assets/opt/members/jeeja-kishan.jpg` | Global Network photos, name "Jeeja Kishan" |
+| Georgy Mohan | `source-images/leadership/georgy-mohan.jpg` | supplied by WMC (November 2026) |
+| Mansoor Rasic | `source-images/leadership/mansoor-rasic.jpg` | supplied by WMC (November 2026) |
+| Roy Simon | `source-images/leadership/roy-simon.jpg` | supplied by WMC (November 2026) |
 | Thomas Oommen | `assets/opt/members/thomas-oommen.jpg` | Global Network photos, name "Thomas Oommen" |
 | Thulaseedharan Pillai | `assets/opt/members/thulaseedharan-pillai.jpg` | Global Network photos, name "Thulaseedharan Pillai" |
 | Zareena | `assets/opt/members/zareena.jpg` | Global Network photos, name "Zareena" |

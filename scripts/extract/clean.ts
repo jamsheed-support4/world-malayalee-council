@@ -51,6 +51,10 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // Europe Region Secretary 2026–28 and the German Province President 2024–26 are one person.
   // Person id stays jose-kumbiluvelil.
   "Jose Kumbiluvelil": "Jose Kumpiluvelil",
+  // WMC, 23 November 2026: the Sharjah Province Treasurer 2026–28 is "Georgy Mohan". Project
+  // decision the same day: the same person as the Sharjah Chairman 2024–26 "Mohan George",
+  // shown everywhere as "Georgy Mohan". Person id stays mohan-george.
+  "Mohan George": "Georgy Mohan",
   Casius: "Casius C. Issac",
   "Denson Chacko": "Denson",
   "Swapna Lekha KT": "Swapnalekha",

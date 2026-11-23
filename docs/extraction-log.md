@@ -8,7 +8,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
 | People (unique) | 387 |  | not shown as a total |
-| Roles (seats) | 596 | 100 | not shown as a total |
+| Roles (seats) | 596 | 97 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 191 | 92 | 46 provinces |
+| Province committees 2026–28 | 191 | 89 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 134 |  |  |
+| People with photo | 137 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -67,7 +67,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (24)
+## name: 2026–28 spelling (25)
 
 | Where | Before | After |
 |---|---|---|
@@ -87,6 +87,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | province-german-2024-26 · Vice Chairman | Babu Elambaseril | Babu Elambasseril |
 | province-uk-2026-28 · President | Babu Thomas Thottapillil | Babu Thottapilly |
 | province-uk-north-west-2024-26 · Chairman | Lidheeshraj Thomas | Lidheshraj Thomas |
+| province-sharjah-2024-26 · Chairman | Mohan George | Georgy Mohan |
 | province-jeddah-2024-26 · President | Denson Chacko | Denson |
 | province-south-kerala-2024-26 · President | Sasikumar N | K.N. Sasikumar |
 | province-central-kerala-2024-26 · President | KV Shaji | K.V. Shaji |
@@ -322,7 +323,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | global-honorary-2026-28 · Global Goodwill Ambassador |  | andrew-pappachen |
 | province-cork-ireland-2026-28 · Secretary |  | jacob-varghese |
 
-## supplied: empty seat filled (25)
+## supplied: empty seat filled (28)
 
 | Where | Before | After |
 |---|---|---|
@@ -351,6 +352,9 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | province-frankfurt-2026-28 · Chairperson | (empty) | george-joseph-choorapoykayil |
 | province-frankfurt-2026-28 · Secretary | (empty) | manoj-cherian |
 | province-frankfurt-2026-28 · Treasurer | (empty) | thomas-johny-devasia |
+| province-sharjah-2026-28 · Chairperson | (empty) | roy-simon |
+| province-sharjah-2026-28 · Secretary | (empty) | mansoor-rasic |
+| province-sharjah-2026-28 · Treasurer | (empty) | mohan-george |
 
 ## supplied: seat holder replaced (1)
 
@@ -358,7 +362,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
 
-## supplied: committee completed (8)
+## supplied: committee completed (9)
 
 | Where | Before | After |
 |---|---|---|
@@ -370,8 +374,9 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | province belfast | presidents | completed |
 | province uk-north-west | presidents | completed |
 | province frankfurt | presidents | completed |
+| province sharjah | presidents | completed |
 
-## supplied: photo (56)
+## supplied: photo (59)
 
 | Where | Before | After |
 |---|---|---|
@@ -423,6 +428,9 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | person george-joseph-choorapoykayil | none | source-images/leadership/george-joseph-choorapoykayil.jpg |
 | person manoj-cherian | none | source-images/leadership/manoj-cherian.jpg |
 | person thomas-johny-devasia | none | source-images/leadership/thomas-johny-devasia.jpg |
+| person roy-simon | none | source-images/leadership/roy-simon.jpg |
+| person mansoor-rasic | none | source-images/leadership/mansoor-rasic.jpg |
+| person mohan-george | none | source-images/leadership/georgy-mohan.jpg |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
