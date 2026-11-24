@@ -1547,7 +1547,7 @@
     "id": "province-north-texas-2026-28-2",
     "bodyId": "province-north-texas",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "smita-joseph",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -1556,7 +1556,7 @@
     "id": "province-north-texas-2026-28-3",
     "bodyId": "province-north-texas",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "cyril-cherian",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -1565,7 +1565,7 @@
     "id": "province-north-texas-2026-28-4",
     "bodyId": "province-north-texas",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "suku-varghese",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null

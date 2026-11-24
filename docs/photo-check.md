@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 144 of 391
+- People with a photo: 147 of 391
 - Photo slots checked: 135
 - New photo where the reference showed initials: 5
-- Same slot, different photo file: 7
+- Same slot, different photo file: 8
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 20
-- Photos matched by another spelling or the loose lookup: 72
+- Photos matched by another spelling or the loose lookup: 76
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -41,6 +41,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 | John Mathai | `source-images/leadership/john-mathai.jpg` | `assets/opt/leaders/john-mathai-v3.jpg` | Governance: Current leadership (global-council-2026-28-principal-officers) |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | `assets/x/opt/leaders/pb-boss-v2.webp` | Home: Global Council (global-council-2026-28-executive) |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | `assets/opt/leaders/pb-boss-v2.jpg` | Governance: Current leadership (global-council-2026-28-executive) |
+| Ancy Thalachelloor | `source-images/leadership/ancy-thalachelloor.jpg` | `assets/opt/members/ancy-thalachalloor.jpg` | Global Network: Provincial committee (province-north-texas-2026-28) |
 | Reshma Puthan | `source-images/leadership/reshma-puthan.jpg` | `assets/opt/members/reshma-puthen.jpg` | Global Network: Provincial committee (province-florida-2026-28) |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | `assets/opt/members/babu-thomas-thottapillil.jpg` | Global Network: Provincial committee (province-uk-2026-28) |
 | Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | `assets/opt/members/jinu-jacob.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) |
@@ -61,7 +62,7 @@ docs/content-inventory.md §2A; brackets such as "(late)" stay in the list that 
 | Prof. Lalitha Mathew | **Prof. Lalitha Mathew**: global-council-2026-28-executive<br>**Prof. Dr. Lalitha Mathew**: global-council-2024-26, forum-women-2024-26 |
 | Sasikumar Nair | **Sasikumar Nair**: global-council-2026-28-executive<br>**Sasikumar R Nair**: global-council-2024-26, dallas-2026-committee |
 | Jolly M Padayattil | **Jolly M Padayattil**: dallas-2026-committee, region-europe-2026-28<br>**Jolly M. Padayattil**: region-europe-2024-26-europe-region |
-| Ancy Thalachalloor | **Ancy Thalachelloor**: dallas-2026-committee, province-north-texas-2024-26<br>**Ancy Thalachalloor**: province-north-texas-2026-28 |
+| Ancy Thalachelloor | **Ancy Thalachelloor**: dallas-2026-committee, province-north-texas-2024-26<br>**Ancy Thalachalloor**: province-north-texas-2026-28 |
 | Jose Kumpiluvelil | **Jose Kumbiluvelil**: region-europe-2026-28<br>**Jose Kumpiluvelil**: province-german-2024-26 |
 | Dr. R.K. Nair | **Dr. R.K. Nair**: region-india-2026-28<br>**R.K. Nair**: region-india-2024-26-india-region |
 | Ginnymon Thomas | **Ginnymon Thomas**: region-india-2026-28<br>**Ginnymon V. Thomas**: region-india-2024-26-india-region |
@@ -90,12 +91,16 @@ Check these first: the photo was found under a different name than the person's 
 | Gopala Pillai | `source-images/leadership/gopala-pillai.jpg` | supplied by WMC (November 2026) |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
 | Andrew Pappachen | `source-images/leadership/andrew-pappachen.jpg` | supplied by WMC (November 2026) |
+| Ancy Thalachelloor | `source-images/leadership/ancy-thalachelloor.jpg` | supplied by WMC (November 2026) |
 | Sony Kannottuthara | `source-images/leadership/sony-kannottuthara.jpg` | supplied by WMC (November 2026) |
+| Suku Varghese | `source-images/leadership/suku-varghese.jpg` | supplied by WMC (November 2026) |
 | Jose Kumpiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
 | Dr. Sankar Iyer | `assets/opt/members/sankar-iyer.jpg` | Global Network loose match (titles and punctuation ignored), "Dr. Sankar Iyer" |
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | supplied by WMC (November 2026) |
 | Lissy Biju | `source-images/leadership/lissy-biju.jpg` | supplied by WMC (November 2026) |
+| Smita Joseph | `source-images/leadership/smita-joseph.jpg` | supplied by WMC (November 2026) |
+| Cyril Cherian | `source-images/leadership/cyril-cherian.jpg` | supplied by WMC (November 2026) |
 | Reshma Puthan | `source-images/leadership/reshma-puthan.jpg` | supplied by WMC (November 2026) |
 | Regimon Antony | `source-images/leadership/regimon-antony.jpg` | supplied by WMC (November 2026) |
 | Biju Thomas | `source-images/leadership/biju-thomas.jpg` | supplied by WMC (November 2026) |
@@ -208,8 +213,9 @@ but with one photo per person they now follow the person everywhere.
 | Jolly M Padayattil | `assets/opt/members/jolly-padayattil.jpg` | Global Network photos, name "Jolly M Padayattil" |
 | Adv. M.G. Sreejith | `assets/opt/members/mg-sreejith.jpg` | Global Network photos, name "Adv. M.G. Sreejith" |
 | Anish James | `assets/opt/members/anish-james.jpg` | Global Network photos, name "Anish James" |
-| Ancy Thalachalloor | `assets/opt/members/ancy-thalachalloor.jpg` | Global Network photos, name "Ancy Thalachalloor" |
+| Ancy Thalachelloor | `source-images/leadership/ancy-thalachelloor.jpg` | supplied by WMC (November 2026) |
 | Sony Kannottuthara | `source-images/leadership/sony-kannottuthara.jpg` | supplied by WMC (November 2026) |
+| Suku Varghese | `source-images/leadership/suku-varghese.jpg` | supplied by WMC (November 2026) |
 | Johny Kunnumpuram | `assets/opt/members/johny-kunnumpuram.jpg` | Global Network photos, name "Johny Kunnumpuram" |
 | Nivin Wilfred | `assets/opt/members/nivin-wilfred.jpg` | Global Network photos, name "Nivin Wilfred" |
 | Jose Kumpiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
@@ -228,6 +234,8 @@ but with one photo per person they now follow the person everywhere.
 | Saji B Pulimoottil | `assets/opt/members/saji-b-pulimoottil.jpg` | Global Network photos, name "Saji B Pulimoottil" |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | supplied by WMC (November 2026) |
 | Lissy Biju | `source-images/leadership/lissy-biju.jpg` | supplied by WMC (November 2026) |
+| Smita Joseph | `source-images/leadership/smita-joseph.jpg` | supplied by WMC (November 2026) |
+| Cyril Cherian | `source-images/leadership/cyril-cherian.jpg` | supplied by WMC (November 2026) |
 | Prince Samuel | `assets/opt/members/prince-samuel.jpg` | Global Network photos, name "Prince Samuel" |
 | Reshma Puthan | `source-images/leadership/reshma-puthan.jpg` | supplied by WMC (November 2026) |
 | Regimon Antony | `source-images/leadership/regimon-antony.jpg` | supplied by WMC (November 2026) |

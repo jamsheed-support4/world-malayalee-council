@@ -48,6 +48,14 @@
 //   one. Confirmed as the same people as the 2024–26 Florida President Sony Kannottuthara,
 //   Vice President Org. Regimon Antony and Joint Treasurer Biju Thomas (one record each).
 //   Solomon Dallas, Renji Joseph, Sunny Kaithamattom and Hinduja Nair are new records.
+// - North Texas 2026–28 (WMC, 24 November 2026): Chairman Suku Varghese, Secretary Smita Joseph,
+//   Treasurer Cyril Cherian fill the empty seats (the Chairperson label is kept). President Ancy
+//   Thalachelloor is already in the reference as "Ancy Thalachalloor"; shown as "Ancy
+//   Thalachelloor" everywhere (NAME_ALIGN), person id stays ancy-thalachalloor, and her supplied
+//   photo replaces the reference one. Confirmed as the same people as the 2024–26 North Texas
+//   Chairman Suku Varghese, Secretary Smita Joseph and Treasurer Cyril Cherian (one record
+//   each). Different people: Ancy Thalachelloor is not Global Treasurer Johnson Thalachelloor;
+//   Smita Joseph is not Smitha Sony.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -58,7 +66,8 @@ export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
  * Chairman), new photo 18 November 2026; the Mumbai Province 2026–28 office bearers P C Cherian
  * (Chairman), Jinu M Jacob (President), Shiju Thomas (Secretary) and Benny Abraham (Treasurer),
  * photos 19 November 2026 (same people and seats as the reference); the Florida Province President
- * Reshma Puthan, photo 22 November 2026 (same seat as the reference). The file in SUPPLIED_PHOTO_DIR
+ * Reshma Puthan, photo 22 November 2026 (same seat as the reference); the North Texas Province
+ * President Ancy Thalachelloor, photo 24 November 2026 (same seat as the reference). The file in SUPPLIED_PHOTO_DIR
  * is named by person id (or SUPPLIED_PHOTO_FILE) and replaces the reference photo everywhere the
  * person appears.
  */
@@ -72,6 +81,7 @@ export const SUPPLIED_PHOTO_ONLY = [
   "shiju-thomas",
   "benny-abraham",
   "reshma-puthen",
+  "ancy-thalachalloor",
 ] as const;
 
 /** Supplied photo files not named by person id. */
@@ -79,6 +89,7 @@ export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = {
   "jinu-jacob": "jinu-m-jacob",
   "mohan-george": "georgy-mohan",
   "reshma-puthen": "reshma-puthan",
+  "ancy-thalachalloor": "ancy-thalachelloor",
 };
 
 export type SuppliedAppointment = {
@@ -295,4 +306,8 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Sunny Kaithamattom", position: "Vice President", ...P("florida") },
   { name: "Hinduja Nair", position: "Joint Secretary", ...P("florida") },
   { name: "Biju Thomas", position: "Joint Treasurer", ...P("florida") },
+  // North Texas Province (24 November 2026; President Ancy Thalachelloor is already in the reference)
+  { name: "Suku Varghese", position: "Chairman", seat: "Chairperson", ...P("north-texas") },
+  { name: "Smita Joseph", position: "Secretary", seat: "Secretary", ...P("north-texas") },
+  { name: "Cyril Cherian", position: "Treasurer", seat: "Treasurer", ...P("north-texas") },
 ];

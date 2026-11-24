@@ -8,7 +8,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
 | People (unique) | 391 |  | not shown as a total |
-| Roles (seats) | 600 | 94 | not shown as a total |
+| Roles (seats) | 600 | 91 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 195 | 86 | 46 provinces |
+| Province committees 2026–28 | 195 | 83 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 144 |  |  |
+| People with photo | 147 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -67,21 +67,20 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (26)
+## name: 2026–28 spelling (25)
 
 | Where | Before | After |
 |---|---|---|
 | global-council-2024-26 · Treasurer | Sasikumar R Nair | Sasikumar Nair |
 | global-council-2024-26 · Women’s Forum President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | dallas-2026-committee · Global Treasurer | Sasikumar R Nair | Sasikumar Nair |
-| dallas-2026-committee · Cultural Committee Coordinator | Ancy Thalachelloor | Ancy Thalachalloor |
 | region-europe-2026-28 · Region Secretary | Jose Kumbiluvelil | Jose Kumpiluvelil |
 | region-america-2024-26-america-region · Treasurer | Saji B. Pulimoottil | Saji B Pulimoottil |
 | region-europe-2024-26-europe-region · President | Jolly M. Padayattil | Jolly M Padayattil |
 | region-india-2024-26-india-region · Secretary | R.K. Nair | Dr. R.K. Nair |
 | region-india-2024-26-india-region · Treasurer | Ginnymon V. Thomas | Ginnymon Thomas |
 | region-india-2024-26-kerala-council · Chairman | Prasad Kuzhikala | Prasad Kuzhikkala |
-| province-north-texas-2024-26 · President | Ancy Thalachelloor | Ancy Thalachalloor |
+| province-north-texas-2026-28 · President | Ancy Thalachalloor | Ancy Thalachelloor |
 | province-florida-2026-28 · President | Reshma Puthen | Reshma Puthan |
 | province-california-2024-26 · President | Jacob-Ephrem | Jacob Ephrem |
 | province-alberta-2024-26 · President | Benoy Joseph | Benoy Kurien Joseph |
@@ -328,7 +327,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | province-florida-2026-28 · Joint Secretary |  | hinduja-nair |
 | province-florida-2026-28 · Joint Treasurer |  | biju-thomas |
 
-## supplied: empty seat filled (31)
+## supplied: empty seat filled (34)
 
 | Where | Before | After |
 |---|---|---|
@@ -363,6 +362,9 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | province-florida-2026-28 · Chairperson | (empty) | solomon-dallas |
 | province-florida-2026-28 · Secretary | (empty) | sony-kannottuthara |
 | province-florida-2026-28 · Treasurer | (empty) | renji-joseph |
+| province-north-texas-2026-28 · Chairperson | (empty) | suku-varghese |
+| province-north-texas-2026-28 · Secretary | (empty) | smita-joseph |
+| province-north-texas-2026-28 · Treasurer | (empty) | cyril-cherian |
 
 ## supplied: seat holder replaced (1)
 
@@ -370,7 +372,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
 
-## supplied: committee completed (10)
+## supplied: committee completed (11)
 
 | Where | Before | After |
 |---|---|---|
@@ -384,8 +386,9 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | province frankfurt | presidents | completed |
 | province sharjah | presidents | completed |
 | province florida | presidents | completed |
+| province north-texas | presidents | completed |
 
-## supplied: photo (67)
+## supplied: photo (71)
 
 | Where | Before | After |
 |---|---|---|
@@ -447,6 +450,9 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | person sunny-kaithamattom | none | source-images/leadership/sunny-kaithamattom.jpg |
 | person hinduja-nair | none | source-images/leadership/hinduja-nair.jpg |
 | person biju-thomas | none | source-images/leadership/biju-thomas.jpg |
+| person suku-varghese | none | source-images/leadership/suku-varghese.jpg |
+| person smita-joseph | none | source-images/leadership/smita-joseph.jpg |
+| person cyril-cherian | none | source-images/leadership/cyril-cherian.jpg |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
@@ -456,6 +462,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | person shiju-thomas | none | source-images/leadership/shiju-thomas.jpg |
 | person benny-abraham | none | source-images/leadership/benny-abraham.jpg |
 | person reshma-puthen | assets/opt/members/reshma-puthen.jpg | source-images/leadership/reshma-puthan.jpg |
+| person ancy-thalachalloor | assets/opt/members/ancy-thalachalloor.jpg | source-images/leadership/ancy-thalachelloor.jpg |
 
 ## supplied: Europe Region description (1)
 

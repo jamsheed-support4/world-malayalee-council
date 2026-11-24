@@ -675,20 +675,6 @@
       "webp"
     ]
   },
-  "assets/opt/members/ancy-thalachalloor.jpg": {
-    "base": "/images/people/ancy-thalachalloor",
-    "width": 480,
-    "height": 643,
-    "widths": [
-      160,
-      320,
-      480
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/opt/members/anil-placheril.jpg": {
     "base": "/images/people/anil-placheril",
     "width": 640,
@@ -3411,6 +3397,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/ancy-thalachelloor.jpg": {
+    "base": "/images/people/ancy-thalachalloor",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/andrew-pappachen.jpg": {
     "base": "/images/people/andrew-pappachen",
     "width": 640,
@@ -3533,6 +3534,21 @@
   },
   "source-images/leadership/bindu-sunil.jpg": {
     "base": "/images/people/bindu-sunil",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/cyril-cherian.jpg": {
+    "base": "/images/people/cyril-cherian",
     "width": 640,
     "height": 857,
     "widths": [
@@ -4221,6 +4237,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/smita-joseph.jpg": {
+    "base": "/images/people/smita-joseph",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/solomon-dallas.jpg": {
     "base": "/images/people/solomon-dallas",
     "width": 640,
@@ -4268,6 +4299,21 @@
   },
   "source-images/leadership/subin-philip.jpg": {
     "base": "/images/people/subin-philip",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/suku-varghese.jpg": {
+    "base": "/images/people/suku-varghese",
     "width": 640,
     "height": 857,
     "widths": [

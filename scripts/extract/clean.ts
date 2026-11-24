@@ -39,7 +39,6 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   "Dr. Shankar Iyer": "Dr. Sankar Iyer",
   "Shankar Iyer": "Dr. Sankar Iyer",
   "Adv Asha Paul": "Adv. Asha Paul",
-  "Ancy Thalachelloor": "Ancy Thalachalloor",
   "Benesh Joseph": "Prof. Dr. Benesh Joseph",
   "Sibin K Abraham": "Sibin Abraham",
   "Benoy Joseph": "Benoy Kurien Joseph",
@@ -59,6 +58,10 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // (the reference shows "Reshma Puthen"). Shown everywhere as "Reshma Puthan". Person id stays
   // reshma-puthen.
   "Reshma Puthen": "Reshma Puthan",
+  // WMC, 24 November 2026: the North Texas Province President 2026–28 is "Ancy Thalachelloor"
+  // (the reference 2026–28 list shows "Ancy Thalachalloor"). Shown everywhere as "Ancy
+  // Thalachelloor". Person id stays ancy-thalachalloor.
+  "Ancy Thalachalloor": "Ancy Thalachelloor",
   Casius: "Casius C. Issac",
   "Denson Chacko": "Denson",
   "Swapna Lekha KT": "Swapnalekha",

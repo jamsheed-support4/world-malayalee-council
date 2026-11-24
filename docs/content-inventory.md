@@ -81,7 +81,6 @@ What counts as "the same person": the reference itself treats the two spellings 
 | Prasad Kuzhikkala | Prasad Kuzhikala (Kerala Council 2024–26, Resources) | Same photo |
 | Dr. Sankar Iyer | Dr. Shankar Iyer; Shankar Iyer (India Region news text, activity text) | Same photo |
 | Adv. Asha Paul | Adv Asha Paul (Kerala Council 2024–26) | Same post in both terms |
-| Ancy Thalachalloor | Ancy Thalachelloor (Governance Dallas committee, North Texas 2024–26) | Same photo |
 | Prof. Dr. Benesh Joseph | Benesh Joseph | Same photo |
 | Sibin Abraham | Sibin K Abraham (Cork Ireland 2024–26) | Same photo |
 | Benoy Kurien Joseph | Benoy Joseph (Alberta 2024–26) | Same post (Alberta President) |
@@ -89,6 +88,7 @@ What counts as "the same person": the reference itself treats the two spellings 
 | Jinu M Jacob | Jinu Jacob (2026–28 list) | Same post (Mumbai President). WMC, 19 November 2026: shown as "Jinu M Jacob"; person id stays `jinu-jacob` |
 | Georgy Mohan | Mohan George (Sharjah 2024–26) | Sharjah Chairman 2024–26, Treasurer 2026–28. WMC, 23 November 2026: shown as "Georgy Mohan"; person id stays `mohan-george` |
 | Reshma Puthan | Reshma Puthen (2026–28 list) | Same post (Florida President). WMC Florida, 22 November 2026: shown as "Reshma Puthan"; person id stays `reshma-puthen` |
+| Ancy Thalachelloor | Ancy Thalachalloor (2026–28 list) | Same post (North Texas President); the reference shows "Ancy Thalachelloor" in the Governance Dallas committee and North Texas 2024–26, same photo. WMC, 24 November 2026: shown as "Ancy Thalachelloor"; person id stays `ancy-thalachalloor` |
 | Casius C. Issac | Casius (Delhi 2024–26) | Same post (Delhi President) |
 | Denson | Denson Chacko (Jeddah 2024–26) | Same post (Jeddah President) |
 | Swapnalekha | Swapna Lekha KT (North Kerala 2024–26) | Same post (North Kerala President) |

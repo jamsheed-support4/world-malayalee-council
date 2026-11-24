@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6535 such texts.
+6571 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 

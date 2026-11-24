@@ -53,7 +53,7 @@ office bearers yet, so none are listed.
 | 18 | Pinto Kannampally | Region President | America Regional Council | Regional |  |
 | 19 | Anish James | Region Secretary | America Regional Council | Regional |  |
 | 20 | Nivin Wilfred | Region Treasurer | America Regional Council | Regional |  |
-| 21 | Ancy Thalachalloor | President | North Texas Province, America Regional Council | Provincial |  |
+| 21 | Ancy Thalachelloor | President | North Texas Province, America Regional Council | Provincial |  |
 | 22 | Prince Samuel | President | Dallas Province, America Regional Council | Provincial |  |
 | 23 | Reshma Puthan | President | Florida Province, America Regional Council | Provincial |  |
 | 24 | Dolamma Panicker | President | New York Province, America Regional Council | Provincial |  |

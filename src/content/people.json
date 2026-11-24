@@ -142,8 +142,8 @@
   { "id": "anish-james", "name": "Anish James", "photo": "assets/opt/members/anish-james.jpg" },
   {
     "id": "ancy-thalachalloor",
-    "name": "Ancy Thalachalloor",
-    "photo": "assets/opt/members/ancy-thalachalloor.jpg"
+    "name": "Ancy Thalachelloor",
+    "photo": "source-images/leadership/ancy-thalachelloor.jpg"
   },
   { "id": "aji-panicker", "name": "Aji Panicker", "photo": null },
   { "id": "ambily-liza-tom", "name": "Ambily Liza Tom", "photo": null },
@@ -153,7 +153,11 @@
     "photo": "source-images/leadership/sony-kannottuthara.jpg"
   },
   { "id": "santha-pillai", "name": "Santha Pillai", "photo": null },
-  { "id": "suku-varghese", "name": "Suku Varghese", "photo": null },
+  {
+    "id": "suku-varghese",
+    "name": "Suku Varghese",
+    "photo": "source-images/leadership/suku-varghese.jpg"
+  },
   {
     "id": "johny-kunnumpuram",
     "name": "Johny Kunnumpuram",
@@ -255,8 +259,16 @@
   { "id": "ganesh-naik", "name": "Ganesh Naik", "photo": null },
   { "id": "bava-samuel", "name": "Bava Samuel", "photo": null },
   { "id": "hamna-faisal", "name": "Hamna Faisal", "photo": null },
-  { "id": "smita-joseph", "name": "Smita Joseph", "photo": null },
-  { "id": "cyril-cherian", "name": "Cyril Cherian", "photo": null },
+  {
+    "id": "smita-joseph",
+    "name": "Smita Joseph",
+    "photo": "source-images/leadership/smita-joseph.jpg"
+  },
+  {
+    "id": "cyril-cherian",
+    "name": "Cyril Cherian",
+    "photo": "source-images/leadership/cyril-cherian.jpg"
+  },
   { "id": "joppan-john-alukkal", "name": "Joppan John Alukkal", "photo": null },
   { "id": "joseph-mathew-sijo", "name": "Joseph Mathew (Sijo)", "photo": null },
   {
