@@ -39,6 +39,15 @@
 //   reference). Confirmed as the same people as the 2024–26 Sharjah Vice President Roy Simon,
 //   Secretary Mansoor Rasic and Chairman "Mohan George" (one record each; "Georgy Mohan" is
 //   shown everywhere, NAME_ALIGN in scripts/extract/clean.ts).
+// - Florida 2026–28 (WMC Florida, 22 November 2026): Chairman Solomon Dallas, Secretary Sony
+//   Kannottuthara, Treasurer Renji Joseph fill the empty seats (the Chairperson label is kept);
+//   Vice Chairman Regimon Antony, Vice President Sunny Kaithamattom, Joint Secretary Hinduja
+//   Nair and Joint Treasurer Biju Thomas are added after them. President Reshma Puthan is
+//   already in the reference as "Reshma Puthen"; shown as "Reshma Puthan" everywhere
+//   (NAME_ALIGN), person id stays reshma-puthen, and her supplied photo replaces the reference
+//   one. Confirmed as the same people as the 2024–26 Florida President Sony Kannottuthara,
+//   Vice President Org. Regimon Antony and Joint Treasurer Biju Thomas (one record each).
+//   Solomon Dallas, Renji Joseph, Sunny Kaithamattom and Hinduja Nair are new records.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -48,7 +57,8 @@ export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
  * with the Goodwill Ambassador post WMC withdrew on 18 November 2026; Gopala Pillai (Advisory Board
  * Chairman), new photo 18 November 2026; the Mumbai Province 2026–28 office bearers P C Cherian
  * (Chairman), Jinu M Jacob (President), Shiju Thomas (Secretary) and Benny Abraham (Treasurer),
- * photos 19 November 2026 (same people and seats as the reference). The file in SUPPLIED_PHOTO_DIR
+ * photos 19 November 2026 (same people and seats as the reference); the Florida Province President
+ * Reshma Puthan, photo 22 November 2026 (same seat as the reference). The file in SUPPLIED_PHOTO_DIR
  * is named by person id (or SUPPLIED_PHOTO_FILE) and replaces the reference photo everywhere the
  * person appears.
  */
@@ -61,12 +71,14 @@ export const SUPPLIED_PHOTO_ONLY = [
   "jinu-jacob",
   "shiju-thomas",
   "benny-abraham",
+  "reshma-puthen",
 ] as const;
 
 /** Supplied photo files not named by person id. */
 export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = {
   "jinu-jacob": "jinu-m-jacob",
   "mohan-george": "georgy-mohan",
+  "reshma-puthen": "reshma-puthan",
 };
 
 export type SuppliedAppointment = {
@@ -275,4 +287,12 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Roy Simon", position: "Chairman", seat: "Chairperson", ...P("sharjah") },
   { name: "Mansoor Rasic", position: "Secretary", seat: "Secretary", ...P("sharjah") },
   { name: "Georgy Mohan", position: "Treasurer", seat: "Treasurer", ...P("sharjah") },
+  // Florida Province (22 November 2026; President Reshma Puthan is already in the reference)
+  { name: "Solomon Dallas", position: "Chairman", seat: "Chairperson", ...P("florida") },
+  { name: "Sony Kannottuthara", position: "Secretary", seat: "Secretary", ...P("florida") },
+  { name: "Renji Joseph", position: "Treasurer", seat: "Treasurer", ...P("florida") },
+  { name: "Regimon Antony", position: "Vice Chairman", ...P("florida") },
+  { name: "Sunny Kaithamattom", position: "Vice President", ...P("florida") },
+  { name: "Hinduja Nair", position: "Joint Secretary", ...P("florida") },
+  { name: "Biju Thomas", position: "Joint Treasurer", ...P("florida") },
 ];

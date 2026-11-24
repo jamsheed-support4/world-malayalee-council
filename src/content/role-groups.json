@@ -1266,6 +1266,26 @@
         "roleId": "province-florida-2026-28-4",
         "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
+      },
+      {
+        "roleId": "province-florida-2026-28-5",
+        "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+        "place": null
+      },
+      {
+        "roleId": "province-florida-2026-28-6",
+        "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "province-florida-2026-28-7",
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "province-florida-2026-28-8",
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
+        "place": null
       }
     ]
   },

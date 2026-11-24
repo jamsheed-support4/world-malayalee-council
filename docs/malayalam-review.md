@@ -1603,9 +1603,9 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-58077e6c | Draft | role-groups.json | Kerala Council committee | കേരള കൗൺസിൽ കമ്മിറ്റി |  |  |
 | C-eb1bef83 | Draft | role-groups.json (40 places) | Chairperson | ചെയർപേഴ്സൺ |  |  |
 | C-46254b3d | Draft | role-groups.json | Vice President (Admin) | വൈസ് പ്രസിഡന്റ് (അഡ്മിൻ) |  |  |
-| C-b4f1853a | Draft | role-groups.json (12 places) | Joint Secretary | ജോയിന്റ് സെക്രട്ടറി |  |  |
+| C-b4f1853a | Draft | role-groups.json (13 places) | Joint Secretary | ജോയിന്റ് സെക്രട്ടറി |  |  |
 | C-551a9e40 | Draft | role-groups.json (2 places) | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |  |  |
-| C-cc979178 | Draft | role-groups.json (7 places) | Joint Treasurer | ജോയിന്റ് ട്രഷറർ |  |  |
+| C-cc979178 | Draft | role-groups.json (8 places) | Joint Treasurer | ജോയിന്റ് ട്രഷറർ |  |  |
 | C-572da6d1 | Draft | role-groups.json (4 places) | Board Members | ബോർഡ് അംഗങ്ങൾ |  |  |
 | C-bc44b2e7 | Draft | role-groups.json (2 places) | Europe Region Forums | യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ |  |  |
 | C-981f3877 | Draft | role-groups.json (2 places) | Women’s Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
@@ -1678,7 +1678,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-62daf3c4 | Reference | role-groups.json (91 places) | Treasurer | ട്രഷറർ |  |  |
 | C-f48014fb | Reference | role-groups.json (4 places) | America | അമേരിക്ക |  |  |
 | C-dc88a17e | Reference | role-groups.json | Executive | എക്സിക്യൂട്ടീവ് |  |  |
-| C-6de394ed | Reference | role-groups.json (21 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
+| C-6de394ed | Reference | role-groups.json (22 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-23e652e6 | Reference | role-groups.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
 | C-33135ca8 | Reference | role-groups.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
 | C-33c2f98a | Reference | role-groups.json (10 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
@@ -1737,7 +1737,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-40e0460b | Reference | role-groups.json | Advisory Board | ഉപദേശക സമിതി |  |  |
 | C-ea087a84 | Reference | role-groups.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-151d208a | Reference | role-groups.json (4 places) | Regional committee | മേഖലാ കമ്മിറ്റി |  |  |
-| C-0ca0ca39 | Reference | role-groups.json (25 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
+| C-0ca0ca39 | Reference | role-groups.json (26 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-1e199d55 | Reference | role-groups.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-49f36276 | Reference | role-groups.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
 | C-7e646b4a | Reference | role-groups.json (88 places) | Secretary | സെക്രട്ടറി |  |  |
@@ -1755,7 +1755,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-8985d8a5 | Reference | roles.json (9 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
 | C-fbe5a6c8 | Reference | roles.json (89 places) | Treasurer | ട്രഷറർ |  |  |
 | C-f6c54806 | Reference | roles.json (4 places) | America | അമേരിക്ക |  |  |
-| C-2f59fa03 | Reference | roles.json (21 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
+| C-2f59fa03 | Reference | roles.json (22 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-168db784 | Reference | roles.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
 | C-fc6182e1 | Reference | roles.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
 | C-c8a5a93c | Reference | roles.json (10 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
@@ -1810,7 +1810,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-d1fab37b | Reference | roles.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-21e9f518 | Reference | roles.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
 | C-93e11da5 | Reference | roles.json (82 places) | Secretary | സെക്രട്ടറി |  |  |
-| C-8bc1461f | Reference | roles.json (24 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
+| C-8bc1461f | Reference | roles.json (25 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-e8b793a9 | Reference | roles.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
 
 ## Global Network

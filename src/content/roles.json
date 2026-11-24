@@ -1718,7 +1718,7 @@
     "id": "province-florida-2026-28-2",
     "bodyId": "province-florida",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "sony-kannottuthara",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -1727,7 +1727,7 @@
     "id": "province-florida-2026-28-3",
     "bodyId": "province-florida",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "renji-joseph",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -1736,7 +1736,7 @@
     "id": "province-florida-2026-28-4",
     "bodyId": "province-florida",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "solomon-dallas",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -5402,6 +5402,42 @@
     "termId": "2026-28",
     "personId": "jacob-varghese",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-5",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": "regimon-antony",
+    "position": { "en": "Vice Chairman", "ml": "വൈസ് ചെയർമാൻ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-6",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": "sunny-kaithamattom",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-7",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": "hinduja-nair",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-florida-2026-28-8",
+    "bodyId": "province-florida",
+    "termId": "2026-28",
+    "personId": "biju-thomas",
+    "position": { "en": "Joint Treasurer" },
     "place": null,
     "period": null
   }

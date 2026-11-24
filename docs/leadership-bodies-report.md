@@ -55,7 +55,7 @@ office bearers yet, so none are listed.
 | 20 | Nivin Wilfred | Region Treasurer | America Regional Council | Regional |  |
 | 21 | Ancy Thalachalloor | President | North Texas Province, America Regional Council | Provincial |  |
 | 22 | Prince Samuel | President | Dallas Province, America Regional Council | Provincial |  |
-| 23 | Reshma Puthen | President | Florida Province, America Regional Council | Provincial |  |
+| 23 | Reshma Puthan | President | Florida Province, America Regional Council | Provincial |  |
 | 24 | Dolamma Panicker | President | New York Province, America Regional Council | Provincial |  |
 | 25 | Saji B Pulimoottil | President | Houston Province, America Regional Council | Provincial |  |
 | 26 | Ninan Mathai | President | Philadelphia Province, America Regional Council | Provincial |  |

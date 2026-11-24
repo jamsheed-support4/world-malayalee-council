@@ -1225,21 +1225,6 @@
       "webp"
     ]
   },
-  "assets/opt/members/reshma-puthen.jpg": {
-    "base": "/images/people/reshma-puthen",
-    "width": 640,
-    "height": 857,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/opt/members/saji-b-pulimoottil.jpg": {
     "base": "/images/people/saji-b-pulimoottil",
     "width": 480,
@@ -3531,6 +3516,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/biju-thomas.jpg": {
+    "base": "/images/people/biju-thomas",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/bindu-sunil.jpg": {
     "base": "/images/people/bindu-sunil",
     "width": 640,
@@ -3655,6 +3655,21 @@
     "base": "/images/people/gopala-pillai",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/hinduja-nair.jpg": {
+    "base": "/images/people/hinduja-nair",
+    "width": 640,
+    "height": 800,
     "widths": [
       160,
       320,
@@ -4041,6 +4056,51 @@
       "webp"
     ]
   },
+  "source-images/leadership/regimon-antony.jpg": {
+    "base": "/images/people/regimon-antony",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/renji-joseph.jpg": {
+    "base": "/images/people/renji-joseph",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/reshma-puthan.jpg": {
+    "base": "/images/people/reshma-puthen",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/rhythwik-muthachikandy.jpg": {
     "base": "/images/people/rhythwik-muthachikandy",
     "width": 640,
@@ -4161,6 +4221,36 @@
       "webp"
     ]
   },
+  "source-images/leadership/solomon-dallas.jpg": {
+    "base": "/images/people/solomon-dallas",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/sony-kannottuthara.jpg": {
+    "base": "/images/people/sony-kannottuthara",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/sruthy-gomez.jpg": {
     "base": "/images/people/sruthy-gomez",
     "width": 640,
@@ -4208,6 +4298,21 @@
   },
   "source-images/leadership/sunilkumar-sankunny.jpg": {
     "base": "/images/people/sunilkumar-sankunny",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/sunny-kaithamattom.jpg": {
+    "base": "/images/people/sunny-kaithamattom",
     "width": 640,
     "height": 857,
     "widths": [

@@ -7,8 +7,8 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 387 |  | not shown as a total |
-| Roles (seats) | 596 | 97 | not shown as a total |
+| People (unique) | 391 |  | not shown as a total |
+| Roles (seats) | 600 | 94 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 191 | 89 | 46 provinces |
+| Province committees 2026–28 | 195 | 86 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 137 |  |  |
+| People with photo | 144 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -65,9 +65,9 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1556 text fields have Malayalam from the reference dictionary.
+Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (25)
+## name: 2026–28 spelling (26)
 
 | Where | Before | After |
 |---|---|---|
@@ -82,6 +82,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | region-india-2024-26-india-region · Treasurer | Ginnymon V. Thomas | Ginnymon Thomas |
 | region-india-2024-26-kerala-council · Chairman | Prasad Kuzhikala | Prasad Kuzhikkala |
 | province-north-texas-2024-26 · President | Ancy Thalachelloor | Ancy Thalachalloor |
+| province-florida-2026-28 · President | Reshma Puthen | Reshma Puthan |
 | province-california-2024-26 · President | Jacob-Ephrem | Jacob Ephrem |
 | province-alberta-2024-26 · President | Benoy Joseph | Benoy Kurien Joseph |
 | province-german-2024-26 · Vice Chairman | Babu Elambaseril | Babu Elambasseril |
@@ -300,7 +301,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province brampton |  | Brampton Province |
 
-## supplied: post added (18)
+## supplied: post added (22)
 
 | Where | Before | After |
 |---|---|---|
@@ -322,8 +323,12 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | region-europe-2026-28-forums · Youth Forum Secretary |  | alrin-regi |
 | global-honorary-2026-28 · Global Goodwill Ambassador |  | andrew-pappachen |
 | province-cork-ireland-2026-28 · Secretary |  | jacob-varghese |
+| province-florida-2026-28 · Vice Chairman |  | regimon-antony |
+| province-florida-2026-28 · Vice President |  | sunny-kaithamattom |
+| province-florida-2026-28 · Joint Secretary |  | hinduja-nair |
+| province-florida-2026-28 · Joint Treasurer |  | biju-thomas |
 
-## supplied: empty seat filled (28)
+## supplied: empty seat filled (31)
 
 | Where | Before | After |
 |---|---|---|
@@ -355,6 +360,9 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | province-sharjah-2026-28 · Chairperson | (empty) | roy-simon |
 | province-sharjah-2026-28 · Secretary | (empty) | mansoor-rasic |
 | province-sharjah-2026-28 · Treasurer | (empty) | mohan-george |
+| province-florida-2026-28 · Chairperson | (empty) | solomon-dallas |
+| province-florida-2026-28 · Secretary | (empty) | sony-kannottuthara |
+| province-florida-2026-28 · Treasurer | (empty) | renji-joseph |
 
 ## supplied: seat holder replaced (1)
 
@@ -362,7 +370,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
 
-## supplied: committee completed (9)
+## supplied: committee completed (10)
 
 | Where | Before | After |
 |---|---|---|
@@ -375,8 +383,9 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | province uk-north-west | presidents | completed |
 | province frankfurt | presidents | completed |
 | province sharjah | presidents | completed |
+| province florida | presidents | completed |
 
-## supplied: photo (59)
+## supplied: photo (67)
 
 | Where | Before | After |
 |---|---|---|
@@ -431,6 +440,13 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | person roy-simon | none | source-images/leadership/roy-simon.jpg |
 | person mansoor-rasic | none | source-images/leadership/mansoor-rasic.jpg |
 | person mohan-george | none | source-images/leadership/georgy-mohan.jpg |
+| person solomon-dallas | none | source-images/leadership/solomon-dallas.jpg |
+| person sony-kannottuthara | none | source-images/leadership/sony-kannottuthara.jpg |
+| person renji-joseph | none | source-images/leadership/renji-joseph.jpg |
+| person regimon-antony | none | source-images/leadership/regimon-antony.jpg |
+| person sunny-kaithamattom | none | source-images/leadership/sunny-kaithamattom.jpg |
+| person hinduja-nair | none | source-images/leadership/hinduja-nair.jpg |
+| person biju-thomas | none | source-images/leadership/biju-thomas.jpg |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
@@ -439,6 +455,7 @@ Malayalam: 1556 text fields have Malayalam from the reference dictionary.
 | person jinu-jacob | assets/opt/members/jinu-jacob.jpg | source-images/leadership/jinu-m-jacob.jpg |
 | person shiju-thomas | none | source-images/leadership/shiju-thomas.jpg |
 | person benny-abraham | none | source-images/leadership/benny-abraham.jpg |
+| person reshma-puthen | assets/opt/members/reshma-puthen.jpg | source-images/leadership/reshma-puthan.jpg |
 
 ## supplied: Europe Region description (1)
 

@@ -147,7 +147,11 @@
   },
   { "id": "aji-panicker", "name": "Aji Panicker", "photo": null },
   { "id": "ambily-liza-tom", "name": "Ambily Liza Tom", "photo": null },
-  { "id": "sony-kannottuthara", "name": "Sony Kannottuthara", "photo": null },
+  {
+    "id": "sony-kannottuthara",
+    "name": "Sony Kannottuthara",
+    "photo": "source-images/leadership/sony-kannottuthara.jpg"
+  },
   { "id": "santha-pillai", "name": "Santha Pillai", "photo": null },
   { "id": "suku-varghese", "name": "Suku Varghese", "photo": null },
   {
@@ -265,17 +269,25 @@
   { "id": "sabu-yohannan", "name": "Sabu Yohannan", "photo": null },
   {
     "id": "reshma-puthen",
-    "name": "Reshma Puthen",
-    "photo": "assets/opt/members/reshma-puthen.jpg"
+    "name": "Reshma Puthan",
+    "photo": "source-images/leadership/reshma-puthan.jpg"
   },
   { "id": "mathew-thomas", "name": "Mathew Thomas", "photo": null },
   { "id": "thomas-daniel", "name": "Thomas Daniel", "photo": null },
   { "id": "santhosh-thomas", "name": "Santhosh Thomas", "photo": null },
   { "id": "scaria-kallarackal", "name": "Scaria Kallarackal", "photo": null },
   { "id": "anoop-pulickal", "name": "Dr. Anoop Pulickal", "photo": null },
-  { "id": "regimon-antony", "name": "Regimon Antony", "photo": null },
+  {
+    "id": "regimon-antony",
+    "name": "Regimon Antony",
+    "photo": "source-images/leadership/regimon-antony.jpg"
+  },
   { "id": "alex-yohannan", "name": "Alex Yohannan", "photo": null },
-  { "id": "biju-thomas", "name": "Biju Thomas", "photo": null },
+  {
+    "id": "biju-thomas",
+    "name": "Biju Thomas",
+    "photo": "source-images/leadership/biju-thomas.jpg"
+  },
   {
     "id": "dolamma-panicker",
     "name": "Dolamma Panicker",
@@ -805,5 +817,25 @@
     "id": "jacob-varghese",
     "name": "Jacob Varghese",
     "photo": "source-images/leadership/jacob-varghese.jpg"
+  },
+  {
+    "id": "solomon-dallas",
+    "name": "Solomon Dallas",
+    "photo": "source-images/leadership/solomon-dallas.jpg"
+  },
+  {
+    "id": "renji-joseph",
+    "name": "Renji Joseph",
+    "photo": "source-images/leadership/renji-joseph.jpg"
+  },
+  {
+    "id": "sunny-kaithamattom",
+    "name": "Sunny Kaithamattom",
+    "photo": "source-images/leadership/sunny-kaithamattom.jpg"
+  },
+  {
+    "id": "hinduja-nair",
+    "name": "Hinduja Nair",
+    "photo": "source-images/leadership/hinduja-nair.jpg"
   }
 ]

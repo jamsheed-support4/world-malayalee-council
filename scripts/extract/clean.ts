@@ -55,6 +55,10 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // decision the same day: the same person as the Sharjah Chairman 2024–26 "Mohan George",
   // shown everywhere as "Georgy Mohan". Person id stays mohan-george.
   "Mohan George": "Georgy Mohan",
+  // WMC Florida, 22 November 2026: the Florida Province President 2026–28 is "Reshma Puthan"
+  // (the reference shows "Reshma Puthen"). Shown everywhere as "Reshma Puthan". Person id stays
+  // reshma-puthen.
+  "Reshma Puthen": "Reshma Puthan",
   Casius: "Casius C. Issac",
   "Denson Chacko": "Denson",
   "Swapna Lekha KT": "Swapnalekha",

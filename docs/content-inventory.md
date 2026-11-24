@@ -88,6 +88,7 @@ What counts as "the same person": the reference itself treats the two spellings 
 | Jacob Ephrem | Jacob-Ephrem (California 2024–26) | Same post (California President) |
 | Jinu M Jacob | Jinu Jacob (2026–28 list) | Same post (Mumbai President). WMC, 19 November 2026: shown as "Jinu M Jacob"; person id stays `jinu-jacob` |
 | Georgy Mohan | Mohan George (Sharjah 2024–26) | Sharjah Chairman 2024–26, Treasurer 2026–28. WMC, 23 November 2026: shown as "Georgy Mohan"; person id stays `mohan-george` |
+| Reshma Puthan | Reshma Puthen (2026–28 list) | Same post (Florida President). WMC Florida, 22 November 2026: shown as "Reshma Puthan"; person id stays `reshma-puthen` |
 | Casius C. Issac | Casius (Delhi 2024–26) | Same post (Delhi President) |
 | Denson | Denson Chacko (Jeddah 2024–26) | Same post (Jeddah President) |
 | Swapnalekha | Swapna Lekha KT (North Kerala 2024–26) | Same post (North Kerala President) |
@@ -105,7 +106,7 @@ Running text (news items, activity lines) keeps its own titles: for example, "As
 ### B. Kept exactly as displayed in each place
 The reference doesn't show these as one person, or none of the spellings is in a 2026–28 leadership section:
 - **Two spellings inside the 2026–28 sections themselves:** A.M. Shareef (province president card) and A.M. Shareef Anchal (committee list). Both are 2026–28 and share a photo, so the rule can't choose; each place keeps what it shows.
-- **Different posts, not shown as one person:** Gregory Medayil (Global Council 2026–28) / Joseph Gregory Medayil (Governance past leadership 2024–26, Resources); Smitha Sony / Smithamol G. Thomas; Shybu Joseph / Shybu Joseph Kattikatt / Shybu Joseph Kattikkattu; Jayakumar Balakrishna / Jayakumar Balakrishnan; Reshma Puthen / Reshma Puthan; Anil Thalavady / Anil Thalavadi; Babu Thangalathil / Babu Thanglathil.
+- **Different posts, not shown as one person:** Gregory Medayil (Global Council 2026–28) / Joseph Gregory Medayil (Governance past leadership 2024–26, Resources); Smitha Sony / Smithamol G. Thomas; Shybu Joseph / Shybu Joseph Kattikatt / Shybu Joseph Kattikkattu; Jayakumar Balakrishna / Jayakumar Balakrishnan; Anil Thalavady / Anil Thalavadi; Babu Thangalathil / Babu Thanglathil.
 - **Running text that names no post:** Shalini Binoy (activity text; the Global Council shows Salini Binoy); Dr. P.B. Boss and Dr. P.B. Bose (attendee lists and news text; the Global Council shows Dr. P. B. Boss). "Dr. P.B. Boss" differs only in spacing, so it is linked to the person Dr. P. B. Boss (project decision, 9 November 2026) while the text keeps its own spelling; "Dr. P.B. Bose" is not linked.
 - **No 2026–28 entry:** Raju Kunnakkatt / Kunnakkattu / Kunnakattu; Jose Puthusery / Puthussery; George Joseph Choorapoykayil / George Choorapoykayil; Dileep Ravuthar Thamarakkulam / Dileep Ravuthar; Alice Manchery / Mancherry; Chinu / Chinnu Padayattil; Gopala Pillai / Gopal Pillai; Sooraj Lal T.S. / Sooraj Lal.
 - **Authored articles** (`wmc-articles.js`) are never changed, so for example "N.K. Seshan" and "E.C.G. Sudarsan" stay in article text, while About and Governance show "Dr. T.N. Seshan IAS" and "E.C.G. Sudarshan" as the reference does.
