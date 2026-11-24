@@ -14,7 +14,7 @@ Prepared 17 November 2026 for the WMC leadership and the IT team, from the curre
 
 **What the checks found (17 November 2026)**
 
-- **Missing information:** 134 items still show “Need data from WMC” in red, on 48 pages. Most of them (95) are provincial office bearers. They are grouped by region below, and the full list is in Appendix A.
+- **Missing information:** 125 items still show “Need data from WMC” in red, on 45 pages. Most of them (86) are provincial office bearers. They are grouped by region below, and the full list is in Appendix A.
 - **Leadership:** the Executive Council (83 seats) and Cabinet (20 seats) lists are ready for WMC to confirm ([leadership-bodies-report.md](leadership-bodies-report.md)).
 - **Photos:** 30 of the 168 people listed for 2026–28 have no photo yet (Appendix B).
 - **Malayalam:** 2,906 Malayalam texts are waiting for review. 875 of them were newly written for this site and 2,031 come from the original design. None has been reviewed yet.
