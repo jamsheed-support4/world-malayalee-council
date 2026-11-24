@@ -5,6 +5,8 @@ import { ListItem, LocalizedText, Slug } from "./common.ts";
 export const ForumRegionalWing = z
   .object({
     name: LocalizedText,
+    /** The wing's region. */
+    regionSlug: Slug,
     /** Body holding the wing's roles, or null when the reference lists no office bearers. */
     bodyId: Slug.nullable(),
     text: LocalizedText.nullable(),

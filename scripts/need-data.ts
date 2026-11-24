@@ -40,7 +40,7 @@ type RoleGroup = {
 };
 type Term = { id: string; label: string; current: boolean };
 type Province = { slug: string; regionSlug: string; name: LT };
-type Region = { slug: string; name: LT };
+type Region = { slug: string; name: LT; inactiveTerms: string[] };
 type Forum = { slug: string; name: LT };
 
 const TOKEN = "{needData}";
@@ -64,6 +64,8 @@ const current = terms.find((t) => t.current)?.id;
 const provinces = new Map(read<Province[]>("provinces.json").map((p) => [p.slug, p]));
 const regions = new Map(read<Region[]>("regions.json").map((r) => [r.slug, r]));
 const forums = new Map(read<Forum[]>("forums.json").map((f) => [f.slug, f]));
+/** Regions not active in the current term (WMC): their page shows a note, not <NeedData />. */
+const inactive = (slug: string) => !!current && !!regions.get(slug)?.inactiveTerms.includes(current);
 
 /** The page that shows a body's lists (docs/route-map.md). */
 function pageOf(bodyId: string, termId: string | null): [string, string] {
@@ -121,21 +123,30 @@ for (const group of read<RoleGroup[]>("role-groups.json")) {
   }
 }
 
-// Regions with no 2026–28 regional committee in the data: the page shows <NeedData />.
+// Regions with no 2026–28 regional committee in the data: the page shows <NeedData />, unless
+// the region is not active in the term.
 const listed = read<RoleGroup[]>("role-groups.json");
 for (const region of regions.values())
-  if (!listed.some((g) => g.id === `region-${region.slug}-${current}`))
+  if (!inactive(region.slug) && !listed.some((g) => g.id === `region-${region.slug}-${current}`))
     add(
       `/global-network/${region.slug}`,
       `Global Network: ${region.name.en} Region`,
       `Regional committee ${termLabel(current ?? null)}: the regional office bearers.`,
     );
 
-// Forum regional wings with no office bearers, text or items: the card shows <NeedData />.
-type Wing = { name: LT; bodyId: string | null; text: LT | null; items: unknown[] };
+// Forum regional wings with no office bearers, text or items: the card shows <NeedData />. Such a
+// wing of a region not active in the term is not shown (src/lib/data/forums.ts).
+type Wing = {
+  name: LT;
+  regionSlug: string;
+  bodyId: string | null;
+  text: LT | null;
+  items: unknown[];
+};
 for (const forum of read<Array<Forum & { regional: Wing[] | null }>>("forums.json"))
   for (const wing of forum.regional ?? [])
     if (
+      !(inactive(wing.regionSlug) && !wing.bodyId) &&
       !wing.text &&
       !wing.items.length &&
       !listed.some((g) => g.entries.some((e) => roles.get(e.roleId)?.bodyId === wing.bodyId))

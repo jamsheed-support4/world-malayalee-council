@@ -605,6 +605,7 @@ export const DRAFT_MESSAGE_KEYS: readonly string[] = [
   "NetworkPage.byLawsArtXI",
   "NetworkPage.regionalCommittee",
   "NetworkPage.committeeSupplied",
+  "NetworkPage.notActiveInTerm",
   "NetworkPage.contactNote",
   "NetworkPage.keralaNote",
   "NetworkPage.provinces",

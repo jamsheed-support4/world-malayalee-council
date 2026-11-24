@@ -228,6 +228,13 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | gallery tvm2024 p047_Biennial_08 | page 047 |  |
 | gallery tvm2024 p047_Biennial_02 | page 047 |  |
 
+## supplied: region not active in the term (WMC) (2)
+
+| Where | Before | After |
+|---|---|---|
+| region africa status | Active | not active 2026-28 |
+| region far-east-australia status | Active | not active 2026-28 |
+
 ## figure computed from the unit records (4)
 
 | Where | Before | After |

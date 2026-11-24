@@ -61,6 +61,7 @@
     "regional": [
       {
         "name": { "en": "America Region Women’s Forum" },
+        "regionSlug": "america",
         "bodyId": "forum-women-america",
         "text": {
           "en": "Seminars on parenting and child development (Dr. Suja Koshy), artificial intelligence in healthcare, a cardiology awareness programme (Dr. Jayapal, Hridhyalaya Hospital, Thiruvananthapuram), and a self-grooming and saree-draping workshop (Preethi Susan Alexander, Kozhencherry)."
@@ -70,6 +71,7 @@
       },
       {
         "name": { "en": "Middle East Women’s Forum", "ml": "മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം" },
+        "regionSlug": "middle-east",
         "bodyId": "forum-women-middle-east",
         "text": {
           "en": "Charitable projects, career guidance for parents and students, International Women’s Day and UAE National Day events, wellness and awareness programmes, skill development, food festivals, Mazhavillu, Onam and Christmas celebrations, Iftar gatherings and the Kalikkalam family fun day."
@@ -79,6 +81,7 @@
       },
       {
         "name": { "en": "Europe Region Women’s Forum" },
+        "regionSlug": "europe",
         "bodyId": "forum-women-europe",
         "text": null,
         "itemsTitle": { "en": "Assistance given", "ml": "നൽകിയ സഹായം" },
@@ -116,6 +119,7 @@
       },
       {
         "name": { "en": "India Region Women’s Forum" },
+        "regionSlug": "india",
         "bodyId": "forum-women-india",
         "text": null,
         "itemsTitle": null,
@@ -126,6 +130,7 @@
           "en": "Far East & Australia Region Women’s Forum",
           "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ വനിതാ ഫോറം"
         },
+        "regionSlug": "far-east-australia",
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
@@ -133,6 +138,7 @@
       },
       {
         "name": { "en": "Africa Region Women’s Forum", "ml": "ആഫ്രിക്ക മേഖലാ വനിതാ ഫോറം" },
+        "regionSlug": "africa",
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
@@ -242,6 +248,7 @@
     "regional": [
       {
         "name": { "en": "Middle East Youth Forum" },
+        "regionSlug": "middle-east",
         "bodyId": "forum-youth-middle-east",
         "text": null,
         "itemsTitle": null,
@@ -249,6 +256,7 @@
       },
       {
         "name": { "en": "Europe Region Youth Forum" },
+        "regionSlug": "europe",
         "bodyId": "forum-youth-europe",
         "text": null,
         "itemsTitle": null,
@@ -256,6 +264,7 @@
       },
       {
         "name": { "en": "India Region Youth Forum" },
+        "regionSlug": "india",
         "bodyId": "forum-youth-india",
         "text": null,
         "itemsTitle": null,
@@ -263,6 +272,7 @@
       },
       {
         "name": { "en": "America Region Youth Forum", "ml": "അമേരിക്ക മേഖലാ യൂത്ത് ഫോറം" },
+        "regionSlug": "america",
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
@@ -273,6 +283,7 @@
           "en": "Far East & Australia Region Youth Forum",
           "ml": "ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ യൂത്ത് ഫോറം"
         },
+        "regionSlug": "far-east-australia",
         "bodyId": null,
         "text": null,
         "itemsTitle": null,
@@ -280,6 +291,7 @@
       },
       {
         "name": { "en": "Africa Region Youth Forum", "ml": "ആഫ്രിക്ക മേഖലാ യൂത്ത് ഫോറം" },
+        "regionSlug": "africa",
         "bodyId": null,
         "text": null,
         "itemsTitle": null,

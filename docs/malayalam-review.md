@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2912 texts: 880 drafts, 2029 from the reference, 3 English only. Reviewed: 0.
+2913 texts: 881 drafts, 2029 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ regenerated.
 | [About](#about) | 23 | 149 | 0 | 0 |
 | [Governance and By-Laws](#governance-and-by-laws) | 89 | 196 | 0 | 0 |
 | [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 117 | 161 | 0 | 0 |
-| [Global Network](#global-network) | 81 | 127 | 0 | 0 |
+| [Global Network](#global-network) | 82 | 127 | 0 | 0 |
 | [Forums](#forums) | 35 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
 | [Events](#events) | 19 | 49 | 0 | 0 |
@@ -1851,6 +1851,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-8ee7c9b1 | Draft | message NetworkPage.byLawsArtXI | By-Laws, Art. X §I | ബൈലോ, ആർട്ടി. X §I |  |  |
 | M-6bf1d7af | Draft | message NetworkPage.regionalCommittee | Regional committee | മേഖലാ കമ്മിറ്റി |  |  |
 | M-b0f606cd | Draft | message NetworkPage.committeeSupplied | Regional office bearers 2026–28, as supplied by the Global Secretariat. | ഗ്ലോബൽ സെക്രട്ടേറിയറ്റ് നൽകിയ 2026–28 മേഖലാ ഭാരവാഹികൾ. |  |  |
+| M-df5b3a7c | Draft | message NetworkPage.notActiveInTerm | Not active in the {term} term | {term} കാലാവധിയിൽ സജീവമല്ല |  |  |
 | M-1f3c8d71 | Draft | message NetworkPage.contactNote | Contact them through the helpdesk, personal phone numbers and emails are not published. | സഹായകേന്ദ്രം വഴി ഇവരുമായി ബന്ധപ്പെടുക; വ്യക്തിഗത ഫോൺ നമ്പറുകളും ഇമെയിലുകളും പ്രസിദ്ധീകരിക്കുന്നില്ല. |  |  |
 | M-7ef9e67f | Draft | message NetworkPage.keralaNote | The Kerala Council has special status within the India Region (By-Laws, Art. X §I) and covers the four Kerala provinces. | ഇന്ത്യ മേഖലയ്ക്കുള്ളിൽ കേരള കൗൺസിലിന് പ്രത്യേക പദവിയുണ്ട് (ബൈലോ, ആർട്ടി. X §I); കേരളത്തിലെ നാല് പ്രവിശ്യകളും ഇതിന്റെ കീഴിലാണ്. |  |  |
 | M-185f6f23 | Draft | message NetworkPage.provinces | Provinces | പ്രവിശ്യകൾ |  |  |

@@ -19,6 +19,8 @@ export type RegionPageProps = {
   kerala: PictureList | null;
   former: RoleList[];
   term: string;
+  /** The region is not active in the current term (WMC): a note replaces the committee. */
+  inactive: boolean;
   helpdesk: string;
   unitsInKerala: string | null;
 };
@@ -32,6 +34,7 @@ export function RegionPage({
   kerala,
   former,
   term,
+  inactive,
   helpdesk,
   unitsInKerala,
 }: RegionPageProps) {
@@ -59,7 +62,7 @@ export function RegionPage({
           <LocalText text={region.territoryShort ?? region.territory} />
         </InfoCard>
         <InfoCard label={t("status")} note={tc("sourceLabel", { source: t("wmcRecords") })}>
-          <Badge status="Active" className="text-[11.5px]" />
+          <Badge status={inactive ? "Inactive" : "Active"} className="text-[11.5px]" />
         </InfoCard>
       </div>
 
@@ -89,6 +92,8 @@ export function RegionPage({
         </div>
         {committee ? (
           <CommitteeCards entries={committee.entries} lead={committee.lead} />
+        ) : inactive ? (
+          <p className="m-0 text-sm leading-normal text-muted">{t("notActiveInTerm", { term })}</p>
         ) : (
           <p className="m-0 text-sm">
             <NeedData />

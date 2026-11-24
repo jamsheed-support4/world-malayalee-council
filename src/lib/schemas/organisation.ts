@@ -110,6 +110,8 @@ export const Organisation = z
         if (id) usedPeople.add(id);
       }
       for (const w of f.regional ?? []) {
+        if (!ids.regions.has(w.regionSlug))
+          fail(`Forum ${f.slug}: unknown wing region ${w.regionSlug}`);
         if (w.bodyId && !ids.bodies.has(w.bodyId))
           fail(`Forum ${f.slug}: unknown wing body ${w.bodyId}`);
       }
@@ -120,6 +122,11 @@ export const Organisation = z
     }
     for (const p of data.people) {
       if (!usedPeople.has(p.id)) fail(`Person ${p.id} holds no role`);
+    }
+
+    for (const r of data.regions) {
+      for (const t of r.inactiveTerms)
+        if (!ids.terms.has(t)) fail(`Region ${r.slug}: unknown inactive term ${t}`);
     }
 
     for (const p of data.provinces) {

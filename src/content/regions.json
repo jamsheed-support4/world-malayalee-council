@@ -90,7 +90,8 @@
         },
         "attribution": null
       }
-    ]
+    ],
+    "inactiveTerms": []
   },
   {
     "slug": "europe",
@@ -224,7 +225,8 @@
         },
         "attribution": null
       }
-    ]
+    ],
+    "inactiveTerms": []
   },
   {
     "slug": "africa",
@@ -257,7 +259,8 @@
     "councils": null,
     "committeeElected": null,
     "report": null,
-    "activities": []
+    "activities": [],
+    "inactiveTerms": ["2026-28"]
   },
   {
     "slug": "middle-east",
@@ -351,7 +354,8 @@
         },
         "attribution": "Dr. Jero Varghese, Secretary, World Malayalee Council Middle East Region"
       }
-    ]
+    ],
+    "inactiveTerms": []
   },
   {
     "slug": "india",
@@ -432,7 +436,8 @@
         },
         "attribution": null
       }
-    ]
+    ],
+    "inactiveTerms": []
   },
   {
     "slug": "far-east-australia",
@@ -490,6 +495,7 @@
     "councils": null,
     "committeeElected": null,
     "report": null,
-    "activities": []
+    "activities": [],
+    "inactiveTerms": ["2026-28"]
   }
 ]

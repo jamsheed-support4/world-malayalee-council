@@ -92,6 +92,7 @@ export default async function Page({ params }: Props) {
         kerala={keralaList ? await committeeCards(keralaList) : null}
         former={former}
         term={term.label}
+        inactive={region.inactiveTerms.includes(term.id)}
         helpdesk={contact.emails.helpdesk}
         unitsInKerala={units.value}
       />

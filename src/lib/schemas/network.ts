@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { LocalizedText, MapPoint, PartialDate, SafeText, Slug } from "./common.ts";
+import { LocalizedText, MapPoint, PartialDate, SafeText, Slug, TermId } from "./common.ts";
 
 /** An activity line, with the person or office credited, when the reference shows one. */
 export const Activity = z
@@ -35,6 +35,11 @@ export const Region = z
       .strict()
       .nullable(),
     activities: z.array(Activity),
+    /**
+     * Terms in which the region is not active (WMC). Its page shows a note instead of the
+     * committee, and its empty forum wings are not shown.
+     */
+    inactiveTerms: z.array(TermId),
   })
   .strict();
 export type Region = z.infer<typeof Region>;

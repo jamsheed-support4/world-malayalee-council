@@ -55,6 +55,7 @@ import {
   EUROPE_INTRO,
   EUROPE_REGION,
 } from "./extract/supplied-europe.ts";
+import { INACTIVE_REGION_TERMS } from "./extract/supplied-regions.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 import {
   BRAMPTON,
@@ -678,6 +679,8 @@ const regions: Region[] = NET.regions.map((r) => {
   const rg = RG[r.name];
   const xy = REGION_XY[r.name];
   if (!xy) throw new Error(`No map position for ${r.name}`);
+  for (const t of INACTIVE_REGION_TERMS[slug] ?? [])
+    note("supplied: region not active in the term (WMC)", `${where} status`, "Active", `not active ${t}`);
   return {
     slug,
     name: localized(r.name, where),
@@ -702,6 +705,7 @@ const regions: Region[] = NET.regions.map((r) => {
           }
         : null,
     activities: activities(REGION_UNIT[r.name] ? UNITS[REGION_UNIT[r.name]!]?.acts : [], where),
+    inactiveTerms: [...(INACTIVE_REGION_TERMS[slug] ?? [])],
   };
 });
 
@@ -985,6 +989,7 @@ const forums: Forum[] = RAW_FORUMS.map((f) => {
         }
         return {
           name: localized(w.name, where),
+          regionSlug: regionSlug(regionName),
           bodyId: wingBody,
           text: w.text ? localized(w.text, `${where} ${w.name}`) : null,
           itemsTitle: w.itemsTitle ? localized(w.itemsTitle, where) : null,
