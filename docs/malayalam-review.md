@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2913 texts: 881 drafts, 2029 from the reference, 3 English only. Reviewed: 0.
+2924 texts: 892 drafts, 2029 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ regenerated.
 | [Home](#home) | 24 | 506 | 0 | 0 |
 | [About](#about) | 23 | 149 | 0 | 0 |
 | [Governance and By-Laws](#governance-and-by-laws) | 89 | 196 | 0 | 0 |
-| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 117 | 161 | 0 | 0 |
+| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 128 | 161 | 0 | 0 |
 | [Global Network](#global-network) | 82 | 127 | 0 | 0 |
 | [Forums](#forums) | 35 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6571 such texts.
+6580 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -1603,9 +1603,9 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-58077e6c | Draft | role-groups.json | Kerala Council committee | കേരള കൗൺസിൽ കമ്മിറ്റി |  |  |
 | C-eb1bef83 | Draft | role-groups.json (40 places) | Chairperson | ചെയർപേഴ്സൺ |  |  |
 | C-46254b3d | Draft | role-groups.json | Vice President (Admin) | വൈസ് പ്രസിഡന്റ് (അഡ്മിൻ) |  |  |
-| C-b4f1853a | Draft | role-groups.json (13 places) | Joint Secretary | ജോയിന്റ് സെക്രട്ടറി |  |  |
+| C-b4f1853a | Draft | role-groups.json (14 places) | Joint Secretary | ജോയിന്റ് സെക്രട്ടറി |  |  |
 | C-551a9e40 | Draft | role-groups.json (2 places) | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |  |  |
-| C-cc979178 | Draft | role-groups.json (8 places) | Joint Treasurer | ജോയിന്റ് ട്രഷറർ |  |  |
+| C-cc979178 | Draft | role-groups.json (9 places) | Joint Treasurer | ജോയിന്റ് ട്രഷറർ |  |  |
 | C-572da6d1 | Draft | role-groups.json (4 places) | Board Members | ബോർഡ് അംഗങ്ങൾ |  |  |
 | C-bc44b2e7 | Draft | role-groups.json (2 places) | Europe Region Forums | യൂറോപ്പ് മേഖലാ ഫോറങ്ങൾ |  |  |
 | C-981f3877 | Draft | role-groups.json (2 places) | Women’s Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
@@ -1620,10 +1620,21 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-964c02e5 | Draft | role-groups.json | Secretary (from March 2025, per Malayalam report) | സെക്രട്ടറി (2025 മാർച്ച് മുതൽ, മലയാളം റിപ്പോർട്ട് പ്രകാരം) |  |  |
 | C-941c73c2 | Draft | role-groups.json | Vice President Org | വൈസ് പ്രസിഡന്റ് ഓർഗ്. |  |  |
 | C-3633ec27 | Draft | role-groups.json | Cultural Forum Coordinator | സാംസ്കാരിക ഫോറം കോ-ഓർഡിനേറ്റർ |  |  |
+| C-d29cf42c | Draft | role-groups.json | Accountant | അക്കൗണ്ടന്റ് |  |  |
+| C-77805d20 | Draft | role-groups.json | PRO | പി.ആർ.ഒ. |  |  |
+| C-7c476a2d | Draft | role-groups.json | Women Forum Chairperson | വനിതാ ഫോറം ചെയർപേഴ്സൺ |  |  |
+| C-001097f7 | Draft | role-groups.json | Women Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
+| C-2d34513f | Draft | role-groups.json | Youth Forum Coordinator | യൂത്ത് ഫോറം കോ-ഓർഡിനേറ്റർ |  |  |
+| C-2cd27fe3 | Draft | role-groups.json (2 places) | Program Coordinator | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |  |  |
+| C-7b053dd4 | Draft | role-groups.json | Program Coordinator (Hospitality) | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ (ആതിഥേയം) |  |  |
+| C-f6392e51 | Draft | role-groups.json (2 places) | Food Coordinator | ഫുഡ് കോ-ഓർഡിനേറ്റർ |  |  |
+| C-a5ce72ab | Draft | role-groups.json | Media & Tour Coordinator | മീഡിയ & ടൂർ കോ-ഓർഡിനേറ്റർ |  |  |
+| C-2f33ea6a | Draft | role-groups.json | IT Coordinator | ഐ.ടി. കോ-ഓർഡിനേറ്റർ |  |  |
+| C-360ca3dc | Draft | role-groups.json | Charity Coordinator | ചാരിറ്റി കോ-ഓർഡിനേറ്റർ |  |  |
+| C-b0630c72 | Draft | role-groups.json | Reception | സ്വീകരണം |  |  |
 | C-4d903f2e | Draft | role-groups.json | Chair Person | ചെയർപേഴ്സൺ |  |  |
 | C-68873912 | Draft | role-groups.json (3 places) | Vice Chair Person | വൈസ് ചെയർപേഴ്സൺ |  |  |
 | C-129cd092 | Draft | role-groups.json | Cultural Program Coordinator | സാംസ്കാരിക പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |  |  |
-| C-2cd27fe3 | Draft | role-groups.json | Program Coordinator | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |  |  |
 | C-02f7d6d8 | Draft | role-groups.json | Vice-Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-e1ebe627 | Draft | role-groups.json | Vice-President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-322959f2 | Draft | role-groups.json | Joint-Secretary | ജോയിന്റ് സെക്രട്ടറി |  |  |
@@ -1681,7 +1692,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-6de394ed | Reference | role-groups.json (22 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-23e652e6 | Reference | role-groups.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
 | C-33135ca8 | Reference | role-groups.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
-| C-33c2f98a | Reference | role-groups.json (10 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
+| C-33c2f98a | Reference | role-groups.json (12 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
 | C-7f35f9da | Reference | role-groups.json (2 places) | India – Central Kerala | ഇന്ത്യ – മധ്യ കേരളം |  |  |
 | C-031702ef | Reference | role-groups.json | Vice President – Administration | വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ |  |  |
 | C-a6b6e06a | Reference | role-groups.json (2 places) | Vice President – Organisation | വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ |  |  |
@@ -1689,13 +1700,13 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-e694adea | Reference | role-groups.json (5 places) | Associate Secretary | അസോസിയേറ്റ് സെക്രട്ടറി |  |  |
 | C-a2fbe1c6 | Reference | role-groups.json (3 places) | Associate Treasurer | അസോസിയേറ്റ് ട്രഷറർ |  |  |
 | C-83ffbf3c | Reference | role-groups.json (2 places) | America – New York | അമേരിക്ക – ന്യൂയോർക്ക് |  |  |
-| C-8516d716 | Reference | role-groups.json | Auditor | ഓഡിറ്റർ |  |  |
+| C-8516d716 | Reference | role-groups.json (2 places) | Auditor | ഓഡിറ്റർ |  |  |
 | C-fd89a46e | Reference | role-groups.json (2 places) | India – South Kerala | ഇന്ത്യ – ദക്ഷിണ കേരളം |  |  |
 | C-8a7408f0 | Reference | role-groups.json | Forum office bearers | ഫോറം ഭാരവാഹികൾ |  |  |
 | C-8e15a4e3 | Reference | role-groups.json | Women's Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-6c0f6173 | Reference | role-groups.json | Women's Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
 | C-0313352d | Reference | role-groups.json (5 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
-| C-2a2f9190 | Reference | role-groups.json (3 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
+| C-2a2f9190 | Reference | role-groups.json (4 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
 | C-e174b3e0 | Reference | role-groups.json | Global Council 2024–26 | ഗ്ലോബൽ കൗൺസിൽ 2024–26 |  |  |
 | C-e1623185 | Reference | role-groups.json | America – North Texas | അമേരിക്ക – നോർത്ത് ടെക്സസ് |  |  |
 | C-92a1fde6 | Reference | role-groups.json | Vice President – Admin | വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ |  |  |
@@ -1737,7 +1748,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-40e0460b | Reference | role-groups.json | Advisory Board | ഉപദേശക സമിതി |  |  |
 | C-ea087a84 | Reference | role-groups.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-151d208a | Reference | role-groups.json (4 places) | Regional committee | മേഖലാ കമ്മിറ്റി |  |  |
-| C-0ca0ca39 | Reference | role-groups.json (26 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
+| C-0ca0ca39 | Reference | role-groups.json (28 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-1e199d55 | Reference | role-groups.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-49f36276 | Reference | role-groups.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
 | C-7e646b4a | Reference | role-groups.json (88 places) | Secretary | സെക്രട്ടറി |  |  |
@@ -1758,7 +1769,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-2f59fa03 | Reference | roles.json (22 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-168db784 | Reference | roles.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
 | C-fc6182e1 | Reference | roles.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
-| C-c8a5a93c | Reference | roles.json (10 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
+| C-c8a5a93c | Reference | roles.json (12 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
 | C-02f42f1d | Reference | roles.json (2 places) | India – Central Kerala | ഇന്ത്യ – മധ്യ കേരളം |  |  |
 | C-a757b790 | Reference | roles.json | Vice President – Administration | വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ |  |  |
 | C-fd294e6e | Reference | roles.json (2 places) | Vice President – Organisation | വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ |  |  |
@@ -1766,12 +1777,12 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-93d65694 | Reference | roles.json (5 places) | Associate Secretary | അസോസിയേറ്റ് സെക്രട്ടറി |  |  |
 | C-439a8ce5 | Reference | roles.json (3 places) | Associate Treasurer | അസോസിയേറ്റ് ട്രഷറർ |  |  |
 | C-099571e0 | Reference | roles.json (2 places) | America – New York | അമേരിക്ക – ന്യൂയോർക്ക് |  |  |
-| C-47655760 | Reference | roles.json | Auditor | ഓഡിറ്റർ |  |  |
+| C-47655760 | Reference | roles.json (2 places) | Auditor | ഓഡിറ്റർ |  |  |
 | C-d3be2d79 | Reference | roles.json (2 places) | India – South Kerala | ഇന്ത്യ – ദക്ഷിണ കേരളം |  |  |
 | C-d70fe7be | Reference | roles.json | Women's Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-1cc1f5f0 | Reference | roles.json | Women's Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
 | C-008d2179 | Reference | roles.json (5 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
-| C-2b3ba239 | Reference | roles.json (3 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
+| C-2b3ba239 | Reference | roles.json (4 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
 | C-b791bde3 | Reference | roles.json | America – North Texas | അമേരിക്ക – നോർത്ത് ടെക്സസ് |  |  |
 | C-016be3e7 | Reference | roles.json | Vice President – Admin | വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ |  |  |
 | C-46a2e554 | Reference | roles.json | America – South Jersey | അമേരിക്ക – സൗത്ത് ജഴ്‌സി |  |  |
@@ -1810,7 +1821,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-d1fab37b | Reference | roles.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-21e9f518 | Reference | roles.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
 | C-93e11da5 | Reference | roles.json (82 places) | Secretary | സെക്രട്ടറി |  |  |
-| C-8bc1461f | Reference | roles.json (25 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
+| C-8bc1461f | Reference | roles.json (27 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-e8b793a9 | Reference | roles.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
 
 ## Global Network

@@ -185,6 +185,18 @@ export const ML_CONTENT_DRAFTS: Readonly<Record<string, Readonly<Record<string, 
     Current: "നിലവിലുള്ളത്",
     // WMC leadership update, November 2026.
     "Other Appointed / Honorary Roles": "മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ",
+    // WMC Philadelphia Province, 26 November 2026.
+    Accountant: "അക്കൗണ്ടന്റ്",
+    PRO: "പി.ആർ.ഒ.",
+    "Women Forum Chairperson": "വനിതാ ഫോറം ചെയർപേഴ്സൺ",
+    "Women Forum Secretary": "വനിതാ ഫോറം സെക്രട്ടറി",
+    "Youth Forum Coordinator": "യൂത്ത് ഫോറം കോ-ഓർഡിനേറ്റർ",
+    "Program Coordinator (Hospitality)": "പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ (ആതിഥേയം)",
+    "Food Coordinator": "ഫുഡ് കോ-ഓർഡിനേറ്റർ",
+    "Media & Tour Coordinator": "മീഡിയ & ടൂർ കോ-ഓർഡിനേറ്റർ",
+    "IT Coordinator": "ഐ.ടി. കോ-ഓർഡിനേറ്റർ",
+    "Charity Coordinator": "ചാരിറ്റി കോ-ഓർഡിനേറ്റർ",
+    Reception: "സ്വീകരണം",
   },
   "roles.json": {
     "Global Chairperson": "ഗ്ലോബൽ ചെയർപേഴ്സൺ",

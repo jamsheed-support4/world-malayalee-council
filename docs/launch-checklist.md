@@ -14,9 +14,9 @@ Prepared 17 November 2026 for the WMC leadership and the IT team, from the curre
 
 **What the checks found (17 November 2026)**
 
-- **Missing information:** 116 items still show “Need data from WMC” in red, on 41 pages. Most of them (83) are provincial office bearers. They are grouped by region below, and the full list is in Appendix A.
+- **Missing information:** 113 items still show “Need data from WMC” in red, on 40 pages. Most of them (80) are provincial office bearers. They are grouped by region below, and the full list is in Appendix A.
 - **Leadership:** the Executive Council (83 seats) and Cabinet (20 seats) lists are ready for WMC to confirm ([leadership-bodies-report.md](leadership-bodies-report.md)).
-- **Photos:** 30 of the 171 people listed for 2026–28 have no photo yet (Appendix B).
+- **Photos:** 30 of the 195 people listed for 2026–28 have no photo yet (Appendix B).
 - **Malayalam:** 2,906 Malayalam texts are waiting for review. 875 of them were newly written for this site and 2,031 come from the original design. None has been reviewed yet.
 - **Links:** 0 broken links among 19,905 internal links and images on 438 pages. 12 of 13 external links work, and one news site blocks automated checks.
 - **Forms:** none of the 10 forms is connected yet. A visitor who submits a form is asked to email the helpdesk instead, and nothing is sent.
@@ -39,7 +39,7 @@ Everything in Part A needs an answer, a decision or material from WMC. Until an 
 
 | # | Category | Item | Page/Location | Required action | Responsible | Target date | Priority | Status |
 |---|---|---|---|---|---|---|---|---|
-| A-01 | 1. Missing or incomplete information | America Region provinces: Secretary, Treasurer and Chairperson for 10 provinces (30 names): Alberta, California, Dallas, Houston, New York, North Jersey, Ontario, Philadelphia, South Jersey, Sunnyvale | Global Network, each province page | Send the 2026–28 names for these posts | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
+| A-01 | 1. Missing or incomplete information | America Region provinces: Secretary, Treasurer and Chairperson for 9 provinces (27 names): Alberta, California, Dallas, Houston, New York, North Jersey, Ontario, South Jersey, Sunnyvale | Global Network, each province page | Send the 2026–28 names for these posts | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-02 | 1. Missing or incomplete information | Europe Region: Frankfurt Province Secretary, Treasurer and Chairperson (3 names) | Global Network, Frankfurt Province page | Send the 2026–28 names for these posts | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-03 | 1. Missing or incomplete information | India Region provinces: Secretary, Treasurer and Chairperson for Central Kerala, North Central Kerala, North Kerala, Pollachi, South Kerala and Pune (18 names). Pune President is in A-14 | Global Network, each province page | Send the 2026–28 names for these posts | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-04 | 1. Missing or incomplete information | Middle East Region provinces: Secretary, Treasurer and Chairperson for Ajman, Al Ain, Bahrain, Dammam, Dubai, Fujairah, Jeddah, Oman, Ras Al Khaimah, Riyadh, Umm Al Quwain (33 names). Al Ain President is in A-14 | Global Network, each province page | Send the 2026–28 names for these posts | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
@@ -70,7 +70,7 @@ Everything in Part A needs an answer, a decision or material from WMC. Until an 
 | A-19 | 3. Names, designations, photos and council details | Baden-Württemberg Chairman 2024–26 is listed as “Rajesh Pillai” and linked to the Global Vice President Rajesh Pillai (Umm Al Quwain). The 2026–28 Chairman, Rajesh Sivathanu Pillai, is a different person | Baden-Württemberg Province page (previous term) | Confirm which person held the 2024–26 post | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-20 | 3. Names, designations, photos and council details | Thomson Kaipada (Baden-Württemberg Secretary 2026–28) and Thomson Kalpada (Secretary 2024–26): kept as two people | Baden-Württemberg Province page | Confirm whether this is one person, and the correct spelling | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-21 | 3. Names, designations, photos and council details | Raju Kunnakattu (Europe Region Vice Chairman 2026–28; Arts & Cultural Forum Secretary 2024–26) and Raju Kunnakkatt (Europe Region Vice President 2024–26); a third spelling “Raju Kunnakkattu” appears in WMC’s handover sheet | Europe Region page; Arts & Cultural Forum page | Confirm whether this is one person, and the correct spelling | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
-| A-22 | 3. Names, designations, photos and council details | 30 of the 171 people listed for 2026–28 have no photo (8 India Region office bearers, 2 India forum presidents, 20 provincial office bearers; names in Appendix B) | Global Leadership; region and province pages | Send a portrait photo of each (head and shoulders, upright) | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
+| A-22 | 3. Names, designations, photos and council details | 30 of the 195 people listed for 2026–28 have no photo (8 India Region office bearers, 2 India forum presidents, 20 provincial office bearers; names in Appendix B) | Global Leadership; region and province pages | Send a portrait photo of each (head and shoulders, upright) | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-23 | 3. Names, designations, photos and council details | Office phone +1 214 684 3449 is shown on every page | Footer of every page | Confirm it is an office line, not a personal number | WMC Global Secretariat | TBD | Launch blocker | Waiting for WMC |
 | A-24 | 3. Names, designations, photos and council details | Brampton Province (new, America Region): the page shows status Active, area covered “Brampton”, no map location and no activities | Global Network: Brampton Province | Confirm these details; send the map location and any activities | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
 | A-25 | 3. Names, designations, photos and council details | Dallas 2026 host committee: the General Secretary, Treasurer and Hospitality/Venue names | Governance: Dallas 2026 committee | Send the names | WMC Global Secretariat | TBD | Before launch | Waiting for WMC |
@@ -195,7 +195,7 @@ Checked in the code and the build on 17 November 2026. Every form sends through 
 
 ## Appendix A: Missing information (“Need data from WMC”), full list
 
-From `pnpm need-data` (docs/need-data-report.md), 24 November 2026: 116 items on 41 pages.
+From `pnpm need-data` (docs/need-data-report.md), 26 November 2026: 113 items on 40 pages.
 
 | # | Page | Location | Missing item |
 |---|---|---|---|
@@ -228,93 +228,90 @@ From `pnpm need-data` (docs/need-data-report.md), 24 November 2026: 116 items on
 | 27 | Global Network: Ontario Province | /global-network/america/ontario | Secretary, 2026–28: the name of the person in this post. |
 | 28 | Global Network: Ontario Province | /global-network/america/ontario | Treasurer, 2026–28: the name of the person in this post. |
 | 29 | Global Network: Ontario Province | /global-network/america/ontario | Chairperson, 2026–28: the name of the person in this post. |
-| 30 | Global Network: Philadelphia Province | /global-network/america/philadelphia | Secretary, 2026–28: the name of the person in this post. |
-| 31 | Global Network: Philadelphia Province | /global-network/america/philadelphia | Treasurer, 2026–28: the name of the person in this post. |
-| 32 | Global Network: Philadelphia Province | /global-network/america/philadelphia | Chairperson, 2026–28: the name of the person in this post. |
-| 33 | Global Network: South Jersey Province | /global-network/america/south-jersey | Secretary, 2026–28: the name of the person in this post. |
-| 34 | Global Network: South Jersey Province | /global-network/america/south-jersey | Treasurer, 2026–28: the name of the person in this post. |
-| 35 | Global Network: South Jersey Province | /global-network/america/south-jersey | Chairperson, 2026–28: the name of the person in this post. |
-| 36 | Global Network: Sunnyvale Province | /global-network/america/sunnyvale | Secretary, 2026–28: the name of the person in this post. |
-| 37 | Global Network: Sunnyvale Province | /global-network/america/sunnyvale | Treasurer, 2026–28: the name of the person in this post. |
-| 38 | Global Network: Sunnyvale Province | /global-network/america/sunnyvale | Chairperson, 2026–28: the name of the person in this post. |
-| 39 | Global Network: Central Kerala Province | /global-network/india/central-kerala | Secretary, 2026–28: the name of the person in this post. |
-| 40 | Global Network: Central Kerala Province | /global-network/india/central-kerala | Treasurer, 2026–28: the name of the person in this post. |
-| 41 | Global Network: Central Kerala Province | /global-network/india/central-kerala | Chairperson, 2026–28: the name of the person in this post. |
-| 42 | Global Network: North Central Kerala Province | /global-network/india/north-central-kerala | Secretary, 2026–28: the name of the person in this post. |
-| 43 | Global Network: North Central Kerala Province | /global-network/india/north-central-kerala | Treasurer, 2026–28: the name of the person in this post. |
-| 44 | Global Network: North Central Kerala Province | /global-network/india/north-central-kerala | Chairperson, 2026–28: the name of the person in this post. |
-| 45 | Global Network: North Kerala Province | /global-network/india/north-kerala | Secretary, 2026–28: the name of the person in this post. |
-| 46 | Global Network: North Kerala Province | /global-network/india/north-kerala | Treasurer, 2026–28: the name of the person in this post. |
-| 47 | Global Network: North Kerala Province | /global-network/india/north-kerala | Chairperson, 2026–28: the name of the person in this post. |
-| 48 | Global Network: Pollachi Province | /global-network/india/pollachi | Secretary, 2026–28: the name of the person in this post. |
-| 49 | Global Network: Pollachi Province | /global-network/india/pollachi | Treasurer, 2026–28: the name of the person in this post. |
-| 50 | Global Network: Pollachi Province | /global-network/india/pollachi | Chairperson, 2026–28: the name of the person in this post. |
-| 51 | Global Network: Pune Province | /global-network/india/pune | President, 2026–28: the name of the person in this post. |
-| 52 | Global Network: Pune Province | /global-network/india/pune | Secretary, 2026–28: the name of the person in this post. |
-| 53 | Global Network: Pune Province | /global-network/india/pune | Treasurer, 2026–28: the name of the person in this post. |
-| 54 | Global Network: Pune Province | /global-network/india/pune | Chairperson, 2026–28: the name of the person in this post. |
-| 55 | Global Network: South Kerala Province | /global-network/india/south-kerala | Secretary, 2026–28: the name of the person in this post. |
-| 56 | Global Network: South Kerala Province | /global-network/india/south-kerala | Treasurer, 2026–28: the name of the person in this post. |
-| 57 | Global Network: South Kerala Province | /global-network/india/south-kerala | Chairperson, 2026–28: the name of the person in this post. |
-| 58 | Global Network: Ajman Province | /global-network/middle-east/ajman | Secretary, 2026–28: the name of the person in this post. |
-| 59 | Global Network: Ajman Province | /global-network/middle-east/ajman | Treasurer, 2026–28: the name of the person in this post. |
-| 60 | Global Network: Ajman Province | /global-network/middle-east/ajman | Chairperson, 2026–28: the name of the person in this post. |
-| 61 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | President, 2026–28: the name of the person in this post. |
-| 62 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | Secretary, 2026–28: the name of the person in this post. |
-| 63 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | Treasurer, 2026–28: the name of the person in this post. |
-| 64 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | Chairperson, 2026–28: the name of the person in this post. |
-| 65 | Global Network: Bahrain Province | /global-network/middle-east/bahrain | Secretary, 2026–28: the name of the person in this post. |
-| 66 | Global Network: Bahrain Province | /global-network/middle-east/bahrain | Treasurer, 2026–28: the name of the person in this post. |
-| 67 | Global Network: Bahrain Province | /global-network/middle-east/bahrain | Chairperson, 2026–28: the name of the person in this post. |
-| 68 | Global Network: Dammam Province | /global-network/middle-east/dammam | Secretary, 2026–28: the name of the person in this post. |
-| 69 | Global Network: Dammam Province | /global-network/middle-east/dammam | Treasurer, 2026–28: the name of the person in this post. |
-| 70 | Global Network: Dammam Province | /global-network/middle-east/dammam | Chairperson, 2026–28: the name of the person in this post. |
-| 71 | Global Network: Dubai Province | /global-network/middle-east/dubai | Secretary, 2026–28: the name of the person in this post. |
-| 72 | Global Network: Dubai Province | /global-network/middle-east/dubai | Treasurer, 2026–28: the name of the person in this post. |
-| 73 | Global Network: Dubai Province | /global-network/middle-east/dubai | Chairperson, 2026–28: the name of the person in this post. |
-| 74 | Global Network: Fujairah Province | /global-network/middle-east/fujairah | Secretary, 2026–28: the name of the person in this post. |
-| 75 | Global Network: Fujairah Province | /global-network/middle-east/fujairah | Treasurer, 2026–28: the name of the person in this post. |
-| 76 | Global Network: Fujairah Province | /global-network/middle-east/fujairah | Chairperson, 2026–28: the name of the person in this post. |
-| 77 | Global Network: Jeddah Province | /global-network/middle-east/jeddah | Secretary, 2026–28: the name of the person in this post. |
-| 78 | Global Network: Jeddah Province | /global-network/middle-east/jeddah | Treasurer, 2026–28: the name of the person in this post. |
-| 79 | Global Network: Jeddah Province | /global-network/middle-east/jeddah | Chairperson, 2026–28: the name of the person in this post. |
-| 80 | Global Network: Oman Province | /global-network/middle-east/oman | Secretary, 2026–28: the name of the person in this post. |
-| 81 | Global Network: Oman Province | /global-network/middle-east/oman | Treasurer, 2026–28: the name of the person in this post. |
-| 82 | Global Network: Oman Province | /global-network/middle-east/oman | Chairperson, 2026–28: the name of the person in this post. |
-| 83 | Global Network: Ras Al Khaimah Province | /global-network/middle-east/ras-al-khaimah | Secretary, 2026–28: the name of the person in this post. |
-| 84 | Global Network: Ras Al Khaimah Province | /global-network/middle-east/ras-al-khaimah | Treasurer, 2026–28: the name of the person in this post. |
-| 85 | Global Network: Ras Al Khaimah Province | /global-network/middle-east/ras-al-khaimah | Chairperson, 2026–28: the name of the person in this post. |
-| 86 | Global Network: Riyadh Province | /global-network/middle-east/riyadh | Secretary, 2026–28: the name of the person in this post. |
-| 87 | Global Network: Riyadh Province | /global-network/middle-east/riyadh | Treasurer, 2026–28: the name of the person in this post. |
-| 88 | Global Network: Riyadh Province | /global-network/middle-east/riyadh | Chairperson, 2026–28: the name of the person in this post. |
-| 89 | Global Network: Umm Al Quwain Province | /global-network/middle-east/umm-al-quwain | Secretary, 2026–28: the name of the person in this post. |
-| 90 | Global Network: Umm Al Quwain Province | /global-network/middle-east/umm-al-quwain | Treasurer, 2026–28: the name of the person in this post. |
-| 91 | Global Network: Umm Al Quwain Province | /global-network/middle-east/umm-al-quwain | Chairperson, 2026–28: the name of the person in this post. |
-| 92 | Governance: Advisory Board | /governance/advisory-board | Chairman, Advisory Board, America, 2026–28: confirmation that this appointment is official (the card shows a note). |
-| 93 | Governance: By-Laws overview | /governance/by-laws-versions | The list of By-Laws amendments, with dates and the articles changed. |
-| 94 | Governance: By-Laws overview | /governance/by-laws-versions | Founding By-Laws, 1995: a copy of this version. |
-| 95 | Governance: By-Laws overview | /governance/by-laws-versions | Earlier amended versions: a copy of this version. |
-| 96 | Governance: Dallas 2026 committee | /governance/dallas-2026-committee | Host Committee General Secretary, Treasurer, Hospitality/Venue: the name of the person in this post. |
-| 97 | Governance: Election Commission | /governance/election-commission | Chief NEC, 2026–28: confirmation that this appointment is official (the card shows a note). |
-| 98 | Governance: Election Commission | /governance/election-commission | Regional member, America, 2026–28: the name of the person in this post. |
-| 99 | Governance: Election Commission | /governance/election-commission | Regional member, Europe, 2026–28: the name of the person in this post. |
-| 100 | Governance: Election Commission | /governance/election-commission | Regional member, Middle East, 2026–28: the name of the person in this post. |
-| 101 | Governance: Election Commission | /governance/election-commission | Regional member, India, 2026–28: the name of the person in this post. |
-| 102 | Governance: Election Commission | /governance/election-commission | Regional member, Far East & Australia, 2026–28: the name of the person in this post. |
-| 103 | Governance: Election Commission | /governance/election-commission | Regional member, Africa, 2026–28: the name of the person in this post. |
-| 104 | History: Anniversary archives | /history/anniversary-archives | Anniversary publication, 2025 (2025): “Wording as printed · publisher and copy: [missing]” |
-| 105 | History: Anniversary archives | /history/anniversary-archives | First World Malayalee Convention, New Jersey (1995): the wording, transcribed from the original. |
-| 106 | History: Anniversary archives | /history/anniversary-archives | First World Malayalee Convention, New Jersey (1995): “[missing] from the founding records” |
-| 107 | Impact: all projects | /impact | Wayanad Rehabilitation Fund: “Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount [missing].” |
-| 108 | Impact: Karunya Bhavanam – Home for the Homeless | /impact/karunya-bhavanam | “Contributions by provinces”, Dubai Province: built and handed over a “Sneha Veedu” (home of love): “Date [missing]” |
-| 109 | Impact: Karunya Bhavanam – Home for the Homeless | /impact/karunya-bhavanam | Timeline, Dubai Province: “Sneha Veedu” at Nenmara, Palakkad: “Date [missing]” |
-| 110 | Impact: Karunya Bhavanam – Home for the Homeless | /impact/karunya-bhavanam | Timeline, Remaining houses, total cost and completion: when it happened. |
-| 111 | Resources: Publications and reports | /resources/publications | Anniversary publication, 2025 (“Earlier souvenirs”): a copy or link to the publication. |
-| 112 | Resources: Publications and reports | /resources/publications | World Malayalee Journal: “Copies: [missing]” |
-| 113 | Site footer | (every page) | The official Facebook page address. |
-| 114 | Site footer | (every page) | The official Instagram page address. |
-| 115 | Site footer | (every page) | The official Youtube page address. |
-| 116 | Site footer | (every page) | The official Linkedin page address. |
+| 30 | Global Network: South Jersey Province | /global-network/america/south-jersey | Secretary, 2026–28: the name of the person in this post. |
+| 31 | Global Network: South Jersey Province | /global-network/america/south-jersey | Treasurer, 2026–28: the name of the person in this post. |
+| 32 | Global Network: South Jersey Province | /global-network/america/south-jersey | Chairperson, 2026–28: the name of the person in this post. |
+| 33 | Global Network: Sunnyvale Province | /global-network/america/sunnyvale | Secretary, 2026–28: the name of the person in this post. |
+| 34 | Global Network: Sunnyvale Province | /global-network/america/sunnyvale | Treasurer, 2026–28: the name of the person in this post. |
+| 35 | Global Network: Sunnyvale Province | /global-network/america/sunnyvale | Chairperson, 2026–28: the name of the person in this post. |
+| 36 | Global Network: Central Kerala Province | /global-network/india/central-kerala | Secretary, 2026–28: the name of the person in this post. |
+| 37 | Global Network: Central Kerala Province | /global-network/india/central-kerala | Treasurer, 2026–28: the name of the person in this post. |
+| 38 | Global Network: Central Kerala Province | /global-network/india/central-kerala | Chairperson, 2026–28: the name of the person in this post. |
+| 39 | Global Network: North Central Kerala Province | /global-network/india/north-central-kerala | Secretary, 2026–28: the name of the person in this post. |
+| 40 | Global Network: North Central Kerala Province | /global-network/india/north-central-kerala | Treasurer, 2026–28: the name of the person in this post. |
+| 41 | Global Network: North Central Kerala Province | /global-network/india/north-central-kerala | Chairperson, 2026–28: the name of the person in this post. |
+| 42 | Global Network: North Kerala Province | /global-network/india/north-kerala | Secretary, 2026–28: the name of the person in this post. |
+| 43 | Global Network: North Kerala Province | /global-network/india/north-kerala | Treasurer, 2026–28: the name of the person in this post. |
+| 44 | Global Network: North Kerala Province | /global-network/india/north-kerala | Chairperson, 2026–28: the name of the person in this post. |
+| 45 | Global Network: Pollachi Province | /global-network/india/pollachi | Secretary, 2026–28: the name of the person in this post. |
+| 46 | Global Network: Pollachi Province | /global-network/india/pollachi | Treasurer, 2026–28: the name of the person in this post. |
+| 47 | Global Network: Pollachi Province | /global-network/india/pollachi | Chairperson, 2026–28: the name of the person in this post. |
+| 48 | Global Network: Pune Province | /global-network/india/pune | President, 2026–28: the name of the person in this post. |
+| 49 | Global Network: Pune Province | /global-network/india/pune | Secretary, 2026–28: the name of the person in this post. |
+| 50 | Global Network: Pune Province | /global-network/india/pune | Treasurer, 2026–28: the name of the person in this post. |
+| 51 | Global Network: Pune Province | /global-network/india/pune | Chairperson, 2026–28: the name of the person in this post. |
+| 52 | Global Network: South Kerala Province | /global-network/india/south-kerala | Secretary, 2026–28: the name of the person in this post. |
+| 53 | Global Network: South Kerala Province | /global-network/india/south-kerala | Treasurer, 2026–28: the name of the person in this post. |
+| 54 | Global Network: South Kerala Province | /global-network/india/south-kerala | Chairperson, 2026–28: the name of the person in this post. |
+| 55 | Global Network: Ajman Province | /global-network/middle-east/ajman | Secretary, 2026–28: the name of the person in this post. |
+| 56 | Global Network: Ajman Province | /global-network/middle-east/ajman | Treasurer, 2026–28: the name of the person in this post. |
+| 57 | Global Network: Ajman Province | /global-network/middle-east/ajman | Chairperson, 2026–28: the name of the person in this post. |
+| 58 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | President, 2026–28: the name of the person in this post. |
+| 59 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | Secretary, 2026–28: the name of the person in this post. |
+| 60 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | Treasurer, 2026–28: the name of the person in this post. |
+| 61 | Global Network: Al Ain Province | /global-network/middle-east/al-ain | Chairperson, 2026–28: the name of the person in this post. |
+| 62 | Global Network: Bahrain Province | /global-network/middle-east/bahrain | Secretary, 2026–28: the name of the person in this post. |
+| 63 | Global Network: Bahrain Province | /global-network/middle-east/bahrain | Treasurer, 2026–28: the name of the person in this post. |
+| 64 | Global Network: Bahrain Province | /global-network/middle-east/bahrain | Chairperson, 2026–28: the name of the person in this post. |
+| 65 | Global Network: Dammam Province | /global-network/middle-east/dammam | Secretary, 2026–28: the name of the person in this post. |
+| 66 | Global Network: Dammam Province | /global-network/middle-east/dammam | Treasurer, 2026–28: the name of the person in this post. |
+| 67 | Global Network: Dammam Province | /global-network/middle-east/dammam | Chairperson, 2026–28: the name of the person in this post. |
+| 68 | Global Network: Dubai Province | /global-network/middle-east/dubai | Secretary, 2026–28: the name of the person in this post. |
+| 69 | Global Network: Dubai Province | /global-network/middle-east/dubai | Treasurer, 2026–28: the name of the person in this post. |
+| 70 | Global Network: Dubai Province | /global-network/middle-east/dubai | Chairperson, 2026–28: the name of the person in this post. |
+| 71 | Global Network: Fujairah Province | /global-network/middle-east/fujairah | Secretary, 2026–28: the name of the person in this post. |
+| 72 | Global Network: Fujairah Province | /global-network/middle-east/fujairah | Treasurer, 2026–28: the name of the person in this post. |
+| 73 | Global Network: Fujairah Province | /global-network/middle-east/fujairah | Chairperson, 2026–28: the name of the person in this post. |
+| 74 | Global Network: Jeddah Province | /global-network/middle-east/jeddah | Secretary, 2026–28: the name of the person in this post. |
+| 75 | Global Network: Jeddah Province | /global-network/middle-east/jeddah | Treasurer, 2026–28: the name of the person in this post. |
+| 76 | Global Network: Jeddah Province | /global-network/middle-east/jeddah | Chairperson, 2026–28: the name of the person in this post. |
+| 77 | Global Network: Oman Province | /global-network/middle-east/oman | Secretary, 2026–28: the name of the person in this post. |
+| 78 | Global Network: Oman Province | /global-network/middle-east/oman | Treasurer, 2026–28: the name of the person in this post. |
+| 79 | Global Network: Oman Province | /global-network/middle-east/oman | Chairperson, 2026–28: the name of the person in this post. |
+| 80 | Global Network: Ras Al Khaimah Province | /global-network/middle-east/ras-al-khaimah | Secretary, 2026–28: the name of the person in this post. |
+| 81 | Global Network: Ras Al Khaimah Province | /global-network/middle-east/ras-al-khaimah | Treasurer, 2026–28: the name of the person in this post. |
+| 82 | Global Network: Ras Al Khaimah Province | /global-network/middle-east/ras-al-khaimah | Chairperson, 2026–28: the name of the person in this post. |
+| 83 | Global Network: Riyadh Province | /global-network/middle-east/riyadh | Secretary, 2026–28: the name of the person in this post. |
+| 84 | Global Network: Riyadh Province | /global-network/middle-east/riyadh | Treasurer, 2026–28: the name of the person in this post. |
+| 85 | Global Network: Riyadh Province | /global-network/middle-east/riyadh | Chairperson, 2026–28: the name of the person in this post. |
+| 86 | Global Network: Umm Al Quwain Province | /global-network/middle-east/umm-al-quwain | Secretary, 2026–28: the name of the person in this post. |
+| 87 | Global Network: Umm Al Quwain Province | /global-network/middle-east/umm-al-quwain | Treasurer, 2026–28: the name of the person in this post. |
+| 88 | Global Network: Umm Al Quwain Province | /global-network/middle-east/umm-al-quwain | Chairperson, 2026–28: the name of the person in this post. |
+| 89 | Governance: Advisory Board | /governance/advisory-board | Chairman, Advisory Board, America, 2026–28: confirmation that this appointment is official (the card shows a note). |
+| 90 | Governance: By-Laws overview | /governance/by-laws-versions | The list of By-Laws amendments, with dates and the articles changed. |
+| 91 | Governance: By-Laws overview | /governance/by-laws-versions | Founding By-Laws, 1995: a copy of this version. |
+| 92 | Governance: By-Laws overview | /governance/by-laws-versions | Earlier amended versions: a copy of this version. |
+| 93 | Governance: Dallas 2026 committee | /governance/dallas-2026-committee | Host Committee General Secretary, Treasurer, Hospitality/Venue: the name of the person in this post. |
+| 94 | Governance: Election Commission | /governance/election-commission | Chief NEC, 2026–28: confirmation that this appointment is official (the card shows a note). |
+| 95 | Governance: Election Commission | /governance/election-commission | Regional member, America, 2026–28: the name of the person in this post. |
+| 96 | Governance: Election Commission | /governance/election-commission | Regional member, Europe, 2026–28: the name of the person in this post. |
+| 97 | Governance: Election Commission | /governance/election-commission | Regional member, Middle East, 2026–28: the name of the person in this post. |
+| 98 | Governance: Election Commission | /governance/election-commission | Regional member, India, 2026–28: the name of the person in this post. |
+| 99 | Governance: Election Commission | /governance/election-commission | Regional member, Far East & Australia, 2026–28: the name of the person in this post. |
+| 100 | Governance: Election Commission | /governance/election-commission | Regional member, Africa, 2026–28: the name of the person in this post. |
+| 101 | History: Anniversary archives | /history/anniversary-archives | Anniversary publication, 2025 (2025): “Wording as printed · publisher and copy: [missing]” |
+| 102 | History: Anniversary archives | /history/anniversary-archives | First World Malayalee Convention, New Jersey (1995): the wording, transcribed from the original. |
+| 103 | History: Anniversary archives | /history/anniversary-archives | First World Malayalee Convention, New Jersey (1995): “[missing] from the founding records” |
+| 104 | Impact: all projects | /impact | Wayanad Rehabilitation Fund: “Fund assurance formally presented to the Government of Kerala at the 14th Global Biennial Conference, Trivandrum (2–5 August 2024), after the Wayanad landslide. Amount [missing].” |
+| 105 | Impact: Karunya Bhavanam – Home for the Homeless | /impact/karunya-bhavanam | “Contributions by provinces”, Dubai Province: built and handed over a “Sneha Veedu” (home of love): “Date [missing]” |
+| 106 | Impact: Karunya Bhavanam – Home for the Homeless | /impact/karunya-bhavanam | Timeline, Dubai Province: “Sneha Veedu” at Nenmara, Palakkad: “Date [missing]” |
+| 107 | Impact: Karunya Bhavanam – Home for the Homeless | /impact/karunya-bhavanam | Timeline, Remaining houses, total cost and completion: when it happened. |
+| 108 | Resources: Publications and reports | /resources/publications | Anniversary publication, 2025 (“Earlier souvenirs”): a copy or link to the publication. |
+| 109 | Resources: Publications and reports | /resources/publications | World Malayalee Journal: “Copies: [missing]” |
+| 110 | Site footer | (every page) | The official Facebook page address. |
+| 111 | Site footer | (every page) | The official Instagram page address. |
+| 112 | Site footer | (every page) | The official Youtube page address. |
+| 113 | Site footer | (every page) | The official Linkedin page address. |
 
 ## Appendix B: 2026–28 office bearers without a photo
 

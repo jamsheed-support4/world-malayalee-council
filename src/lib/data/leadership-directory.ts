@@ -16,6 +16,7 @@ import {
   rankIndex,
   rankOf,
   UNIT_LEAD_RANKS,
+  isForumWingPost,
   UNIT_ROLE_ORDER,
   unitRankOf,
 } from "./leadership-bodies.ts";
@@ -165,7 +166,7 @@ export function buildLeadershipDirectory(
   // Secretary and the other committee spellings). Posts in a forum wing (Women's Forum
   // President, Youth Forum Secretary) are "other posts": after the committee, in data order.
   const unitRank = (e: Entry) =>
-    e.body.type === "forum"
+    e.body.type === "forum" || isForumWingPost(e.role.position.en)
       ? UNIT_ROLE_ORDER.length
       : rankIndex(UNIT_ROLE_ORDER, unitRankOf(e.role.position.en));
   const unitSort = (x: Entry, y: Entry) => unitRank(x) - unitRank(y) || data(x) - data(y);

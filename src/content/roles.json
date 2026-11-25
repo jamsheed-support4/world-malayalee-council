@@ -2069,7 +2069,7 @@
     "id": "province-philadelphia-2026-28-2",
     "bodyId": "province-philadelphia",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "lukose-mathew",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
     "period": null
@@ -2078,7 +2078,7 @@
     "id": "province-philadelphia-2026-28-3",
     "bodyId": "province-philadelphia",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "mariamma-george",
     "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
     "place": null,
     "period": null
@@ -2087,7 +2087,7 @@
     "id": "province-philadelphia-2026-28-4",
     "bodyId": "province-philadelphia",
     "termId": "2026-28",
-    "personId": null,
+    "personId": "aji-panicker",
     "position": { "en": "Chairperson" },
     "place": null,
     "period": null
@@ -5438,6 +5438,195 @@
     "termId": "2026-28",
     "personId": "biju-thomas",
     "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-5",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "alice-attupuram",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-6",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "jessy-mathew",
+    "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-7",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "thomaskutty-varghese",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-8",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "jose-attupuram",
+    "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-9",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "shibu-mathew",
+    "position": { "en": "Joint Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-10",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "jithin-jay",
+    "position": { "en": "Joint Treasurer" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-11",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "thomas-daniel",
+    "position": { "en": "Auditor", "ml": "ഓഡിറ്റർ" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-12",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "sujish-thomas-jacob",
+    "position": { "en": "Accountant" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-13",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "james-peter",
+    "position": { "en": "PRO" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-14",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "nirmala-thomaskutty",
+    "position": { "en": "Women Forum Chairperson" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-15",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "leethu-jithin",
+    "position": { "en": "Women Forum Secretary" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-16",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "angelin-mathew",
+    "position": { "en": "Youth Forum Secretary", "ml": "യൂത്ത് ഫോറം സെക്രട്ടറി" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-17",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "dhan-thomas",
+    "position": { "en": "Youth Forum Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-18",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "shyla-rajan",
+    "position": { "en": "Program Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-19",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "thankachen-samuel",
+    "position": { "en": "Program Coordinator (Hospitality)" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-20",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "achamma-thomas",
+    "position": { "en": "Food Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-21",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "babu-varghese",
+    "position": { "en": "Food Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-22",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "benny-mathew",
+    "position": { "en": "Media & Tour Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-23",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "siju-sada",
+    "position": { "en": "IT Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-24",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "george-jacob",
+    "position": { "en": "Charity Coordinator" },
+    "place": null,
+    "period": null
+  },
+  {
+    "id": "province-philadelphia-2026-28-25",
+    "bodyId": "province-philadelphia",
+    "termId": "2026-28",
+    "personId": "prasad-baby",
+    "position": { "en": "Reception" },
     "place": null,
     "period": null
   }

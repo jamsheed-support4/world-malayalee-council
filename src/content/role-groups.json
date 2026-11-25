@@ -1538,6 +1538,114 @@
         "roleId": "province-philadelphia-2026-28-4",
         "position": { "en": "Chairperson", "ml": "ചെയർപേഴ്സൺ" },
         "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-5",
+        "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-6",
+        "position": { "en": "Vice Chairperson", "ml": "വൈസ് ചെയർപേഴ്സൺ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-7",
+        "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-8",
+        "position": { "en": "Vice President", "ml": "വൈസ് പ്രസിഡന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-9",
+        "position": { "en": "Joint Secretary", "ml": "ജോയിന്റ് സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-10",
+        "position": { "en": "Joint Treasurer", "ml": "ജോയിന്റ് ട്രഷറർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-11",
+        "position": { "en": "Auditor", "ml": "ഓഡിറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-12",
+        "position": { "en": "Accountant", "ml": "അക്കൗണ്ടന്റ്" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-13",
+        "position": { "en": "PRO", "ml": "പി.ആർ.ഒ." },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-14",
+        "position": { "en": "Women Forum Chairperson", "ml": "വനിതാ ഫോറം ചെയർപേഴ്സൺ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-15",
+        "position": { "en": "Women Forum Secretary", "ml": "വനിതാ ഫോറം സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-16",
+        "position": { "en": "Youth Forum Secretary", "ml": "യൂത്ത് ഫോറം സെക്രട്ടറി" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-17",
+        "position": { "en": "Youth Forum Coordinator", "ml": "യൂത്ത് ഫോറം കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-18",
+        "position": { "en": "Program Coordinator", "ml": "പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-19",
+        "position": {
+          "en": "Program Coordinator (Hospitality)",
+          "ml": "പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ (ആതിഥേയം)"
+        },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-20",
+        "position": { "en": "Food Coordinator", "ml": "ഫുഡ് കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-21",
+        "position": { "en": "Food Coordinator", "ml": "ഫുഡ് കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-22",
+        "position": { "en": "Media & Tour Coordinator", "ml": "മീഡിയ & ടൂർ കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-23",
+        "position": { "en": "IT Coordinator", "ml": "ഐ.ടി. കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-24",
+        "position": { "en": "Charity Coordinator", "ml": "ചാരിറ്റി കോ-ഓർഡിനേറ്റർ" },
+        "place": null
+      },
+      {
+        "roleId": "province-philadelphia-2026-28-25",
+        "position": { "en": "Reception", "ml": "സ്വീകരണം" },
+        "place": null
       }
     ]
   },

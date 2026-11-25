@@ -82,6 +82,14 @@ export function unitRankOf(position: string): Rank | null {
   return rank === "General Secretary" ? "Secretary" : rank;
 }
 
+/**
+ * A forum wing's post held in a committee ("Youth Forum Secretary", "Women Forum Chairperson" in
+ * a province's list). In a region, Kerala Council or province committee it is an "other post",
+ * after the committee posts in data order, never on the CPST row (Philadelphia, 26 November 2026).
+ */
+export const isForumWingPost = (position: string) =>
+  /^(?:women[’']?s?|youth) forum\b/i.test(position.trim());
+
 /** Index in an order list; unknown ranks sort after every known one. */
 export function rankIndex(order: readonly string[], rank: Rank | null): number {
   const i = rank ? order.indexOf(rank) : -1;

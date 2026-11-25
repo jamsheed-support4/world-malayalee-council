@@ -1,6 +1,12 @@
 import type { ImageInfo, Province, Region } from "@/lib/schemas/index.ts";
 import { getImage } from "./images.ts";
-import { rankIndex, UNIT_LEAD_RANKS, UNIT_ROLE_ORDER, unitRankOf } from "./leadership-bodies.ts";
+import {
+  isForumWingPost,
+  rankIndex,
+  UNIT_LEAD_RANKS,
+  UNIT_ROLE_ORDER,
+  unitRankOf,
+} from "./leadership-bodies.ts";
 import { getRoleLists, type RoleList } from "./leadership.ts";
 import { index, organisation } from "./load.ts";
 
@@ -63,9 +69,14 @@ export type PictureList = Omit<RoleList, "entries"> & { entries: PictureRole[]; 
  * posts of the same rank, and posts outside the order, keep the list's order.
  */
 export async function committeeCards(list: RoleList): Promise<PictureList> {
-  const rank = (position: string) => rankIndex(UNIT_ROLE_ORDER, unitRankOf(position));
+  // A forum wing's own list (Europe Region Forums) ranks its posts; the same post inside a
+  // committee is an "other post" (isForumWingPost).
+  const rank = (e: RoleList["entries"][number]) =>
+    !e.bodyId.startsWith("forum-") && isForumWingPost(e.position.en)
+      ? UNIT_ROLE_ORDER.length
+      : rankIndex(UNIT_ROLE_ORDER, unitRankOf(e.position.en));
   const ranked = list.entries
-    .map((e, i) => ({ e, i, r: rank(e.position.en) }))
+    .map((e, i) => ({ e, i, r: rank(e) }))
     .sort((a, b) => a.r - b.r || a.i - b.i);
   const entries = ranked.map(({ e }) => e);
   return {

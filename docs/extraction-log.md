@@ -7,8 +7,8 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 391 |  | not shown as a total |
-| Roles (seats) | 600 | 91 | not shown as a total |
+| People (unique) | 407 |  | not shown as a total |
+| Roles (seats) | 621 | 88 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 195 | 83 | 46 provinces |
+| Province committees 2026–28 | 216 | 80 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 147 |  |  |
+| People with photo | 171 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -65,7 +65,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1296 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1560 text fields have Malayalam from the reference dictionary.
+Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (25)
 
@@ -307,7 +307,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province brampton |  | Brampton Province |
 
-## supplied: post added (22)
+## supplied: post added (43)
 
 | Where | Before | After |
 |---|---|---|
@@ -333,8 +333,29 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | province-florida-2026-28 · Vice President |  | sunny-kaithamattom |
 | province-florida-2026-28 · Joint Secretary |  | hinduja-nair |
 | province-florida-2026-28 · Joint Treasurer |  | biju-thomas |
+| province-philadelphia-2026-28 · Vice Chairperson |  | alice-attupuram |
+| province-philadelphia-2026-28 · Vice Chairperson |  | jessy-mathew |
+| province-philadelphia-2026-28 · Vice President |  | thomaskutty-varghese |
+| province-philadelphia-2026-28 · Vice President |  | jose-attupuram |
+| province-philadelphia-2026-28 · Joint Secretary |  | shibu-mathew |
+| province-philadelphia-2026-28 · Joint Treasurer |  | jithin-jay |
+| province-philadelphia-2026-28 · Auditor |  | thomas-daniel |
+| province-philadelphia-2026-28 · Accountant |  | sujish-thomas-jacob |
+| province-philadelphia-2026-28 · PRO |  | james-peter |
+| province-philadelphia-2026-28 · Women Forum Chairperson |  | nirmala-thomaskutty |
+| province-philadelphia-2026-28 · Women Forum Secretary |  | leethu-jithin |
+| province-philadelphia-2026-28 · Youth Forum Secretary |  | angelin-mathew |
+| province-philadelphia-2026-28 · Youth Forum Coordinator |  | dhan-thomas |
+| province-philadelphia-2026-28 · Program Coordinator |  | shyla-rajan |
+| province-philadelphia-2026-28 · Program Coordinator (Hospitality) |  | thankachen-samuel |
+| province-philadelphia-2026-28 · Food Coordinator |  | achamma-thomas |
+| province-philadelphia-2026-28 · Food Coordinator |  | babu-varghese |
+| province-philadelphia-2026-28 · Media & Tour Coordinator |  | benny-mathew |
+| province-philadelphia-2026-28 · IT Coordinator |  | siju-sada |
+| province-philadelphia-2026-28 · Charity Coordinator |  | george-jacob |
+| province-philadelphia-2026-28 · Reception |  | prasad-baby |
 
-## supplied: empty seat filled (34)
+## supplied: empty seat filled (37)
 
 | Where | Before | After |
 |---|---|---|
@@ -372,6 +393,9 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | province-north-texas-2026-28 · Chairperson | (empty) | suku-varghese |
 | province-north-texas-2026-28 · Secretary | (empty) | smita-joseph |
 | province-north-texas-2026-28 · Treasurer | (empty) | cyril-cherian |
+| province-philadelphia-2026-28 · Chairperson | (empty) | aji-panicker |
+| province-philadelphia-2026-28 · Secretary | (empty) | lukose-mathew |
+| province-philadelphia-2026-28 · Treasurer | (empty) | mariamma-george |
 
 ## supplied: seat holder replaced (1)
 
@@ -379,7 +403,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
 
-## supplied: committee completed (11)
+## supplied: committee completed (12)
 
 | Where | Before | After |
 |---|---|---|
@@ -394,8 +418,9 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | province sharjah | presidents | completed |
 | province florida | presidents | completed |
 | province north-texas | presidents | completed |
+| province philadelphia | presidents | completed |
 
-## supplied: photo (71)
+## supplied: photo (96)
 
 | Where | Before | After |
 |---|---|---|
@@ -460,6 +485,30 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | person suku-varghese | none | source-images/leadership/suku-varghese.jpg |
 | person smita-joseph | none | source-images/leadership/smita-joseph.jpg |
 | person cyril-cherian | none | source-images/leadership/cyril-cherian.jpg |
+| person aji-panicker | none | source-images/leadership/aji-panicker.jpg |
+| person lukose-mathew | none | source-images/leadership/lukose-mathew.jpg |
+| person mariamma-george | none | source-images/leadership/mariamma-george.jpg |
+| person alice-attupuram | none | source-images/leadership/alice-attupuram.jpg |
+| person jessy-mathew | none | source-images/leadership/jessy-mathew.jpg |
+| person thomaskutty-varghese | none | source-images/leadership/thomaskutty-varghese.jpg |
+| person jose-attupuram | none | source-images/leadership/jose-attupuram.jpg |
+| person shibu-mathew | none | source-images/leadership/shibu-mathew.jpg |
+| person jithin-jay | none | source-images/leadership/jithin-jay.jpg |
+| person thomas-daniel | none | source-images/leadership/thomas-daniel.jpg |
+| person sujish-thomas-jacob | none | source-images/leadership/sujish-thomas-jacob.jpg |
+| person james-peter | none | source-images/leadership/james-peter.jpg |
+| person nirmala-thomaskutty | none | source-images/leadership/nirmala-thomaskutty.jpg |
+| person leethu-jithin | none | source-images/leadership/leethu-jithin.jpg |
+| person angelin-mathew | none | source-images/leadership/angelin-mathew.jpg |
+| person dhan-thomas | none | source-images/leadership/dhan-thomas.jpg |
+| person shyla-rajan | none | source-images/leadership/shyla-rajan.jpg |
+| person thankachen-samuel | none | source-images/leadership/thankachen-samuel.jpg |
+| person achamma-thomas | none | source-images/leadership/achamma-thomas.jpg |
+| person babu-varghese | none | source-images/leadership/babu-varghese.jpg |
+| person benny-mathew | none | source-images/leadership/benny-mathew.jpg |
+| person siju-sada | none | source-images/leadership/siju-sada.jpg |
+| person george-jacob | none | source-images/leadership/george-jacob.jpg |
+| person prasad-baby | none | source-images/leadership/prasad-baby.jpg |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
@@ -470,6 +519,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | person benny-abraham | none | source-images/leadership/benny-abraham.jpg |
 | person reshma-puthen | assets/opt/members/reshma-puthen.jpg | source-images/leadership/reshma-puthan.jpg |
 | person ancy-thalachalloor | assets/opt/members/ancy-thalachalloor.jpg | source-images/leadership/ancy-thalachelloor.jpg |
+| person ninan-mathai | assets/opt/members/ninan-mathai.jpg | source-images/leadership/ninan-mathai.jpg |
 
 ## supplied: Europe Region description (1)
 
@@ -699,7 +749,7 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (290)
+## Malayalam draft (awaiting native review) (301)
 
 | Where | Before | After |
 |---|---|---|
@@ -809,10 +859,21 @@ Malayalam: 1560 text fields have Malayalam from the reference dictionary.
 | role-groups.json | Secretary (from March 2025, per Malayalam report) | സെക്രട്ടറി (2025 മാർച്ച് മുതൽ, മലയാളം റിപ്പോർട്ട് പ്രകാരം) |
 | role-groups.json | Vice President Org | വൈസ് പ്രസിഡന്റ് ഓർഗ്. |
 | role-groups.json | Cultural Forum Coordinator | സാംസ്കാരിക ഫോറം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Accountant | അക്കൗണ്ടന്റ് |
+| role-groups.json | PRO | പി.ആർ.ഒ. |
+| role-groups.json | Women Forum Chairperson | വനിതാ ഫോറം ചെയർപേഴ്സൺ |
+| role-groups.json | Women Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |
+| role-groups.json | Youth Forum Coordinator | യൂത്ത് ഫോറം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Program Coordinator | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Program Coordinator (Hospitality) | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ (ആതിഥേയം) |
+| role-groups.json | Food Coordinator | ഫുഡ് കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Media & Tour Coordinator | മീഡിയ & ടൂർ കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | IT Coordinator | ഐ.ടി. കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Charity Coordinator | ചാരിറ്റി കോ-ഓർഡിനേറ്റർ |
+| role-groups.json | Reception | സ്വീകരണം |
 | role-groups.json | Chair Person | ചെയർപേഴ്സൺ |
 | role-groups.json | Vice Chair Person | വൈസ് ചെയർപേഴ്സൺ |
 | role-groups.json | Cultural Program Coordinator | സാംസ്കാരിക പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |
-| role-groups.json | Program Coordinator | പ്രോഗ്രാം കോ-ഓർഡിനേറ്റർ |
 | role-groups.json | Vice-Chairman | വൈസ് ചെയർമാൻ |
 | role-groups.json | Vice-President | വൈസ് പ്രസിഡന്റ് |
 | role-groups.json | Joint-Secretary | ജോയിന്റ് സെക്രട്ടറി |

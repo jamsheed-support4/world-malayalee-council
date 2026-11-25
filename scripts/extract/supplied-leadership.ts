@@ -56,6 +56,15 @@
 //   Chairman Suku Varghese, Secretary Smita Joseph and Treasurer Cyril Cherian (one record
 //   each). Different people: Ancy Thalachelloor is not Global Treasurer Johnson Thalachelloor;
 //   Smita Joseph is not Smitha Sony.
+// - Philadelphia 2026–28 (WMC, 26 November 2026): Chairperson Aji Panicker, General Secretary
+//   Lukose Mathew and Treasurer Mariamma George fill the empty seats (the Chairperson and
+//   Secretary labels are kept; "General Secretary" counts as Secretary). President Ninan Mathai
+//   is already in the reference; his supplied photo replaces the reference one. The other 21
+//   posts are added after CPST in WMC's order. Same people as the 2024–26 Philadelphia
+//   committee, one record each: Aji Panicker, Ninan Mathai, Lukose Mathew, Mariamma George,
+//   Alice Attupuram, Thomaskutty Varghese, Jose Attupuram, Thomas Daniel and James Peter.
+//   Different people: Shibu Mathew is not Shibumon Mathew (North Jersey Treasurer 2024–26).
+//   The other 15 are new records.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -67,7 +76,9 @@ export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
  * (Chairman), Jinu M Jacob (President), Shiju Thomas (Secretary) and Benny Abraham (Treasurer),
  * photos 19 November 2026 (same people and seats as the reference); the Florida Province President
  * Reshma Puthan, photo 22 November 2026 (same seat as the reference); the North Texas Province
- * President Ancy Thalachelloor, photo 24 November 2026 (same seat as the reference). The file in SUPPLIED_PHOTO_DIR
+ * President Ancy Thalachelloor, photo 24 November 2026 (same seat as the reference); the
+ * Philadelphia Province President Ninan Mathai, photo 26 November 2026 (same seat as the
+ * reference). The file in SUPPLIED_PHOTO_DIR
  * is named by person id (or SUPPLIED_PHOTO_FILE) and replaces the reference photo everywhere the
  * person appears.
  */
@@ -82,6 +93,7 @@ export const SUPPLIED_PHOTO_ONLY = [
   "benny-abraham",
   "reshma-puthen",
   "ancy-thalachalloor",
+  "ninan-mathai",
 ] as const;
 
 /** Supplied photo files not named by person id. */
@@ -310,4 +322,33 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Suku Varghese", position: "Chairman", seat: "Chairperson", ...P("north-texas") },
   { name: "Smita Joseph", position: "Secretary", seat: "Secretary", ...P("north-texas") },
   { name: "Cyril Cherian", position: "Treasurer", seat: "Treasurer", ...P("north-texas") },
+  // Philadelphia Province (26 November 2026; President Ninan Mathai is already in the reference)
+  { name: "Aji Panicker", position: "Chairperson", seat: "Chairperson", ...P("philadelphia") },
+  { name: "Lukose Mathew", position: "General Secretary", seat: "Secretary", ...P("philadelphia") },
+  { name: "Mariamma George", position: "Treasurer", seat: "Treasurer", ...P("philadelphia") },
+  { name: "Alice Attupuram", position: "Vice Chairperson", ...P("philadelphia") },
+  { name: "Jessy Mathew", position: "Vice Chairperson", ...P("philadelphia") },
+  { name: "Thomaskutty Varghese", position: "Vice President", ...P("philadelphia") },
+  { name: "Jose Attupuram", position: "Vice President", ...P("philadelphia") },
+  { name: "Shibu Mathew", position: "Joint Secretary", ...P("philadelphia") },
+  { name: "Jithin Jay", position: "Joint Treasurer", ...P("philadelphia") },
+  { name: "Thomas Daniel", position: "Auditor", ...P("philadelphia") },
+  { name: "Sujish Thomas Jacob", position: "Accountant", ...P("philadelphia") },
+  { name: "James Peter", position: "PRO", ...P("philadelphia") },
+  { name: "Nirmala Thomaskutty", position: "Women Forum Chairperson", ...P("philadelphia") },
+  { name: "Leethu Jithin", position: "Women Forum Secretary", ...P("philadelphia") },
+  { name: "Angelin Mathew", position: "Youth Forum Secretary", ...P("philadelphia") },
+  { name: "Dhan Thomas", position: "Youth Forum Coordinator", ...P("philadelphia") },
+  { name: "Shyla Rajan", position: "Program Coordinator", ...P("philadelphia") },
+  {
+    name: "Thankachen Samuel",
+    position: "Program Coordinator (Hospitality)",
+    ...P("philadelphia"),
+  },
+  { name: "Achamma Thomas", position: "Food Coordinator", ...P("philadelphia") },
+  { name: "Babu Varghese", position: "Food Coordinator", ...P("philadelphia") },
+  { name: "Benny Mathew", position: "Media & Tour Coordinator", ...P("philadelphia") },
+  { name: "Siju Sada", position: "IT Coordinator", ...P("philadelphia") },
+  { name: "George Jacob", position: "Charity Coordinator", ...P("philadelphia") },
+  { name: "Prasad Baby", position: "Reception", ...P("philadelphia") },
 ];
