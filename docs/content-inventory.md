@@ -67,7 +67,7 @@ What counts as "the same person": the reference itself treats the two spellings 
 | Dr. Jimmy Lonappan Moyalan | Dr Jimmy Lonappan Moyalan (activity text) | Same International Health & Medical Forum role shown both ways |
 | Dr. Jero Varghese | Dr Jero Varghese (Middle East 2024–26 committee) | Middle East Region Secretary 2024–26 shown both ways |
 | Prof. Lalitha Mathew | Prof. Dr. Lalitha Mathew (Forums, Governance past leadership, home page, Resources) | Same photo |
-| Prof. Sam Mannikarottu | Sam Luke Mannikarottu (Impact, mass wedding project) | New York Province President shown both ways |
+| Prof. Sam Luke Mannikarottu | Prof. Sam Mannikarottu (2026–28 leadership section and most pages); Sam Luke Mannikarottu (Impact, mass wedding project) | New York Province President shown both ways. WMC, 30 November 2026: shown as "Prof. Sam Luke Mannikarottu"; person id stays `sam-mannikarottu` |
 | Sasikumar Nair | Sasikumar R Nair (Governance past leadership, home page, Resources) | Same photo |
 | Jithin Aravindakshan | Jithin Aravindhakshan (activity text) | The activity text names him as elected to the global committee |
 | Jolly M Padayattil | Jolly M. Padayattil; Jolly Padayattil (Events, Forums, Impact, home page) | Europe Region President 2024–26 shown both ways |

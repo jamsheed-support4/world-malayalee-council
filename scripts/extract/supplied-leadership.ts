@@ -121,6 +121,19 @@ export type SuppliedAppointment = {
   place?: string;
 };
 
+/**
+ * Roles WMC gives an office bearer besides the post (WMC, 30 November 2026), shown as a line on the
+ * Global Office Bearer card only. Display text: they give no Executive Council or Cabinet seat. The
+ * Housing Project is not linked to any project page (docs/follow-ups.md, section 26).
+ */
+export const SUPPLIED_ADDITIONAL_ROLES = [
+  {
+    personId: "sam-mannikarottu",
+    position: "Associate Treasurer",
+    text: "Coordinator, WMC Housing Project",
+  },
+] as const;
+
 /** Lists the update adds. Shown on the body's page (`shownOn`), like the reference's lists. */
 export const SUPPLIED_GROUPS = [
   {

@@ -69,7 +69,13 @@ function placeOf(a: Appointment) {
 }
 
 /** Photo, level, designations, name and pills. */
-function Summary({ card, name, image, term }: CardData) {
+function Summary({
+  card,
+  name,
+  image,
+  term,
+  showAdditional = false,
+}: CardData & { showAdditional?: boolean }) {
   const tg = useTranslations("GovernancePage");
   const first = card.appointments[0]!;
   const style = LEVEL_STYLE[first.level];
@@ -110,6 +116,11 @@ function Summary({ card, name, image, term }: CardData) {
             className="block text-[11px] leading-[1.35] font-bold tracking-[0.08em] text-gold-text uppercase"
           >
             <LocalText text={a.designation} />
+            {showAdditional && a.additionalRole ? (
+              <span className="mt-0.5 block">
+                <LocalText text={a.additionalRole} />
+              </span>
+            ) : null}
           </span>
         ))}
         <span className="mt-1 mb-2 block font-display text-xl leading-[1.15] font-semibold text-forest min-[621px]:mt-1.5 min-[621px]:mb-2.5 min-[621px]:text-[22px]">
@@ -161,7 +172,7 @@ function OfficeBearerCard(props: CardData & { duties: RoleDutyText[] }) {
   return (
     <LeaderCard
       className={cx(CELL, LEVEL_STYLE.global.border)}
-      summary={<Summary {...props} />}
+      summary={<Summary {...props} showAdditional />}
       duty={props.duties.map((duty, i) => (
         <div key={i} className={i ? "mt-2.5" : undefined}>
           <p className="m-0 mb-1.5 font-serif text-sm leading-[1.55] text-body">

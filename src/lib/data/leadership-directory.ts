@@ -40,6 +40,8 @@ export type Appointment = {
   bodies: CouncilBody[];
   votingRights: boolean;
   note: LocalizedText | null;
+  /** Another role of the holder, shown on the Global Office Bearer card only. */
+  additionalRole: LocalizedText | null;
 };
 
 /** One card: a person (or an unknown holder) and their posts that belong in the section. */
@@ -154,6 +156,7 @@ export function buildLeadershipDirectory(
           bodies: derived.bodies,
           votingRights: derived.votingRights,
           note: role.note ?? null,
+          additionalRole: role.additionalRole ?? null,
         },
       };
     });

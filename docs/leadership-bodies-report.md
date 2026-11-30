@@ -44,7 +44,7 @@ office bearers yet, so none are listed.
 | 9 | Christopher Varghese | General Secretary | Middle East – Umm Al Quwain | Global |  |
 | 10 | Smitha Sony | Associate Secretary | America | Global |  |
 | 11 | Johnson Thalachelloor | Treasurer | America | Global |  |
-| 12 | Prof. Sam Mannikarottu | Associate Treasurer | America – New York | Global |  |
+| 12 | Prof. Sam Luke Mannikarottu | Associate Treasurer | America – New York | Global |  |
 | 13 | Sindhu Harikrishnan | Women's Forum President | Middle East – Umm Al Quwain | Global |  |
 | 14 | Salini Binoy | Women's Forum Secretary | Middle East – Umm Al Quwain | Global |  |
 | 15 | Krishnakiran Kishan | Youth Forum President | Middle East – Sharjah | Global |  |

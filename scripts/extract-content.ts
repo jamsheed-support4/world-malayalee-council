@@ -60,6 +60,7 @@ import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./
 import {
   BRAMPTON,
   HONORARY_BODY,
+  SUPPLIED_ADDITIONAL_ROLES,
   SUPPLIED_APPOINTMENTS,
   SUPPLIED_FORUM_WINGS,
   SUPPLIED_GROUPS,
@@ -209,13 +210,14 @@ const sightings: Sighting[] = [];
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
 const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
 
-/** Person ids kept when the displayed name changed (WMC, 19, 21, 22, 23 and 24 November 2026). */
+/** Person ids kept when the displayed name changed (WMC, 19, 21, 22, 23, 24 and 30 November 2026). */
 const PERSON_ID: Record<string, string> = {
   "Jinu M Jacob": "jinu-jacob",
   "Jose Kumpiluvelil": "jose-kumbiluvelil",
   "Georgy Mohan": "mohan-george",
   "Reshma Puthan": "reshma-puthen",
   "Ancy Thalachelloor": "ancy-thalachalloor",
+  "Prof. Sam Luke Mannikarottu": "sam-mannikarottu",
 };
 
 /**
@@ -1168,6 +1170,21 @@ const affiliates: Affiliate[] = (() => {
       const title = a.position.replace(w.prefix, "");
       g.entries.push({ roleId: role.id, position: localized(title, `group ${w.id}`), place: null });
     }
+  }
+
+  // Additional roles shown on a Global Office Bearer card: text on the post, never a post of its own.
+  for (const r of SUPPLIED_ADDITIONAL_ROLES) {
+    const at = `supplied · additional role · ${r.personId}`;
+    const seats = roles.filter(
+      (x) =>
+        x.personId === r.personId &&
+        x.bodyId === "global-council" &&
+        x.termId === "2026-28" &&
+        x.position.en === r.position,
+    );
+    if (seats.length !== 1) throw new Error(`${at}: ${seats.length} "${r.position}" posts`);
+    seats[0]!.additionalRole = localized(r.text, at);
+    note("supplied: additional role", `${seats[0]!.id} · ${r.position}`, "", r.text);
   }
 
   // Photos supplied with the update replace any earlier photo of the same person.

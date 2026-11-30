@@ -108,7 +108,8 @@
     "personId": "sam-mannikarottu",
     "position": { "en": "Associate Treasurer", "ml": "അസോസിയേറ്റ് ട്രഷറർ" },
     "place": { "en": "America – New York", "ml": "അമേരിക്ക – ന്യൂയോർക്ക്" },
-    "period": null
+    "period": null,
+    "additionalRole": { "en": "Coordinator, WMC Housing Project" }
   },
   {
     "id": "global-council-2026-28-13",

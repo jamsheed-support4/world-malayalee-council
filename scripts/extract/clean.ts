@@ -17,7 +17,11 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   "Dr Jimmy Lonappan Moyalan": "Dr. Jimmy Lonappan Moyalan",
   "Dr Jero Varghese": "Dr. Jero Varghese",
   "Prof. Dr. Lalitha Mathew": "Prof. Lalitha Mathew",
-  "Sam Luke Mannikarottu": "Prof. Sam Mannikarottu",
+  // WMC, 30 November 2026: the Global Associate Treasurer 2026–28 is "Prof. Sam Luke Mannikarottu"
+  // (the reference shows "Prof. Sam Mannikarottu"; Impact shows "Sam Luke Mannikarottu"). Shown
+  // everywhere with the full name. Person id stays sam-mannikarottu.
+  "Prof. Sam Mannikarottu": "Prof. Sam Luke Mannikarottu",
+  "Sam Luke Mannikarottu": "Prof. Sam Luke Mannikarottu",
   "Sasikumar R Nair": "Sasikumar Nair",
   "Jithin Aravindhakshan": "Jithin Aravindakshan",
   "Jolly M. Padayattil": "Jolly M Padayattil",

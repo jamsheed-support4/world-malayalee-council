@@ -19,7 +19,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 - Same slot, different photo file: 8
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 20
-- Photos matched by another spelling or the loose lookup: 101
+- Photos matched by another spelling or the loose lookup: 102
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -88,6 +88,7 @@ Check these first: the photo was found under a different name than the person's 
 |---|---|---|
 | John Mathai | `source-images/leadership/john-mathai.jpg` | supplied by WMC (November 2026) |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | supplied by WMC (November 2026) |
+| Prof. Sam Luke Mannikarottu | `assets/x/opt/leaders/sam-mannikarottu-v2.webp` | home page photos, name "Prof. Sam Mannikarottu" |
 | Gopala Pillai | `source-images/leadership/gopala-pillai.jpg` | supplied by WMC (November 2026) |
 | Thomas Arambankudy | `source-images/leadership/thomas-arambankudy.jpg` | supplied by WMC (November 2026) |
 | Andrew Pappachen | `source-images/leadership/andrew-pappachen.jpg` | supplied by WMC (November 2026) |
@@ -221,7 +222,7 @@ but with one photo per person they now follow the person everywhere.
 | Rajesh Pillai | `assets/x/opt/leaders/rajesh-pillai-v2.webp` | home page photos, name "Rajesh Pillai" |
 | Dr. P. B. Boss | `source-images/leadership/p-b-boss.jpg` | supplied by WMC (November 2026) |
 | Smitha Sony | `assets/x/opt/leaders/smitha-sony-v2.webp` | home page photos, name "Smitha Sony" |
-| Prof. Sam Mannikarottu | `assets/x/opt/leaders/sam-mannikarottu-v2.webp` | home page photos, name "Prof. Sam Mannikarottu" |
+| Prof. Sam Luke Mannikarottu | `assets/x/opt/leaders/sam-mannikarottu-v2.webp` | home page photos, name "Prof. Sam Mannikarottu" |
 | Sasikumar Nair | `assets/x/opt/leaders/sasikumar-nair-v2.webp` | home page photos, name "Sasikumar Nair" |
 | Sindhu Harikrishnan | `assets/x/opt/leaders/sindhu-harikrishnan-v3.webp` | home page photos, name "Sindhu Harikrishnan" |
 | Salini Binoy | `assets/x/opt/leaders/salini-binoy.webp` | home page photos, name "Salini Binoy" |

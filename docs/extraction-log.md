@@ -67,13 +67,16 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (25)
+## name: 2026–28 spelling (29)
 
 | Where | Before | After |
 |---|---|---|
+| global-council-2026-28-executive · Associate Treasurer | Prof. Sam Mannikarottu | Prof. Sam Luke Mannikarottu |
 | global-council-2024-26 · Treasurer | Sasikumar R Nair | Sasikumar Nair |
 | global-council-2024-26 · Women’s Forum President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | dallas-2026-committee · Global Treasurer | Sasikumar R Nair | Sasikumar Nair |
+| dallas-2026-committee · Co-Convener & Souvenir Committee Coordinator | Prof. Sam Mannikarottu | Prof. Sam Luke Mannikarottu |
+| dallas-2026-committee · Souvenir Chief Editor | Prof. Sam Mannikarottu | Prof. Sam Luke Mannikarottu |
 | region-europe-2026-28 · Region Secretary | Jose Kumbiluvelil | Jose Kumpiluvelil |
 | region-america-2024-26-america-region · Treasurer | Saji B. Pulimoottil | Saji B Pulimoottil |
 | region-europe-2024-26-europe-region · President | Jolly M. Padayattil | Jolly M Padayattil |
@@ -82,6 +85,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | region-india-2024-26-kerala-council · Chairman | Prasad Kuzhikala | Prasad Kuzhikkala |
 | province-north-texas-2026-28 · President | Ancy Thalachalloor | Ancy Thalachelloor |
 | province-florida-2026-28 · President | Reshma Puthen | Reshma Puthan |
+| province-new-york-2024-26 · President | Prof. Sam Mannikarottu | Prof. Sam Luke Mannikarottu |
 | province-california-2024-26 · President | Jacob-Ephrem | Jacob Ephrem |
 | province-alberta-2024-26 · President | Benoy Joseph | Benoy Kurien Joseph |
 | province-german-2024-26 · Vice Chairman | Babu Elambaseril | Babu Elambasseril |
@@ -95,7 +99,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province-north-kerala-2024-26 · President | Swapna Lekha KT | Swapnalekha |
 | province-mumbai-2026-28 · President | Jinu Jacob | Jinu M Jacob |
 | forum-women-2024-26 · Global President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
-| project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Mannikarottu |
+| project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Luke Mannikarottu |
 
 ## unknown value → <NeedData /> (17)
 
@@ -244,7 +248,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" (ml) | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, 15+ യൂണിറ്റുകൾ | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |
 | wmc-ml-dict.js "Kerala Council: four Kerala provinces and 15+ units." | Kerala Council: four Kerala provinces and 15+ units. | Kerala Council: four Kerala provinces and {unitsInKerala} units. |
 
-## name in text: 2026–28 spelling (12)
+## name in text: 2026–28 spelling (15)
 
 | Where | Before | After |
 |---|---|---|
@@ -254,12 +258,15 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province umm-al-quwain activity 1 | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindhakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). |
 | forum legal activity 2 | Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly Padayattil | Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly M Padayattil |
 | project poonthura · History | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly M Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph |
+| event dallas-2026 co-organisers | Co-Conveners Ninan Mathai, Jolly M Padayattil, Babu Thanglathil, Prof. Sam Mannikarottu, Adv. M.G. Sreejith, Anish James | Co-Conveners Ninan Mathai, Jolly M Padayattil, Babu Thanglathil, Prof. Sam Luke Mannikarottu, Adv. M.G. Sreejith, Anish James |
 | event belfast-inauguration-2025 | Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. | Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. |
 | news 2025/belfast-province-officially-inaugurated | Inaugurated by Europe Region President Jolly Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. | Inaugurated by Europe Region President Jolly M Padayattil, with dance, mimicry and music. Raju Kunnakattu received the Kalaratnam award. |
-| publications souvenir editorial board | Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar R Nair (Global Treasurer) and Johnson Thalachelloor (General Convener) | Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar Nair (Global Treasurer) and Johnson Thalachelloor (General Convener) |
+| publications souvenir edition | 15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony | 15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Luke Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony |
+| publications souvenir editorial board | Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar R Nair (Global Treasurer) and Johnson Thalachelloor (General Convener) | Chief Editor Prof. Sam Luke Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony · Members Gopala Pillai (Global Chairman), John Mathai (Global President), Christopher Varghese (Global General Secretary), Sasikumar Nair (Global Treasurer) and Johnson Thalachelloor (General Convener) |
 | publications biennial report · Global Executive Committee 2024–2026 row 4 | Treasurer: Sasikumar R Nair | Treasurer: Sasikumar Nair |
 | publications biennial report · Kerala Council intro | Under Chairman Prasad Kuzhikala, the Kerala Council is the hub of WMC’s ground work in India. | Under Chairman Prasad Kuzhikkala, the Kerala Council is the hub of WMC’s ground work in India. |
 | publications biennial report · Europe Region intro | Chairman Jolly Thadathil; President Jolly M. Padayattil. Germany was the home of WMC’s very first province. | Chairman Jolly Thadathil; President Jolly M Padayattil. Germany was the home of WMC’s very first province. |
+| anniversary 2026 · 15th Biennial Global Conference Souvenir, Dallas note | Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony | Chief Editor Prof. Sam Luke Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony |
 
 ## map pin name matched to province (8)
 
@@ -419,6 +426,12 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province florida | presidents | completed |
 | province north-texas | presidents | completed |
 | province philadelphia | presidents | completed |
+
+## supplied: additional role (1)
+
+| Where | Before | After |
+|---|---|---|
+| global-council-2026-28-12 · Associate Treasurer |  | Coordinator, WMC Housing Project |
 
 ## supplied: photo (96)
 
@@ -1182,7 +1195,7 @@ People named in batch 2 records, linked to existing person records. Exact matche
 | project mangalyam | Christopher Varghese | christopher-varghese |
 | project mangalyam | Johnson Thalachelloor | johnson-thalachelloor |
 | project mangalyam | Ninan Mathai | ninan-mathai |
-| project mangalyam | Prof. Sam Mannikarottu | sam-mannikarottu |
+| project mangalyam | Prof. Sam Luke Mannikarottu | sam-mannikarottu |
 | project ihmf | Dr. Jimmy Lonappan Moyalan | jimmy-lonappan-moyalan |
 | project poonthura | Mercy Thadathil | mercy-thadathil |
 | project poonthura | Jolly M Padayattil | jolly-m-padayattil |
@@ -1195,7 +1208,7 @@ People named in batch 2 records, linked to existing person records. Exact matche
 | project sharjah | John Mathai | john-mathai |
 | event dallas-2026 | Johnson Thalachelloor | johnson-thalachelloor |
 | event dallas-2026 | Gopala Pillai | gopala-pillai |
-| event dallas-2026 | Prof. Sam Mannikarottu | sam-mannikarottu |
+| event dallas-2026 | Prof. Sam Luke Mannikarottu | sam-mannikarottu |
 | event dallas-2026 | Jolly M Padayattil | jolly-m-padayattil |
 | event dallas-2026 | Adv. M.G. Sreejith | m-g-sreejith |
 | event dallas-2026 | Babu Thanglathil | babu-thanglathil |

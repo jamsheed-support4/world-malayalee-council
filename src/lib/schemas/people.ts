@@ -65,6 +65,8 @@ export const Role = z
     period: LocalizedText.nullable(),
     /** Note on the card. null: the reference shows a note here that becomes <NeedData />. */
     note: LocalizedText.nullable().optional(),
+    /** Another role WMC gave the holder, shown on the Global Office Bearer card only. Not a seat. */
+    additionalRole: LocalizedText.optional(),
     /** false: shown with a "Without Voting Rights" badge (e.g. IWCC office bearers on the EC). */
     votingRights: z.boolean().optional(),
     /** Exceptions to the derived leadership bodies, confirmed with WMC. */
