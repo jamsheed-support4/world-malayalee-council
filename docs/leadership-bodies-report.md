@@ -81,15 +81,15 @@ office bearers yet, so none are listed.
 | 46 | Jeena John | President | Sussex Province, Europe Regional Council | Provincial |  |
 | 47 | Shine Chandrasenan | Region Chairman | Middle East Regional Council | Regional |  |
 | 48 | Daies Idiculla | Region President | Middle East Regional Council | Regional |  |
-| 49 | Johnson Baby | Region Secretary | Middle East Regional Council | Regional |  |
+| 49 | Chandra Pratap | Region Secretary | Middle East Regional Council | Regional |  |
 | 50 | Harikrishnan | Region Treasurer | Middle East Regional Council | Regional |  |
-| 51 | A.M. Shareef | President | Abu Dhabi Province, Middle East Regional Council | Provincial |  |
+| 51 | A.M. Shareef Anchal | President | Abu Dhabi Province, Middle East Regional Council | Provincial |  |
 | 52 | Paulson Antony | President | Dubai Province, Middle East Regional Council | Provincial |  |
 | 53 | Jeeja Kishan | President | Sharjah Province, Middle East Regional Council | Provincial |  |
 | 54 | Thomas Oommen | President | Ajman Province, Middle East Regional Council | Provincial |  |
 | 55 | Thulaseedharan Pillai | President | Umm Al Quwain Province, Middle East Regional Council | Provincial |  |
-| 56 | Zareena | President | Fujairah Province, Middle East Regional Council | Provincial |  |
-| 57 | Anil Thalavady | President | Ras Al Khaimah Province, Middle East Regional Council | Provincial |  |
+| 56 | Binoy Meenadom | President | Fujairah Province, Middle East Regional Council | Provincial |  |
+| 57 | Anil Placheril | President | Ras Al Khaimah Province, Middle East Regional Council | Provincial |  |
 | 58 | **Need data from WMC** | President | Al Ain Province, Middle East Regional Council | Provincial |  |
 | 59 | Babu Thangalathil | President | Bahrain Province, Middle East Regional Council | Provincial |  |
 | 60 | Jayakumar Balakrishna | President | Riyadh Province, Middle East Regional Council | Provincial |  |
@@ -134,7 +134,7 @@ office bearers yet, so none are listed.
 | 12 | Jose Kumpiluvelil | Region Secretary | Europe Regional Council | Regional |  |
 | 13 | Sam David Mathew | Region Treasurer | Europe Regional Council | Regional |  |
 | 14 | Daies Idiculla | Region President | Middle East Regional Council | Regional |  |
-| 15 | Johnson Baby | Region Secretary | Middle East Regional Council | Regional |  |
+| 15 | Chandra Pratap | Region Secretary | Middle East Regional Council | Regional |  |
 | 16 | Harikrishnan | Region Treasurer | Middle East Regional Council | Regional |  |
 | 17 | Adv. M.G. Sreejith | Region President | India Regional Council | Regional |  |
 | 18 | Dr. R.K. Nair | Region Secretary | India Regional Council | Regional |  |

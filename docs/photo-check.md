@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 171 of 407
+- People with a photo: 191 of 419
 - Photo slots checked: 135
 - New photo where the reference showed initials: 5
 - Same slot, different photo file: 8
 - Photo the reference showed but the person now lacks: 1
-- People merged from different spellings: 20
-- Photos matched by another spelling or the loose lookup: 102
+- People merged from different spellings: 23
+- Photos matched by another spelling or the loose lookup: 122
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -70,11 +70,14 @@ docs/content-inventory.md §2A; brackets such as "(late)" stay in the list that 
 | Prasad Kuzhikkala | **Prasad Kuzhikkala**: kerala-council-2026-28<br>**Prasad Kuzhikala**: region-india-2024-26-kerala-council |
 | Saji B Pulimoottil | **Saji B. Pulimoottil**: region-america-2024-26-america-region<br>**Saji B Pulimoottil**: province-houston-2026-28 |
 | Babu Thottapilly | **Babu Thottapilly**: region-europe-2024-26-europe-region, supplied<br>**Babu Thomas Thottapillil**: province-uk-2026-28 |
+| Baiju K S | **Baiju K.S.**: region-middle-east-2024-26-middle-east-region<br>**Baiju K S**: supplied |
 | Jacob Ephrem | **Jacob Ephrem**: province-california-2026-28<br>**Jacob-Ephrem**: province-california-2024-26 |
 | Benoy Kurien Joseph | **Benoy Kurien Joseph**: province-alberta-2026-28<br>**Benoy Joseph**: province-alberta-2024-26 |
 | Babu Elambasseril | **Babu Elambaseril**: province-german-2024-26<br>**Babu Elambasseril**: supplied |
 | Lidheshraj Thomas | **Lidheshraj Thomas**: province-uk-north-west-2026-28, supplied<br>**Lidheeshraj Thomas**: province-uk-north-west-2024-26 |
 | Georgy Mohan | **Mohan George**: province-sharjah-2024-26<br>**Georgy Mohan**: supplied |
+| Shabu Mustafa | **Shabu Musthafa**: province-fujairah-2024-26<br>**Shabu Mustafa**: supplied |
+| Unnikrishnan V A | **Unnikrishnan**: province-ras-al-khaimah-2024-26<br>**Unnikrishnan V A**: supplied |
 | Denson | **Denson**: province-jeddah-2026-28<br>**Denson Chacko**: province-jeddah-2024-26 |
 | K.N. Sasikumar | **K.N. Sasikumar**: province-south-kerala-2026-28<br>**Sasikumar N**: province-south-kerala-2024-26 |
 | Kesavan V | **Kesavan V**: province-north-central-kerala-2026-28<br>**V Kesavan (Supdt of Police Retd)**: province-north-central-kerala-2024-26 |
@@ -102,6 +105,7 @@ Check these first: the photo was found under a different name than the person's 
 | Adv. Asha Paul | `assets/x/opt/members/asha-paul.webp` | photo given in the list |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | supplied by WMC (November 2026) |
 | Lissy Biju | `source-images/leadership/lissy-biju.jpg` | supplied by WMC (November 2026) |
+| Baiju K S | `source-images/leadership/baiju-k-s.jpg` | supplied by WMC (November 2026) |
 | Smita Joseph | `source-images/leadership/smita-joseph.jpg` | supplied by WMC (November 2026) |
 | Cyril Cherian | `source-images/leadership/cyril-cherian.jpg` | supplied by WMC (November 2026) |
 | Reshma Puthan | `source-images/leadership/reshma-puthan.jpg` | supplied by WMC (November 2026) |
@@ -130,10 +134,17 @@ Check these first: the photo was found under a different name than the person's 
 | Sunny Kattappana | `source-images/leadership/sunny-kattappana.jpg` | supplied by WMC (November 2026) |
 | Roy Mathew Perayil | `source-images/leadership/roy-mathew-perayil.jpg` | supplied by WMC (November 2026) |
 | Jeena John | `source-images/leadership/jeena-john.jpg` | supplied by WMC (November 2026) |
+| Chandra Pratap | `source-images/leadership/chandra-pratap.png` | supplied by WMC (November 2026) |
 | Georgy Mohan | `source-images/leadership/georgy-mohan.jpg` | supplied by WMC (November 2026) |
 | Mansoor Rasic | `source-images/leadership/mansoor-rasic.jpg` | supplied by WMC (November 2026) |
 | Roy Simon | `source-images/leadership/roy-simon.jpg` | supplied by WMC (November 2026) |
-| Anil Placheril | `assets/opt/members/anil-placheril.jpg` | project decision (docs/follow-ups.md item 1) |
+| Shabu Mustafa | `source-images/leadership/shabu-mustafa.jpg` | supplied by WMC (November 2026) |
+| Unnikrishnan V A | `source-images/leadership/unnikrishnan-v-a.jpg` | supplied by WMC (November 2026) |
+| Anil Placheril | `source-images/leadership/anil-placheril.jpg` | supplied by WMC (November 2026) |
+| Vivek Pillai | `source-images/leadership/vivek-pillai.jpg` | supplied by WMC (November 2026) |
+| Boban Thomas | `source-images/leadership/boban-thomas.jpg` | supplied by WMC (November 2026) |
+| Usha Suresh | `source-images/leadership/usha-suresh.png` | supplied by WMC (November 2026) |
+| Vijesh Kondedath | `source-images/leadership/vijesh-kondedath.png` | supplied by WMC (November 2026) |
 | P C Cherian | `source-images/leadership/p-c-cherian.jpg` | supplied by WMC (November 2026) |
 | Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |
 | Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | supplied by WMC (November 2026) |
@@ -188,6 +199,18 @@ Check these first: the photo was found under a different name than the person's 
 | Siju Sada | `source-images/leadership/siju-sada.jpg` | supplied by WMC (November 2026) |
 | George Jacob | `source-images/leadership/george-jacob.jpg` | supplied by WMC (November 2026) |
 | Prasad Baby | `source-images/leadership/prasad-baby.jpg` | supplied by WMC (November 2026) |
+| Saranya Unnikrishnan | `source-images/leadership/saranya-unnikrishnan.jpg` | supplied by WMC (November 2026) |
+| Sijo Jose | `source-images/leadership/sijo-jose.jpg` | supplied by WMC (November 2026) |
+| Shaji DR | `source-images/leadership/shaji-dr.jpg` | supplied by WMC (November 2026) |
+| Keny Dsilva | `source-images/leadership/keny-dsilva.png` | supplied by WMC (November 2026) |
+| B Kiran | `source-images/leadership/b-kiran.jpg` | supplied by WMC (November 2026) |
+| Ramesh K Achuthan | `source-images/leadership/ramesh-k-achuthan.png` | supplied by WMC (November 2026) |
+| Lijesh Sahadevan | `source-images/leadership/lijesh-sahadevan.jpg` | supplied by WMC (November 2026) |
+| Navab Menath | `source-images/leadership/navab-menath.jpg` | supplied by WMC (November 2026) |
+| Sirajudeen | `source-images/leadership/sirajudeen.png` | supplied by WMC (November 2026) |
+| Bahas Hussain | `source-images/leadership/bahas-hussain.jpg` | supplied by WMC (November 2026) |
+| Binoy Meenadom | `source-images/leadership/binoy-meenadom.jpg` | supplied by WMC (November 2026) |
+| Raghu Prakasan | `source-images/leadership/raghu-prakasan.png` | supplied by WMC (November 2026) |
 
 ## 6. Same name with posts in more than one region
 
@@ -261,6 +284,7 @@ but with one photo per person they now follow the person everywhere.
 | Saji B Pulimoottil | `assets/opt/members/saji-b-pulimoottil.jpg` | Global Network photos, name "Saji B Pulimoottil" |
 | Babu Thottapilly | `source-images/leadership/babu-thottapilly.jpg` | supplied by WMC (November 2026) |
 | Lissy Biju | `source-images/leadership/lissy-biju.jpg` | supplied by WMC (November 2026) |
+| Baiju K S | `source-images/leadership/baiju-k-s.jpg` | supplied by WMC (November 2026) |
 | Smita Joseph | `source-images/leadership/smita-joseph.jpg` | supplied by WMC (November 2026) |
 | Cyril Cherian | `source-images/leadership/cyril-cherian.jpg` | supplied by WMC (November 2026) |
 | Prince Samuel | `assets/opt/members/prince-samuel.jpg` | Global Network photos, name "Prince Samuel" |
@@ -301,11 +325,12 @@ but with one photo per person they now follow the person everywhere.
 | Lijo Joseph | `assets/opt/members/lijo-joseph.jpg` | Global Network photos, name "Lijo Joseph" |
 | Sibin Abraham | `assets/x/opt/members/sibin-abraham-v3.jpg` | Global Network photos, name "Sibin Abraham" |
 | Jeena John | `source-images/leadership/jeena-john.jpg` | supplied by WMC (November 2026) |
-| A.M. Shareef | `assets/opt/members/a-m-shareef.jpg` | Global Network photos, name "A.M. Shareef" |
+| A.M. Shareef Anchal | `assets/opt/members/a-m-shareef.jpg` | Global Network photos, name "A.M. Shareef Anchal" |
 | Shibu Ebrahim | `assets/x/opt/members/shibu-ebrahim-v3.jpg` | Global Network photos, name "Shibu Ebrahim" |
 | Ignatius Ambrose | `assets/x/opt/members/ignatius-ambrose-v3.jpg` | Global Network photos, name "Ignatius Ambrose" |
 | E.A. Hakkim | `assets/x/opt/members/ea-hakkim-v3.jpg` | Global Network photos, name "E.A. Hakkim" |
 | Paulson Antony | `assets/opt/members/ka-paulson.jpg` | Global Network photos, name "Paulson Antony" |
+| Chandra Pratap | `source-images/leadership/chandra-pratap.png` | supplied by WMC (November 2026) |
 | Jeeja Kishan | `assets/opt/members/jeeja-kishan.jpg` | Global Network photos, name "Jeeja Kishan" |
 | Georgy Mohan | `source-images/leadership/georgy-mohan.jpg` | supplied by WMC (November 2026) |
 | Mansoor Rasic | `source-images/leadership/mansoor-rasic.jpg` | supplied by WMC (November 2026) |
@@ -313,7 +338,13 @@ but with one photo per person they now follow the person everywhere.
 | Thomas Oommen | `assets/opt/members/thomas-oommen.jpg` | Global Network photos, name "Thomas Oommen" |
 | Thulaseedharan Pillai | `assets/opt/members/thulaseedharan-pillai.jpg` | Global Network photos, name "Thulaseedharan Pillai" |
 | Zareena | `assets/opt/members/zareena.jpg` | Global Network photos, name "Zareena" |
-| Anil Placheril | `assets/opt/members/anil-placheril.jpg` | project decision (docs/follow-ups.md item 1) |
+| Shabu Mustafa | `source-images/leadership/shabu-mustafa.jpg` | supplied by WMC (November 2026) |
+| Unnikrishnan V A | `source-images/leadership/unnikrishnan-v-a.jpg` | supplied by WMC (November 2026) |
+| Anil Placheril | `source-images/leadership/anil-placheril.jpg` | supplied by WMC (November 2026) |
+| Vivek Pillai | `source-images/leadership/vivek-pillai.jpg` | supplied by WMC (November 2026) |
+| Boban Thomas | `source-images/leadership/boban-thomas.jpg` | supplied by WMC (November 2026) |
+| Usha Suresh | `source-images/leadership/usha-suresh.png` | supplied by WMC (November 2026) |
+| Vijesh Kondedath | `source-images/leadership/vijesh-kondedath.png` | supplied by WMC (November 2026) |
 | Jayakumar Balakrishna | `assets/opt/members/jayakumar-balakrishna.jpg` | Global Network photos, name "Jayakumar Balakrishna" |
 | Denson | `assets/opt/members/denson.jpg` | Global Network photos, name "Denson" |
 | JC Menon | `assets/opt/members/jc-menon.jpg` | Global Network photos, name "JC Menon" |
@@ -382,3 +413,15 @@ but with one photo per person they now follow the person everywhere.
 | Siju Sada | `source-images/leadership/siju-sada.jpg` | supplied by WMC (November 2026) |
 | George Jacob | `source-images/leadership/george-jacob.jpg` | supplied by WMC (November 2026) |
 | Prasad Baby | `source-images/leadership/prasad-baby.jpg` | supplied by WMC (November 2026) |
+| Saranya Unnikrishnan | `source-images/leadership/saranya-unnikrishnan.jpg` | supplied by WMC (November 2026) |
+| Sijo Jose | `source-images/leadership/sijo-jose.jpg` | supplied by WMC (November 2026) |
+| Shaji DR | `source-images/leadership/shaji-dr.jpg` | supplied by WMC (November 2026) |
+| Keny Dsilva | `source-images/leadership/keny-dsilva.png` | supplied by WMC (November 2026) |
+| B Kiran | `source-images/leadership/b-kiran.jpg` | supplied by WMC (November 2026) |
+| Ramesh K Achuthan | `source-images/leadership/ramesh-k-achuthan.png` | supplied by WMC (November 2026) |
+| Lijesh Sahadevan | `source-images/leadership/lijesh-sahadevan.jpg` | supplied by WMC (November 2026) |
+| Navab Menath | `source-images/leadership/navab-menath.jpg` | supplied by WMC (November 2026) |
+| Sirajudeen | `source-images/leadership/sirajudeen.png` | supplied by WMC (November 2026) |
+| Bahas Hussain | `source-images/leadership/bahas-hussain.jpg` | supplied by WMC (November 2026) |
+| Binoy Meenadom | `source-images/leadership/binoy-meenadom.jpg` | supplied by WMC (November 2026) |
+| Raghu Prakasan | `source-images/leadership/raghu-prakasan.png` | supplied by WMC (November 2026) |

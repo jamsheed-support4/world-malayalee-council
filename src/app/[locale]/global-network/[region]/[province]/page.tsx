@@ -81,7 +81,7 @@ export default async function Page({ params }: Props) {
     .filter(Boolean)
     .join(" · ");
 
-  // The intro names the president as the person record does ("A.M. Shareef"), like the reference.
+  // The intro names the president as the person record does, like the reference.
   const presidentRole = current?.entries.find((e) => /^president$/i.test(e.position.en.trim()));
   const president = presidentRole?.personId ? await getPerson(presidentRole.personId) : null;
 

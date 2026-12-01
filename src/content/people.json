@@ -260,7 +260,7 @@
   { "id": "a-v-baiju", "name": "A.V. Baiju", "photo": null },
   { "id": "jayachandran", "name": "Dr. Jayachandran", "photo": null },
   { "id": "nijas-pampadiyil", "name": "Nijas Pampadiyil", "photo": null },
-  { "id": "baiju-k-s", "name": "Baiju K.S.", "photo": null },
+  { "id": "baiju-k-s", "name": "Baiju K S", "photo": "source-images/leadership/baiju-k-s.jpg" },
   { "id": "faizal-kaliyath", "name": "Faizal Kaliyath", "photo": null },
   { "id": "manoj-mathew", "name": "Manoj Mathew", "photo": null },
   { "id": "mathews-varghese", "name": "Mathews Varghese", "photo": null },
@@ -544,7 +544,11 @@
   { "id": "sheena-supin", "name": "Sheena Supin", "photo": null },
   { "id": "angel-maria-titus", "name": "Angel Maria Titus", "photo": null },
   { "id": "jeena-john", "name": "Jeena John", "photo": "source-images/leadership/jeena-john.jpg" },
-  { "id": "a-m-shareef", "name": "A.M. Shareef", "photo": "assets/opt/members/a-m-shareef.jpg" },
+  {
+    "id": "a-m-shareef",
+    "name": "A.M. Shareef Anchal",
+    "photo": "assets/opt/members/a-m-shareef.jpg"
+  },
   {
     "id": "shibu-ebrahim",
     "name": "Shibu Ebrahim",
@@ -561,7 +565,11 @@
     "name": "Paulson Antony",
     "photo": "assets/opt/members/ka-paulson.jpg"
   },
-  { "id": "chandra-pratap", "name": "Chandra Pratap", "photo": null },
+  {
+    "id": "chandra-pratap",
+    "name": "Chandra Pratap",
+    "photo": "source-images/leadership/chandra-pratap.png"
+  },
   { "id": "jerome-thomas", "name": "Jerome Thomas", "photo": null },
   { "id": "binoy-pillai", "name": "Binoy Pillai", "photo": null },
   { "id": "jeeja-kishan", "name": "Jeeja Kishan", "photo": "assets/opt/members/jeeja-kishan.jpg" },
@@ -593,18 +601,34 @@
   { "id": "sankar-narayanan", "name": "Sankar Narayanan", "photo": null },
   { "id": "zareena", "name": "Zareena", "photo": "assets/opt/members/zareena.jpg" },
   { "id": "binoy-k-philip", "name": "Binoy K Philip", "photo": null },
-  { "id": "shabu-musthafa", "name": "Shabu Musthafa", "photo": null },
+  {
+    "id": "shabu-musthafa",
+    "name": "Shabu Mustafa",
+    "photo": "source-images/leadership/shabu-mustafa.jpg"
+  },
   { "id": "shabeer-kochubava", "name": "Shabeer Kochubava", "photo": null },
   { "id": "najumudheen", "name": "Najumudheen", "photo": null },
   { "id": "anil-thalavady", "name": "Anil Thalavady", "photo": null },
-  { "id": "unnikrishnan", "name": "Unnikrishnan", "photo": null },
+  {
+    "id": "unnikrishnan",
+    "name": "Unnikrishnan V A",
+    "photo": "source-images/leadership/unnikrishnan-v-a.jpg"
+  },
   {
     "id": "anil-placheril",
     "name": "Anil Placheril",
-    "photo": "assets/opt/members/anil-placheril.jpg"
+    "photo": "source-images/leadership/anil-placheril.jpg"
   },
-  { "id": "vivek-pillai", "name": "Vivek Pillai", "photo": null },
-  { "id": "boban-thomas", "name": "Boban Thomas", "photo": null },
+  {
+    "id": "vivek-pillai",
+    "name": "Vivek Pillai",
+    "photo": "source-images/leadership/vivek-pillai.jpg"
+  },
+  {
+    "id": "boban-thomas",
+    "name": "Boban Thomas",
+    "photo": "source-images/leadership/boban-thomas.jpg"
+  },
   { "id": "devraj-k-g", "name": "Devraj K.G", "photo": null },
   { "id": "abraham-samuel", "name": "Abraham Samuel", "photo": null },
   { "id": "amaldev-o-k", "name": "Amaldev O.K", "photo": null },
@@ -612,13 +636,21 @@
   { "id": "surabhila-pattali", "name": "Dr. Surabhila Pattali", "photo": null },
   { "id": "vinod-narayanan", "name": "Vinod Narayanan", "photo": null },
   { "id": "nazer-a-m", "name": "Nazer A.M", "photo": null },
-  { "id": "usha-suresh", "name": "Usha Suresh", "photo": null },
+  {
+    "id": "usha-suresh",
+    "name": "Usha Suresh",
+    "photo": "source-images/leadership/usha-suresh.png"
+  },
   { "id": "desmond-gomez", "name": "Desmond Gomez", "photo": null },
   { "id": "thomas-vaidyan", "name": "Thomas Vaidyan", "photo": null },
   { "id": "samraj-r-nair", "name": "Samraj R. Nair", "photo": null },
   { "id": "abdulla-bellipadi", "name": "Abdulla Bellipadi", "photo": null },
   { "id": "sujith-koottala", "name": "Sujith Koottala", "photo": null },
-  { "id": "vijesh-kondedath", "name": "Vijesh Kondedath", "photo": null },
+  {
+    "id": "vijesh-kondedath",
+    "name": "Vijesh Kondedath",
+    "photo": "source-images/leadership/vijesh-kondedath.png"
+  },
   { "id": "jijo-baby", "name": "Jijo Baby", "photo": null },
   {
     "id": "jayakumar-balakrishna",
@@ -957,5 +989,49 @@
     "id": "prasad-baby",
     "name": "Prasad Baby",
     "photo": "source-images/leadership/prasad-baby.jpg"
+  },
+  {
+    "id": "saranya-unnikrishnan",
+    "name": "Saranya Unnikrishnan",
+    "photo": "source-images/leadership/saranya-unnikrishnan.jpg"
+  },
+  { "id": "sijo-jose", "name": "Sijo Jose", "photo": "source-images/leadership/sijo-jose.jpg" },
+  { "id": "shaji-dr", "name": "Shaji DR", "photo": "source-images/leadership/shaji-dr.jpg" },
+  {
+    "id": "keny-dsilva",
+    "name": "Keny Dsilva",
+    "photo": "source-images/leadership/keny-dsilva.png"
+  },
+  { "id": "b-kiran", "name": "B Kiran", "photo": "source-images/leadership/b-kiran.jpg" },
+  {
+    "id": "ramesh-k-achuthan",
+    "name": "Ramesh K Achuthan",
+    "photo": "source-images/leadership/ramesh-k-achuthan.png"
+  },
+  {
+    "id": "lijesh-sahadevan",
+    "name": "Lijesh Sahadevan",
+    "photo": "source-images/leadership/lijesh-sahadevan.jpg"
+  },
+  {
+    "id": "navab-menath",
+    "name": "Navab Menath",
+    "photo": "source-images/leadership/navab-menath.jpg"
+  },
+  { "id": "sirajudeen", "name": "Sirajudeen", "photo": "source-images/leadership/sirajudeen.png" },
+  {
+    "id": "bahas-hussain",
+    "name": "Bahas Hussain",
+    "photo": "source-images/leadership/bahas-hussain.jpg"
+  },
+  {
+    "id": "binoy-meenadom",
+    "name": "Binoy Meenadom",
+    "photo": "source-images/leadership/binoy-meenadom.jpg"
+  },
+  {
+    "id": "raghu-prakasan",
+    "name": "Raghu Prakasan",
+    "photo": "source-images/leadership/raghu-prakasan.png"
   }
 ]

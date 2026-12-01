@@ -7,8 +7,8 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 407 |  | not shown as a total |
-| Roles (seats) | 621 | 88 | not shown as a total |
+| People (unique) | 419 |  | not shown as a total |
+| Roles (seats) | 621 | 70 | not shown as a total |
 | Role lists | 126 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
@@ -22,7 +22,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | India Executive Committee | 6 | 0 | 6 |
 | Kerala Council 2026–28 | 4 | 0 | 4 |
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
-| Province committees 2026–28 | 216 | 80 | 46 provinces |
+| Province committees 2026–28 | 216 | 62 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
 | Forum leadership lists | 37 | 1 |  |
 | Regions | 6 |  | 6 |
@@ -33,7 +33,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 171 |  |  |
+| People with photo | 191 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -67,7 +67,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 
-## name: 2026–28 spelling (29)
+## name: 2026–28 spelling (32)
 
 | Where | Before | After |
 |---|---|---|
@@ -83,6 +83,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | region-india-2024-26-india-region · Secretary | R.K. Nair | Dr. R.K. Nair |
 | region-india-2024-26-india-region · Treasurer | Ginnymon V. Thomas | Ginnymon Thomas |
 | region-india-2024-26-kerala-council · Chairman | Prasad Kuzhikala | Prasad Kuzhikkala |
+| region-middle-east-2024-26-middle-east-region · Joint Secretaries | Baiju K.S. | Baiju K S |
 | province-north-texas-2026-28 · President | Ancy Thalachalloor | Ancy Thalachelloor |
 | province-florida-2026-28 · President | Reshma Puthen | Reshma Puthan |
 | province-new-york-2024-26 · President | Prof. Sam Mannikarottu | Prof. Sam Luke Mannikarottu |
@@ -92,6 +93,8 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province-uk-2026-28 · President | Babu Thomas Thottapillil | Babu Thottapilly |
 | province-uk-north-west-2024-26 · Chairman | Lidheeshraj Thomas | Lidheshraj Thomas |
 | province-sharjah-2024-26 · Chairman | Mohan George | Georgy Mohan |
+| province-fujairah-2024-26 · President | Shabu Musthafa | Shabu Mustafa |
+| province-ras-al-khaimah-2024-26 · Chairman | Unnikrishnan | Unnikrishnan V A |
 | province-jeddah-2024-26 · President | Denson Chacko | Denson |
 | province-south-kerala-2024-26 · President | Sasikumar N | K.N. Sasikumar |
 | province-central-kerala-2024-26 · President | KV Shaji | K.V. Shaji |
@@ -248,13 +251,20 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | home DICT_ML "9 provinces · Kerala Council: 4 provinces, 15+ units" (ml) | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, 15+ യൂണിറ്റുകൾ | 9 പ്രവിശ്യകൾ · കേരള കൗൺസിൽ: 4 പ്രവിശ്യകൾ, {unitsInKerala} യൂണിറ്റുകൾ |
 | wmc-ml-dict.js "Kerala Council: four Kerala provinces and 15+ units." | Kerala Council: four Kerala provinces and 15+ units. | Kerala Council: four Kerala provinces and {unitsInKerala} units. |
 
-## name in text: 2026–28 spelling (15)
+## name in text: 2026–28 spelling (22)
 
 | Where | Before | After |
 |---|---|---|
 | region india report | Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above. | Inaugurated by Global General Secretary Christopher Varghese. Around 100 members from various provinces attended, including V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Boss, M.G. Sreejith, Vishnu Kartha and B. Subin. The conference elected the office bearers above. |
 | region india activity 2 | Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Shankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin. | Attendees named: V.K. Varghese, Asha Paul, R.K. Nair, K.V. Sabu, Dr. Sankar Iyer, Dr. P.B. Bose, M.G. Sreejith, Vishnu Kartha, B. Subin. |
 | province belfast activity 2 | Province officially inaugurated by Jolly Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). | Province officially inaugurated by Jolly M Padayattil on 21 November 2025, with performances by Nandhana Santhosh (dance), Kalabhavan Dileep (mimicry), JAS Beats (music). |
+| province abu-dhabi activity 1 attribution | A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block | A.M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block |
+| province abu-dhabi activity 2 attribution | A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block | A.M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block |
+| province abu-dhabi activity 3 attribution | A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block | A.M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block |
+| province abu-dhabi activity 4 attribution | A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block | A.M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block |
+| province abu-dhabi activity 5 attribution | A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block | A.M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block |
+| province abu-dhabi activity 6 attribution | A. M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block | A.M. Shareef Anchal (President); Shibu Ebrahim (Secretary); Ignatius Ambrose (Treasurer) - as printed in signature block |
+| province dubai activity 9 | Members holding wider posts: TN Krishnakumar, Shine Chandrasenan, Baiju KS, Ganesh Naik, Unnikrishnan, Shalini Binoy, Sooraj Lal. | Members holding wider posts: TN Krishnakumar, Shine Chandrasenan, Baiju K S, Ganesh Naik, Unnikrishnan, Shalini Binoy, Sooraj Lal. |
 | province umm-al-quwain activity 1 | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindhakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). | Elected to global committee from UAQ: Sindhu Harikrishnan, Jithin Aravindakshan, Rajesh Pillai, Christopher Varghese (elected Global General Secretary). |
 | forum legal activity 2 | Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly Padayattil | Legal guidance on employment law and residence rights for Malayalee workers and students in Europe, with Europe Region President Jolly M Padayattil |
 | project poonthura · History | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph | Run by the Europe Region: Chairman Jolly Thadathil, President Jolly M Padayattil, Secretary Babu Thottapilly, Treasurer Shybu Joseph |
@@ -281,12 +291,11 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province-coords.json | North Central | North Central Kerala |
 | province-coords.json | Mysore | Mysuru |
 
-## photo: project decision (2)
+## photo: project decision (1)
 
 | Where | Before | After |
 |---|---|---|
 | person Anil Thalavady | assets/opt/members/anil-placheril.jpg | none (initials) |
-| person Anil Placheril | none | assets/opt/members/anil-placheril.jpg |
 
 ## province page: 2026–28 president replaces 2024–26 name (3)
 
@@ -362,7 +371,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province-philadelphia-2026-28 · Charity Coordinator |  | george-jacob |
 | province-philadelphia-2026-28 · Reception |  | prasad-baby |
 
-## supplied: empty seat filled (37)
+## supplied: empty seat filled (55)
 
 | Where | Before | After |
 |---|---|---|
@@ -403,14 +412,35 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province-philadelphia-2026-28 · Chairperson | (empty) | aji-panicker |
 | province-philadelphia-2026-28 · Secretary | (empty) | lukose-mathew |
 | province-philadelphia-2026-28 · Treasurer | (empty) | mariamma-george |
+| province-dubai-2026-28 · Chairperson | (empty) | baiju-k-s |
+| province-dubai-2026-28 · Secretary | (empty) | saranya-unnikrishnan |
+| province-dubai-2026-28 · Treasurer | (empty) | sijo-jose |
+| province-ajman-2026-28 · Chairperson | (empty) | shaji-dr |
+| province-ajman-2026-28 · Secretary | (empty) | keny-dsilva |
+| province-ajman-2026-28 · Treasurer | (empty) | b-kiran |
+| province-umm-al-quwain-2026-28 · Chairperson | (empty) | ramesh-k-achuthan |
+| province-umm-al-quwain-2026-28 · Secretary | (empty) | lijesh-sahadevan |
+| province-umm-al-quwain-2026-28 · Treasurer | (empty) | navab-menath |
+| province-fujairah-2026-28 · Chairperson | (empty) | shabu-musthafa |
+| province-fujairah-2026-28 · Secretary | (empty) | sirajudeen |
+| province-fujairah-2026-28 · Treasurer | (empty) | bahas-hussain |
+| province-ras-al-khaimah-2026-28 · Chairperson | (empty) | unnikrishnan |
+| province-ras-al-khaimah-2026-28 · Secretary | (empty) | vivek-pillai |
+| province-ras-al-khaimah-2026-28 · Treasurer | (empty) | boban-thomas |
+| province-bahrain-2026-28 · Chairperson | (empty) | raghu-prakasan |
+| province-bahrain-2026-28 · Secretary | (empty) | vijesh-kondedath |
+| province-bahrain-2026-28 · Treasurer | (empty) | usha-suresh |
 
-## supplied: seat holder replaced (1)
+## supplied: seat holder replaced (4)
 
 | Where | Before | After |
 |---|---|---|
 | province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
+| region-middle-east-2026-28 · Region Secretary | johnson-baby | chandra-pratap |
+| province-fujairah-2026-28 · President | zareena | binoy-meenadom |
+| province-ras-al-khaimah-2026-28 · President | anil-thalavady | anil-placheril |
 
-## supplied: committee completed (12)
+## supplied: committee completed (18)
 
 | Where | Before | After |
 |---|---|---|
@@ -426,6 +456,12 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province florida | presidents | completed |
 | province north-texas | presidents | completed |
 | province philadelphia | presidents | completed |
+| province dubai | presidents | completed |
+| province ajman | presidents | completed |
+| province umm-al-quwain | presidents | completed |
+| province fujairah | presidents | completed |
+| province ras-al-khaimah | presidents | completed |
+| province bahrain | presidents | completed |
 
 ## supplied: additional role (1)
 
@@ -433,7 +469,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | global-council-2026-28-12 · Associate Treasurer |  | Coordinator, WMC Housing Project |
 
-## supplied: photo (96)
+## supplied: photo (117)
 
 | Where | Before | After |
 |---|---|---|
@@ -522,6 +558,27 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | person siju-sada | none | source-images/leadership/siju-sada.jpg |
 | person george-jacob | none | source-images/leadership/george-jacob.jpg |
 | person prasad-baby | none | source-images/leadership/prasad-baby.jpg |
+| person chandra-pratap | none | source-images/leadership/chandra-pratap.png |
+| person baiju-k-s | none | source-images/leadership/baiju-k-s.jpg |
+| person saranya-unnikrishnan | none | source-images/leadership/saranya-unnikrishnan.jpg |
+| person sijo-jose | none | source-images/leadership/sijo-jose.jpg |
+| person shaji-dr | none | source-images/leadership/shaji-dr.jpg |
+| person keny-dsilva | none | source-images/leadership/keny-dsilva.png |
+| person b-kiran | none | source-images/leadership/b-kiran.jpg |
+| person ramesh-k-achuthan | none | source-images/leadership/ramesh-k-achuthan.png |
+| person lijesh-sahadevan | none | source-images/leadership/lijesh-sahadevan.jpg |
+| person navab-menath | none | source-images/leadership/navab-menath.jpg |
+| person shabu-musthafa | none | source-images/leadership/shabu-mustafa.jpg |
+| person sirajudeen | none | source-images/leadership/sirajudeen.png |
+| person bahas-hussain | none | source-images/leadership/bahas-hussain.jpg |
+| person binoy-meenadom | none | source-images/leadership/binoy-meenadom.jpg |
+| person unnikrishnan | none | source-images/leadership/unnikrishnan-v-a.jpg |
+| person vivek-pillai | none | source-images/leadership/vivek-pillai.jpg |
+| person boban-thomas | none | source-images/leadership/boban-thomas.jpg |
+| person anil-placheril | none | source-images/leadership/anil-placheril.jpg |
+| person raghu-prakasan | none | source-images/leadership/raghu-prakasan.png |
+| person vijesh-kondedath | none | source-images/leadership/vijesh-kondedath.png |
+| person usha-suresh | none | source-images/leadership/usha-suresh.png |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |
@@ -1233,8 +1290,8 @@ People named in batch 2 records, linked to existing person records. Exact matche
 | news 2026/six-new-provinces-across-india | Christopher Varghese | christopher-varghese |
 | news 2026/six-new-provinces-across-india | Adv. M.G. Sreejith | m-g-sreejith |
 | news 2026/six-new-provinces-across-india | Adv. K.V. Sabu | k-v-sabu |
+| news 2026/abu-dhabi-province-elects-its-2026-28-committee | A.M. Shareef Anchal | a-m-shareef |
 | news 2026/abu-dhabi-province-elects-its-2026-28-committee | Shibu Ebrahim | shibu-ebrahim |
-| news 2026/abu-dhabi-province-elects-its-2026-28-committee | A.M. Shareef | a-m-shareef |
 | news 2026/abu-dhabi-province-elects-its-2026-28-committee | E.A. Hakkim | e-a-hakkim |
 | news 2025/belfast-province-officially-inaugurated | Jolly M Padayattil | jolly-m-padayattil |
 | news 2025/belfast-province-officially-inaugurated | Raju Kunnakattu | raju-kunnakattu |

@@ -66,6 +66,18 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // (the reference 2026–28 list shows "Ancy Thalachalloor"). Shown everywhere as "Ancy
   // Thalachelloor". Person id stays ancy-thalachalloor.
   "Ancy Thalachalloor": "Ancy Thalachelloor",
+  // WMC, 2 December 2026: the Abu Dhabi Province President is "A.M. Shareef Anchal" everywhere.
+  // Person id stays a-m-shareef.
+  "A.M. Shareef": "A.M. Shareef Anchal",
+  "A. M. Shareef Anchal": "A.M. Shareef Anchal",
+  // WMC, 2 December 2026 (Middle East 2026–28), same people confirmed by the project owner: the
+  // Dubai Chairman and Middle East Joint Secretary 2024–26; the Fujairah Chairman and President
+  // 2024–26; the Ras Al Khaimah Chairman of both terms. Person ids stay baiju-k-s,
+  // shabu-musthafa and unnikrishnan.
+  "Baiju K.S.": "Baiju K S",
+  "Baiju KS": "Baiju K S",
+  "Shabu Musthafa": "Shabu Mustafa",
+  Unnikrishnan: "Unnikrishnan V A",
   Casius: "Casius C. Issac",
   "Denson Chacko": "Denson",
   "Swapna Lekha KT": "Swapnalekha",
@@ -104,10 +116,17 @@ export function alignName(name: string, where: string): string {
 }
 
 /**
+ * Aligned in name fields only: in running text "Unnikrishnan" is part of other people's names
+ * (Dr. P.V. Unnikrishnan, Saranya Unnikrishnan) or names no post.
+ */
+const NAME_FIELD_ONLY: ReadonlySet<string> = new Set(["Unnikrishnan"]);
+
+/**
  * In running text only the spelling of the name changes; any title written in
  * the text stays (inventory §2, "Running text keeps its own titles").
  */
 const TEXT_ALIGN: ReadonlyArray<readonly [RegExp, string]> = Object.entries(NAME_ALIGN)
+  .filter(([from]) => !NAME_FIELD_ONLY.has(from))
   .map(([from, to]) => [nameCore(from), nameCore(to)] as const)
   .filter(([from, to]) => from !== to)
   .sort((a, b) => b[0].length - a[0].length)

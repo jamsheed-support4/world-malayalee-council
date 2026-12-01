@@ -65,6 +65,16 @@
 //   Alice Attupuram, Thomaskutty Varghese, Jose Attupuram, Thomas Daniel and James Peter.
 //   Different people: Shibu Mathew is not Shibumon Mathew (North Jersey Treasurer 2024–26).
 //   The other 15 are new records.
+// - Middle East 2026–28 (WMC, 2 December 2026): Chairman, Secretary and Treasurer of Dubai, Ajman,
+//   Umm Al Quwain, Fujairah, Ras Al Khaimah and Bahrain fill the empty seats (the Chairperson
+//   label is kept). Replaced: Region Secretary Johnson Baby by Chandra Pratap (the place label is
+//   cleared: WMC gave none), Fujairah President Zareena by Binoy Meenadom, Ras Al Khaimah President
+//   Anil Thalavady by Anil Placheril; the replaced people keep their records and other posts.
+//   Same people, one record each (2024–26): Chandra Pratap (Dubai President), Anil Placheril, Vivek
+//   Pillai and Boban Thomas (Ras Al Khaimah), Usha Suresh and Vijesh Kondedath (Bahrain), and,
+//   confirmed by the project owner, Baiju K S ("Baiju K.S."), Shabu Mustafa ("Shabu Musthafa")
+//   and Unnikrishnan V A ("Unnikrishnan"). The other 12 are new records. Anil Placheril's
+//   supplied photo replaces the reference one.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -102,6 +112,8 @@ export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = {
   "mohan-george": "georgy-mohan",
   "reshma-puthen": "reshma-puthan",
   "ancy-thalachalloor": "ancy-thalachelloor",
+  "shabu-musthafa": "shabu-mustafa",
+  unnikrishnan: "unnikrishnan-v-a",
 };
 
 export type SuppliedAppointment = {
@@ -118,7 +130,8 @@ export type SuppliedAppointment = {
   /** Replace the person in the seat with this label. */
   replaces?: string;
   note?: string;
-  place?: string;
+  /** With `replaces`: the new holder's place; null clears the previous holder's. */
+  place?: string | null;
 };
 
 /**
@@ -364,4 +377,33 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Siju Sada", position: "IT Coordinator", ...P("philadelphia") },
   { name: "George Jacob", position: "Charity Coordinator", ...P("philadelphia") },
   { name: "Prasad Baby", position: "Reception", ...P("philadelphia") },
+  // Middle East Region and provinces (2 December 2026)
+  {
+    name: "Chandra Pratap",
+    position: "Region Secretary",
+    replaces: "Region Secretary",
+    place: null,
+    bodyId: "region-middle-east",
+    groupId: "region-middle-east-2026-28",
+  },
+  { name: "Baiju K S", position: "Chairman", seat: "Chairperson", ...P("dubai") },
+  { name: "Saranya Unnikrishnan", position: "Secretary", seat: "Secretary", ...P("dubai") },
+  { name: "Sijo Jose", position: "Treasurer", seat: "Treasurer", ...P("dubai") },
+  { name: "Shaji DR", position: "Chairman", seat: "Chairperson", ...P("ajman") },
+  { name: "Keny Dsilva", position: "Secretary", seat: "Secretary", ...P("ajman") },
+  { name: "B Kiran", position: "Treasurer", seat: "Treasurer", ...P("ajman") },
+  { name: "Ramesh K Achuthan", position: "Chairman", seat: "Chairperson", ...P("umm-al-quwain") },
+  { name: "Lijesh Sahadevan", position: "Secretary", seat: "Secretary", ...P("umm-al-quwain") },
+  { name: "Navab Menath", position: "Treasurer", seat: "Treasurer", ...P("umm-al-quwain") },
+  { name: "Shabu Mustafa", position: "Chairman", seat: "Chairperson", ...P("fujairah") },
+  { name: "Sirajudeen", position: "Secretary", seat: "Secretary", ...P("fujairah") },
+  { name: "Bahas Hussain", position: "Treasurer", seat: "Treasurer", ...P("fujairah") },
+  { name: "Binoy Meenadom", position: "President", replaces: "President", ...P("fujairah") },
+  { name: "Unnikrishnan V A", position: "Chairman", seat: "Chairperson", ...P("ras-al-khaimah") },
+  { name: "Vivek Pillai", position: "Secretary", seat: "Secretary", ...P("ras-al-khaimah") },
+  { name: "Boban Thomas", position: "Treasurer", seat: "Treasurer", ...P("ras-al-khaimah") },
+  { name: "Anil Placheril", position: "President", replaces: "President", ...P("ras-al-khaimah") },
+  { name: "Raghu Prakasan", position: "Chairman", seat: "Chairperson", ...P("bahrain") },
+  { name: "Vijesh Kondedath", position: "Secretary", seat: "Secretary", ...P("bahrain") },
+  { name: "Usha Suresh", position: "Treasurer", seat: "Treasurer", ...P("bahrain") },
 ];

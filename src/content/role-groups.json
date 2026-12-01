@@ -681,7 +681,7 @@
       {
         "roleId": "region-middle-east-2026-28-3",
         "position": { "en": "Region Secretary", "ml": "മേഖലാ സെക്രട്ടറി" },
-        "place": { "en": "Umm Al Quwain Province" }
+        "place": null
       },
       {
         "roleId": "region-middle-east-2026-28-4",
@@ -2708,8 +2708,7 @@
       {
         "roleId": "province-abu-dhabi-2026-28-1",
         "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
-        "place": null,
-        "name": "A.M. Shareef Anchal"
+        "place": null
       },
       {
         "roleId": "province-abu-dhabi-2026-28-2",

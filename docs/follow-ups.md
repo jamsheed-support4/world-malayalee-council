@@ -35,25 +35,7 @@ Checklist drawn from the open items below (14 November 2026). Tick an item when 
 - [ ] A `pnpm dev` pass of every route type in English and Malayalam, 1440 and 375px, shows no console errors or warnings.
 - [ ] `pnpm screenshots`: the reference comparison is reviewed page by page.
 
-**Can wait until after launch (WMC answers that improve content)**: photo of Anil Thalavady (1), Kurian A (5), Gallery albums "RAK Onam 2026" and "Conference cities" (9), real videos (10), anniversary archive values (12), founders roll links (17), ambassadors (18), event and conference material (19), news article texts and video titles (22), cookie choices for embeds and maintenance times (23).
-
----
-
-## 1. Check the photo used for Anil Thalavady (Ras Al Khaimah)
-
-Added 9 November 2026. Status: **Photo removed until WMC confirms; restore if they are the same person.**
-
-- **Current state (9 November 2026):** Anil Thalavady has no photo, so his card shows initials. `anil-placheril.jpg` is linked to Anil Placheril instead (he is listed only in the text-only 2024–26 list, so the photo is not shown anywhere yet). Both are set in `PHOTO_OVERRIDES` in `scripts/extract-content.ts`.
-- **Person:** Anil Thalavady, Ras Al Khaimah Province President 2026–28 (`anil-thalavady` in `src/content/people.json`).
-- **Photo file:** `reference/assets/opt/members/anil-placheril.jpg`. The reference's Global Network photo list maps the name "Anil Thalavady" to this file.
-- **Why it may be wrong:** the file is named after Anil Placheril, who the reference shows as the Ras Al Khaimah Province President for the previous term, 2024–26. The two may be different people.
-- **Where this photo appears:**
-  - Reference: the Ras Al Khaimah province page on the Global Network page (`#net-province`), on the "Provincial committee 2026–28" president card.
-  - New site: `/global-network/middle-east/ras-al-khaimah` and `/ml/global-network/middle-east/ras-al-khaimah`, president card in the provincial committee (role list `province-ras-al-khaimah-2026-28`). That is the only list where Anil Thalavady appears with a photo slot.
-  - Not affected: "Anil Placheril" (previous term 2024–26, text only, no photo) and "Anil Thalavadi" (Middle East Region Vice Chairman 2024–26, text only, no photo) are separate people in the data.
-- **Question for WMC:** "Is the photo anil-placheril.jpg Anil Thalavady (RAK)?"
-- **If the photo is not Anil Thalavady:** nothing more to do (already removed). Close this item.
-- **If they are the same person:** in `scripts/extract-content.ts`, remove both entries from `PHOTO_OVERRIDES`, add "Anil Placheril" → "Anil Thalavady" to the same-person table in `scripts/extract/clean.ts` (and to `docs/content-inventory.md` §2A), run `pnpm extract`, and check that `anil-thalavady` has the photo again.
+**Can wait until after launch (WMC answers that improve content)**: Kurian A (5), Gallery albums "RAK Onam 2026" and "Conference cities" (9), real videos (10), anniversary archive values (12), founders roll links (17), ambassadors (18), event and conference material (19), news article texts and video titles (22), cookie choices for embeds and maintenance times (23).
 
 ---
 
@@ -279,6 +261,9 @@ Added 12 November 2026, updated 14 November 2026. Status: **launch-day tasks.**
 
 WMC's November 2026 update (44 appointments with photos) is applied by `pnpm extract` from `scripts/extract/supplied-leadership.ts` (decisions listed at the top of that file). The Global Leadership page (`/governance/leadership`) now shows Global Office Bearers, Global Executive Council, Global Cabinet, Global Advisory Board, Other Appointed / Honorary Roles, then every region with its committee, forum wings and provinces, with an "All Leadership" / Global / Regional / Provincial filter. This replaces the reference's three Global Council groups (agreed change). Executive Council and Cabinet membership is derived by `deriveBodies` (`src/lib/data/leadership-bodies.ts`); exceptions go in `bodiesOverride` on the role.
 
+- [ ] **WMC: place of Chandra Pratap** (Middle East Region Secretary since 2 December 2026): the card shows no place. "Umm Al Quwain Province" was Johnson Baby's and is removed; WMC gave none for the new holder.
+- [ ] **WMC: larger photos** (2 December 2026): Shabu Mustafa (295px wide), Saranya Unnikrishnan (363px) and Unnikrishnan V A (398px) may look soft on large or sharp screens.
+- [ ] **WMC: Anil Thalavadi** (`anil-thalavadi`, Middle East Vice Chairman 2024–26) and Anil Thalavady (`anil-thalavady`, no post now): same person? Kept separate.
 - [ ] **WMC: Housing Project** (30 November 2026): Prof. Sam Luke Mannikarottu is "Coordinator, WMC Housing Project", shown on his Global Office Bearer card only. No project page has that name: is it Karunya Bhavanam, the Wayanad Rehabilitation Fund, or a separate project? Not linked to any until WMC says. Display text only, not a Special Projects Chairperson post.
 - [ ] **WMC: Malayalam spelling of "Prof. Sam Luke Mannikarottu"**: the Dallas 2026 and Souvenir text keep the reference's "പ്രൊഫ. സാം മണ്ണിക്കരോട്ട്" (without "Luke").
 - [ ] **WMC: confirm Executive Council and Cabinet** (`pnpm leadership-report` → `docs/leadership-bodies-report.md`: 83 EC seats, 2 holders unknown; 20 Cabinet seats) before the page goes live.
@@ -309,6 +294,7 @@ Rules now in place (900px and below unless noted):
 
 ## Done
 
+- **1. Photo used for Anil Thalavady (Ras Al Khaimah)**: closed 2 December 2026. WMC: the 2026–28 President is Anil Placheril, with a new photo that replaces the reference file `anil-placheril.jpg` (no longer shown). Anil Thalavady's record is kept without a post or photo; the reference photo stays unlinked from it (`PHOTO_OVERRIDES`).
 - **25. Malayalam QA, content audit and reference comparison** (branch `polish/malayalam-qa`, 15 November 2026; closed 16 November 2026):
   - **Malayalam drafts and review list:** see follow-up 14 (`pnpm ml-review` → `docs/malayalam-review.md`).
   - **`pnpm extract` keeps the message files' order:** it used to move the generated namespaces after the hand-written ones and collapse short objects, so a re-run gave a reorder-only diff of thousands of lines. It now keeps every namespace where it is in the current file (new ones go at the end), so a re-run changes only values.

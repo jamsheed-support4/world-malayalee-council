@@ -18,6 +18,11 @@ export const SHARED_NAMES: ReadonlySet<string> = new Set([
   "James Mathew",
 ]);
 
+/**
+ * People kept on record without a post: replaced in their only 2026–28 post (WMC, 2 December 2026).
+ */
+const KEPT_WITHOUT_ROLE = new Set(["zareena", "anil-thalavady"]);
+
 function duplicates(values: string[]): string[] {
   const seen = new Set<string>();
   return [...new Set(values.filter((v) => (seen.has(v) ? true : (seen.add(v), false))))];
@@ -121,7 +126,8 @@ export const Organisation = z
       }
     }
     for (const p of data.people) {
-      if (!usedPeople.has(p.id)) fail(`Person ${p.id} holds no role`);
+      if (!usedPeople.has(p.id) && !KEPT_WITHOUT_ROLE.has(p.id))
+        fail(`Person ${p.id} holds no role`);
     }
 
     for (const r of data.regions) {

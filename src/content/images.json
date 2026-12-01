@@ -675,21 +675,6 @@
       "webp"
     ]
   },
-  "assets/opt/members/anil-placheril.jpg": {
-    "base": "/images/people/anil-placheril",
-    "width": 640,
-    "height": 960,
-    "widths": [
-      160,
-      320,
-      480,
-      640
-    ],
-    "formats": [
-      "avif",
-      "webp"
-    ]
-  },
   "assets/opt/members/anish-james.jpg": {
     "base": "/images/people/anish-james",
     "width": 640,
@@ -3488,6 +3473,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/anil-placheril.jpg": {
+    "base": "/images/people/anil-placheril",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/anson-jose-chakiyath.jpg": {
     "base": "/images/people/anson-jose-chakiyath",
     "width": 640,
@@ -3507,6 +3507,21 @@
     "base": "/images/people/antony-thevarpadam",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/b-kiran.jpg": {
+    "base": "/images/people/b-kiran",
+    "width": 640,
+    "height": 854,
     "widths": [
       160,
       320,
@@ -3552,6 +3567,36 @@
     "base": "/images/people/babu-varghese",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/bahas-hussain.jpg": {
+    "base": "/images/people/bahas-hussain",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/baiju-k-s.jpg": {
+    "base": "/images/people/baiju-k-s",
+    "width": 640,
+    "height": 854,
     "widths": [
       160,
       320,
@@ -3612,6 +3657,51 @@
     "base": "/images/people/bindu-sunil",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/binoy-meenadom.jpg": {
+    "base": "/images/people/binoy-meenadom",
+    "width": 640,
+    "height": 854,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/boban-thomas.jpg": {
+    "base": "/images/people/boban-thomas",
+    "width": 640,
+    "height": 854,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/chandra-pratap.png": {
+    "base": "/images/people/chandra-pratap",
+    "width": 640,
+    "height": 853,
     "widths": [
       160,
       320,
@@ -4028,6 +4118,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/keny-dsilva.png": {
+    "base": "/images/people/keny-dsilva",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/leethu-jithin.jpg": {
     "base": "/images/people/leethu-jithin",
     "width": 640,
@@ -4047,6 +4152,21 @@
     "base": "/images/people/lidheshraj-thomas",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/lijesh-sahadevan.jpg": {
+    "base": "/images/people/lijesh-sahadevan",
+    "width": 640,
+    "height": 853,
     "widths": [
       160,
       320,
@@ -4163,6 +4283,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/navab-menath.jpg": {
+    "base": "/images/people/navab-menath",
+    "width": 607,
+    "height": 810,
+    "widths": [
+      160,
+      320,
+      480,
+      607
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/ninan-mathai.jpg": {
     "base": "/images/people/ninan-mathai",
     "width": 640,
@@ -4268,6 +4403,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/raghu-prakasan.png": {
+    "base": "/images/people/raghu-prakasan",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/rahul-manoharan.jpg": {
     "base": "/images/people/rahul-manoharan",
     "width": 640,
@@ -4315,6 +4465,21 @@
   },
   "source-images/leadership/rakesh-d-nair.jpg": {
     "base": "/images/people/rakesh-d-nair",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/ramesh-k-achuthan.png": {
+    "base": "/images/people/ramesh-k-achuthan",
     "width": 640,
     "height": 857,
     "widths": [
@@ -4448,10 +4613,52 @@
       "webp"
     ]
   },
+  "source-images/leadership/saranya-unnikrishnan.jpg": {
+    "base": "/images/people/saranya-unnikrishnan",
+    "width": 363,
+    "height": 484,
+    "widths": [
+      160,
+      320,
+      363
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/sebastian-joseph.jpg": {
     "base": "/images/people/sebastian-joseph",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/shabu-mustafa.jpg": {
+    "base": "/images/people/shabu-musthafa",
+    "width": 295,
+    "height": 394,
+    "widths": [
+      160,
+      295
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/shaji-dr.jpg": {
+    "base": "/images/people/shaji-dr",
+    "width": 640,
+    "height": 853,
     "widths": [
       160,
       320,
@@ -4508,6 +4715,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/sijo-jose.jpg": {
+    "base": "/images/people/sijo-jose",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/siju-sada.jpg": {
     "base": "/images/people/siju-sada",
     "width": 640,
@@ -4525,6 +4747,21 @@
   },
   "source-images/leadership/simon-mathew.jpg": {
     "base": "/images/people/simon-mathew",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/sirajudeen.png": {
+    "base": "/images/people/sirajudeen",
     "width": 640,
     "height": 857,
     "widths": [
@@ -4782,6 +5019,65 @@
     "base": "/images/people/thomson-kaipada",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/unnikrishnan-v-a.jpg": {
+    "base": "/images/people/unnikrishnan",
+    "width": 398,
+    "height": 531,
+    "widths": [
+      160,
+      320,
+      398
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/usha-suresh.png": {
+    "base": "/images/people/usha-suresh",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/vijesh-kondedath.png": {
+    "base": "/images/people/vijesh-kondedath",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/vivek-pillai.jpg": {
+    "base": "/images/people/vivek-pillai",
+    "width": 640,
+    "height": 853,
     "widths": [
       160,
       320,

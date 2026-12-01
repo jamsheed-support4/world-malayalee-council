@@ -208,9 +208,9 @@ const photoVia = new Map<string, string>();
 const sightings: Sighting[] = [];
 
 /** Two spellings shown for the same person in two 2026–28 places (inventory §2B). */
-const SAME_PERSON: Record<string, string> = { "A.M. Shareef Anchal": "A.M. Shareef" };
+const SAME_PERSON: Record<string, string> = {};
 
-/** Person ids kept when the displayed name changed (WMC, 19, 21, 22, 23, 24 and 30 November 2026). */
+/** Person ids kept when the displayed name changed (WMC, 19, 21, 22, 23, 24 and 30 November, 2 December 2026). */
 const PERSON_ID: Record<string, string> = {
   "Jinu M Jacob": "jinu-jacob",
   "Jose Kumpiluvelil": "jose-kumbiluvelil",
@@ -218,16 +218,18 @@ const PERSON_ID: Record<string, string> = {
   "Reshma Puthan": "reshma-puthen",
   "Ancy Thalachelloor": "ancy-thalachalloor",
   "Prof. Sam Luke Mannikarottu": "sam-mannikarottu",
+  "A.M. Shareef Anchal": "a-m-shareef",
+  "Shabu Mustafa": "shabu-musthafa",
+  "Unnikrishnan V A": "unnikrishnan",
 };
 
 /**
  * Photos set by project decision, overriding the reference's lookup. null: no photo (initials).
  * Anil Thalavady: the reference maps him to anil-placheril.jpg, which is probably Anil Placheril,
- * the 2024–26 Ras Al Khaimah president. Removed until WMC confirms (docs/follow-ups.md item 1).
+ * the Ras Al Khaimah president 2024–26 and 2026–28 (docs/follow-ups.md, Done, item 1).
  */
 const PHOTO_OVERRIDES: Record<string, string | null> = {
   "Anil Thalavady": null,
-  "Anil Placheril": "assets/opt/members/anil-placheril.jpg",
 };
 
 /** Returns the person id and the name the list shows when it differs from the person's name. */
@@ -1125,6 +1127,12 @@ const affiliates: Affiliate[] = (() => {
       if (previous !== id) {
         role.personId = id;
         delete entry.name;
+        // The place belongs to the previous holder.
+        if (a.place !== undefined) {
+          const place = a.place === null ? null : localized(a.place, at);
+          role.place = place;
+          entry.place = place;
+        }
         note(
           a.replaces ? "supplied: seat holder replaced" : "supplied: empty seat filled",
           `${g.id} · ${label}`,
