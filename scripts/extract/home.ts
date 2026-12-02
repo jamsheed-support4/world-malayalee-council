@@ -17,7 +17,8 @@ const MARKER_REGION: Record<string, string> = {
   k107: "india",
 };
 
-export function extractHome(projects: Project[]): HomeContent {
+/** Everything but `legacy`, which comes from WMC's supplied data (scripts/extract/supplied-legacy.ts). */
+export function extractHome(projects: Project[]): Omit<HomeContent, "legacy"> {
   const html = readReference(LP);
   const L_EN = pageLiteral<Record<string, string>>(LP, "const L_EN =");
   const L_ML = pageLiteral<Record<string, string>>(LP, "const L_ML =");
