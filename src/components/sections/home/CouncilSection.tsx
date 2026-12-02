@@ -139,12 +139,16 @@ function ForumCard({ member }: { member: CouncilMember }) {
 
 const GROUP_TITLE = "m-0 mb-5 text-sm leading-none font-semibold tracking-[0.08em] text-muted";
 
-/** Global Council for the current term: principal officers, executive and forum office bearers. */
+/**
+ * Global Council for the current term: principal officers, executive, the standalone positions
+ * ("Other Appointed / Honorary Roles": Advisory Board Chairman, Goodwill Ambassador, Auditor; not
+ * Office Bearers, WMC 3 December 2026) and forum office bearers.
+ */
 export async function CouncilSection({
   groups,
   term,
 }: {
-  /** In poster order: principal officers, executive, forum office bearers. */
+  /** In order: principal officers, executive, other appointed / honorary roles, forum office bearers. */
   groups: CouncilGroup[];
   term: string;
 }) {
@@ -152,7 +156,7 @@ export async function CouncilSection({
   const tp = await getTranslations("HomePage");
 
   const tabGroups = groups.map((g, i) => {
-    const forum = i === groups.length - 1 && groups.length === 3;
+    const forum = g.id.endsWith("-forum-office-bearers");
     return {
       id: g.id,
       label: forum ? t("forumsTitle") : pickText(g.title, locale),
@@ -171,10 +175,9 @@ export async function CouncilSection({
             <div
               className={cx(
                 "grid grid-cols-2 gap-3 tablet:gap-5",
-                // Principal officers 4-up; the executive 5-up, spread across the row as in the reference.
-                i === 0
-                  ? "wide:grid-cols-4 wide:gap-6"
-                  : "wide:flex wide:flex-wrap wide:justify-between wide:*:w-[calc((100%-80px)/5)]",
+                // Principal officers 4-up; the executive and the standalone positions 5-up (a full
+                // row is spread across the width as in the reference; a short row fills from the left).
+                i === 0 ? "wide:grid-cols-4 wide:gap-6" : "wide:grid-cols-5",
               )}
             >
               {g.entries.map((m) => (

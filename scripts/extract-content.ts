@@ -60,6 +60,7 @@ import { INACTIVE_REGION_TERMS } from "./extract/supplied-regions.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 import {
   BRAMPTON,
+  GLOBAL_STANDALONE_LIST,
   HONORARY_BODY,
   SUPPLIED_ADDITIONAL_ROLES,
   SUPPLIED_APPOINTMENTS,
@@ -1277,6 +1278,45 @@ const affiliates: Affiliate[] = (() => {
   }
 }
 
+// ---------------------------------------------------------------- Global Council standalone list
+
+// The Auditor is not an Office Bearer (WMC, 3 December 2026): the home page's Global Council
+// shows the standalone positions as their own list after the Executive
+// (scripts/extract/supplied-leadership.ts).
+{
+  const s = GLOBAL_STANDALONE_LIST;
+  if (groups.has(s.id)) throw new Error(`${s.id}: list exists`);
+  const g: RoleGroup = {
+    id: s.id,
+    title: localized(s.title, `group ${s.id}`),
+    shownOn: "global-council",
+    termId: "2026-28",
+    entries: [],
+  };
+  for (const e of s.entries) {
+    const from = groups.get(e.from);
+    const i = from?.entries.findIndex((x) => x.position.en === e.position) ?? -1;
+    if (!from || i < 0) throw new Error(`${s.id}: no "${e.position}" in ${e.from}`);
+    const entry = from.entries[i]!;
+    if (e.move) from.entries.splice(i, 1);
+    g.entries.push({ ...entry });
+    roleGroups.get(entry.roleId)?.add(s.id);
+    note(
+      e.move ? "supplied: moved to standalone list" : "supplied: added to standalone list",
+      `${s.id} · ${e.position}`,
+      e.from,
+      s.id,
+    );
+  }
+  // Insert the list right after the Executive, so pages list it in that order.
+  const order = [...groups.entries()];
+  const at = order.findIndex(([id]) => id === s.after);
+  if (at < 0) throw new Error(`${s.id}: no list ${s.after}`);
+  order.splice(at + 1, 0, [s.id, g]);
+  groups.clear();
+  for (const [id, x] of order) groups.set(id, x);
+}
+
 // ---------------------------------------------------------------- Supplied Europe Region
 
 // WMC corrections and updates for the Europe Region, 21 November 2026
@@ -1532,7 +1572,11 @@ const table: Array<readonly [string, string, string, string]> = [
     "not shown as a total",
   ],
   ["Role lists", String(organisation.roleGroups.length), "", ""],
-  count("Global Council 2026–28", entriesOf("global-council-2026-28-"), "17 (4 + 9 + 4)"),
+  count(
+    "Global Council 2026–28 (home)",
+    entriesOf("global-council-2026-28-"),
+    "19 (4 + 8 + 3 standalone + 4)",
+  ),
   count("Global Council 2024–26", entriesOf("global-council-2024-26"), "17"),
   count("Global Chairpersons", entriesOf("global-chairpersons"), "11 lines (WMC list)"),
   count("Global Presidents", entriesOf("global-presidents"), "10 lines (WMC list)"),

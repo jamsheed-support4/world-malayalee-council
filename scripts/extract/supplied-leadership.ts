@@ -187,6 +187,24 @@ export const SUPPLIED_GROUPS = [
   },
 ] as const;
 
+/**
+ * Home page Global Council (WMC correction, 3 December 2026): the Auditor (Sasikumar Nair) is not
+ * a Global Office Bearer, as on the Global Leadership page. The three standalone positions are
+ * their own list, "Other Appointed / Honorary Roles", right after the Executive and before the
+ * forum office bearers: the Advisory Board Chairman and the Goodwill Ambassador (copied from their
+ * own lists) and the Auditor (moved out of the Executive).
+ */
+export const GLOBAL_STANDALONE_LIST = {
+  id: "global-council-2026-28-other-appointed",
+  title: "Other Appointed / Honorary Roles",
+  after: "global-council-2026-28-executive",
+  entries: [
+    { from: "advisory-board-2026-28", position: "Chairman, Advisory Board", move: false },
+    { from: "global-honorary-2026-28", position: "Global Goodwill Ambassador", move: false },
+    { from: "global-council-2026-28-executive", position: "Auditor", move: true },
+  ],
+} as const;
+
 /** Lists shown as a forum's Members section (cards with profiles) instead of in its sidebar. */
 export const SUPPLIED_FORUM_MEMBERS = [
   { forumSlug: "education", groupId: "forum-education-2026-28" },

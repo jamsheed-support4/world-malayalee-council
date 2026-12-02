@@ -9,8 +9,8 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 |---|---|---|---|
 | People (unique) | 433 |  | not shown as a total |
 | Roles (seats) | 643 | 70 | not shown as a total |
-| Role lists | 128 |  |  |
-| Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
+| Role lists | 129 |  |  |
+| Global Council 2026–28 (home) | 19 | 0 | 19 (4 + 8 + 3 standalone + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
 | Global Chairpersons | 11 | 0 | 11 lines (WMC list) |
 | Global Presidents | 10 | 0 | 10 lines (WMC list) |
@@ -66,7 +66,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1298 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1590 text fields have Malayalam from the reference dictionary.
+Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (32)
 
@@ -626,6 +626,19 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | person ancy-thalachalloor | assets/opt/members/ancy-thalachalloor.jpg | source-images/leadership/ancy-thalachelloor.jpg |
 | person ninan-mathai | assets/opt/members/ninan-mathai.jpg | source-images/leadership/ninan-mathai.jpg |
 
+## supplied: added to standalone list (2)
+
+| Where | Before | After |
+|---|---|---|
+| global-council-2026-28-other-appointed · Chairman, Advisory Board | advisory-board-2026-28 | global-council-2026-28-other-appointed |
+| global-council-2026-28-other-appointed · Global Goodwill Ambassador | global-honorary-2026-28 | global-council-2026-28-other-appointed |
+
+## supplied: moved to standalone list (1)
+
+| Where | Before | After |
+|---|---|---|
+| global-council-2026-28-other-appointed · Auditor | global-council-2026-28-executive | global-council-2026-28-other-appointed |
+
 ## supplied: Europe Region description (1)
 
 | Where | Before | After |
@@ -933,6 +946,8 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | forms.json | Any project | ഏതെങ്കിലും പദ്ധതി |
 | home.json | Former Chairman | മുൻ ചെയർമാൻ |
 | home.json | Former President | മുൻ പ്രസിഡന്റ് |
+| role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
+| role-groups.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
 | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |
 | role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |
 | role-groups.json | Co-Convener | കോ-കൺവീനർ |
@@ -993,7 +1008,6 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | role-groups.json | WMC - Vice Chairman | WMC - വൈസ് ചെയർമാൻ |
 | role-groups.json | EC Member | EC അംഗം |
 | role-groups.json | Patron | രക്ഷാധികാരി |
-| role-groups.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
 | role-groups.json | Global Secretary | ഗ്ലോബൽ സെക്രട്ടറി |
 | role-groups.json | Europe Region Women’s Forum | യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം |
 | role-groups.json | India Region Women’s Forum | ഇന്ത്യ മേഖലാ വനിതാ ഫോറം |
@@ -1005,7 +1019,6 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |
 | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |
 | role-groups.json | Current | നിലവിലുള്ളത് |
-| role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
 | roles.json | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |
 | roles.json | Founder Member | സ്ഥാപക അംഗം |
 | roles.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |

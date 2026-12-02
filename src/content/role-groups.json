@@ -75,6 +75,24 @@
         "roleId": "global-council-2026-28-12",
         "position": { "en": "Associate Treasurer", "ml": "അസോസിയേറ്റ് ട്രഷറർ" },
         "place": { "en": "America – New York", "ml": "അമേരിക്ക – ന്യൂയോർക്ക്" }
+      }
+    ]
+  },
+  {
+    "id": "global-council-2026-28-other-appointed",
+    "title": { "en": "Other Appointed / Honorary Roles", "ml": "മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ" },
+    "shownOn": "global-council",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "advisory-board-2026-28-1",
+        "position": { "en": "Chairman, Advisory Board", "ml": "ചെയർമാൻ, ഉപദേശക സമിതി" },
+        "place": { "en": "America", "ml": "അമേരിക്ക" }
+      },
+      {
+        "roleId": "global-honorary-2026-28-1",
+        "position": { "en": "Global Goodwill Ambassador", "ml": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ" },
+        "place": null
       },
       {
         "roleId": "global-council-2026-28-13",
