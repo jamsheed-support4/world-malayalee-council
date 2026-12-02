@@ -338,7 +338,8 @@
     "wingCurrentTerm": "Current term · {term}",
     "wingPreviousTerm": "Previous term · {term}",
     "members": "Members",
-    "profile": "Profile"
+    "profile": "Profile",
+    "closeProfile": "Close"
   },
   "ImpactPage": {
     "theme": "Theme",

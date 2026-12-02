@@ -314,7 +314,9 @@ A Members section on the forum page (`/forums/education`): five 2026–28 member
 - **Titles and profiles** (English) were supplied on 2 December 2026 and are on the cards (`SUPPLIED_PROFILES`). Dr. Shaiju D. Alfi's name is his own spelling (first given as "Shaiju David Alfi"; id `shaiju-david-alfi` kept). Malayalam profiles, if WMC wants them, go in the same place.
 - **General Secretary 2024–26: Riya Koshy or Riya Bijith?** The forum card and the 2024–26 list name "Riya Koshy" (reference Forums page); the Sharjah Province page and the Sharjah project say "Riya Bijith served as Global Education Forum General Secretary". The site has two people. Same person (which spelling), or two?
 - Dr. V. S. Jayakumar is a new record, not linked to Jayakumar Balakrishna (Riyadh): different people (project owner).
-- **Malayalam drafts** for "Members" and "Profile" are on the review list.
+- **Malayalam drafts** for "Members", "Profile" and the dialog's "Close" are on the review list.
+- **Layout** (2 December 2026): the Members section spans the page width below About and the sidebar, before Activities (5 cards per row from 1100px, 3 from 641px, 2 below; short last rows centred). "Profile" opens a dialog, so the rows never move. Forums without members keep the reference layout.
+- **Photos:** Dr. Anand R. Nair's photo has a small sparkle mark at the bottom right (probably a Gemini watermark, like the ones removed from the leadership photos); Dr. V. S. Jayakumar's photo has a light grey background where the others are white. A clean original of each would help. Dr. Shaiju D. Alfi's original has no frame or grey border; every member photo now fills its 4:5 frame exactly.
 
 ## Done
 

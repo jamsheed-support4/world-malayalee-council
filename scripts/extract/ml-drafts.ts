@@ -676,6 +676,7 @@ export const DRAFT_MESSAGE_KEYS: readonly string[] = [
   "ForumsPage.wingPreviousTerm",
   "ForumsPage.members",
   "ForumsPage.profile",
+  "ForumsPage.closeProfile",
   "ForumsPage.membershipOpen",
   "ForumsPage.openForum",
   "ForumsPage.global",

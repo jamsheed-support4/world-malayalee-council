@@ -338,7 +338,8 @@
     "wingCurrentTerm": "നിലവിലെ കാലാവധി · {term}",
     "wingPreviousTerm": "മുൻ കാലാവധി · {term}",
     "members": "അംഗങ്ങൾ",
-    "profile": "പ്രൊഫൈൽ"
+    "profile": "പ്രൊഫൈൽ",
+    "closeProfile": "അടയ്ക്കുക"
   },
   "ImpactPage": {
     "theme": "വിഷയം",

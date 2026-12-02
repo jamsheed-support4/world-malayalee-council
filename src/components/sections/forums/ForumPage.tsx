@@ -6,8 +6,10 @@ import type { ForumMembers, RoleList } from "@/lib/data";
 import type { Forum, ImageInfo, LocalizedText, Term } from "@/lib/schemas/index.ts";
 import { ItemSection, RoleRows } from "../network/parts";
 import { PillTabs } from "../network/PillTabs";
-import { LeaderCard } from "../shared/LeaderCard";
+import { LEADER_CARD } from "../shared/leader-card-style";
 import { PersonCardSummary } from "../shared/PersonCardSummary";
+import { ProfileDialog } from "../shared/ProfileDialog";
+import { PersonName } from "../shared/Text";
 
 export type ForumPageProps = {
   forum: Forum;
@@ -25,81 +27,120 @@ export type ForumPageProps = {
   helpdesk: string;
 };
 
-/** Member cards in the main column: one per row up to 620px, two up to 1180px, then three. */
-const MEMBER_GRID =
-  "m-0 grid list-none gap-3 p-0 min-[621px]:grid-cols-2 min-[621px]:gap-x-5 min-[621px]:gap-y-6 min-[1181px]:grid-cols-3";
+const H2 = "m-0 mb-2.5 font-display text-[26px] leading-[1.15] font-semibold text-forest";
+const SECTION_H2 = "m-0 mb-2.5 font-display text-2xl leading-[1.15] font-semibold text-forest";
+const PROSE = "m-0 mb-3 font-serif text-[15.5px] leading-[1.65] text-body";
+/** The page's two columns: the main text and the sidebar (one column up to 900px). */
+const COLUMNS =
+  "grid grid-cols-[minmax(0,1.6fr)_minmax(min(280px,100%),1fr)] items-start gap-7 max-[900px]:grid-cols-1";
 const TERM_PILL =
   "inline-block rounded-full border border-band-rule bg-note-bg px-[9px] py-[5px] text-[11px] leading-none font-bold text-forest";
 
-/** The Members section: cards with photo, name and title that open to show the profile. */
+/**
+ * Member cards across the page width, centred rows of equal-width cards (a short last row sits
+ * in the middle): two per row up to 640px, three up to 1099px, then five. Cards in a row share
+ * the row's height (flex stretch).
+ */
+const MEMBER_ROW =
+  "m-0 flex list-none flex-wrap justify-center gap-x-3 gap-y-4 p-0 min-[641px]:gap-x-5 min-[641px]:gap-y-6";
+const MEMBER_CELL =
+  "flex min-w-0 w-[calc((100%-12px)/2)] min-[641px]:w-[calc((100%-40px)/3)] min-[1100px]:w-[calc((100%-80px)/5)]";
+const PROFILE_BUTTON =
+  "mt-auto -ml-1 inline-flex min-h-7 cursor-pointer items-center gap-1 self-start border-0 bg-transparent px-1 py-1 font-[inherit] text-[12.5px] leading-none font-semibold text-action hover:text-forest";
+
+/** The Members section: cards with photo, post, name and title; "Profile" opens a dialog. */
 function MembersSection({ members }: { members: ForumMembers }) {
   const t = useTranslations("ForumsPage");
   return (
-    <section aria-labelledby="forum-members" className="mb-[26px]">
-      <h2 id="forum-members" className={SECTION_H2}>
-        {t("members")}
-      </h2>
-      <p className="m-0 mb-3">
+    <section aria-labelledby="forum-members" className="mt-9 mb-9">
+      <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+        <h2 id="forum-members" className={`${SECTION_H2} mb-0`}>
+          {t("members")}
+        </h2>
         <span className={TERM_PILL}>
           <LocalText text={members.title} />
         </span>
-      </p>
-      <ul className={MEMBER_GRID}>
-        {members.members.map((m) => (
-          <li key={m.roleId} className="flex min-w-0">
-            <LeaderCard
-              className="w-full border-t-4 border-t-kasavu"
-              summary={
+      </div>
+      <ul className={MEMBER_ROW}>
+        {members.members.map((m) => {
+          const position = (
+            <span className="block text-[10.5px] leading-[1.35] font-bold tracking-[0.1em] text-gold-text uppercase min-[641px]:text-[11px]">
+              <LocalText text={m.position} />
+            </span>
+          );
+          const title = m.title ? <LocalText text={m.title} /> : <NeedData />;
+          return (
+            <li key={m.roleId} className={MEMBER_CELL}>
+              <article className={`${LEADER_CARD} w-full border-t-4 border-t-kasavu`}>
                 <PersonCardSummary
+                  variant="member"
                   image={m.image}
                   name={m.name}
-                  sizes="(min-width: 1181px) 240px, (min-width: 621px) 45vw, 96px"
-                  before={
-                    <span className="block text-[11px] leading-[1.35] font-bold tracking-[0.08em] text-gold-text uppercase">
-                      <LocalText text={m.position} />
-                    </span>
-                  }
+                  sizes="(min-width: 1100px) 230px, (min-width: 641px) 31vw, 47vw"
+                  before={position}
                   after={
                     <>
-                      <span className="mb-2 block text-[13px] leading-[1.45] font-medium text-muted">
-                        {m.title ? <LocalText text={m.title} /> : <NeedData />}
+                      <span className="mb-3 block text-[12.5px] leading-[1.45] font-medium text-muted min-[641px]:text-[13px]">
+                        {title}
                       </span>
-                      <span className="inline-flex items-center gap-1 text-xs leading-none font-semibold text-action">
-                        {t("profile")}
-                        <svg
-                          aria-hidden="true"
-                          viewBox="0 0 12 12"
-                          className="size-3 transition-transform duration-200 in-data-[state=open]:rotate-180 motion-reduce:transition-none"
-                        >
-                          <path
-                            d="M2.5 4.5 6 8l3.5-3.5"
-                            fill="none"
-                            stroke="currentColor"
-                            strokeWidth="1.6"
-                          />
-                        </svg>
-                      </span>
+                      <ProfileDialog
+                        triggerClassName={PROFILE_BUTTON}
+                        trigger={
+                          <>
+                            {t("profile")}
+                            {m.name ? (
+                              <span className="sr-only">
+                                : <PersonName>{m.name}</PersonName>
+                              </span>
+                            ) : null}
+                            <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3">
+                              <path
+                                d="M4.5 2.5 8 6l-3.5 3.5"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="1.6"
+                              />
+                            </svg>
+                          </>
+                        }
+                        title={m.name ? <PersonName>{m.name}</PersonName> : <NeedData />}
+                        photo={
+                          <span className="relative grid aspect-[4/5] w-full place-items-center overflow-hidden border-2 border-kasavu bg-portrait-bg [&>picture]:absolute [&>picture]:inset-0">
+                            <Portrait
+                              image={m.image}
+                              name={m.name}
+                              alt=""
+                              sizes="88px"
+                              initialsClass="text-[26px] leading-none text-gold-pale"
+                            />
+                          </span>
+                        }
+                        details={
+                          <>
+                            <span className="mt-2 block">{position}</span>
+                            <span className="mt-1 block text-[13.5px] leading-[1.45] font-medium text-muted">
+                              {title}
+                            </span>
+                          </>
+                        }
+                        profile={
+                          <p className="m-0">
+                            {m.profile ? <LocalText text={m.profile} /> : <NeedData />}
+                          </p>
+                        }
+                        closeLabel={t("closeProfile")}
+                      />
                     </>
                   }
                 />
-              }
-              duty={
-                <p className="m-0 font-serif text-sm leading-[1.6] text-body">
-                  {m.profile ? <LocalText text={m.profile} /> : <NeedData />}
-                </p>
-              }
-              footer={null}
-            />
-          </li>
-        ))}
+              </article>
+            </li>
+          );
+        })}
       </ul>
     </section>
   );
 }
-
-const H2 = "m-0 mb-2.5 font-display text-[26px] leading-[1.15] font-semibold text-forest";
-const SECTION_H2 = "m-0 mb-2.5 font-display text-2xl leading-[1.15] font-semibold text-forest";
-const PROSE = "m-0 mb-3 font-serif text-[15.5px] leading-[1.65] text-body";
 
 export function ForumPage({
   forum,
@@ -300,8 +341,11 @@ export function ForumPage({
     </>
   );
 
-  return (
-    <div className="grid grid-cols-[minmax(0,1.6fr)_minmax(min(280px,100%),1fr)] items-start gap-7 max-[900px]:grid-cols-1">
+  // With a Members section, the page is: About and the sidebar, the members across the page
+  // width, then Activities and the other sections in the main column's width. Without one, the
+  // sections follow About in the main column, as in the reference.
+  const top = (
+    <div className={COLUMNS}>
       <div className="min-w-0">
         {forum.core ? (
           <PillTabs
@@ -316,8 +360,7 @@ export function ForumPage({
         ) : (
           global
         )}
-        {members ? <MembersSection members={members} /> : null}
-        {sections}
+        {members ? null : sections}
       </div>
       <aside className="grid gap-3.5">
         <section className="border border-t-4 border-gold-border border-t-kasavu bg-white p-5">
@@ -373,5 +416,16 @@ export function ForumPage({
         </p>
       </aside>
     </div>
+  );
+
+  if (!members) return top;
+  return (
+    <>
+      {top}
+      <MembersSection members={members} />
+      <div className={COLUMNS}>
+        <div className="min-w-0">{sections}</div>
+      </div>
+    </>
   );
 }
