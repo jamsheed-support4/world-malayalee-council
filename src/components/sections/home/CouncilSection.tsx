@@ -141,25 +141,30 @@ function ForumCard({ member }: { member: CouncilMember }) {
 const GROUP_TITLE = "m-0 mb-5 text-sm leading-none font-semibold tracking-[0.08em] text-muted";
 
 /** Cards per row: the fewest rows at `max` per row, with the same number in each (8 at 5 → 4 + 4). */
-const perRow = (count: number, max: number) => Math.max(1, Math.ceil(count / Math.ceil(count / max)));
+const perRow = (count: number, max: number) =>
+  Math.max(1, Math.ceil(count / Math.ceil(count / max)));
 
 /**
  * Photo cards in balanced rows at their fixed width. From 1041px each row is spread across the
  * section with equal space between the cards and at the edges (space-evenly), at most `wideMax`
  * per row; below, two per row with the usual gap, a last single card centred. A zero-height,
  * full-width break ends each row (one set per layout), so rows hold the same number of cards and
- * line up; each row boundary is a break line plus two half gaps.
+ * line up; each row boundary is a break line plus two half gaps. From 1041px the first `lead`
+ * cards (the CPST) are balanced rows of their own and the rest follow in theirs.
  */
 function BalancedRows({
   count,
   wideMax,
+  lead = count,
   children,
 }: {
   count: number;
   wideMax: 4 | 5;
+  lead?: number;
   children: ReactNode[];
 }) {
-  const wide = perRow(count, wideMax);
+  const wide = perRow(lead, wideMax);
+  const wideRest = count > lead ? perRow(count - lead, wideMax) : 1;
   const narrow = perRow(count, 2);
   return (
     <div
@@ -172,7 +177,9 @@ function BalancedRows({
     >
       {children.map((child, j) => {
         const last = j === count - 1;
-        const breakWide = !last && (j + 1) % wide === 0;
+        const breakWide =
+          !last &&
+          (j < lead ? (j + 1) % wide === 0 || j === lead - 1 : (j + 1 - lead) % wideRest === 0);
         const breakNarrow = !last && (j + 1) % narrow === 0;
         return (
           <Fragment key={j}>
@@ -182,7 +189,11 @@ function BalancedRows({
                 aria-hidden="true"
                 className={cx(
                   "h-0 basis-full",
-                  breakWide && breakNarrow ? "block" : breakWide ? "hidden wide:block" : "wide:hidden",
+                  breakWide && breakNarrow
+                    ? "block"
+                    : breakWide
+                      ? "hidden wide:block"
+                      : "wide:hidden",
                 )}
               />
             ) : null}
@@ -194,9 +205,10 @@ function BalancedRows({
 }
 
 /**
- * Global Council for the current term: principal officers, executive, the standalone positions
- * ("Other Appointed / Honorary Roles": Advisory Board Chairman, Goodwill Ambassador, Auditor; not
- * Office Bearers, WMC 3 December 2026) and forum office bearers.
+ * Global Council for the current term: principal officers (the CPST, then the Advisory Board
+ * Chairman and Goodwill Ambassador, shown there but not Office Bearers), executive, "Other
+ * Appointed / Honorary Roles" (the Auditor; not an Office Bearer) and forum office bearers
+ * (WMC, 3 December 2026).
  */
 export async function CouncilSection({
   groups,
@@ -211,6 +223,9 @@ export async function CouncilSection({
 
   const tabGroups = groups.map((g, i) => {
     const forum = g.id.endsWith("-forum-office-bearers");
+    // Principal officers: the Global Council's CPST cards on a row of their own, then the
+    // standalone posts listed after them.
+    const cpst = g.entries.findIndex((m) => m.bodyId !== "global-council");
     return {
       id: g.id,
       label: forum ? t("forumsTitle") : pickText(g.title, locale),
@@ -226,7 +241,11 @@ export async function CouncilSection({
               ))}
             </div>
           ) : (
-            <BalancedRows count={g.entries.length} wideMax={i === 0 ? 4 : 5}>
+            <BalancedRows
+              count={g.entries.length}
+              wideMax={i === 0 ? 4 : 5}
+              lead={i === 0 && cpst > 0 ? cpst : undefined}
+            >
               {g.entries.map((m) => (
                 <PhotoCard key={m.roleId} member={m} size={i === 0 ? "lg" : "md"} term={term} />
               ))}

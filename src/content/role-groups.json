@@ -18,12 +18,22 @@
       {
         "roleId": "global-council-2026-28-3",
         "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
-        "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" }
+        "place": { "en": "Bangalore, India", "ml": "ബെംഗളൂരു, ഇന്ത്യ" }
       },
       {
         "roleId": "global-council-2026-28-4",
         "position": { "en": "Treasurer", "ml": "ട്രഷറർ" },
         "place": { "en": "America", "ml": "അമേരിക്ക" }
+      },
+      {
+        "roleId": "advisory-board-2026-28-1",
+        "position": { "en": "Chairman, Advisory Board", "ml": "ചെയർമാൻ, ഉപദേശക സമിതി" },
+        "place": { "en": "America", "ml": "അമേരിക്ക" }
+      },
+      {
+        "roleId": "global-honorary-2026-28-1",
+        "position": { "en": "Global Goodwill Ambassador", "ml": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ" },
+        "place": null
       }
     ]
   },
@@ -59,7 +69,7 @@
       {
         "roleId": "global-council-2026-28-9",
         "position": { "en": "Vice President – Organisation", "ml": "വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ" },
-        "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" }
+        "place": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" }
       },
       {
         "roleId": "global-council-2026-28-10",
@@ -84,16 +94,6 @@
     "shownOn": "global-council",
     "termId": "2026-28",
     "entries": [
-      {
-        "roleId": "advisory-board-2026-28-1",
-        "position": { "en": "Chairman, Advisory Board", "ml": "ചെയർമാൻ, ഉപദേശക സമിതി" },
-        "place": { "en": "America", "ml": "അമേരിക്ക" }
-      },
-      {
-        "roleId": "global-honorary-2026-28-1",
-        "position": { "en": "Global Goodwill Ambassador", "ml": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ" },
-        "place": null
-      },
       {
         "roleId": "global-council-2026-28-13",
         "position": { "en": "Auditor", "ml": "ഓഡിറ്റർ" },
@@ -553,7 +553,7 @@
       {
         "roleId": "election-commission-2026-28-1",
         "position": { "en": "Chief NEC", "ml": "ചീഫ് NEC" },
-        "place": null
+        "place": { "en": "Bahrain Province", "ml": "ബഹ്റൈൻ പ്രവിശ്യ" }
       },
       {
         "roleId": "election-commission-2026-28-2",
@@ -4173,6 +4173,19 @@
     ]
   },
   {
+    "id": "forum-health-medical-2026-28",
+    "title": { "en": "2026–28" },
+    "shownOn": "forum-health-medical",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-health-medical-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": { "en": "UK" }
+      }
+    ]
+  },
+  {
     "id": "forum-health-medical-2024-26",
     "title": { "en": "2024–26" },
     "shownOn": "forum-health-medical",
@@ -4182,6 +4195,19 @@
         "roleId": "forum-health-medical-2024-26-1",
         "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
         "place": { "en": "Orthopaedic surgeon, UK" }
+      }
+    ]
+  },
+  {
+    "id": "forum-education-2026-28-office-bearers",
+    "title": { "en": "2026–28" },
+    "shownOn": "forum-education",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-education-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": { "en": "Bahrain" }
       }
     ]
   },
@@ -4204,6 +4230,19 @@
     ]
   },
   {
+    "id": "forum-art-culture-2026-28",
+    "title": { "en": "2026–28" },
+    "shownOn": "forum-art-culture",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-art-culture-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": { "en": "Dubai Province, Middle East" }
+      }
+    ]
+  },
+  {
     "id": "forum-art-culture-2024-26",
     "title": { "en": "2024–26" },
     "shownOn": "forum-art-culture",
@@ -4218,6 +4257,24 @@
         "roleId": "forum-art-culture-2024-26-2",
         "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
         "place": { "en": "Europe", "ml": "യൂറോപ്പ്" }
+      }
+    ]
+  },
+  {
+    "id": "forum-nrk-2026-28",
+    "title": { "en": "2026–28" },
+    "shownOn": "forum-nrk",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-nrk-2026-28-1",
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+        "place": { "en": "Umm Al Quwain, Middle East" }
+      },
+      {
+        "roleId": "forum-nrk-2026-28-2",
+        "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+        "place": null
       }
     ]
   },
@@ -4353,7 +4410,7 @@
     "entries": [
       {
         "roleId": "forum-education-2026-28-1",
-        "position": { "en": "Member" },
+        "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
         "place": { "en": "Head of General Studies Unit, University College of Bahrain" }
       },
       {

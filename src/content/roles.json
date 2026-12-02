@@ -23,7 +23,7 @@
     "termId": "2026-28",
     "personId": "christopher-varghese",
     "position": { "en": "General Secretary", "ml": "ജനറൽ സെക്രട്ടറി" },
-    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "place": { "en": "Bangalore, India", "ml": "ബെംഗളൂരു, ഇന്ത്യ" },
     "period": null
   },
   {
@@ -80,7 +80,7 @@
     "termId": "2026-28",
     "personId": "rajesh-pillai",
     "position": { "en": "Vice President – Organisation", "ml": "വൈസ് പ്രസിഡന്റ് – ഓർഗനൈസേഷൻ" },
-    "place": { "en": "Middle East – Umm Al Quwain", "ml": "മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ" },
+    "place": { "en": "Middle East", "ml": "മിഡിൽ ഈസ്റ്റ്" },
     "period": null
   },
   {
@@ -855,9 +855,8 @@
     "termId": "2026-28",
     "personId": "james-john",
     "position": { "en": "Chief NEC", "ml": "ചീഫ് NEC" },
-    "place": null,
-    "period": null,
-    "note": null
+    "place": { "en": "Bahrain Province", "ml": "ബഹ്റൈൻ പ്രവിശ്യ" },
+    "period": null
   },
   {
     "id": "election-commission-2026-28-2",
@@ -5789,9 +5788,10 @@
     "bodyId": "forum-education",
     "termId": "2026-28",
     "personId": "shemily-p-john",
-    "position": { "en": "Member" },
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": { "en": "Head of General Studies Unit, University College of Bahrain" },
-    "period": null
+    "period": null,
+    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
   },
   {
     "id": "forum-education-2026-28-2",
@@ -5830,5 +5830,45 @@
     "position": { "en": "Member" },
     "place": { "en": "Academic | Legal Luminary | Global Leader" },
     "period": null
+  },
+  {
+    "id": "forum-nrk-2026-28-1",
+    "bodyId": "forum-nrk",
+    "termId": "2026-28",
+    "personId": "johnson-baby",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Umm Al Quwain, Middle East" },
+    "period": null,
+    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+  },
+  {
+    "id": "forum-nrk-2026-28-2",
+    "bodyId": "forum-nrk",
+    "termId": "2026-28",
+    "personId": "amaldev-o-k",
+    "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
+    "place": null,
+    "period": null,
+    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+  },
+  {
+    "id": "forum-health-medical-2026-28-1",
+    "bodyId": "forum-health-medical",
+    "termId": "2026-28",
+    "personId": "bibin-baby",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "UK" },
+    "period": null,
+    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+  },
+  {
+    "id": "forum-art-culture-2026-28-1",
+    "bodyId": "forum-art-culture",
+    "termId": "2026-28",
+    "personId": "sooraj-lal-t-s",
+    "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
+    "place": { "en": "Dubai Province, Middle East" },
+    "period": null,
+    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
   }
 ]

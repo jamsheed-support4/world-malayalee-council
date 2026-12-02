@@ -7,9 +7,9 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 433 |  | not shown as a total |
-| Roles (seats) | 643 | 70 | not shown as a total |
-| Role lists | 129 |  |  |
+| People (unique) | 434 |  | not shown as a total |
+| Roles (seats) | 647 | 70 | not shown as a total |
+| Role lists | 133 |  |  |
 | Global Council 2026–28 (home) | 19 | 0 | 19 (4 + 8 + 3 standalone + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
 | Global Chairpersons | 11 | 0 | 11 lines (WMC list) |
@@ -25,7 +25,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
 | Province committees 2026–28 | 216 | 62 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
-| Forum leadership lists | 42 | 1 |  |
+| Forum leadership lists | 47 | 1 |  |
 | Regions | 6 |  | 6 |
 | Provinces | 47 |  | 46 |
 | Provinces with Global Network pin | 43 |  | 43 pins in province-coords.json |
@@ -66,7 +66,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1298 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1592 text fields have Malayalam from the reference dictionary.
+Malayalam: 1591 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (32)
 
@@ -332,7 +332,7 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province brampton |  | Brampton Province |
 
-## supplied: post added (48)
+## supplied: post added (53)
 
 | Where | Before | After |
 |---|---|---|
@@ -379,11 +379,16 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | province-philadelphia-2026-28 · IT Coordinator |  | siju-sada |
 | province-philadelphia-2026-28 · Charity Coordinator |  | george-jacob |
 | province-philadelphia-2026-28 · Reception |  | prasad-baby |
-| forum-education-2026-28 · Member |  | shemily-p-john |
+| forum-education-2026-28 · President |  | shemily-p-john |
 | forum-education-2026-28 · Member |  | k-gopinath-menon |
 | forum-education-2026-28 · Member |  | anand-r-nair |
 | forum-education-2026-28 · Member |  | v-s-jayakumar |
 | forum-education-2026-28 · Member |  | shaiju-david-alfi |
+| forum-nrk-2026-28 · President |  | johnson-baby |
+| forum-nrk-2026-28 · Secretary |  | amaldev-o-k |
+| forum-health-medical-2026-28 · President |  | bibin-baby |
+| forum-art-culture-2026-28 · President |  | sooraj-lal-t-s |
+| forum-education-2026-28-office-bearers · President |  | shemily-p-john |
 
 ## supplied: empty seat filled (55)
 
@@ -453,6 +458,50 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | region-middle-east-2026-28 · Region Secretary | johnson-baby | chandra-pratap |
 | province-fujairah-2026-28 · President | zareena | binoy-meenadom |
 | province-ras-al-khaimah-2026-28 · President | anil-thalavady | anil-placheril |
+
+## supplied: not on the council (5)
+
+| Where | Before | After |
+|---|---|---|
+| forum-education-2026-28-1 · President |  | supplied · forum-education-2026-28 · President |
+| forum-nrk-2026-28-1 · President |  | supplied · forum-nrk-2026-28 · President |
+| forum-nrk-2026-28-2 · Secretary |  | supplied · forum-nrk-2026-28 · Secretary |
+| forum-health-medical-2026-28-1 · President |  | supplied · forum-health-medical-2026-28 · President |
+| forum-art-culture-2026-28-1 · President |  | supplied · forum-art-culture-2026-28 · President |
+
+## supplied: place (3)
+
+| Where | Before | After |
+|---|---|---|
+| global-council-2026-28-3 · General Secretary | Middle East – Umm Al Quwain | Bangalore, India |
+| global-council-2026-28-9 · Vice President – Organisation | Middle East – Umm Al Quwain | Middle East |
+| election-commission-2026-28-1 · Chief NEC | (none) | Bahrain Province |
+
+## supplied: appointment confirmed (1)
+
+| Where | Before | After |
+|---|---|---|
+| election-commission-2026-28-1 · Chief NEC | <NeedData /> |  |
+
+## supplied: forum name (6)
+
+| Where | Before | After |
+|---|---|---|
+| forum education | Education Forum | International Education Forum |
+| forum art-culture | Arts & Cultural Forum | International Arts & Cultural Forum |
+| forum nrk | NRK Forum | International NRK Forum |
+| forum legal | Legal Forum | International Legal Forum |
+| forum business | Business Forum (WMCCI) | International Business Forum (WMCCI) |
+| forum tourism | Tourism Forum | International Tourism Forum |
+
+## supplied: forum card president (4)
+
+| Where | Before | After |
+|---|---|---|
+| forum nrk | e-a-hakkim · Abu Dhabi, Middle East | johnson-baby · Umm Al Quwain, Middle East |
+| forum health-medical | jimmy-lonappan-moyalan · Orthopaedic surgeon, UK | bibin-baby · UK |
+| forum art-culture | sooraj-lal-t-s · Dubai, Middle East · Secretary Raju Kunnakattu | sooraj-lal-t-s · Dubai Province, Middle East |
+| forum education | shemily-p-john · General Secretary Riya Koshy | shemily-p-john · Bahrain |
 
 ## supplied: committee completed (18)
 
@@ -626,18 +675,18 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | person ancy-thalachalloor | assets/opt/members/ancy-thalachalloor.jpg | source-images/leadership/ancy-thalachelloor.jpg |
 | person ninan-mathai | assets/opt/members/ninan-mathai.jpg | source-images/leadership/ninan-mathai.jpg |
 
-## supplied: added to standalone list (2)
-
-| Where | Before | After |
-|---|---|---|
-| global-council-2026-28-other-appointed · Chairman, Advisory Board | advisory-board-2026-28 | global-council-2026-28-other-appointed |
-| global-council-2026-28-other-appointed · Global Goodwill Ambassador | global-honorary-2026-28 | global-council-2026-28-other-appointed |
-
 ## supplied: moved to standalone list (1)
 
 | Where | Before | After |
 |---|---|---|
 | global-council-2026-28-other-appointed · Auditor | global-council-2026-28-executive | global-council-2026-28-other-appointed |
+
+## supplied: shown after the CPST cards (2)
+
+| Where | Before | After |
+|---|---|---|
+| global-council-2026-28-principal-officers · Chairman, Advisory Board | advisory-board-2026-28 | global-council-2026-28-principal-officers |
+| global-council-2026-28-principal-officers · Global Goodwill Ambassador | global-honorary-2026-28 | global-council-2026-28-principal-officers |
 
 ## supplied: Europe Region description (1)
 
@@ -867,7 +916,7 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (304)
+## Malayalam draft (awaiting native review) (318)
 
 | Where | Before | After |
 |---|---|---|
@@ -946,11 +995,13 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | forms.json | Any project | ഏതെങ്കിലും പദ്ധതി |
 | home.json | Former Chairman | മുൻ ചെയർമാൻ |
 | home.json | Former President | മുൻ പ്രസിഡന്റ് |
-| role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
+| role-groups.json | Bangalore, India | ബെംഗളൂരു, ഇന്ത്യ |
 | role-groups.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
+| role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |
 | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |
 | role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |
 | role-groups.json | Co-Convener | കോ-കൺവീനർ |
+| role-groups.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |
 | role-groups.json | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |
 | role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |
 | role-groups.json | Region Chairman | മേഖലാ ചെയർമാൻ |
@@ -1019,14 +1070,21 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |
 | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |
 | role-groups.json | Current | നിലവിലുള്ളത് |
+| roles.json | Bangalore, India | ബെംഗളൂരു, ഇന്ത്യ |
 | roles.json | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |
+| roles.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |
 | roles.json | Founder Member | സ്ഥാപക അംഗം |
 | roles.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
 | bodies.json | Africa Regional Council | ആഫ്രിക്ക മേഖലാ കൗൺസിൽ |
 | bodies.json | India Regional Council | ഇന്ത്യ മേഖലാ കൗൺസിൽ |
 | bodies.json | Far East & Australia Regional Council | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ കൗൺസിൽ |
 | bodies.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |
-| bodies.json | Business Forum (WMCCI) | ബിസിനസ് ഫോറം (WMCCI) |
+| bodies.json | International Education Forum | അന്താരാഷ്ട്ര വിദ്യാഭ്യാസ ഫോറം |
+| bodies.json | International Arts & Cultural Forum | അന്താരാഷ്ട്ര കലാ-സാംസ്കാരിക ഫോറം |
+| bodies.json | International NRK Forum | അന്താരാഷ്ട്ര NRK ഫോറം |
+| bodies.json | International Legal Forum | അന്താരാഷ്ട്ര നിയമ ഫോറം |
+| bodies.json | International Business Forum (WMCCI) | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം (WMCCI) |
+| bodies.json | International Tourism Forum | അന്താരാഷ്ട്ര ടൂറിസം ഫോറം |
 | bodies.json | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |
 | bodies.json | Middle East Region Women’s Forum | മിഡിൽ ഈസ്റ്റ് മേഖലാ വനിതാ ഫോറം |
 | bodies.json | North Texas Province | നോർത്ത് ടെക്സസ് പ്രവിശ്യ |
@@ -1084,7 +1142,12 @@ Malayalam: 1592 text fields have Malayalam from the reference dictionary.
 | forums.json | America Region Youth Forum | അമേരിക്ക മേഖലാ യൂത്ത് ഫോറം |
 | forums.json | Far East & Australia Region Youth Forum | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ യൂത്ത് ഫോറം |
 | forums.json | Africa Region Youth Forum | ആഫ്രിക്ക മേഖലാ യൂത്ത് ഫോറം |
-| forums.json | Business Forum (WMCCI) | ബിസിനസ് ഫോറം (WMCCI) |
+| forums.json | International Education Forum | അന്താരാഷ്ട്ര വിദ്യാഭ്യാസ ഫോറം |
+| forums.json | International Arts & Cultural Forum | അന്താരാഷ്ട്ര കലാ-സാംസ്കാരിക ഫോറം |
+| forums.json | International NRK Forum | അന്താരാഷ്ട്ര NRK ഫോറം |
+| forums.json | International Legal Forum | അന്താരാഷ്ട്ര നിയമ ഫോറം |
+| forums.json | International Business Forum (WMCCI) | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം (WMCCI) |
+| forums.json | International Tourism Forum | അന്താരാഷ്ട്ര ടൂറിസം ഫോറം |
 | governance.json | Dallas 2026 committee | ഡാളസ് 2026 സമിതി |
 | governance.json | By-Laws | ബൈലോ |
 | governance.json | Election Commission (NEC) | തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (NEC) |

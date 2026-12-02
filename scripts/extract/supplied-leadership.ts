@@ -84,6 +84,28 @@
 //   supplied the same day (English only). "Dr. Shaiju D. Alfi" is his own spelling (first
 //   given as "Dr. Shaiju David Alfi"); his record keeps the id shaiju-david-alfi (PERSON_ID in
 //   scripts/extract-content.ts) and the photo file of that name.
+// - WMC corrections, 3 December 2026:
+//   - Places on the 2026–28 posts (SUPPLIED_PLACES): Christopher Varghese "Bangalore, India",
+//     Rajesh Pillai "Middle East" (Umm Al Quwain removed), Chief NEC James John "Bahrain Province".
+//     The 2024–26 lists keep the places they showed for that term.
+//   - Home page Global Council: the Advisory Board Chairman (Gopala Pillai) and the Goodwill
+//     Ambassador (Andrew Pappachen) are shown right after the CPST cards (GLOBAL_AFTER_CPST);
+//     display order only, they stay standalone positions. The Auditor (Sasikumar Nair) is alone in
+//     "Other Appointed / Honorary Roles".
+//   - Middle East Region Secretary 2026–28 is Chandra Pratap (checked: already applied above).
+//   - Forum leadership 2026–28: International NRK Forum President Johnson Baby (the Umm Al Quwain
+//     Treasurer 2024–26, one record) and Secretary Amaldev O.K (the Bahrain Secretary 2024–26,
+//     one record, shown with the reference spelling "Amaldev O.K"); International Health & Medical
+//     Forum President Dr. Bibin Baby (new record); International Arts & Cultural Forum President
+//     Sooraj Lal (the 2024–26 President "Sooraj Lal T.S.", one record, reference spelling kept);
+//     International Education Forum President Dr. Shemily P. John (her record and profile; her
+//     Members card now shows the post). The forum card on /forums shows the 2026–28 president
+//     (SUPPLIED_FORUM_CARDS). These forum posts are not Executive Council seats (By-Laws: only the
+//     Global Women's and Youth Forum President and Secretary are), so each carries
+//     `bodiesOverride` and the Executive Council and Cabinet counts stay as they were.
+//   - Forum names: the specialised forums take the "International" prefix (SUPPLIED_FORUM_NAMES);
+//     the slugs stay. The Women's and Youth Forums keep their names (the site calls them the
+//     Global forums, apart from the International ones).
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -144,7 +166,66 @@ export type SuppliedAppointment = {
    * the post's place (a forum member's one-line title).
    */
   place?: string | null;
+  /** Leadership bodies the post does not count towards, against the derived rule. */
+  bodiesOverride?: { remove: ReadonlyArray<"office-bearers" | "executive-council" | "cabinet"> };
 };
+
+/** Not an Executive Council or Cabinet seat (a specialised forum's office bearer). */
+const NOT_ON_COUNCIL = { bodiesOverride: { remove: ["executive-council", "cabinet"] } } as const;
+
+/**
+ * Place corrections on a post (WMC, 3 December 2026), in every list that shows it. The post is
+ * found by person, body, term and position as the data holds it. `confirmed`: WMC confirmed the
+ * appointment, so the reference's poster note (<NeedData />) is dropped.
+ */
+export const SUPPLIED_PLACES = [
+  {
+    personId: "christopher-varghese",
+    bodyId: "global-council",
+    termId: "2026-28",
+    position: "General Secretary",
+    place: "Bangalore, India",
+  },
+  {
+    personId: "rajesh-pillai",
+    bodyId: "global-council",
+    termId: "2026-28",
+    position: "Vice President – Organisation",
+    place: "Middle East",
+  },
+  {
+    personId: "james-john",
+    bodyId: "election-commission",
+    termId: "2026-28",
+    position: "Chief NEC",
+    place: "Bahrain Province",
+    confirmed: true,
+  },
+] as const;
+
+/**
+ * Forum display names (WMC, 3 December 2026): the specialised forums take the "International"
+ * prefix. Keyed by slug; the slugs and URLs stay. Malayalam: scripts/extract/ml-drafts.ts.
+ */
+export const SUPPLIED_FORUM_NAMES: Readonly<Record<string, string>> = {
+  education: "International Education Forum",
+  "art-culture": "International Arts & Cultural Forum",
+  nrk: "International NRK Forum",
+  legal: "International Legal Forum",
+  business: "International Business Forum (WMCCI)",
+  tourism: "International Tourism Forum",
+};
+
+/**
+ * Forum cards (/forums and the forum page's photo) show the 2026–28 president (WMC, 3 December
+ * 2026). `detail` is the card's line after the name: the president's place.
+ */
+export const SUPPLIED_FORUM_CARDS = [
+  { forumSlug: "nrk", personId: "johnson-baby", detail: "Umm Al Quwain, Middle East" },
+  { forumSlug: "health-medical", personId: "bibin-baby", detail: "UK" },
+  { forumSlug: "art-culture", personId: "sooraj-lal-t-s", detail: "Dubai Province, Middle East" },
+  { forumSlug: "education", personId: "shemily-p-john", detail: "Bahrain" },
+] as const;
 
 /**
  * Roles WMC gives an office bearer besides the post (WMC, 30 November 2026), shown as a line on the
@@ -185,23 +266,61 @@ export const SUPPLIED_GROUPS = [
     shownOn: "forum-education",
     termId: "2026-28",
   },
+  // Forum office bearers 2026–28 (3 December 2026), listed before the forum's 2024–26 list.
+  {
+    id: "forum-nrk-2026-28",
+    title: "2026–28",
+    shownOn: "forum-nrk",
+    termId: "2026-28",
+    before: "forum-nrk-2024-26",
+  },
+  {
+    id: "forum-health-medical-2026-28",
+    title: "2026–28",
+    shownOn: "forum-health-medical",
+    termId: "2026-28",
+    before: "forum-health-medical-2024-26",
+  },
+  {
+    id: "forum-art-culture-2026-28",
+    title: "2026–28",
+    shownOn: "forum-art-culture",
+    termId: "2026-28",
+    before: "forum-art-culture-2024-26",
+  },
+  {
+    id: "forum-education-2026-28-office-bearers",
+    title: "2026–28",
+    shownOn: "forum-education",
+    termId: "2026-28",
+    before: "forum-education-2024-26",
+  },
 ] as const;
 
 /**
  * Home page Global Council (WMC correction, 3 December 2026): the Auditor (Sasikumar Nair) is not
- * a Global Office Bearer, as on the Global Leadership page. The three standalone positions are
- * their own list, "Other Appointed / Honorary Roles", right after the Executive and before the
- * forum office bearers: the Advisory Board Chairman and the Goodwill Ambassador (copied from their
- * own lists) and the Auditor (moved out of the Executive).
+ * a Global Office Bearer, as on the Global Leadership page. He is alone in "Other Appointed /
+ * Honorary Roles", right after the Executive and before the forum office bearers (moved out of
+ * the Executive).
  */
 export const GLOBAL_STANDALONE_LIST = {
   id: "global-council-2026-28-other-appointed",
   title: "Other Appointed / Honorary Roles",
   after: "global-council-2026-28-executive",
+  entries: [{ from: "global-council-2026-28-executive", position: "Auditor", move: true }],
+} as const;
+
+/**
+ * Home page Global Council (WMC, 3 December 2026): the Advisory Board Chairman and the Goodwill
+ * Ambassador are shown right after the CPST cards (Chairman, President, General Secretary,
+ * Treasurer), before the Vice Chairmen. Copied from their own lists; display order only, they
+ * are still standalone positions (not Office Bearers, Executive Council or Cabinet).
+ */
+export const GLOBAL_AFTER_CPST = {
+  into: "global-council-2026-28-principal-officers",
   entries: [
-    { from: "advisory-board-2026-28", position: "Chairman, Advisory Board", move: false },
-    { from: "global-honorary-2026-28", position: "Global Goodwill Ambassador", move: false },
-    { from: "global-council-2026-28-executive", position: "Auditor", move: true },
+    { from: "advisory-board-2026-28", position: "Chairman, Advisory Board" },
+    { from: "global-honorary-2026-28", position: "Global Goodwill Ambassador" },
   ],
 } as const;
 
@@ -466,11 +585,13 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Vijesh Kondedath", position: "Secretary", seat: "Secretary", ...P("bahrain") },
   { name: "Usha Suresh", position: "Treasurer", seat: "Treasurer", ...P("bahrain") },
   // Education Forum members 2026–28 (2 December 2026). `place` is the card's one-line title;
-  // null: not supplied (<NeedData />).
+  // null: not supplied (<NeedData />). Dr. Shemily P. John is the forum's President 2026–28
+  // (WMC, 3 December 2026): her card shows the post.
   {
     name: "Dr. Shemily P. John",
-    position: "Member",
+    position: "President",
     place: "Head of General Studies Unit, University College of Bahrain",
+    ...NOT_ON_COUNCIL,
     ...EDUCATION,
   },
   {
@@ -497,5 +618,45 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     position: "Member",
     place: "Academic | Legal Luminary | Global Leader",
     ...EDUCATION,
+  },
+  // Forum office bearers 2026–28 (WMC, 3 December 2026), in the forum page's Leadership box.
+  {
+    name: "Johnson Baby",
+    position: "President",
+    place: "Umm Al Quwain, Middle East",
+    bodyId: "forum-nrk",
+    groupId: "forum-nrk-2026-28",
+    ...NOT_ON_COUNCIL,
+  },
+  {
+    name: "Amaldev O.K",
+    position: "Secretary",
+    bodyId: "forum-nrk",
+    groupId: "forum-nrk-2026-28",
+    ...NOT_ON_COUNCIL,
+  },
+  {
+    name: "Dr. Bibin Baby",
+    position: "President",
+    place: "UK",
+    bodyId: "forum-health-medical",
+    groupId: "forum-health-medical-2026-28",
+    ...NOT_ON_COUNCIL,
+  },
+  {
+    name: "Sooraj Lal T.S.",
+    position: "President",
+    place: "Dubai Province, Middle East",
+    bodyId: "forum-art-culture",
+    groupId: "forum-art-culture-2026-28",
+    ...NOT_ON_COUNCIL,
+  },
+  // The same seat as her Members card above (one post, two lists).
+  {
+    name: "Dr. Shemily P. John",
+    position: "President",
+    place: "Bahrain",
+    bodyId: "forum-education",
+    groupId: "forum-education-2026-28-office-bearers",
   },
 ];

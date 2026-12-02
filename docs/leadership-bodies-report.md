@@ -39,9 +39,9 @@ office bearers yet, so none are listed.
 | 4 | Prof. Lalitha Mathew | Vice Chairperson | India – Central Kerala | Global |  |
 | 5 | Jolly Thadathil | President | Europe – Germany | Global |  |
 | 6 | Gregory Medayil | Vice President – Administration | Europe – Germany | Global |  |
-| 7 | Rajesh Pillai | Vice President – Organisation | Middle East – Umm Al Quwain | Global |  |
+| 7 | Rajesh Pillai | Vice President – Organisation | Middle East | Global |  |
 | 8 | Dr. P. B. Boss | Vice President – Organisation | India | Global |  |
-| 9 | Christopher Varghese | General Secretary | Middle East – Umm Al Quwain | Global |  |
+| 9 | Christopher Varghese | General Secretary | Bangalore, India | Global |  |
 | 10 | Smitha Sony | Associate Secretary | America | Global |  |
 | 11 | Johnson Thalachelloor | Treasurer | America | Global |  |
 | 12 | Prof. Sam Luke Mannikarottu | Associate Treasurer | America – New York | Global |  |
@@ -122,9 +122,9 @@ office bearers yet, so none are listed.
 | --- | --- | --- | --- | --- | --- |
 | 1 | Jolly Thadathil | President | Europe – Germany | Global |  |
 | 2 | Gregory Medayil | Vice President – Administration | Europe – Germany | Global |  |
-| 3 | Rajesh Pillai | Vice President – Organisation | Middle East – Umm Al Quwain | Global |  |
+| 3 | Rajesh Pillai | Vice President – Organisation | Middle East | Global |  |
 | 4 | Dr. P. B. Boss | Vice President – Organisation | India | Global |  |
-| 5 | Christopher Varghese | General Secretary | Middle East – Umm Al Quwain | Global |  |
+| 5 | Christopher Varghese | General Secretary | Bangalore, India | Global |  |
 | 6 | Smitha Sony | Associate Secretary | America | Global |  |
 | 7 | Johnson Thalachelloor | Treasurer | America | Global |  |
 | 8 | Pinto Kannampally | Region President | America Regional Council | Regional |  |

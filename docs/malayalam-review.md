@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2931 texts: 900 drafts, 2028 from the reference, 3 English only. Reviewed: 0.
+2935 texts: 914 drafts, 2018 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -35,9 +35,9 @@ regenerated.
 | [Home](#home) | 28 | 506 | 0 | 0 |
 | [About](#about) | 23 | 149 | 0 | 0 |
 | [Governance and By-Laws](#governance-and-by-laws) | 89 | 198 | 0 | 0 |
-| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 129 | 158 | 0 | 0 |
+| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 138 | 153 | 0 | 0 |
 | [Global Network](#global-network) | 82 | 127 | 0 | 0 |
-| [Forums](#forums) | 38 | 33 | 0 | 0 |
+| [Forums](#forums) | 43 | 28 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
 | [Events](#events) | 19 | 49 | 0 | 0 |
 | [History](#history) | 19 | 110 | 0 | 0 |
@@ -1544,7 +1544,12 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-702791c7 | Draft | bodies.json | India Regional Council | ഇന്ത്യ മേഖലാ കൗൺസിൽ |  |  |
 | C-267680c2 | Draft | bodies.json | Far East & Australia Regional Council | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ കൗൺസിൽ |  |  |
 | C-8b31144e | Draft | bodies.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |  |  |
-| C-0653a2f8 | Draft | bodies.json | Business Forum (WMCCI) | ബിസിനസ് ഫോറം (WMCCI) |  |  |
+| C-8d4199b2 | Draft | bodies.json | International Education Forum | അന്താരാഷ്ട്ര വിദ്യാഭ്യാസ ഫോറം |  |  |
+| C-b2e8256a | Draft | bodies.json | International Arts & Cultural Forum | അന്താരാഷ്ട്ര കലാ-സാംസ്കാരിക ഫോറം |  |  |
+| C-74923403 | Draft | bodies.json | International NRK Forum | അന്താരാഷ്ട്ര NRK ഫോറം |  |  |
+| C-fe32c0c8 | Draft | bodies.json | International Legal Forum | അന്താരാഷ്ട്ര നിയമ ഫോറം |  |  |
+| C-fdf4d6f7 | Draft | bodies.json | International Business Forum (WMCCI) | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം (WMCCI) |  |  |
+| C-3a1c5b8a | Draft | bodies.json | International Tourism Forum | അന്താരാഷ്ട്ര ടൂറിസം ഫോറം |  |  |
 | C-1952e52e | Draft | bodies.json | America Region Women’s Forum | അമേരിക്ക മേഖലാ വനിതാ ഫോറം |  |  |
 | C-2225f3af | Draft | bodies.json | Middle East Region Women’s Forum | മിഡിൽ ഈസ്റ്റ് മേഖലാ വനിതാ ഫോറം |  |  |
 | C-94d46997 | Draft | bodies.json | North Texas Province | നോർത്ത് ടെക്സസ് പ്രവിശ്യ |  |  |
@@ -1593,9 +1598,13 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-82e44f0c | Draft | bodies.json | Pune Province | പൂനെ പ്രവിശ്യ |  |  |
 | C-07799ae3 | Draft | bodies.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
 | C-bfbd509c | Draft | bodies.json | Brampton Province | ബ്രാംപ്ടൺ പ്രവിശ്യ |  |  |
+| C-1a85e1c7 | Draft | role-groups.json | Bangalore, India | ബെംഗളൂരു, ഇന്ത്യ |  |  |
+| C-75f0fd2f | Draft | role-groups.json (3 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
+| C-69c3b2b0 | Draft | role-groups.json (2 places) | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
 | C-76184cf7 | Draft | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
 | C-5a4b6e9c | Draft | role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |  |  |
 | C-37f04ce2 | Draft | role-groups.json (3 places) | Co-Convener | കോ-കൺവീനർ |  |  |
+| C-0e2a1e72 | Draft | role-groups.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |  |  |
 | C-3cac5f24 | Draft | role-groups.json (33 places) | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |  |  |
 | C-b1fe29d7 | Draft | role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
 | C-0840f27b | Draft | role-groups.json (3 places) | Region Chairman | മേഖലാ ചെയർമാൻ |  |  |
@@ -1653,7 +1662,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-dec0a9ca | Draft | role-groups.json | WMC - Vice Chairman | WMC - വൈസ് ചെയർമാൻ |  |  |
 | C-7dbc0eb5 | Draft | role-groups.json (4 places) | EC Member | EC അംഗം |  |  |
 | C-b464b956 | Draft | role-groups.json | Patron | രക്ഷാധികാരി |  |  |
-| C-75f0fd2f | Draft | role-groups.json (2 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-e4a1ca23 | Draft | role-groups.json | Global Secretary | ഗ്ലോബൽ സെക്രട്ടറി |  |  |
 | C-c678a7d2 | Draft | role-groups.json (2 places) | Europe Region Women’s Forum | യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം |  |  |
 | C-838d0b0e | Draft | role-groups.json | India Region Women’s Forum | ഇന്ത്യ മേഖലാ വനിതാ ഫോറം |  |  |
@@ -1665,8 +1673,9 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-1cf8146c | Draft | role-groups.json | India Region Youth Forum | ഇന്ത്യ മേഖലാ യൂത്ത് ഫോറം |  |  |
 | C-3ec2ac9b | Draft | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-14260f51 | Draft | role-groups.json | Current | നിലവിലുള്ളത് |  |  |
-| C-69c3b2b0 | Draft | role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
+| C-dfddfa03 | Draft | roles.json | Bangalore, India | ബെംഗളൂരു, ഇന്ത്യ |  |  |
 | C-0dc1f40b | Draft | roles.json (12 places) | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |  |  |
+| C-c636a6c8 | Draft | roles.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |  |  |
 | C-07902939 | Draft | roles.json | Founder Member | സ്ഥാപക അംഗം |  |  |
 | C-675efa85 | Draft | roles.json (2 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-6b98d78b | Reference | bodies.json | Global Council | ഗ്ലോബൽ കൗൺസിൽ |  |  |
@@ -1679,26 +1688,21 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-4e0364b4 | Reference | bodies.json | Kerala Council | കേരള കൗൺസിൽ |  |  |
 | C-274d17d7 | Reference | bodies.json | Youth Forum | യൂത്ത് ഫോറം |  |  |
 | C-0427b717 | Reference | bodies.json | International Health & Medical Forum | അന്താരാഷ്ട്ര ആരോഗ്യ-മെഡിക്കൽ ഫോറം |  |  |
-| C-8c92138b | Reference | bodies.json | Education Forum | വിദ്യാഭ്യാസ ഫോറം |  |  |
-| C-125b2303 | Reference | bodies.json | Arts & Cultural Forum | കലാ-സാംസ്കാരിക ഫോറം |  |  |
-| C-d41830ad | Reference | bodies.json | NRK Forum | NRK ഫോറം |  |  |
-| C-789b672e | Reference | bodies.json | Legal Forum | നിയമ ഫോറം |  |  |
-| C-37c90d5b | Reference | bodies.json | Tourism Forum | ടൂറിസം ഫോറം |  |  |
 | C-36bc45bd | Reference | bodies.json | Frankfurt Province | ഫ്രാങ്ക്ഫർട്ട് പ്രവിശ്യ |  |  |
 | C-91573a26 | Reference | bodies.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-c595b50e | Reference | role-groups.json | Principal officers | പ്രധാന ഭാരവാഹികൾ |  |  |
 | C-e33536d7 | Reference | role-groups.json (48 places) | Chairman | ചെയർമാൻ |  |  |
 | C-826dccee | Reference | role-groups.json (4 places) | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
-| C-ed1b5604 | Reference | role-groups.json (103 places) | President | പ്രസിഡന്റ് |  |  |
+| C-ed1b5604 | Reference | role-groups.json (108 places) | President | പ്രസിഡന്റ് |  |  |
 | C-c0f4d858 | Reference | role-groups.json (5 places) | Europe – Germany | യൂറോപ്പ് – ജർമ്മനി |  |  |
 | C-041527de | Reference | role-groups.json (10 places) | General Secretary | ജനറൽ സെക്രട്ടറി |  |  |
-| C-39ebcab7 | Reference | role-groups.json (9 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
 | C-62daf3c4 | Reference | role-groups.json (91 places) | Treasurer | ട്രഷറർ |  |  |
-| C-f48014fb | Reference | role-groups.json (4 places) | America | അമേരിക്ക |  |  |
+| C-f48014fb | Reference | role-groups.json (5 places) | America | അമേരിക്ക |  |  |
+| C-ea087a84 | Reference | role-groups.json (2 places) | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-dc88a17e | Reference | role-groups.json | Executive | എക്സിക്യൂട്ടീവ് |  |  |
 | C-6de394ed | Reference | role-groups.json (22 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-23e652e6 | Reference | role-groups.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
-| C-33135ca8 | Reference | role-groups.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
+| C-33135ca8 | Reference | role-groups.json (3 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
 | C-33c2f98a | Reference | role-groups.json (12 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
 | C-7f35f9da | Reference | role-groups.json (2 places) | India – Central Kerala | ഇന്ത്യ – മധ്യ കേരളം |  |  |
 | C-031702ef | Reference | role-groups.json | Vice President – Administration | വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ |  |  |
@@ -1711,6 +1715,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-fd89a46e | Reference | role-groups.json (2 places) | India – South Kerala | ഇന്ത്യ – ദക്ഷിണ കേരളം |  |  |
 | C-8a7408f0 | Reference | role-groups.json | Forum office bearers | ഫോറം ഭാരവാഹികൾ |  |  |
 | C-8e15a4e3 | Reference | role-groups.json | Women's Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
+| C-39ebcab7 | Reference | role-groups.json (7 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
 | C-6c0f6173 | Reference | role-groups.json | Women's Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
 | C-0313352d | Reference | role-groups.json (5 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-2a2f9190 | Reference | role-groups.json (4 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
@@ -1752,12 +1757,11 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-81a2acee | Reference | role-groups.json | Far East & Australia | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ |  |  |
 | C-3131954d | Reference | role-groups.json | Africa | ആഫ്രിക്ക |  |  |
 | C-40e0460b | Reference | role-groups.json | Advisory Board | ഉപദേശക സമിതി |  |  |
-| C-ea087a84 | Reference | role-groups.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-151d208a | Reference | role-groups.json (4 places) | Regional committee | മേഖലാ കമ്മിറ്റി |  |  |
 | C-0ca0ca39 | Reference | role-groups.json (28 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-1e199d55 | Reference | role-groups.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-49f36276 | Reference | role-groups.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-7e646b4a | Reference | role-groups.json (88 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-7e646b4a | Reference | role-groups.json (89 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8f2a3666 | Reference | role-groups.json | America Region | അമേരിക്ക മേഖല |  |  |
 | C-922cdb65 | Reference | role-groups.json | Europe Region | യൂറോപ്പ് മേഖല |  |  |
 | C-cd300700 | Reference | role-groups.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
@@ -1766,15 +1770,14 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-b367ad24 | Reference | role-groups.json (47 places) | Provincial committee | പ്രൊവിൻഷ്യൽ കമ്മിറ്റി |  |  |
 | C-1510b937 | Reference | roles.json (47 places) | Chairman | ചെയർമാൻ |  |  |
 | C-e5d6e624 | Reference | roles.json (4 places) | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
-| C-60ca4078 | Reference | roles.json (96 places) | President | പ്രസിഡന്റ് |  |  |
+| C-60ca4078 | Reference | roles.json (100 places) | President | പ്രസിഡന്റ് |  |  |
 | C-36e2a0ae | Reference | roles.json (5 places) | Europe – Germany | യൂറോപ്പ് – ജർമ്മനി |  |  |
 | C-5737b22a | Reference | roles.json (10 places) | General Secretary | ജനറൽ സെക്രട്ടറി |  |  |
-| C-8985d8a5 | Reference | roles.json (9 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
 | C-fbe5a6c8 | Reference | roles.json (89 places) | Treasurer | ട്രഷറർ |  |  |
 | C-f6c54806 | Reference | roles.json (4 places) | America | അമേരിക്ക |  |  |
 | C-2f59fa03 | Reference | roles.json (22 places) | Vice Chairman | വൈസ് ചെയർമാൻ |  |  |
 | C-168db784 | Reference | roles.json | Europe – London, UK | യൂറോപ്പ് – ലണ്ടൻ, യു.കെ. |  |  |
-| C-fc6182e1 | Reference | roles.json (2 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
+| C-fc6182e1 | Reference | roles.json (3 places) | Middle East | മിഡിൽ ഈസ്റ്റ് |  |  |
 | C-c8a5a93c | Reference | roles.json (12 places) | Vice Chairperson | വൈസ് ചെയർപേഴ്സൺ |  |  |
 | C-02f42f1d | Reference | roles.json (2 places) | India – Central Kerala | ഇന്ത്യ – മധ്യ കേരളം |  |  |
 | C-a757b790 | Reference | roles.json | Vice President – Administration | വൈസ് പ്രസിഡന്റ് – അഡ്മിനിസ്ട്രേഷൻ |  |  |
@@ -1786,6 +1789,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-47655760 | Reference | roles.json (2 places) | Auditor | ഓഡിറ്റർ |  |  |
 | C-d3be2d79 | Reference | roles.json (2 places) | India – South Kerala | ഇന്ത്യ – ദക്ഷിണ കേരളം |  |  |
 | C-d70fe7be | Reference | roles.json | Women's Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
+| C-8985d8a5 | Reference | roles.json (7 places) | Middle East – Umm Al Quwain | മിഡിൽ ഈസ്റ്റ് – ഉമ്മുൽ ഖുവൈൻ |  |  |
 | C-1cc1f5f0 | Reference | roles.json | Women's Forum Secretary | വനിതാ ഫോറം സെക്രട്ടറി |  |  |
 | C-008d2179 | Reference | roles.json (5 places) | Youth Forum President | യൂത്ത് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-2b3ba239 | Reference | roles.json (4 places) | Youth Forum Secretary | യൂത്ത് ഫോറം സെക്രട്ടറി |  |  |
@@ -1824,7 +1828,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-97526c50 | Reference | roles.json | Chairman, Advisory Board | ചെയർമാൻ, ഉപദേശക സമിതി |  |  |
 | C-d1fab37b | Reference | roles.json | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-21e9f518 | Reference | roles.json (2 places) | Associate Secretaries | അസോസിയേറ്റ് സെക്രട്ടറിമാർ |  |  |
-| C-93e11da5 | Reference | roles.json (82 places) | Secretary | സെക്രട്ടറി |  |  |
+| C-93e11da5 | Reference | roles.json (83 places) | Secretary | സെക്രട്ടറി |  |  |
 | C-8bc1461f | Reference | roles.json (27 places) | Vice President | വൈസ് പ്രസിഡന്റ് |  |  |
 | C-e8b793a9 | Reference | roles.json (5 places) | Vice Presidents | വൈസ് പ്രസിഡന്റുമാർ |  |  |
 
@@ -2083,7 +2087,12 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-6d788ef2 | Draft | forums.json | America Region Youth Forum | അമേരിക്ക മേഖലാ യൂത്ത് ഫോറം |  |  |
 | C-b27a56f6 | Draft | forums.json | Far East & Australia Region Youth Forum | ഫാർ ഈസ്റ്റ് & ഓസ്ട്രേലിയ മേഖലാ യൂത്ത് ഫോറം |  |  |
 | C-849cf3ba | Draft | forums.json | Africa Region Youth Forum | ആഫ്രിക്ക മേഖലാ യൂത്ത് ഫോറം |  |  |
-| C-1995933e | Draft | forums.json | Business Forum (WMCCI) | ബിസിനസ് ഫോറം (WMCCI) |  |  |
+| C-3674bd54 | Draft | forums.json | International Education Forum | അന്താരാഷ്ട്ര വിദ്യാഭ്യാസ ഫോറം |  |  |
+| C-6c73bec6 | Draft | forums.json | International Arts & Cultural Forum | അന്താരാഷ്ട്ര കലാ-സാംസ്കാരിക ഫോറം |  |  |
+| C-94db11c7 | Draft | forums.json | International NRK Forum | അന്താരാഷ്ട്ര NRK ഫോറം |  |  |
+| C-09d2dd5c | Draft | forums.json | International Legal Forum | അന്താരാഷ്ട്ര നിയമ ഫോറം |  |  |
+| C-6179dcc9 | Draft | forums.json | International Business Forum (WMCCI) | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം (WMCCI) |  |  |
+| C-11acd7e8 | Draft | forums.json | International Tourism Forum | അന്താരാഷ്ട്ര ടൂറിസം ഫോറം |  |  |
 | M-9a22f211 | Reference | message Forums.byLawsArtIvV | (By-Laws, Art. IV §V) | (ബൈലോ, ആർട്ടി. IV §V) |  |  |
 | M-d41d1016 | Reference | message Forums.globalPresident202628 | Global President · 2026–28 | ഗ്ലോബൽ പ്രസിഡന്റ് · 2026–28 |  |  |
 | M-e7c705e2 | Reference | message Forums.globalCaucusesOfWmcMembers | Global caucuses of WMC members around a shared field of work. | പൊതു പ്രവർത്തന മേഖലയെ ചുറ്റിപ്പറ്റിയുള്ള WMC അംഗങ്ങളുടെ ആഗോള കൂട്ടായ്മകൾ. |  |  |
@@ -2109,14 +2118,9 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-f5a4b966 | Reference | forums.json | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |
 | C-899d438c | Reference | forums.json | International Health & Medical Forum | അന്താരാഷ്ട്ര ആരോഗ്യ-മെഡിക്കൽ ഫോറം |  |  |
 | C-64a60f1b | Reference | forums.json (7 places) | Forum | ഫോറം |  |  |
-| C-cab5f14d | Reference | forums.json | Education Forum | വിദ്യാഭ്യാസ ഫോറം |  |  |
-| C-2af44f18 | Reference | forums.json | Arts & Cultural Forum | കലാ-സാംസ്കാരിക ഫോറം |  |  |
-| C-ca53e3bb | Reference | forums.json | NRK Forum | NRK ഫോറം |  |  |
-| C-a9600dfc | Reference | forums.json | Legal Forum | നിയമ ഫോറം |  |  |
 | C-ddab802d | Reference | forums.json (2 places) | Global | ആഗോളം |  |  |
 | C-8925eb22 | Reference | forums.json | Europe | യൂറോപ്പ് |  |  |
 | C-82fbfff0 | Reference | forums.json (2 places) | Activities | പ്രവർത്തനങ്ങൾ |  |  |
-| C-2d35436f | Reference | forums.json | Tourism Forum | ടൂറിസം ഫോറം |  |  |
 
 ## Impact
 

@@ -60,11 +60,15 @@ import { INACTIVE_REGION_TERMS } from "./extract/supplied-regions.ts";
 import { pageLiteral, pageScript, readReference, REFERENCE, runAssets } from "./extract/sources.ts";
 import {
   BRAMPTON,
+  GLOBAL_AFTER_CPST,
   GLOBAL_STANDALONE_LIST,
   HONORARY_BODY,
   SUPPLIED_ADDITIONAL_ROLES,
   SUPPLIED_APPOINTMENTS,
+  SUPPLIED_FORUM_CARDS,
   SUPPLIED_FORUM_MEMBERS,
+  SUPPLIED_FORUM_NAMES,
+  SUPPLIED_PLACES,
   SUPPLIED_FORUM_WINGS,
   SUPPLIED_GROUPS,
   SUPPLIED_PHOTO_DIR,
@@ -1151,8 +1155,24 @@ const affiliates: Affiliate[] = (() => {
   note("supplied: new province", where, "", BRAMPTON.name);
 
   for (const s of SUPPLIED_GROUPS) group(s.id, s.title, s.shownOn, s.termId);
+  // A list with `before` is shown before that list on the body's page (2026–28 before 2024–26).
+  for (const s of SUPPLIED_GROUPS) {
+    if (!("before" in s)) continue;
+    const order = [...groups.entries()].filter(([id]) => id !== s.id);
+    const at = order.findIndex(([id]) => id === s.before);
+    if (at < 0) throw new Error(`supplied list ${s.id}: no list ${s.before}`);
+    order.splice(at, 0, [s.id, groups.get(s.id)!]);
+    groups.clear();
+    for (const [id, x] of order) groups.set(id, x);
+  }
 
   const supplied = new Set<string>();
+  /** The post counts towards fewer leadership bodies than the derived rule gives. */
+  const override = (role: Role, a: (typeof SUPPLIED_APPOINTMENTS)[number], at: string) => {
+    if (!a.bodiesOverride) return;
+    role.bodiesOverride = { remove: [...a.bodiesOverride.remove] };
+    note("supplied: not on the council", `${role.id} · ${a.position}`, "", at);
+  };
   for (const a of SUPPLIED_APPOINTMENTS) {
     const at = `supplied · ${a.groupId} · ${a.position}`;
     const g = groups.get(a.groupId);
@@ -1188,6 +1208,7 @@ const affiliates: Affiliate[] = (() => {
         );
       }
       if (a.note) role.note = localized(a.note, at);
+      override(role, a, at);
       supplied.add(id);
     } else {
       list(g, {
@@ -1201,8 +1222,67 @@ const affiliates: Affiliate[] = (() => {
       });
       const role = roles.find((x) => x.id === g.entries.at(-1)!.roleId)!;
       note("supplied: post added", `${g.id} · ${a.position}`, "", role.personId!);
+      override(role, a, at);
       supplied.add(role.personId!);
     }
+  }
+
+  // Place corrections: the post's place in every list that shows it.
+  for (const s of SUPPLIED_PLACES) {
+    const at = `supplied · place · ${s.personId}`;
+    const seats = roles.filter(
+      (r) =>
+        r.personId === s.personId &&
+        r.bodyId === s.bodyId &&
+        r.termId === s.termId &&
+        r.position.en === s.position,
+    );
+    if (seats.length !== 1) throw new Error(`${at}: ${seats.length} "${s.position}" posts`);
+    const role = seats[0]!;
+    const place = localized(s.place, at);
+    note("supplied: place", `${role.id} · ${s.position}`, role.place?.en ?? "(none)", s.place);
+    role.place = place;
+    if ("confirmed" in s && role.note === null) {
+      delete role.note;
+      note("supplied: appointment confirmed", `${role.id} · ${s.position}`, "<NeedData />", "");
+    }
+    for (const g of groups.values())
+      for (const e of g.entries) if (e.roleId === role.id) e.place = place;
+  }
+
+  // Forum display names ("International" prefix); the slugs stay.
+  for (const [slug, name] of Object.entries(SUPPLIED_FORUM_NAMES)) {
+    const forum = forums.find((f) => f.slug === slug);
+    const b = bodies.get(`forum-${slug}`);
+    if (!forum || !b) throw new Error(`supplied forum name: no forum "${slug}"`);
+    note("supplied: forum name", `forum ${slug}`, forum.name.en, name);
+    forum.name = localized(name, `forum ${slug}`);
+    b.name = localized(name, `body forum-${slug}`);
+  }
+
+  // Forum cards show the 2026–28 president and their place.
+  for (const c of SUPPLIED_FORUM_CARDS) {
+    const forum = forums.find((f) => f.slug === c.forumSlug);
+    if (!forum) throw new Error(`supplied forum card: no forum "${c.forumSlug}"`);
+    const holds = roles.some(
+      (r) =>
+        r.bodyId === forum.bodyId &&
+        r.termId === "2026-28" &&
+        r.personId === c.personId &&
+        r.position.en === "President",
+    );
+    if (!holds) throw new Error(`supplied forum card ${c.forumSlug}: ${c.personId} not President`);
+    note(
+      "supplied: forum card president",
+      `forum ${c.forumSlug}`,
+      `${forum.card.presidentId ?? "(none)"} · ${forum.card.detail?.en ?? ""}`,
+      `${c.personId} · ${c.detail}`,
+    );
+    forum.card = {
+      ...forum.card,
+      presidentId: c.personId,
+      detail: localized(c.detail, `forum ${c.forumSlug} card`),
+    };
   }
 
   // Provinces whose president-only list the update made a full committee: their page says so.
@@ -1315,6 +1395,21 @@ const affiliates: Affiliate[] = (() => {
   order.splice(at + 1, 0, [s.id, g]);
   groups.clear();
   for (const [id, x] of order) groups.set(id, x);
+}
+
+// The Advisory Board Chairman and the Goodwill Ambassador on the home page's Global Council,
+// right after the CPST cards (WMC, 3 December 2026). Display only: the posts stay standalone.
+{
+  const s = GLOBAL_AFTER_CPST;
+  const into = groups.get(s.into);
+  if (!into) throw new Error(`after CPST: no list ${s.into}`);
+  for (const e of s.entries) {
+    const entry = groups.get(e.from)?.entries.find((x) => x.position.en === e.position);
+    if (!entry) throw new Error(`after CPST: no "${e.position}" in ${e.from}`);
+    into.entries.push({ ...entry });
+    roleGroups.get(entry.roleId)?.add(s.into);
+    note("supplied: shown after the CPST cards", `${s.into} · ${e.position}`, e.from, s.into);
+  }
 }
 
 // ---------------------------------------------------------------- Supplied Europe Region

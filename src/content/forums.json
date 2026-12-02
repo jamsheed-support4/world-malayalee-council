@@ -333,11 +333,7 @@
       { "en": "Reliable health tourism in Kerala and India through one window." }
     ],
     "motto": null,
-    "card": {
-      "presidentId": "jimmy-lonappan-moyalan",
-      "secretaryId": null,
-      "detail": { "en": "Orthopaedic surgeon, UK" }
-    },
+    "card": { "presidentId": "bibin-baby", "secretaryId": null, "detail": { "en": "UK" } },
     "activitiesTitle": null,
     "activities": [
       {
@@ -398,7 +394,7 @@
     "slug": "education",
     "legacyKey": "education",
     "bodyId": "forum-education",
-    "name": { "en": "Education Forum", "ml": "വിദ്യാഭ്യാസ ഫോറം" },
+    "name": { "en": "International Education Forum", "ml": "അന്താരാഷ്ട്ര വിദ്യാഭ്യാസ ഫോറം" },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": { "en": "Academic cooperation, youth leadership and career guidance." },
@@ -411,11 +407,7 @@
       { "en": "Learning support for children in need." }
     ],
     "motto": null,
-    "card": {
-      "presidentId": "shemily-p-john",
-      "secretaryId": null,
-      "detail": { "en": "General Secretary Riya Koshy" }
-    },
+    "card": { "presidentId": "shemily-p-john", "secretaryId": null, "detail": { "en": "Bahrain" } },
     "activitiesTitle": null,
     "activities": [
       {
@@ -451,7 +443,10 @@
     "slug": "art-culture",
     "legacyKey": "arts",
     "bodyId": "forum-art-culture",
-    "name": { "en": "Arts & Cultural Forum", "ml": "കലാ-സാംസ്കാരിക ഫോറം" },
+    "name": {
+      "en": "International Arts & Cultural Forum",
+      "ml": "അന്താരാഷ്ട്ര കലാ-സാംസ്കാരിക ഫോറം"
+    },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": {
@@ -469,7 +464,7 @@
     "card": {
       "presidentId": "sooraj-lal-t-s",
       "secretaryId": null,
-      "detail": { "en": "Dubai, Middle East · Secretary Raju Kunnakattu" }
+      "detail": { "en": "Dubai Province, Middle East" }
     },
     "activitiesTitle": null,
     "activities": [
@@ -508,7 +503,7 @@
     "slug": "nrk",
     "legacyKey": "nrk",
     "bodyId": "forum-nrk",
-    "name": { "en": "NRK Forum", "ml": "NRK ഫോറം" },
+    "name": { "en": "International NRK Forum", "ml": "അന്താരാഷ്ട്ര NRK ഫോറം" },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": {
@@ -520,9 +515,9 @@
     "objectives": [{ "en": "Serve non-resident Keralites and their families." }],
     "motto": null,
     "card": {
-      "presidentId": "e-a-hakkim",
+      "presidentId": "johnson-baby",
       "secretaryId": null,
-      "detail": { "en": "Abu Dhabi, Middle East" }
+      "detail": { "en": "Umm Al Quwain, Middle East" }
     },
     "activitiesTitle": null,
     "activities": [],
@@ -536,7 +531,7 @@
     "slug": "legal",
     "legacyKey": "legal",
     "bodyId": "forum-legal",
-    "name": { "en": "Legal Forum", "ml": "നിയമ ഫോറം" },
+    "name": { "en": "International Legal Forum", "ml": "അന്താരാഷ്ട്ര നിയമ ഫോറം" },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": {
@@ -591,7 +586,10 @@
     "slug": "business",
     "legacyKey": "business",
     "bodyId": "forum-business",
-    "name": { "en": "Business Forum (WMCCI)", "ml": "ബിസിനസ് ഫോറം (WMCCI)" },
+    "name": {
+      "en": "International Business Forum (WMCCI)",
+      "ml": "അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം (WMCCI)"
+    },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": {
@@ -642,7 +640,7 @@
     "slug": "tourism",
     "legacyKey": "tourism",
     "bodyId": "forum-tourism",
-    "name": { "en": "Tourism Forum", "ml": "ടൂറിസം ഫോറം" },
+    "name": { "en": "International Tourism Forum", "ml": "അന്താരാഷ്ട്ര ടൂറിസം ഫോറം" },
     "short": { "en": "Forum", "ml": "ഫോറം" },
     "core": false,
     "purpose": {

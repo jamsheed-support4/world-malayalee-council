@@ -287,9 +287,9 @@ export function LeadershipPage({ directory, images, duties, email, regionNames }
     ...(
       [
         ["office-bearers", tg("jumpOfficeBearers")],
+        ["standalone-positions", tg("standalonePositions")],
         ["executive-council", tg("jumpExecutiveCouncil")],
         ["cabinet", tg("jumpCabinet")],
-        ["standalone-positions", tg("standalonePositions")],
       ] as const
     ).map(([id, text]) => ({ href: `#${id}`, text, shownIn: SHOWN_IN.global })),
     ...directory.regions.map((r) => ({
@@ -342,9 +342,11 @@ export function LeadershipPage({ directory, images, duties, email, regionNames }
       >
         <JumpLinks label={tg("onThisPage")} links={jumpLinks} />
         {globalSection("office-bearers", tg("officeBearers"), directory.officeBearers, true)}
+        {/* Right after the Office Bearers (WMC, 3 December 2026): Advisory Board Chairman,
+            Goodwill Ambassador, then the Auditor. */}
+        {globalSection("standalone-positions", tg("standalonePositions"), directory.standalone)}
         {globalSection("executive-council", tg("executiveCouncil"), directory.executiveCouncil)}
         {globalSection("cabinet", tg("cabinet"), directory.cabinet)}
-        {globalSection("standalone-positions", tg("standalonePositions"), directory.standalone)}
 
         <section
           aria-labelledby="regional-provincial"

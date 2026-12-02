@@ -137,7 +137,7 @@
   {
     "id": "forum-education",
     "type": "forum",
-    "name": { "en": "Education Forum", "ml": "വിദ്യാഭ്യാസ ഫോറം" },
+    "name": { "en": "International Education Forum", "ml": "അന്താരാഷ്ട്ര വിദ്യാഭ്യാസ ഫോറം" },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -146,7 +146,10 @@
   {
     "id": "forum-art-culture",
     "type": "forum",
-    "name": { "en": "Arts & Cultural Forum", "ml": "കലാ-സാംസ്കാരിക ഫോറം" },
+    "name": {
+      "en": "International Arts & Cultural Forum",
+      "ml": "അന്താരാഷ്ട്ര കലാ-സാംസ്കാരിക ഫോറം"
+    },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -155,7 +158,7 @@
   {
     "id": "forum-nrk",
     "type": "forum",
-    "name": { "en": "NRK Forum", "ml": "NRK ഫോറം" },
+    "name": { "en": "International NRK Forum", "ml": "അന്താരാഷ്ട്ര NRK ഫോറം" },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -164,7 +167,7 @@
   {
     "id": "forum-legal",
     "type": "forum",
-    "name": { "en": "Legal Forum", "ml": "നിയമ ഫോറം" },
+    "name": { "en": "International Legal Forum", "ml": "അന്താരാഷ്ട്ര നിയമ ഫോറം" },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -173,7 +176,10 @@
   {
     "id": "forum-business",
     "type": "forum",
-    "name": { "en": "Business Forum (WMCCI)", "ml": "ബിസിനസ് ഫോറം (WMCCI)" },
+    "name": {
+      "en": "International Business Forum (WMCCI)",
+      "ml": "അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം (WMCCI)"
+    },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
@@ -182,7 +188,7 @@
   {
     "id": "forum-tourism",
     "type": "forum",
-    "name": { "en": "Tourism Forum", "ml": "ടൂറിസം ഫോറം" },
+    "name": { "en": "International Tourism Forum", "ml": "അന്താരാഷ്ട്ര ടൂറിസം ഫോറം" },
     "parentId": "global-council",
     "regionSlug": null,
     "provinceSlug": null,
