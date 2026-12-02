@@ -21,6 +21,7 @@ import legal from "@/content/legal.json";
 import news from "@/content/news.json";
 import people from "@/content/people.json";
 import press from "@/content/press.json";
+import profiles from "@/content/profiles.json";
 import projects from "@/content/projects.json";
 import provinces from "@/content/provinces.json";
 import publications from "@/content/publications.json";
@@ -54,6 +55,7 @@ const site = SiteContent.parse({
     provinces,
     forums,
     affiliates,
+    profiles,
   },
   records: { themes, projects, events, news, press, history, conferences },
   resources: { gallery, videos, publications, articles, anniversaries, faq, bylaws, forms, legal },
@@ -92,6 +94,7 @@ export const index = {
   region: new Map(organisation.regions.map((r) => [r.slug, r])),
   province: new Map(organisation.provinces.map((p) => [p.slug, p])),
   forum: new Map(organisation.forums.map((f) => [f.slug, f])),
+  profile: new Map(organisation.profiles.map((p) => [p.personId, p])),
   theme: new Map(records.themes.map((t) => [t.slug, t])),
   project: new Map(records.projects.flatMap((p) => (p.slug ? [[p.slug, p] as const] : []))),
   event: new Map(records.events.map((e) => [e.slug, e])),

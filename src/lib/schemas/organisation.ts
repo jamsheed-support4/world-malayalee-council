@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { Affiliate, Forum } from "./forums.ts";
 import { Province, Region } from "./network.ts";
-import { Body, Person, Role, RoleGroup, Term } from "./people.ts";
+import { Body, Person, PersonProfile, Role, RoleGroup, Term } from "./people.ts";
 
 /**
  * Expected record counts, as the reference displays them, plus Brampton Province
@@ -43,6 +43,7 @@ export const Organisation = z
     provinces: z.array(Province),
     forums: z.array(Forum),
     affiliates: z.array(Affiliate),
+    profiles: z.array(PersonProfile),
   })
   .strict()
   .superRefine((data, ctx) => {
@@ -67,6 +68,7 @@ export const Organisation = z
       ["region slug", data.regions.map((r) => r.slug)],
       ["province slug", data.provinces.map((p) => p.slug)],
       ["forum slug", data.forums.map((f) => f.slug)],
+      ["profile person id", data.profiles.map((p) => p.personId)],
     ];
     for (const [label, values] of unique) {
       for (const d of duplicates(values)) fail(`Duplicate ${label}: ${d}`);
@@ -128,6 +130,15 @@ export const Organisation = z
         if (!ids.provinces.has(p.provinceSlug))
           fail(`Forum ${f.slug}: unknown province ${p.provinceSlug}`);
       }
+      if (f.membersGroupId) {
+        const g = data.roleGroups.find((x) => x.id === f.membersGroupId);
+        if (!g) fail(`Forum ${f.slug}: unknown members list ${f.membersGroupId}`);
+        else if (g.shownOn !== f.bodyId)
+          fail(`Forum ${f.slug}: members list ${g.id} is shown on ${g.shownOn}`);
+      }
+    }
+    for (const p of data.profiles) {
+      if (!ids.people.has(p.personId)) fail(`Profile: unknown person ${p.personId}`);
     }
     for (const p of data.people) {
       if (!usedPeople.has(p.id) && !KEPT_WITHOUT_ROLE.has(p.id))

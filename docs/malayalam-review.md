@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2928 texts: 897 drafts, 2028 from the reference, 3 English only. Reviewed: 0.
+2930 texts: 899 drafts, 2028 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ regenerated.
 | [Governance and By-Laws](#governance-and-by-laws) | 89 | 198 | 0 | 0 |
 | [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 129 | 158 | 0 | 0 |
 | [Global Network](#global-network) | 82 | 127 | 0 | 0 |
-| [Forums](#forums) | 35 | 33 | 0 | 0 |
+| [Forums](#forums) | 37 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
 | [Events](#events) | 19 | 49 | 0 | 0 |
 | [History](#history) | 19 | 110 | 0 | 0 |
@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6743 such texts.
+6824 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -2071,6 +2071,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-121663fa | Draft | message ForumsPage.activities | Activities | പ്രവർത്തനങ്ങൾ |  |  |
 | M-3fc7d95c | Draft | message ForumsPage.wingCurrentTerm | Current term · {term} | നിലവിലെ കാലാവധി · {term} |  |  |
 | M-f8cf46ac | Draft | message ForumsPage.wingPreviousTerm | Previous term · {term} | മുൻ കാലാവധി · {term} |  |  |
+| M-55d34ce4 | Draft | message ForumsPage.members | Members | അംഗങ്ങൾ |  |  |
+| M-2cc0994e | Draft | message ForumsPage.profile | Profile | പ്രൊഫൈൽ |  |  |
 | C-ace5e3cd | Draft | forums.json | Women's Forum ('Snehitha') | വനിതാ ഫോറം ('സ്നേഹിത') |  |  |
 | C-ad22f78b | Draft | forums.json | Women's Forum | വനിതാ ഫോറം |  |  |
 | C-7dafe2cc | Draft | forums.json | Middle East Women’s Forum | മിഡിൽ ഈസ്റ്റ് വനിതാ ഫോറം |  |  |

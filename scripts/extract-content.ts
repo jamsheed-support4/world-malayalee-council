@@ -21,6 +21,7 @@ import {
   type LocalizedText,
   Organisation,
   type Person,
+  type PersonProfile,
   SiteContent,
   type Province,
   type Region,
@@ -62,11 +63,13 @@ import {
   HONORARY_BODY,
   SUPPLIED_ADDITIONAL_ROLES,
   SUPPLIED_APPOINTMENTS,
+  SUPPLIED_FORUM_MEMBERS,
   SUPPLIED_FORUM_WINGS,
   SUPPLIED_GROUPS,
   SUPPLIED_PHOTO_DIR,
   SUPPLIED_PHOTO_ONLY,
   SUPPLIED_PHOTO_FILE,
+  SUPPLIED_PROFILES,
 } from "./extract/supplied-leadership.ts";
 import {
   FORMER_LEADER_PERSON_ID,
@@ -205,6 +208,7 @@ const photoSlots: PhotoSlot[] = [];
 const people = new Map<string, Person>();
 const bodies = new Map<string, Body>();
 const roles: Role[] = [];
+const profiles: PersonProfile[] = [];
 const groups = new Map<string, RoleGroup>();
 const seatIndex = new Map<string, Role>();
 const roleGroups = new Map<string, Set<string>>();
@@ -1067,6 +1071,8 @@ const forums: Forum[] = RAW_FORUMS.map((f) => {
       meta: localizedOrNull(m, where),
     })),
     plans: (f.plans ?? []).map((t) => localized(t, where)),
+    // Set by the supplied forum members (scripts/extract/supplied-leadership.ts).
+    membersGroupId: null,
     regional,
     provincial: f.provincial
       ? f.provincial.map(([name, text]) => {
@@ -1216,6 +1222,21 @@ const affiliates: Affiliate[] = (() => {
     }
   }
 
+  // Forum Members sections: the list is shown as member cards, not in the forum's sidebar.
+  for (const m of SUPPLIED_FORUM_MEMBERS) {
+    const forum = forums.find((f) => f.slug === m.forumSlug);
+    if (!forum) throw new Error(`supplied members: no forum "${m.forumSlug}"`);
+    if (!groups.has(m.groupId)) throw new Error(`supplied members: no list "${m.groupId}"`);
+    forum.membersGroupId = m.groupId;
+    note("supplied: forum members", `forum ${forum.slug}`, "", m.groupId);
+  }
+  for (const [id, bio] of Object.entries(SUPPLIED_PROFILES)) {
+    if (![...people.values()].some((p) => p.id === id))
+      throw new Error(`supplied profile: no person "${id}"`);
+    profiles.push({ personId: id, bio: bio ? localized(bio, `profile ${id}`) : null });
+    note("supplied: profile", `person ${id}`, "", bio ?? "none (<NeedData />)");
+  }
+
   // Additional roles shown on a Global Office Bearer card: text on the post, never a post of its own.
   for (const r of SUPPLIED_ADDITIONAL_ROLES) {
     const at = `supplied · additional role · ${r.personId}`;
@@ -1315,6 +1336,7 @@ const parsed = Organisation.safeParse({
   provinces,
   forums,
   affiliates,
+  profiles,
 });
 if (!parsed.success) {
   for (const issue of parsed.error.issues)
@@ -1382,6 +1404,7 @@ const files: Record<string, unknown> = {
   "provinces.json": organisation.provinces,
   "forums.json": organisation.forums,
   "affiliates.json": organisation.affiliates,
+  "profiles.json": organisation.profiles,
   "themes.json": records.themes,
   "projects.json": records.projects,
   "events.json": records.events,

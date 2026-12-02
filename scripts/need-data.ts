@@ -157,6 +157,25 @@ for (const forum of read<Array<Forum & { regional: Wing[] | null }>>("forums.jso
         `${wing.name.en}: its office bearers or activities.`,
       );
 
+// Forum Members sections: a card without a title, or a profile not supplied, shows <NeedData />.
+const profiles = new Map(
+  read<Array<{ personId: string; bio: LT | null }>>("profiles.json").map((p) => [p.personId, p]),
+);
+const names = new Map(
+  read<Array<{ id: string; name: string }>>("people.json").map((p) => [p.id, p.name]),
+);
+for (const forum of read<Array<Forum & { membersGroupId: string | null }>>("forums.json")) {
+  const group = listed.find((g) => g.id === forum.membersGroupId);
+  for (const entry of group?.entries ?? []) {
+    const personId = roles.get(entry.roleId)?.personId ?? null;
+    const who = `Member ${termLabel(group!.termId) ?? ""}, ${(personId && names.get(personId)) ?? "unknown"}`;
+    const page = [`/forums/${forum.slug}`, `Forums: ${forum.name.en}`] as const;
+    if (!entry.place) add(...page, `${who}: the one-line title on the member card.`);
+    if (!personId || !profiles.get(personId)?.bio)
+      add(...page, `${who}: the short profile shown when the card opens.`);
+  }
+}
+
 // ---------------------------------------------------------------- About
 
 type Founder = {

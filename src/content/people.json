@@ -766,7 +766,11 @@
   { "id": "nazrudhin", "name": "Nazrudhin", "photo": null },
   { "id": "unnikrishnan-s-p", "name": "Unnikrishnan S. P", "photo": null },
   { "id": "keseya-idiculla", "name": "Keseya Idiculla", "photo": null },
-  { "id": "shemily-p-john", "name": "Dr. Shemily P. John", "photo": null },
+  {
+    "id": "shemily-p-john",
+    "name": "Dr. Shemily P. John",
+    "photo": "source-images/leadership/shemily-p-john.png"
+  },
   { "id": "riya-koshy", "name": "Riya Koshy", "photo": null },
   {
     "id": "sooraj-lal-t-s",
@@ -1043,5 +1047,25 @@
     "id": "raghu-prakasan",
     "name": "Raghu Prakasan",
     "photo": "source-images/leadership/raghu-prakasan.png"
+  },
+  {
+    "id": "k-gopinath-menon",
+    "name": "Dr. K Gopinath Menon",
+    "photo": "source-images/leadership/k-gopinath-menon.png"
+  },
+  {
+    "id": "anand-r-nair",
+    "name": "Dr. Anand R Nair",
+    "photo": "source-images/leadership/anand-r-nair.png"
+  },
+  {
+    "id": "v-s-jayakumar",
+    "name": "Dr. V S Jayakumar",
+    "photo": "source-images/leadership/v-s-jayakumar.png"
+  },
+  {
+    "id": "shaiju-david-alfi",
+    "name": "Dr. Shaiju David Alfi",
+    "photo": "source-images/leadership/shaiju-david-alfi.png"
   }
 ]

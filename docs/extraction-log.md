@@ -7,9 +7,9 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 429 |  | not shown as a total |
-| Roles (seats) | 638 | 70 | not shown as a total |
-| Role lists | 127 |  |  |
+| People (unique) | 433 |  | not shown as a total |
+| Roles (seats) | 643 | 70 | not shown as a total |
+| Role lists | 128 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
 | Global Chairpersons | 11 | 0 | 11 lines (WMC list) |
@@ -25,7 +25,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Former regional committees 2024–26 | 53 | 0 | 4 regions |
 | Province committees 2026–28 | 216 | 62 | 46 provinces |
 | Province previous term 2024–26 | 214 | 0 |  |
-| Forum leadership lists | 37 | 1 |  |
+| Forum leadership lists | 42 | 1 |  |
 | Regions | 6 |  | 6 |
 | Provinces | 47 |  | 46 |
 | Provinces with Global Network pin | 43 |  | 43 pins in province-coords.json |
@@ -34,7 +34,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 191 |  |  |
+| People with photo | 196 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -332,7 +332,7 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | province brampton |  | Brampton Province |
 
-## supplied: post added (43)
+## supplied: post added (48)
 
 | Where | Before | After |
 |---|---|---|
@@ -379,6 +379,11 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | province-philadelphia-2026-28 · IT Coordinator |  | siju-sada |
 | province-philadelphia-2026-28 · Charity Coordinator |  | george-jacob |
 | province-philadelphia-2026-28 · Reception |  | prasad-baby |
+| forum-education-2026-28 · Member |  | shemily-p-john |
+| forum-education-2026-28 · Member |  | k-gopinath-menon |
+| forum-education-2026-28 · Member |  | anand-r-nair |
+| forum-education-2026-28 · Member |  | v-s-jayakumar |
+| forum-education-2026-28 · Member |  | shaiju-david-alfi |
 
 ## supplied: empty seat filled (55)
 
@@ -472,13 +477,29 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | province ras-al-khaimah | presidents | completed |
 | province bahrain | presidents | completed |
 
+## supplied: forum members (1)
+
+| Where | Before | After |
+|---|---|---|
+| forum education |  | forum-education-2026-28 |
+
+## supplied: profile (5)
+
+| Where | Before | After |
+|---|---|---|
+| person shemily-p-john |  | none (<NeedData />) |
+| person k-gopinath-menon |  | none (<NeedData />) |
+| person anand-r-nair |  | none (<NeedData />) |
+| person v-s-jayakumar |  | none (<NeedData />) |
+| person shaiju-david-alfi |  | none (<NeedData />) |
+
 ## supplied: additional role (1)
 
 | Where | Before | After |
 |---|---|---|
 | global-council-2026-28-12 · Associate Treasurer |  | Coordinator, WMC Housing Project |
 
-## supplied: photo (117)
+## supplied: photo (122)
 
 | Where | Before | After |
 |---|---|---|
@@ -588,6 +609,11 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 | person raghu-prakasan | none | source-images/leadership/raghu-prakasan.png |
 | person vijesh-kondedath | none | source-images/leadership/vijesh-kondedath.png |
 | person usha-suresh | none | source-images/leadership/usha-suresh.png |
+| person shemily-p-john | none | source-images/leadership/shemily-p-john.png |
+| person k-gopinath-menon | none | source-images/leadership/k-gopinath-menon.png |
+| person anand-r-nair | none | source-images/leadership/anand-r-nair.png |
+| person v-s-jayakumar | none | source-images/leadership/v-s-jayakumar.png |
+| person shaiju-david-alfi | none | source-images/leadership/shaiju-david-alfi.png |
 | person john-mathai | assets/x/opt/leaders/john-mathai-v3.webp | source-images/leadership/john-mathai.jpg |
 | person p-b-boss | assets/x/opt/leaders/pb-boss-v2.webp | source-images/leadership/p-b-boss.jpg |
 | person joseph-mathew | none | source-images/leadership/joseph-mathew.jpg |

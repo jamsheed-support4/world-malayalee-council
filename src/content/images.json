@@ -3413,6 +3413,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/anand-r-nair.png": {
+    "base": "/images/people/anand-r-nair",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/ancy-thalachelloor.jpg": {
     "base": "/images/people/ancy-thalachalloor",
     "width": 640,
@@ -4132,6 +4147,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/k-gopinath-menon.png": {
+    "base": "/images/people/k-gopinath-menon",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/k-p-p-nambiar.jpg": {
     "base": "/images/legacy/k-p-p-nambiar",
     "width": 332,
@@ -4683,10 +4713,40 @@
       "webp"
     ]
   },
+  "source-images/leadership/shaiju-david-alfi.png": {
+    "base": "/images/people/shaiju-david-alfi",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/shaji-dr.jpg": {
     "base": "/images/people/shaji-dr",
     "width": 640,
     "height": 853,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/shemily-p-john.png": {
+    "base": "/images/people/shemily-p-john",
+    "width": 640,
+    "height": 857,
     "widths": [
       160,
       320,
@@ -5088,6 +5148,21 @@
   },
   "source-images/leadership/usha-suresh.png": {
     "base": "/images/people/usha-suresh",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/v-s-jayakumar.png": {
+    "base": "/images/people/v-s-jayakumar",
     "width": 640,
     "height": 857,
     "widths": [

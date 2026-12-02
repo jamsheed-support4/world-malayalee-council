@@ -58,6 +58,7 @@
     ],
     "services": [],
     "plans": [],
+    "membersGroupId": null,
     "regional": [
       {
         "name": { "en": "America Region Women’s Forum" },
@@ -245,6 +246,7 @@
     ],
     "services": [],
     "plans": [],
+    "membersGroupId": null,
     "regional": [
       {
         "name": { "en": "Middle East Youth Forum" },
@@ -388,6 +390,7 @@
       { "en": "Free medical camps and organ-donation awareness" },
       { "en": "More health tourism work and closer collaboration with provinces and forums" }
     ],
+    "membersGroupId": null,
     "regional": null,
     "provincial": null
   },
@@ -440,6 +443,7 @@
     ],
     "services": [],
     "plans": [],
+    "membersGroupId": "forum-education-2026-28",
     "regional": null,
     "provincial": null
   },
@@ -496,6 +500,7 @@
     ],
     "services": [],
     "plans": [],
+    "membersGroupId": null,
     "regional": null,
     "provincial": null
   },
@@ -523,6 +528,7 @@
     "activities": [],
     "services": [],
     "plans": [],
+    "membersGroupId": null,
     "regional": null,
     "provincial": null
   },
@@ -577,6 +583,7 @@
         "en": "Global Legal & Career Help Desks: an online platform with round-the-clock help desks connecting new immigrants and students with legal advisers and career networks"
       }
     ],
+    "membersGroupId": null,
     "regional": null,
     "provincial": null
   },
@@ -627,6 +634,7 @@
     ],
     "services": [],
     "plans": [],
+    "membersGroupId": null,
     "regional": null,
     "provincial": null
   },
@@ -677,6 +685,7 @@
     ],
     "services": [],
     "plans": [],
+    "membersGroupId": null,
     "regional": null,
     "provincial": null
   }

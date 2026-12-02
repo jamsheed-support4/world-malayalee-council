@@ -4328,6 +4328,37 @@
     ]
   },
   {
+    "id": "forum-education-2026-28",
+    "title": { "en": "2026–28" },
+    "shownOn": "forum-education",
+    "termId": "2026-28",
+    "entries": [
+      {
+        "roleId": "forum-education-2026-28-1",
+        "position": { "en": "Member" },
+        "place": { "en": "Head of General Studies Unit, University College of Bahrain" }
+      },
+      {
+        "roleId": "forum-education-2026-28-2",
+        "position": { "en": "Member" },
+        "place": { "en": "Principal, The New Indian School" }
+      },
+      {
+        "roleId": "forum-education-2026-28-3",
+        "position": { "en": "Member" },
+        "place": { "en": "Principal, Birla Public School, Qatar" }
+      },
+      {
+        "roleId": "forum-education-2026-28-4",
+        "position": { "en": "Member" },
+        "place": {
+          "en": "Former Professor & Head, Department of Physics, Mar Ivanios College, Trivandrum; Hon. Secretary, ICOPVS"
+        }
+      },
+      { "roleId": "forum-education-2026-28-5", "position": { "en": "Member" }, "place": null }
+    ]
+  },
+  {
     "id": "forum-women-europe-2026-28",
     "title": { "en": "Europe Region Women’s Forum", "ml": "യൂറോപ്പ് മേഖലാ വനിതാ ഫോറം" },
     "shownOn": "forum-women",

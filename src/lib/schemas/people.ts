@@ -13,6 +13,16 @@ export const Person = z
   .strict();
 export type Person = z.infer<typeof Person>;
 
+/** A person's short profile, shown when their member card opens (forum Members section). */
+export const PersonProfile = z
+  .object({
+    personId: Slug,
+    /** null: WMC has not supplied the profile yet, rendered with <NeedData />. */
+    bio: LocalizedText.nullable(),
+  })
+  .strict();
+export type PersonProfile = z.infer<typeof PersonProfile>;
+
 /** A two-year leadership term. */
 export const Term = z
   .object({

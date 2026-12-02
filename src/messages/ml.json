@@ -336,7 +336,9 @@
     "president": "പ്രസിഡന്റ്",
     "activities": "പ്രവർത്തനങ്ങൾ",
     "wingCurrentTerm": "നിലവിലെ കാലാവധി · {term}",
-    "wingPreviousTerm": "മുൻ കാലാവധി · {term}"
+    "wingPreviousTerm": "മുൻ കാലാവധി · {term}",
+    "members": "അംഗങ്ങൾ",
+    "profile": "പ്രൊഫൈൽ"
   },
   "ImpactPage": {
     "theme": "വിഷയം",

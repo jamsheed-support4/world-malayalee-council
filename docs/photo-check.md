@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 191 of 429
+- People with a photo: 196 of 433
 - Photo slots checked: 135
-- New photo where the reference showed initials: 5
+- New photo where the reference showed initials: 6
 - Same slot, different photo file: 8
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 23
-- Photos matched by another spelling or the loose lookup: 122
+- Photos matched by another spelling or the loose lookup: 127
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -31,6 +31,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 | P C Cherian | `source-images/leadership/p-c-cherian.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | P C Cherian | supplied by WMC (November 2026) |
 | Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | Shiju Thomas | supplied by WMC (November 2026) |
 | Benny Abraham | `source-images/leadership/benny-abraham.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | Benny Abraham | supplied by WMC (November 2026) |
+| Dr. Shemily P. John | `source-images/leadership/shemily-p-john.png` | Forum page: president photo (forum-education) | Dr. Shemily P. John | supplied by WMC (November 2026) |
 | E.A. Hakkim | `assets/x/opt/members/ea-hakkim-v3.jpg` | Forum page: president photo (forum-nrk) | E.A. Hakkim | Global Network photos, name "E.A. Hakkim" |
 
 ## 2. Same slot, different photo file
@@ -149,6 +150,7 @@ Check these first: the photo was found under a different name than the person's 
 | Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |
 | Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | supplied by WMC (November 2026) |
 | Benny Abraham | `source-images/leadership/benny-abraham.jpg` | supplied by WMC (November 2026) |
+| Dr. Shemily P. John | `source-images/leadership/shemily-p-john.png` | supplied by WMC (November 2026) |
 | Sooraj Lal T.S. | `assets/opt/leaders/sooraj-lal.webp` | photo given in the list |
 | Raju Kunnakattu | `source-images/leadership/raju-kunnakattu.jpg` | supplied by WMC (November 2026) |
 | Sunilkumar Sankunny | `source-images/leadership/sunilkumar-sankunny.jpg` | supplied by WMC (November 2026) |
@@ -211,6 +213,10 @@ Check these first: the photo was found under a different name than the person's 
 | Bahas Hussain | `source-images/leadership/bahas-hussain.jpg` | supplied by WMC (November 2026) |
 | Binoy Meenadom | `source-images/leadership/binoy-meenadom.jpg` | supplied by WMC (November 2026) |
 | Raghu Prakasan | `source-images/leadership/raghu-prakasan.png` | supplied by WMC (November 2026) |
+| Dr. K Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
+| Dr. Anand R Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
+| Dr. V S Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
+| Dr. Shaiju David Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |
 
 ## 6. Same name with posts in more than one region
 
@@ -363,6 +369,7 @@ but with one photo per person they now follow the person everywhere.
 | Joel George Joseph | `assets/x/opt/members/joel-george-joseph-v3.jpg` | Global Network photos, name "Joel George Joseph" |
 | Mohan KS | `assets/x/opt/members/mohan-ks-v3.jpg` | Global Network photos, name "Mohan KS" |
 | Muralidhar Nair | `assets/x/opt/members/muralidhar-nair-v3.jpg` | Global Network photos, name "Muralidhar Nair" |
+| Dr. Shemily P. John | `source-images/leadership/shemily-p-john.png` | supplied by WMC (November 2026) |
 | Sooraj Lal T.S. | `assets/opt/leaders/sooraj-lal.webp` | photo given in the list |
 | Raju Kunnakattu | `source-images/leadership/raju-kunnakattu.jpg` | supplied by WMC (November 2026) |
 | Sunilkumar Sankunny | `source-images/leadership/sunilkumar-sankunny.jpg` | supplied by WMC (November 2026) |
@@ -425,3 +432,7 @@ but with one photo per person they now follow the person everywhere.
 | Bahas Hussain | `source-images/leadership/bahas-hussain.jpg` | supplied by WMC (November 2026) |
 | Binoy Meenadom | `source-images/leadership/binoy-meenadom.jpg` | supplied by WMC (November 2026) |
 | Raghu Prakasan | `source-images/leadership/raghu-prakasan.png` | supplied by WMC (November 2026) |
+| Dr. K Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
+| Dr. Anand R Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
+| Dr. V S Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
+| Dr. Shaiju David Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |

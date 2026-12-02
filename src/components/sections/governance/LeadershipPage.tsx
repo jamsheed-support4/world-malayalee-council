@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
-import { LocalText, NeedData, Portrait } from "@/components/ui";
+import { LocalText, NeedData } from "@/components/ui";
 import { EnquiryLink } from "@/components/forms/EnquiryLink";
 import type {
   Appointment,
@@ -11,10 +11,10 @@ import type {
 } from "@/lib/data";
 import { cx } from "@/lib/cx";
 import type { ImageInfo, LocalizedText } from "@/lib/schemas/index.ts";
-import { PersonName } from "../shared/Text";
-import { LeaderCard } from "./LeaderCard";
+import { LeaderCard } from "../shared/LeaderCard";
+import { LEADER_CARD } from "../shared/leader-card-style";
+import { PersonCardSummary } from "../shared/PersonCardSummary";
 import { LeadershipFilter } from "./LeadershipFilter";
-import { LEADER_CARD } from "./leader-card-style";
 
 const PILL = "rounded-full px-[9px] py-[5px] text-[11px] leading-[1.2]";
 
@@ -89,67 +89,63 @@ function Summary({
   ];
   const notes = card.appointments.flatMap((a) => (a.note ? [a.note] : []));
   return (
-    <>
-      <span className="grid aspect-[4/5] w-24 flex-none place-items-center overflow-hidden border-r-3 border-kasavu bg-portrait-bg min-[621px]:w-full min-[621px]:border-r-0 min-[621px]:border-b-3">
-        {/* One placeholder for every missing photo: the initials, or nothing for an unknown holder. */}
-        <Portrait
-          image={image}
-          name={name}
-          alt=""
-          sizes="(min-width: 901px) 270px, (min-width: 621px) 45vw, 96px"
-          initialsClass="text-[28px] leading-none text-gold-pale min-[621px]:text-[46px]"
-        />
-      </span>
-      <span className="block min-w-0 flex-auto px-3 py-2.5 [overflow-wrap:anywhere] min-[621px]:px-[18px] min-[621px]:pt-4 min-[621px]:pb-3.5">
-        <span
-          className={cx(
-            PILL,
-            style.badge,
-            "mb-1.5 inline-block py-[3px] text-[10.5px] font-bold tracking-[0.12em] uppercase",
-          )}
-        >
-          {tg("levelBadge", { level: first.level })}
-        </span>
-        {card.appointments.map((a) => (
+    <PersonCardSummary
+      image={image}
+      name={name}
+      sizes="(min-width: 901px) 270px, (min-width: 621px) 45vw, 96px"
+      before={
+        <>
           <span
-            key={a.roleId}
-            className="block text-[11px] leading-[1.35] font-bold tracking-[0.08em] text-gold-text uppercase"
+            className={cx(
+              PILL,
+              style.badge,
+              "mb-1.5 inline-block py-[3px] text-[10.5px] font-bold tracking-[0.12em] uppercase",
+            )}
           >
-            <LocalText text={a.designation} />
-            {showAdditional && a.additionalRole ? (
-              <span className="mt-0.5 block">
-                <LocalText text={a.additionalRole} />
+            {tg("levelBadge", { level: first.level })}
+          </span>
+          {card.appointments.map((a) => (
+            <span
+              key={a.roleId}
+              className="block text-[11px] leading-[1.35] font-bold tracking-[0.08em] text-gold-text uppercase"
+            >
+              <LocalText text={a.designation} />
+              {showAdditional && a.additionalRole ? (
+                <span className="mt-0.5 block">
+                  <LocalText text={a.additionalRole} />
+                </span>
+              ) : null}
+            </span>
+          ))}
+        </>
+      }
+      after={
+        <>
+          {notes.length ? (
+            <span className="mb-2 block text-[12.5px] leading-[1.35] font-medium text-muted">
+              {notes.map((n) => (
+                <LocalText key={n.en} text={n} />
+              ))}
+            </span>
+          ) : null}
+          <span className="flex flex-wrap items-center gap-1.5">
+            {places.map((p) => (
+              <span key={p.en} className={`${PILL} bg-mint font-semibold text-forest`}>
+                <LocalText text={p} />
+              </span>
+            ))}
+            <span className={`${PILL} bg-action leading-none font-bold text-white`}>{term}</span>
+            {card.appointments.some((a) => !a.votingRights) ? (
+              <span
+                className={`${PILL} border border-gold-border bg-cream-warm font-bold text-gold-text-strong`}
+              >
+                {tg("withoutVotingRights")}
               </span>
             ) : null}
           </span>
-        ))}
-        <span className="mt-1 mb-2 block font-display text-xl leading-[1.15] font-semibold text-forest min-[621px]:mt-1.5 min-[621px]:mb-2.5 min-[621px]:text-[22px]">
-          {name ? <PersonName>{name}</PersonName> : <NeedData />}
-        </span>
-        {notes.length ? (
-          <span className="mb-2 block text-[12.5px] leading-[1.35] font-medium text-muted">
-            {notes.map((n) => (
-              <LocalText key={n.en} text={n} />
-            ))}
-          </span>
-        ) : null}
-        <span className="flex flex-wrap items-center gap-1.5">
-          {places.map((p) => (
-            <span key={p.en} className={`${PILL} bg-mint font-semibold text-forest`}>
-              <LocalText text={p} />
-            </span>
-          ))}
-          <span className={`${PILL} bg-action leading-none font-bold text-white`}>{term}</span>
-          {card.appointments.some((a) => !a.votingRights) ? (
-            <span
-              className={`${PILL} border border-gold-border bg-cream-warm font-bold text-gold-text-strong`}
-            >
-              {tg("withoutVotingRights")}
-            </span>
-          ) : null}
-        </span>
-      </span>
-    </>
+        </>
+      }
+    />
   );
 }
 

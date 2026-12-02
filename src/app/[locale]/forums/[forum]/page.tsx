@@ -8,6 +8,7 @@ import { NetworkFrame } from "@/components/sections/network/NetworkFrame";
 import {
   getForum,
   getForumLeadership,
+  getForumMembers,
   getForums,
   getImage,
   getPerson,
@@ -45,8 +46,9 @@ export default async function Page({ params }: Props) {
   const forum = await getForum((await params).forum);
   if (!forum) notFound();
 
-  const [lists, contact, th, terms] = await Promise.all([
+  const [lists, members, contact, th, terms] = await Promise.all([
     getForumLeadership(forum.slug),
+    getForumMembers(forum.slug),
     getSiteContact(),
     getTranslations("Home"),
     getTerms(),
@@ -108,6 +110,7 @@ export default async function Page({ params }: Props) {
         terms={terms}
         provinces={provinces}
         president={{ name: person?.name ?? null, image: await getImage(person?.photo) }}
+        members={members}
         helpdesk={contact.emails.helpdesk}
       />
     </NetworkFrame>

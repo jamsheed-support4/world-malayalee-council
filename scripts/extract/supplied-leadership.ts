@@ -75,6 +75,13 @@
 //   confirmed by the project owner, Baiju K S ("Baiju K.S."), Shabu Mustafa ("Shabu Musthafa")
 //   and Unnikrishnan V A ("Unnikrishnan"). The other 12 are new records. Anil Placheril's
 //   supplied photo replaces the reference one.
+// - Education Forum members 2026–28 (project owner, 2 December 2026; not yet confirmed by WMC,
+//   not to be published before WMC confirms): five members, shown as cards in the forum page's
+//   Members section (photo, name, one-line title, profile), not in the sidebar Leadership box.
+//   Dr. Shemily P. John (Education Forum President 2024–26) keeps her record and is listed as a
+//   Member until WMC gives her 2026–28 post. Different people: Dr. V S Jayakumar is not
+//   Jayakumar Balakrishna (Riyadh). Dr. Shaiju David Alfi's title and all five profiles are
+//   not supplied yet (<NeedData />). The other four are new records.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -130,7 +137,10 @@ export type SuppliedAppointment = {
   /** Replace the person in the seat with this label. */
   replaces?: string;
   note?: string;
-  /** With `replaces`: the new holder's place; null clears the previous holder's. */
+  /**
+   * With `replaces`: the new holder's place; null clears the previous holder's. On an added post:
+   * the post's place (a forum member's one-line title).
+   */
   place?: string | null;
 };
 
@@ -167,7 +177,30 @@ export const SUPPLIED_GROUPS = [
     shownOn: "global-honorary",
     termId: "2026-28",
   },
+  {
+    id: "forum-education-2026-28",
+    title: "2026–28",
+    shownOn: "forum-education",
+    termId: "2026-28",
+  },
 ] as const;
+
+/** Lists shown as a forum's Members section (cards with profiles) instead of in its sidebar. */
+export const SUPPLIED_FORUM_MEMBERS = [
+  { forumSlug: "education", groupId: "forum-education-2026-28" },
+] as const;
+
+/**
+ * Short profiles, by person id, shown when a member card opens. null: not supplied yet
+ * (<NeedData />). English only; Malayalam pages show the English text.
+ */
+export const SUPPLIED_PROFILES: Readonly<Record<string, string | null>> = {
+  "shemily-p-john": null,
+  "k-gopinath-menon": null,
+  "anand-r-nair": null,
+  "v-s-jayakumar": null,
+  "shaiju-david-alfi": null,
+};
 
 /**
  * The Europe Region forum wings' 2026–28 lists on the Women's and Youth Forum pages. The
@@ -211,6 +244,7 @@ export const BRAMPTON = {
 
 const P = (slug: string) => ({ bodyId: `province-${slug}`, groupId: `province-${slug}-2026-28` });
 const EUROPE = { bodyId: "region-europe", groupId: "region-europe-2026-28" };
+const EDUCATION = { bodyId: "forum-education", groupId: "forum-education-2026-28" };
 
 export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   // Brampton Province (new)
@@ -406,4 +440,32 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Raghu Prakasan", position: "Chairman", seat: "Chairperson", ...P("bahrain") },
   { name: "Vijesh Kondedath", position: "Secretary", seat: "Secretary", ...P("bahrain") },
   { name: "Usha Suresh", position: "Treasurer", seat: "Treasurer", ...P("bahrain") },
+  // Education Forum members 2026–28 (2 December 2026). `place` is the card's one-line title;
+  // null: not supplied (<NeedData />).
+  {
+    name: "Dr. Shemily P. John",
+    position: "Member",
+    place: "Head of General Studies Unit, University College of Bahrain",
+    ...EDUCATION,
+  },
+  {
+    name: "Dr. K Gopinath Menon",
+    position: "Member",
+    place: "Principal, The New Indian School",
+    ...EDUCATION,
+  },
+  {
+    name: "Dr. Anand R Nair",
+    position: "Member",
+    place: "Principal, Birla Public School, Qatar",
+    ...EDUCATION,
+  },
+  {
+    name: "Dr. V S Jayakumar",
+    position: "Member",
+    place:
+      "Former Professor & Head, Department of Physics, Mar Ivanios College, Trivandrum; Hon. Secretary, ICOPVS",
+    ...EDUCATION,
+  },
+  { name: "Dr. Shaiju David Alfi", position: "Member", place: null, ...EDUCATION },
 ];

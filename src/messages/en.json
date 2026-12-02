@@ -336,7 +336,9 @@
     "president": "President",
     "activities": "Activities",
     "wingCurrentTerm": "Current term · {term}",
-    "wingPreviousTerm": "Previous term · {term}"
+    "wingPreviousTerm": "Previous term · {term}",
+    "members": "Members",
+    "profile": "Profile"
   },
   "ImpactPage": {
     "theme": "Theme",

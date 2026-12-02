@@ -5783,5 +5783,52 @@
     "position": { "en": "Reception" },
     "place": null,
     "period": null
+  },
+  {
+    "id": "forum-education-2026-28-1",
+    "bodyId": "forum-education",
+    "termId": "2026-28",
+    "personId": "shemily-p-john",
+    "position": { "en": "Member" },
+    "place": { "en": "Head of General Studies Unit, University College of Bahrain" },
+    "period": null
+  },
+  {
+    "id": "forum-education-2026-28-2",
+    "bodyId": "forum-education",
+    "termId": "2026-28",
+    "personId": "k-gopinath-menon",
+    "position": { "en": "Member" },
+    "place": { "en": "Principal, The New Indian School" },
+    "period": null
+  },
+  {
+    "id": "forum-education-2026-28-3",
+    "bodyId": "forum-education",
+    "termId": "2026-28",
+    "personId": "anand-r-nair",
+    "position": { "en": "Member" },
+    "place": { "en": "Principal, Birla Public School, Qatar" },
+    "period": null
+  },
+  {
+    "id": "forum-education-2026-28-4",
+    "bodyId": "forum-education",
+    "termId": "2026-28",
+    "personId": "v-s-jayakumar",
+    "position": { "en": "Member" },
+    "place": {
+      "en": "Former Professor & Head, Department of Physics, Mar Ivanios College, Trivandrum; Hon. Secretary, ICOPVS"
+    },
+    "period": null
+  },
+  {
+    "id": "forum-education-2026-28-5",
+    "bodyId": "forum-education",
+    "termId": "2026-28",
+    "personId": "shaiju-david-alfi",
+    "position": { "en": "Member" },
+    "place": null,
+    "period": null
   }
 ]

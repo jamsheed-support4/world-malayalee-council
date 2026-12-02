@@ -44,6 +44,11 @@ export const Forum = z
     services: z.array(ListItem),
     plans: z.array(LocalizedText),
     /** null: the forum has no regional tab content of its own. */
+    /**
+     * The list shown as the forum's Members section (cards with photo, title and profile), or
+     * null when the forum has none. It is not one of the sidebar's leadership lists.
+     */
+    membersGroupId: Slug.nullable(),
     regional: z.array(ForumRegionalWing).nullable(),
     provincial: z.array(z.object({ provinceSlug: Slug, text: LocalizedText }).strict()).nullable(),
   })

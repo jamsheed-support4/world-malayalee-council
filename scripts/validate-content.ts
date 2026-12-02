@@ -29,6 +29,7 @@ const site = SiteContent.safeParse({
     provinces: content("provinces.json"),
     forums: content("forums.json"),
     affiliates: content("affiliates.json"),
+    profiles: content("profiles.json"),
   },
   records: {
     themes: content("themes.json"),

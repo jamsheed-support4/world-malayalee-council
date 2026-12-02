@@ -305,6 +305,18 @@ Home page section "Honouring Our Legacy" below the Global Council photos, and th
 - **Photos:** the three portraits are 332px wide, so they are slightly soft on high-density screens. Larger originals would help.
 - **Malayalam drafts** for the heading, subtitle, "Former Chairman / President" and the General Secretaries title are on the review list.
 
+## 29. Education Forum Members (project owner, 2 December 2026)
+
+A Members section on the forum page (`/forums/education`): five 2026–28 member cards (photo, name, one-line title) that open to show a short profile, from `scripts/extract/supplied-leadership.ts` and `src/content/profiles.json`. Any forum can have one (`membersGroupId` on the forum). **Not confirmed by WMC yet: do not push or publish until WMC confirms the list.** Questions for WMC:
+
+- **Confirm the five members** for 2026–28: Dr. Shemily P. John, Dr. K Gopinath Menon, Dr. Anand R Nair, Dr. V S Jayakumar, Dr. Shaiju David Alfi.
+- **Dr. Shemily P. John's 2026–28 post:** she was Education Forum President 2024–26 and is listed as a Member until WMC gives her post.
+- **Dr. Shaiju David Alfi:** his one-line title (the card shows `<NeedData />`).
+- **Profiles:** none supplied yet; all five cards show `<NeedData />` when opened. Add the texts to `SUPPLIED_PROFILES` and run `pnpm extract`.
+- **General Secretary 2024–26: Riya Koshy or Riya Bijith?** The forum card and the 2024–26 list name "Riya Koshy" (reference Forums page); the Sharjah Province page and the Sharjah project say "Riya Bijith served as Global Education Forum General Secretary". The site has two people. Same person (which spelling), or two?
+- Dr. V S Jayakumar is a new record, not linked to Jayakumar Balakrishna (Riyadh): different people (project owner).
+- **Malayalam drafts** for "Members" and "Profile" are on the review list.
+
 ## Done
 
 - **1. Photo used for Anil Thalavady (Ras Al Khaimah)**: closed 2 December 2026. WMC: the 2026–28 President is Anil Placheril, with a new photo that replaces the reference file `anil-placheril.jpg` (no longer shown). Anil Thalavady's record is kept without a post or photo; the reference photo stays unlinked from it (`PHOTO_OVERRIDES`).

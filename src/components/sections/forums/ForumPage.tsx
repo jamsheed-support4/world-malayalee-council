@@ -2,10 +2,12 @@ import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { LocalText, NeedData, Portrait } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
-import type { RoleList } from "@/lib/data";
+import type { ForumMembers, RoleList } from "@/lib/data";
 import type { Forum, ImageInfo, LocalizedText, Term } from "@/lib/schemas/index.ts";
 import { ItemSection, RoleRows } from "../network/parts";
 import { PillTabs } from "../network/PillTabs";
+import { LeaderCard } from "../shared/LeaderCard";
+import { PersonCardSummary } from "../shared/PersonCardSummary";
 
 export type ForumPageProps = {
   forum: Forum;
@@ -18,8 +20,82 @@ export type ForumPageProps = {
   /** Province names for the provincial forum cards. */
   provinces: Record<string, { name: LocalizedText; href: string }>;
   president: { name: string | null; image: ImageInfo | null };
+  /** The forum's Members section, or null when it has none. */
+  members: ForumMembers | null;
   helpdesk: string;
 };
+
+/** Member cards in the main column: one per row up to 620px, two up to 1180px, then three. */
+const MEMBER_GRID =
+  "m-0 grid list-none gap-3 p-0 min-[621px]:grid-cols-2 min-[621px]:gap-x-5 min-[621px]:gap-y-6 min-[1181px]:grid-cols-3";
+const TERM_PILL =
+  "inline-block rounded-full border border-band-rule bg-note-bg px-[9px] py-[5px] text-[11px] leading-none font-bold text-forest";
+
+/** The Members section: cards with photo, name and title that open to show the profile. */
+function MembersSection({ members }: { members: ForumMembers }) {
+  const t = useTranslations("ForumsPage");
+  return (
+    <section aria-labelledby="forum-members" className="mb-[26px]">
+      <h2 id="forum-members" className={SECTION_H2}>
+        {t("members")}
+      </h2>
+      <p className="m-0 mb-3">
+        <span className={TERM_PILL}>
+          <LocalText text={members.title} />
+        </span>
+      </p>
+      <ul className={MEMBER_GRID}>
+        {members.members.map((m) => (
+          <li key={m.roleId} className="flex min-w-0">
+            <LeaderCard
+              className="w-full border-t-4 border-t-kasavu"
+              summary={
+                <PersonCardSummary
+                  image={m.image}
+                  name={m.name}
+                  sizes="(min-width: 1181px) 240px, (min-width: 621px) 45vw, 96px"
+                  before={
+                    <span className="block text-[11px] leading-[1.35] font-bold tracking-[0.08em] text-gold-text uppercase">
+                      <LocalText text={m.position} />
+                    </span>
+                  }
+                  after={
+                    <>
+                      <span className="mb-2 block text-[13px] leading-[1.45] font-medium text-muted">
+                        {m.title ? <LocalText text={m.title} /> : <NeedData />}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-xs leading-none font-semibold text-action">
+                        {t("profile")}
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 12 12"
+                          className="size-3 transition-transform duration-200 in-data-[state=open]:rotate-180 motion-reduce:transition-none"
+                        >
+                          <path
+                            d="M2.5 4.5 6 8l3.5-3.5"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="1.6"
+                          />
+                        </svg>
+                      </span>
+                    </>
+                  }
+                />
+              }
+              duty={
+                <p className="m-0 font-serif text-sm leading-[1.6] text-body">
+                  {m.profile ? <LocalText text={m.profile} /> : <NeedData />}
+                </p>
+              }
+              footer={null}
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
 
 const H2 = "m-0 mb-2.5 font-display text-[26px] leading-[1.15] font-semibold text-forest";
 const SECTION_H2 = "m-0 mb-2.5 font-display text-2xl leading-[1.15] font-semibold text-forest";
@@ -32,6 +108,7 @@ export function ForumPage({
   terms,
   provinces,
   president,
+  members,
   helpdesk,
 }: ForumPageProps) {
   const t = useTranslations("ForumsPage");
@@ -239,6 +316,7 @@ export function ForumPage({
         ) : (
           global
         )}
+        {members ? <MembersSection members={members} /> : null}
         {sections}
       </div>
       <aside className="grid gap-3.5">
