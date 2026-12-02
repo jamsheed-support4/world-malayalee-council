@@ -4355,7 +4355,11 @@
           "en": "Former Professor & Head, Department of Physics, Mar Ivanios College, Trivandrum; Hon. Secretary, ICOPVS"
         }
       },
-      { "roleId": "forum-education-2026-28-5", "position": { "en": "Member" }, "place": null }
+      {
+        "roleId": "forum-education-2026-28-5",
+        "position": { "en": "Member" },
+        "place": { "en": "Academic | Legal Luminary | Global Leader" }
+      }
     ]
   },
   {

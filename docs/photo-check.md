@@ -216,7 +216,7 @@ Check these first: the photo was found under a different name than the person's 
 | Dr. K Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
 | Dr. Anand R Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
 | Dr. V S Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
-| Dr. Shaiju David Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |
+| Dr. Shaiju D. Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |
 
 ## 6. Same name with posts in more than one region
 
@@ -235,6 +235,7 @@ but with one photo per person they now follow the person everywhere.
 | Jose Kumpiluvelil | `assets/opt/members/jose-kumbiluvelil.jpg` | Global Network photos, name "Jose Kumbiluvelil" |
 | Paulson Antony | `assets/opt/members/ka-paulson.jpg` | Global Network photos, name "Paulson Antony" |
 | James Mathew | `source-images/leadership/james-mathew-europe.jpg` | supplied by WMC (November 2026) |
+| Dr. Shaiju D. Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |
 
 ## 8. Every photo and how it was matched
 
@@ -435,4 +436,4 @@ but with one photo per person they now follow the person everywhere.
 | Dr. K Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
 | Dr. Anand R Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
 | Dr. V S Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
-| Dr. Shaiju David Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |
+| Dr. Shaiju D. Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |

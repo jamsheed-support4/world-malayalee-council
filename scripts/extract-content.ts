@@ -231,6 +231,7 @@ const PERSON_ID: Record<string, string> = {
   "A.M. Shareef Anchal": "a-m-shareef",
   "Shabu Mustafa": "shabu-musthafa",
   "Unnikrishnan V A": "unnikrishnan",
+  "Dr. Shaiju D. Alfi": "shaiju-david-alfi",
   ...FORMER_LEADER_PERSON_ID,
 };
 

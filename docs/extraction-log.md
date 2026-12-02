@@ -487,11 +487,11 @@ Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 
 | Where | Before | After |
 |---|---|---|
-| person shemily-p-john |  | none (<NeedData />) |
-| person k-gopinath-menon |  | none (<NeedData />) |
-| person anand-r-nair |  | none (<NeedData />) |
-| person v-s-jayakumar |  | none (<NeedData />) |
-| person shaiju-david-alfi |  | none (<NeedData />) |
+| person shemily-p-john |  | Dr. Shemily P. John is Head of the General Studies Unit at University College of Bahrain. |
+| person k-gopinath-menon |  | Dr. K. Gopinath Menon has been Principal of The New Indian School since 2016. He has 30 years in education, including 18 years as a principal, among them 12 years with the Peevees Group of Schools in Saudi Arabia. He began his career at the B K Birla Centre for Education near Mumbai. He holds an MA in English, an MSc in Psychology, a B.Ed. and a Doctorate in Education, and has worked with CBSE-empanelled agencies on curriculum planning and delivery. His honours include Excellence Awards from Education India, Next Education, Pearson Group, Youreka and CBSE, the Jewel of India Award from the KTK Foundation, and the Bharat Gaurav Puraskar. |
+| person anand-r-nair |  | Dr. Anand R. Nair is Principal of Birla Public School, Qatar, with three decades of experience in higher education and school administration. A postgraduate in commerce, he holds an MPhil and a PhD in Business Logistics Process Modelling from the University of Mumbai. He has served as Vice-Principal and Principal at colleges in Mumbai and the GCC. Recognised for his leadership, team-building and administrative excellence, he is a motivational speaker and researcher, serves on an international editorial board, and supports an NGO educating street children. |
+| person v-s-jayakumar |  | Dr. V. S. Jayakumar is former Professor and Head of the Department of Physics at Mar Ivanios College, Trivandrum. He has been a research guide in physics and Chairman of the Board of Studies, University of Kerala, and is a research professional in molecular physics. He is currently Hon. Secretary of ICOPVS, and is passionately involved in educational excellence initiatives through the WMC Education Forum. |
+| person shaiju-david-alfi |  | Dr. Shaiju D. Alfi is an educator and advocate for human dignity and empowerment. With formal training in Business, Law, Sociology and International Social Work, he combines academic work with action across India and internationally. |
 
 ## supplied: additional role (1)
 

@@ -80,8 +80,10 @@
 //   Members section (photo, name, one-line title, profile), not in the sidebar Leadership box.
 //   Dr. Shemily P. John (Education Forum President 2024–26) keeps her record and is listed as a
 //   Member until WMC gives her 2026–28 post. Different people: Dr. V S Jayakumar is not
-//   Jayakumar Balakrishna (Riyadh). Dr. Shaiju David Alfi's title and all five profiles are
-//   not supplied yet (<NeedData />). The other four are new records.
+//   Jayakumar Balakrishna (Riyadh). The other four are new records. Titles and profiles
+//   supplied the same day (English only). "Dr. Shaiju D. Alfi" is his own spelling (first
+//   given as "Dr. Shaiju David Alfi"); his record keeps the id shaiju-david-alfi (PERSON_ID in
+//   scripts/extract-content.ts) and the photo file of that name.
 
 export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
 
@@ -195,11 +197,16 @@ export const SUPPLIED_FORUM_MEMBERS = [
  * (<NeedData />). English only; Malayalam pages show the English text.
  */
 export const SUPPLIED_PROFILES: Readonly<Record<string, string | null>> = {
-  "shemily-p-john": null,
-  "k-gopinath-menon": null,
-  "anand-r-nair": null,
-  "v-s-jayakumar": null,
-  "shaiju-david-alfi": null,
+  "shemily-p-john":
+    "Dr. Shemily P. John is Head of the General Studies Unit at University College of Bahrain.",
+  "k-gopinath-menon":
+    "Dr. K. Gopinath Menon has been Principal of The New Indian School since 2016. He has 30 years in education, including 18 years as a principal, among them 12 years with the Peevees Group of Schools in Saudi Arabia. He began his career at the B K Birla Centre for Education near Mumbai. He holds an MA in English, an MSc in Psychology, a B.Ed. and a Doctorate in Education, and has worked with CBSE-empanelled agencies on curriculum planning and delivery. His honours include Excellence Awards from Education India, Next Education, Pearson Group, Youreka and CBSE, the Jewel of India Award from the KTK Foundation, and the Bharat Gaurav Puraskar.",
+  "anand-r-nair":
+    "Dr. Anand R. Nair is Principal of Birla Public School, Qatar, with three decades of experience in higher education and school administration. A postgraduate in commerce, he holds an MPhil and a PhD in Business Logistics Process Modelling from the University of Mumbai. He has served as Vice-Principal and Principal at colleges in Mumbai and the GCC. Recognised for his leadership, team-building and administrative excellence, he is a motivational speaker and researcher, serves on an international editorial board, and supports an NGO educating street children.",
+  "v-s-jayakumar":
+    "Dr. V. S. Jayakumar is former Professor and Head of the Department of Physics at Mar Ivanios College, Trivandrum. He has been a research guide in physics and Chairman of the Board of Studies, University of Kerala, and is a research professional in molecular physics. He is currently Hon. Secretary of ICOPVS, and is passionately involved in educational excellence initiatives through the WMC Education Forum.",
+  "shaiju-david-alfi":
+    "Dr. Shaiju D. Alfi is an educator and advocate for human dignity and empowerment. With formal training in Business, Law, Sociology and International Social Work, he combines academic work with action across India and internationally.",
 };
 
 /**
@@ -467,5 +474,10 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
       "Former Professor & Head, Department of Physics, Mar Ivanios College, Trivandrum; Hon. Secretary, ICOPVS",
     ...EDUCATION,
   },
-  { name: "Dr. Shaiju David Alfi", position: "Member", place: null, ...EDUCATION },
+  {
+    name: "Dr. Shaiju D. Alfi",
+    position: "Member",
+    place: "Academic | Legal Luminary | Global Leader",
+    ...EDUCATION,
+  },
 ];
