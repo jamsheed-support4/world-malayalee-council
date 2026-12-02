@@ -341,9 +341,43 @@ export function ForumPage({
     </>
   );
 
-  // With a Members section, the page is: About and the sidebar, the members across the page
-  // width, then Activities and the other sections in the main column's width. Without one, the
-  // sections follow About in the main column, as in the reference.
+  // The page: About with the compact Leadership box beside it; the Members section across the
+  // page width (when the forum has one); Activities and the other sections in the main column's
+  // width (without members they follow About in the main column); then the Contact band and the
+  // membership note across the page width. Up to 900px: About, Leadership, Members, sections,
+  // Contact.
+  const contact = (
+    <div className="mt-2">
+      <section
+        aria-labelledby="forum-contact"
+        className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3.5 bg-forest px-6 py-5 text-pale-gold max-tablet:px-[18px]"
+      >
+        <div className="min-w-0 flex-[1_1_320px]">
+          <h2
+            id="forum-contact"
+            className="m-0 mb-1.5 font-display text-xl leading-[1.15] font-semibold text-white"
+          >
+            {tf("contactTheForum")}
+          </h2>
+          <p className="m-0 text-[13.5px] leading-normal text-sage">
+            {tf("messagesGoToTheForum")}
+          </p>
+        </div>
+        <a
+          href={`mailto:${helpdesk}?subject=${encodeURIComponent(forum.name.en)}`}
+          className="inline-block flex-none rounded-[5px] bg-kasavu px-3.5 py-[11px] text-[13.5px] max-nav:py-[15.5px] leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest"
+        >
+          {tc("contactViaOfficialRoute")}
+        </a>
+      </section>
+      <p className="m-0 mt-3 text-[12.5px] leading-normal font-medium text-desc">
+        {tf("forumMembershipIsOpenTo")}{" "}
+        <Link href="/governance/by-laws#art-xi">{tf("byLawsArtXiIi")}</Link>
+        {tf("artIvV")}
+      </p>
+    </div>
+  );
+
   const top = (
     <div className={COLUMNS}>
       <div className="min-w-0">
@@ -362,70 +396,62 @@ export function ForumPage({
         )}
         {members ? null : sections}
       </div>
-      <aside className="grid gap-3.5">
-        <section className="border border-t-4 border-gold-border border-t-kasavu bg-white p-5">
-          <h2 className={`${SECTION_H2} mb-3`}>
+      <aside>
+        {/* Compact: the president's photo on the left, the lists and source on the right. */}
+        <section className="border border-t-4 border-gold-border border-t-kasavu bg-white px-[18px] pt-4 pb-3.5">
+          <h2 className={`${SECTION_H2} mb-2`}>
             {forum.core ? tf("globalLeadership") : t("leadership")}
           </h2>
-          {president.image ? (
-            <span className="mb-3 block h-[120px] w-24 overflow-hidden border-2 border-kasavu bg-mint">
-              <Portrait
-                image={president.image}
-                name={president.name}
-                alt={president.name ?? ""}
-                sizes="96px"
-                initialsClass=""
-              />
-            </span>
-          ) : null}
-          {leadership.map((list) => (
-            <div key={list.id}>
-              <p className="m-0 mt-2 mb-0.5">
-                <span className="inline-block rounded-full border border-band-rule bg-note-bg px-[9px] py-[5px] text-[11px] leading-none font-bold text-forest">
-                  <LocalText text={list.title} />
-                </span>
-              </p>
-              <div className="mb-3">
-                <RoleRows list={list} layout="stacked" />
-              </div>
-            </div>
-          ))}
-          <p className="m-0 mt-1.5 text-xs leading-[1.45] font-medium text-gold-muted">
-            {forum.core ? t("sourceCore") : t("sourceOther")}
-            {forum.core ? t("levelNote") : null}
-          </p>
-        </section>
-        <section className="bg-forest p-[18px] text-pale-gold">
-          <h2 className="m-0 mb-2 font-display text-xl leading-[1.15] font-semibold text-white">
-            {tf("contactTheForum")}
-          </h2>
-          <p className="m-0 mb-3 text-[13.5px] leading-normal text-sage">
-            {tf("messagesGoToTheForum")}
-          </p>
-          <a
-            href={`mailto:${helpdesk}?subject=${encodeURIComponent(forum.name.en)}`}
-            className="inline-block rounded-[5px] bg-kasavu px-3.5 py-[11px] text-[13.5px] max-nav:py-[15.5px] leading-none font-bold text-forest no-underline hover:bg-gold-light hover:text-forest"
+          <div
+            className={
+              president.image ? "grid grid-cols-[80px_minmax(0,1fr)] items-start gap-4" : undefined
+            }
           >
-            {tc("contactViaOfficialRoute")}
-          </a>
+            {president.image ? (
+              <span className="relative mt-1 block aspect-[4/5] w-20 overflow-hidden border-2 border-kasavu bg-mint [&>picture]:absolute [&>picture]:inset-0">
+                <Portrait
+                  image={president.image}
+                  name={president.name}
+                  alt={president.name ?? ""}
+                  sizes="80px"
+                  initialsClass=""
+                />
+              </span>
+            ) : null}
+            <div className="min-w-0">
+              {leadership.map((list, i) => (
+                <div key={list.id} className={i ? "mt-2" : undefined}>
+                  <p className="m-0 mb-0.5">
+                    <span className="inline-block rounded-full border border-band-rule bg-note-bg px-[9px] py-[5px] text-[11px] leading-none font-bold text-forest">
+                      <LocalText text={list.title} />
+                    </span>
+                  </p>
+                  <RoleRows list={list} layout="stacked" />
+                </div>
+              ))}
+              <p className="m-0 mt-1.5 text-xs leading-[1.45] font-medium text-gold-muted">
+                {forum.core ? t("sourceCore") : t("sourceOther")}
+                {forum.core ? t("levelNote") : null}
+              </p>
+            </div>
+          </div>
         </section>
-        <p className="m-0 text-[12.5px] leading-normal font-medium text-desc">
-          {tf("forumMembershipIsOpenTo")}{" "}
-          <Link href="/governance/by-laws#art-xi">{tf("byLawsArtXiIi")}</Link>
-          {tf("artIvV")}
-        </p>
       </aside>
     </div>
   );
 
-  if (!members) return top;
   return (
     <>
       {top}
-      <MembersSection members={members} />
-      <div className={COLUMNS}>
-        <div className="min-w-0">{sections}</div>
-      </div>
+      {members ? (
+        <>
+          <MembersSection members={members} />
+          <div className={COLUMNS}>
+            <div className="min-w-0">{sections}</div>
+          </div>
+        </>
+      ) : null}
+      {contact}
     </>
   );
 }
