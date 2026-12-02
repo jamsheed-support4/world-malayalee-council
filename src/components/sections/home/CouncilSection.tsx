@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from "react";
 import { useLocale } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Container, LocalText, NeedData } from "@/components/ui";
@@ -139,6 +140,59 @@ function ForumCard({ member }: { member: CouncilMember }) {
 
 const GROUP_TITLE = "m-0 mb-5 text-sm leading-none font-semibold tracking-[0.08em] text-muted";
 
+/** Cards per row: the fewest rows at `max` per row, with the same number in each (8 at 5 → 4 + 4). */
+const perRow = (count: number, max: number) => Math.max(1, Math.ceil(count / Math.ceil(count / max)));
+
+/**
+ * Photo cards in balanced rows at their fixed width. From 1041px each row is spread across the
+ * section with equal space between the cards and at the edges (space-evenly), at most `wideMax`
+ * per row; below, two per row with the usual gap, a last single card centred. A zero-height,
+ * full-width break ends each row (one set per layout), so rows hold the same number of cards and
+ * line up; each row boundary is a break line plus two half gaps.
+ */
+function BalancedRows({
+  count,
+  wideMax,
+  children,
+}: {
+  count: number;
+  wideMax: 4 | 5;
+  children: ReactNode[];
+}) {
+  const wide = perRow(count, wideMax);
+  const narrow = perRow(count, 2);
+  return (
+    <div
+      className={cx(
+        "flex flex-wrap justify-center gap-x-3 gap-y-1.5 *:w-[calc((100%-12px)/2)] tablet:gap-x-5 tablet:gap-y-2.5 tablet:*:w-[calc((100%-20px)/2)] wide:justify-evenly wide:gap-x-0",
+        wideMax === 4
+          ? "wide:gap-y-3 wide:*:w-[calc((100%-72px)/4)]"
+          : "wide:*:w-[calc((100%-80px)/5)]",
+      )}
+    >
+      {children.map((child, j) => {
+        const last = j === count - 1;
+        const breakWide = !last && (j + 1) % wide === 0;
+        const breakNarrow = !last && (j + 1) % narrow === 0;
+        return (
+          <Fragment key={j}>
+            {child}
+            {breakWide || breakNarrow ? (
+              <span
+                aria-hidden="true"
+                className={cx(
+                  "h-0 basis-full",
+                  breakWide && breakNarrow ? "block" : breakWide ? "hidden wide:block" : "wide:hidden",
+                )}
+              />
+            ) : null}
+          </Fragment>
+        );
+      })}
+    </div>
+  );
+}
+
 /**
  * Global Council for the current term: principal officers, executive, the standalone positions
  * ("Other Appointed / Honorary Roles": Advisory Board Chairman, Goodwill Ambassador, Auditor; not
@@ -172,21 +226,11 @@ export async function CouncilSection({
               ))}
             </div>
           ) : (
-            <div
-              className={cx(
-                // Centred rows of fixed-width cards: a full row spans the width as before, a short
-                // row (or the last one) sits in the middle. Two per row below 1041px; then the
-                // principal officers 4-up and the other groups 5-up.
-                "flex flex-wrap justify-center gap-3 *:w-[calc((100%-12px)/2)] tablet:gap-5 tablet:*:w-[calc((100%-20px)/2)]",
-                i === 0
-                  ? "wide:gap-6 wide:*:w-[calc((100%-72px)/4)]"
-                  : "wide:*:w-[calc((100%-80px)/5)]",
-              )}
-            >
+            <BalancedRows count={g.entries.length} wideMax={i === 0 ? 4 : 5}>
               {g.entries.map((m) => (
                 <PhotoCard key={m.roleId} member={m} size={i === 0 ? "lg" : "md"} term={term} />
               ))}
-            </div>
+            </BalancedRows>
           )}
         </div>
       ),
