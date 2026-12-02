@@ -292,6 +292,19 @@ Rules now in place (900px and below unless noted):
   - **Squeezed columns (Malayalam, phones):** on the Election Commission members list the place pill (or "Need data from WMC") sat beside the name and squeezed it to one letter per line ("James John"); it now goes under the name at 640px and below. In the Our Story "On this page" list the long Malayalam date ("1995 ജൂലൈ 3 · ന്യൂജഴ്‌സി, യു.എസ്.എ") squeezed the title into a one-word column; at 480px and below the date sits above the title. The Advisory Board figures (members, term, renewal) were three fixed columns about 59px wide, so "ഓരോ 2 വർഷത്തിലും ⅓" broke inside words; at 900px and below they are an auto-fit grid of columns at least 140px wide. On By-Laws versions the "Approved by" / "Articles" labels sit above their values at 900px and below (the Malayalam value was 59px wide at 768px). The audit now reports long text in a box a few characters wide as "text-squeezed" (the word-wrap rule turns such overflow into letter-by-letter breaks, which the spill check does not see).
 - Known audit notes, not bugs: the home FAQ "+" turns 45° when open and reads as a 2–9px spill; the phone code and number share one row on the membership forms ("field-not-full-width"); the home Focus card texts read as cut at 375px only during the full-page screenshot (they are not cut in a normal check).
 
+## 28. Honouring Our Legacy and Former Leaders (WMC, 2 December 2026)
+
+Home page section "Honouring Our Legacy" below the Global Council photos, and the Former Leaders lists on Governance → Past leadership from WMC's official list (`scripts/extract/supplied-legacy.ts`; review copy `docs/former-leaders.md`). Questions for WMC:
+
+- **K.P.P. Nambiar:** WMC's list gives President 1998–2000; About → Founders still calls him "First Global President" (1995). Nobody is listed as President for 1995–1998. Which is right?
+- **Name spellings:** WMC's list has "T.N. Seshan", "Dr. Babu Paul", "Padmavibhudhan Dr. E.C.G. Sudarsan" (likely "Padma Vibhushan Dr. E. C. G. Sudarshan"); the lists keep the site's "Dr. T.N. Seshan IAS" and "Padmavibhushan Dr. E.C.G. Sudarshan". The cards use WMC's card text ("T. N. Seshan", "Dr. D. Babu Paul", "K. P. P. Nambiar"). Confirm one spelling per person.
+- **Dr. P.A. Ibrahim Haji:** shown as WMC writes him (the reference showed "Dr. Ibrahim Haji (late)"); "(late)" and Dr. Vijayalekshmy's "(Interim)" were dropped as WMC's list has them.
+- **Christopher Varghese:** General Secretary 2024–2026 "Dubai" in WMC's list; the Global Council 2024–26 list shows "Middle East – Umm Al Quwain".
+- **Gopala Pillai, Chairperson 2022–2026:** no place (WMC gives none); the reference showed "Dallas / North Texas".
+- **Same person?** Alex Koshy (President 2006–2008, General Secretary 1995–1998) and V.C. Praveen (Chairperson, President) are one record each; Pinto Kannampally (General Secretary 2022–2024) is linked to the 2024–26 Vice President – Admin. Confirm.
+- **Photos:** the three portraits are 332px wide, so they are slightly soft on high-density screens. Larger originals would help.
+- **Malayalam drafts** for the heading, subtitle, "Former Chairman / President" and the General Secretaries title are on the review list.
+
 ## Done
 
 - **1. Photo used for Anil Thalavady (Ras Al Khaimah)**: closed 2 December 2026. WMC: the 2026–28 President is Anil Placheril, with a new photo that replaces the reference file `anil-placheril.jpg` (no longer shown). Anil Thalavady's record is kept without a post or photo; the reference photo stays unlinked from it (`PHOTO_OVERRIDES`).

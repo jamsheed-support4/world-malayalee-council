@@ -24,6 +24,12 @@ function PastRow({ role }: { role: ListedRole }) {
       </span>
       <span className="mt-[3px] block font-display text-[17px] leading-[1.25] font-semibold text-gold-pale italic">
         {role.name ? <PersonName>{role.name}</PersonName> : <NeedData />}
+        {role.coHolders.map((co) => (
+          <span key={co.personId ?? "unknown"}>
+            {" / "}
+            {co.name ? <PersonName>{co.name}</PersonName> : <NeedData />}
+          </span>
+        ))}
         {role.place ? (
           <>
             {" · "}

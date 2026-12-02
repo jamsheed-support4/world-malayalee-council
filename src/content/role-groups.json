@@ -240,20 +240,16 @@
       {
         "roleId": "global-council-past-8",
         "position": { "en": "8" },
-        "place": null,
-        "name": "Dr. Ibrahim Haji (late)"
+        "place": { "en": "Chennai" }
       },
-      {
-        "roleId": "global-council-past-9",
-        "position": { "en": "9" },
-        "place": { "en": "Kerala" },
-        "name": "Dr. Vijayalekshmy (Interim)"
-      },
+      { "roleId": "global-council-past-9", "position": { "en": "9" }, "place": null },
       {
         "roleId": "global-council-past-10",
         "position": { "en": "10" },
-        "place": { "en": "Dallas / North Texas", "ml": "ഡാളസ് / നോർത്ത് ടെക്സസ്" }
-      }
+        "place": null,
+        "with": ["global-council-past-11"]
+      },
+      { "roleId": "global-council-past-12", "position": { "en": "11" }, "place": null }
     ]
   },
   {
@@ -263,35 +259,109 @@
     "termId": null,
     "entries": [
       {
-        "roleId": "global-council-past-11",
+        "roleId": "global-council-past-13",
         "position": { "en": "1" },
         "place": { "en": "Bangalore" }
       },
       {
-        "roleId": "global-council-past-12",
+        "roleId": "global-council-past-14",
         "position": { "en": "2" },
         "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" }
       },
       {
-        "roleId": "global-council-past-13",
+        "roleId": "global-council-past-15",
         "position": { "en": "3" },
         "place": { "en": "Dallas" }
       },
       {
-        "roleId": "global-council-past-14",
-        "position": { "en": "4" },
-        "place": { "en": "Germany" }
-      },
-      {
-        "roleId": "global-council-past-15",
-        "position": { "en": "5" },
-        "place": { "en": "Germany" }
-      },
-      {
         "roleId": "global-council-past-16",
+        "position": { "en": "4" },
+        "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" }
+      },
+      {
+        "roleId": "global-council-past-17",
+        "position": { "en": "5" },
+        "place": { "en": "Chennai" }
+      },
+      {
+        "roleId": "global-council-past-18",
         "position": { "en": "6" },
+        "place": { "en": "Germany" }
+      },
+      {
+        "roleId": "global-council-past-19",
+        "position": { "en": "7" },
+        "place": { "en": "Bahrain" }
+      },
+      {
+        "roleId": "global-council-past-20",
+        "position": { "en": "8" },
+        "place": { "en": "Germany" }
+      },
+      {
+        "roleId": "global-council-past-21",
+        "position": { "en": "9" },
+        "place": { "en": "Dallas" }
+      },
+      {
+        "roleId": "global-council-past-22",
+        "position": { "en": "10" },
         "place": { "en": "Sharjah" }
       }
+    ]
+  },
+  {
+    "id": "global-general-secretaries",
+    "title": {
+      "en": "Global General Secretaries since 1995",
+      "ml": "1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ"
+    },
+    "shownOn": "global-council",
+    "termId": null,
+    "entries": [
+      {
+        "roleId": "global-council-past-23",
+        "position": { "en": "1" },
+        "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" }
+      },
+      {
+        "roleId": "global-council-past-24",
+        "position": { "en": "2" },
+        "place": { "en": "Trivandrum" }
+      },
+      {
+        "roleId": "global-council-past-25",
+        "position": { "en": "3" },
+        "place": { "en": "Dallas" }
+      },
+      {
+        "roleId": "global-council-past-26",
+        "position": { "en": "4" },
+        "place": { "en": "Chennai" }
+      },
+      { "roleId": "global-council-past-27", "position": { "en": "5" }, "place": { "en": "Texas" } },
+      {
+        "roleId": "global-council-past-28",
+        "position": { "en": "6" },
+        "place": { "en": "Germany" }
+      },
+      {
+        "roleId": "global-council-past-29",
+        "position": { "en": "7" },
+        "place": { "en": "Bangalore" }
+      },
+      {
+        "roleId": "global-council-past-30",
+        "position": { "en": "8" },
+        "place": { "en": "Germany" }
+      },
+      { "roleId": "global-council-past-31", "position": { "en": "9" }, "place": { "en": "Oman" } },
+      {
+        "roleId": "global-council-past-32",
+        "position": { "en": "10" },
+        "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" }
+      },
+      { "roleId": "global-council-past-33", "position": { "en": "11" }, "place": { "en": "Dubai" } }
     ]
   },
   {

@@ -13,7 +13,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 191 of 419
+- People with a photo: 191 of 429
 - Photo slots checked: 135
 - New photo where the reference showed initials: 5
 - Same slot, different photo file: 8

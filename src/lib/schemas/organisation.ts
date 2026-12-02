@@ -96,6 +96,10 @@ export const Organisation = z
       for (const e of g.entries) {
         if (!ids.roles.has(e.roleId)) fail(`Group ${g.id}: unknown role ${e.roleId}`);
         listed.add(e.roleId);
+        for (const id of e.with ?? []) {
+          if (!ids.roles.has(id)) fail(`Group ${g.id}: unknown role ${id}`);
+          listed.add(id);
+        }
       }
     }
 

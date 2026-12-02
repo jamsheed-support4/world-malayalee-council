@@ -3743,6 +3743,20 @@
       "webp"
     ]
   },
+  "source-images/leadership/d-babu-paul.jpg": {
+    "base": "/images/legacy/d-babu-paul",
+    "width": 332,
+    "height": 416,
+    "widths": [
+      160,
+      320,
+      332
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/deepu-sreedhar.jpg": {
     "base": "/images/people/deepu-sreedhar",
     "width": 640,
@@ -4112,6 +4126,20 @@
       320,
       480,
       640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/k-p-p-nambiar.jpg": {
+    "base": "/images/legacy/k-p-p-nambiar",
+    "width": 332,
+    "height": 416,
+    "widths": [
+      160,
+      320,
+      332
     ],
     "formats": [
       "avif",
@@ -4934,6 +4962,20 @@
       320,
       480,
       640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/t-n-seshan.jpg": {
+    "base": "/images/legacy/t-n-seshan",
+    "width": 332,
+    "height": 416,
+    "widths": [
+      160,
+      320,
+      332
     ],
     "formats": [
       "avif",

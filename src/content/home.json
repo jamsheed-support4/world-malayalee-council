@@ -133,5 +133,28 @@
       }
     }
   },
-  "projectIds": ["karunya", "wayanad", "poonthura", "scholarships", "heart"]
+  "projectIds": ["karunya", "wayanad", "poonthura", "scholarships", "heart"],
+  "legacy": [
+    {
+      "personId": "t-n-seshan-ias",
+      "name": "T. N. Seshan",
+      "position": { "en": "Former Chairman", "ml": "മുൻ ചെയർമാൻ" },
+      "period": { "en": "1995–1998" },
+      "photo": "source-images/leadership/t-n-seshan.jpg"
+    },
+    {
+      "personId": "babu-paul",
+      "name": "Dr. D. Babu Paul",
+      "position": { "en": "Former Chairman", "ml": "മുൻ ചെയർമാൻ" },
+      "period": { "en": "1998–2000" },
+      "photo": "source-images/leadership/d-babu-paul.jpg"
+    },
+    {
+      "personId": "k-p-p-nambiar",
+      "name": "K. P. P. Nambiar",
+      "position": { "en": "Former President", "ml": "മുൻ പ്രസിഡന്റ്" },
+      "period": { "en": "1998–2000" },
+      "photo": "source-images/leadership/k-p-p-nambiar.jpg"
+    }
+  ]
 }

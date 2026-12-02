@@ -316,7 +316,7 @@
     "personId": "t-n-seshan-ias",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Chennai" },
-    "period": null
+    "period": { "en": "1995–1998" }
   },
   {
     "id": "global-council-past-2",
@@ -325,7 +325,7 @@
     "personId": "babu-paul",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Kerala" },
-    "period": null
+    "period": { "en": "1998–2000" }
   },
   {
     "id": "global-council-past-3",
@@ -334,7 +334,7 @@
     "personId": "padmavibhushan-dr-e-c-g-sudarshan",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Texas" },
-    "period": null
+    "period": { "en": "2000–2002" }
   },
   {
     "id": "global-council-past-4",
@@ -343,7 +343,7 @@
     "personId": "lekha-sreenivasan",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Trivandrum" },
-    "period": null
+    "period": { "en": "2002–2004" }
   },
   {
     "id": "global-council-past-5",
@@ -352,7 +352,7 @@
     "personId": "andrew-pappachen",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
-    "period": null
+    "period": { "en": "2004–2008" }
   },
   {
     "id": "global-council-past-6",
@@ -361,7 +361,7 @@
     "personId": "soman-baby",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Bahrain" },
-    "period": null
+    "period": { "en": "2008–2012" }
   },
   {
     "id": "global-council-past-7",
@@ -370,87 +370,240 @@
     "personId": "jolly-thadathil",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
     "place": { "en": "Germany" },
-    "period": null
+    "period": { "en": "2012–2014" }
   },
   {
     "id": "global-council-past-8",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "ibrahim-haji",
+    "personId": "v-c-praveen",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
-    "place": null,
-    "period": null
+    "place": { "en": "Chennai" },
+    "period": { "en": "2014–2016" }
   },
   {
     "id": "global-council-past-9",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "vijayalekshmy",
+    "personId": "ibrahim-haji",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
-    "place": { "en": "Kerala" },
-    "period": null
+    "place": null,
+    "period": { "en": "2016–2020" }
   },
   {
     "id": "global-council-past-10",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "gopala-pillai",
+    "personId": "ibrahim-haji",
     "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
-    "place": { "en": "Dallas / North Texas", "ml": "ഡാളസ് / നോർത്ത് ടെക്സസ്" },
-    "period": { "en": "2024–2026" }
+    "place": null,
+    "period": { "en": "2020–2022" }
   },
   {
     "id": "global-council-past-11",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "k-p-p-nambiar",
-    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
-    "place": { "en": "Bangalore" },
-    "period": { "en": "First Global President, 1995", "ml": "ആദ്യ ഗ്ലോബൽ പ്രസിഡന്റ്, 1995" }
+    "personId": "vijayalekshmy",
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": { "en": "2020–2022" }
   },
   {
     "id": "global-council-past-12",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "andrew-pappachen",
-    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
-    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
-    "period": null
+    "personId": "gopala-pillai",
+    "position": { "en": "Global Chairperson", "ml": "ഗ്ലോബൽ ചെയർപേഴ്സൺ" },
+    "place": null,
+    "period": { "en": "2022–2026" }
   },
   {
     "id": "global-council-past-13",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "gopala-pillai",
+    "personId": "k-p-p-nambiar",
     "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
-    "place": { "en": "Dallas" },
-    "period": null
+    "place": { "en": "Bangalore" },
+    "period": { "en": "1998–2000" }
   },
   {
     "id": "global-council-past-14",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "jolly-thadathil",
+    "personId": "andrew-pappachen",
     "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
-    "place": { "en": "Germany" },
-    "period": null
+    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+    "period": { "en": "2000–2004" }
   },
   {
     "id": "global-council-past-15",
     "bodyId": "global-council",
     "termId": null,
-    "personId": "jacob-mathew",
+    "personId": "gopala-pillai",
     "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
-    "place": { "en": "Germany" },
-    "period": null
+    "place": { "en": "Dallas" },
+    "period": { "en": "2004–2006" }
   },
   {
     "id": "global-council-past-16",
     "bodyId": "global-council",
     "termId": null,
+    "personId": "alex-koshy",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+    "period": { "en": "2006–2008" }
+  },
+  {
+    "id": "global-council-past-17",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "v-c-praveen",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Chennai" },
+    "period": { "en": "2008–2010" }
+  },
+  {
+    "id": "global-council-past-18",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "jolly-thadathil",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Germany" },
+    "period": { "en": "2010–2012" }
+  },
+  {
+    "id": "global-council-past-19",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "a-s-jose",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Bahrain" },
+    "period": { "en": "2012–2016" }
+  },
+  {
+    "id": "global-council-past-20",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "jacob-mathew",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Germany" },
+    "period": { "en": "2016–2018" }
+  },
+  {
+    "id": "global-council-past-21",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "gopala-pillai",
+    "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
+    "place": { "en": "Dallas" },
+    "period": { "en": "2018–2022" }
+  },
+  {
+    "id": "global-council-past-22",
+    "bodyId": "global-council",
+    "termId": null,
     "personId": "john-mathai",
     "position": { "en": "Global President", "ml": "ഗ്ലോബൽ പ്രസിഡന്റ്" },
     "place": { "en": "Sharjah" },
+    "period": { "en": "2022–2026" }
+  },
+  {
+    "id": "global-council-past-23",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "alex-koshy",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+    "period": { "en": "1995–1998" }
+  },
+  {
+    "id": "global-council-past-24",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "priyan-c-oommen",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Trivandrum" },
+    "period": { "en": "1998–2000" }
+  },
+  {
+    "id": "global-council-past-25",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "gopala-pillai",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Dallas" },
+    "period": { "en": "2000–2004" }
+  },
+  {
+    "id": "global-council-past-26",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "a-v-anoop",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Chennai" },
+    "period": { "en": "2004–2008" }
+  },
+  {
+    "id": "global-council-past-27",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "george-kakkanatt",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Texas" },
+    "period": { "en": "2008–2012" }
+  },
+  {
+    "id": "global-council-past-28",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "polly-mathew",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Germany" },
+    "period": { "en": "2012–2014" }
+  },
+  {
+    "id": "global-council-past-29",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "cyriac-thomas",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Bangalore" },
+    "period": { "en": "2014–2016" }
+  },
+  {
+    "id": "global-council-past-30",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "joseph-killian",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Germany" },
+    "period": { "en": "2016–2020" }
+  },
+  {
+    "id": "global-council-past-31",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "rona-thomas",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Oman" },
+    "period": { "en": "2020–2022" }
+  },
+  {
+    "id": "global-council-past-32",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "pinto-kannampally",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "New Jersey", "ml": "ന്യൂജഴ്‌സി" },
+    "period": { "en": "2022–2024" }
+  },
+  {
+    "id": "global-council-past-33",
+    "bodyId": "global-council",
+    "termId": null,
+    "personId": "christopher-varghese",
+    "position": { "en": "Global General Secretary", "ml": "ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി" },
+    "place": { "en": "Dubai" },
     "period": { "en": "2024–2026" }
   },
   {

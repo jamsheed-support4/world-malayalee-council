@@ -7,13 +7,14 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 
 | Data | Extracted | Of which unknown (NeedData) | Reference shows |
 |---|---|---|---|
-| People (unique) | 419 |  | not shown as a total |
-| Roles (seats) | 621 | 70 | not shown as a total |
-| Role lists | 126 |  |  |
+| People (unique) | 429 |  | not shown as a total |
+| Roles (seats) | 638 | 70 | not shown as a total |
+| Role lists | 127 |  |  |
 | Global Council 2026–28 | 17 | 0 | 17 (4 + 9 + 4) |
 | Global Council 2024–26 | 17 | 0 | 17 |
-| Global Chairpersons | 10 | 0 | 10 |
-| Global Presidents | 6 | 0 | 6 |
+| Global Chairpersons | 11 | 0 | 11 lines (WMC list) |
+| Global Presidents | 10 | 0 | 10 lines (WMC list) |
+| Global General Secretaries | 11 | 0 | 11 lines (WMC list) |
 | Dallas 2026 committee | 23 | 1 | 23 rows (inventory: 22 roles) |
 | Election Commission | 7 | 6 | 7 (1 + 6 regional) |
 | Advisory Board | 3 | 0 | 1 card + 2 in text |
@@ -62,10 +63,10 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | By-Laws (articles / sections / blocks) | 23 / 81 / 431 |  | 23 / 81 / 431 |
 | Countries / dial codes / countries with states | 185 / 173 / 182 |  | 185 / 173 / 182 |
 | Enquiry topics / contact categories / offices / routing owners | 7 / 5 / 2 / 13 |  | 7 / 5 / 2 / 13 |
-| Messages (per language) | 1296 |  |  |
+| Messages (per language) | 1298 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1572 text fields have Malayalam from the reference dictionary.
+Malayalam: 1590 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (32)
 
@@ -103,6 +104,14 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | province-mumbai-2026-28 · President | Jinu Jacob | Jinu M Jacob |
 | forum-women-2024-26 · Global President | Prof. Dr. Lalitha Mathew | Prof. Lalitha Mathew |
 | project mangalyam · WMC representatives | Sam Luke Mannikarottu | Prof. Sam Luke Mannikarottu |
+
+## supplied: former leaders list (WMC, 2 December 2026) (3)
+
+| Where | Before | After |
+|---|---|---|
+| role group global-chairpersons | Dr. T.N. Seshan IAS, Chennai; Dr. Babu Paul, Kerala; Padmavibhushan Dr. E.C.G. Sudarshan, Texas; Mrs. Lekha Sreenivasan, Trivandrum; Andrew Pappachen, New Jersey; Soman Baby, Bahrain; Jolly Thadathil, Germany; Dr. Ibrahim Haji (late); Dr. Vijayalekshmy (Interim), Kerala; Gopala Pillai, Dallas / North Texas, 2024–2026 | Dr. T.N. Seshan IAS, Chennai, 1995–1998; Dr. Babu Paul, Kerala, 1998–2000; Padmavibhushan Dr. E.C.G. Sudarshan, Texas, 2000–2002; Mrs. Lekha Sreenivasan, Trivandrum, 2002–2004; Andrew Pappachen, New Jersey, 2004–2008; Soman Baby, Bahrain, 2008–2012; Jolly Thadathil, Germany, 2012–2014; V.C. Praveen, Chennai, 2014–2016; Dr. P.A. Ibrahim Haji, 2016–2020; Dr. P.A. Ibrahim Haji / Dr. Vijayalekshmy, 2020–2022; Gopala Pillai, 2022–2026 |
+| role group global-presidents | K.P.P. Nambiar, Bangalore, First Global President, 1995; Andrew Pappachen, New Jersey; Gopala Pillai, Dallas; Jolly Thadathil, Germany; Jacob Mathew, Germany; John Mathai, Sharjah, 2024–2026 | K.P.P. Nambiar, Bangalore, 1998–2000; Andrew Pappachen, New Jersey, 2000–2004; Gopala Pillai, Dallas, 2004–2006; Alex Koshy, New Jersey, 2006–2008; V.C. Praveen, Chennai, 2008–2010; Jolly Thadathil, Germany, 2010–2012; A.S. Jose, Bahrain, 2012–2016; Jacob Mathew, Germany, 2016–2018; Gopala Pillai, Dallas, 2018–2022; John Mathai, Sharjah, 2022–2026 |
+| role group global-general-secretaries |  | Alex Koshy, New Jersey, 1995–1998; Priyan C. Oommen, Trivandrum, 1998–2000; Gopala Pillai, Dallas, 2000–2004; A.V. Anoop, Chennai, 2004–2008; George Kakkanatt, Texas, 2008–2012; Polly Mathew, Germany, 2012–2014; Cyriac Thomas, Bangalore, 2014–2016; Joseph Killian, Germany, 2016–2020; Rona Thomas, Oman, 2020–2022; Pinto Kannampally, New Jersey, 2022–2024; Christopher Varghese, Dubai, 2024–2026 |
 
 ## unknown value → <NeedData /> (17)
 
@@ -819,7 +828,7 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (301)
+## Malayalam draft (awaiting native review) (304)
 
 | Where | Before | After |
 |---|---|---|
@@ -896,7 +905,10 @@ Malayalam: 1572 text fields have Malayalam from the reference dictionary.
 | forms.json | Office bearers and forums | ഭാരവാഹികളും ഫോറങ്ങളും |
 | forms.json | Global Chairman, President, General Secretary, Treasurer, office bearers, and the NRK, Women’s, Youth, Health & Medical and Business forums | ഗ്ലോബൽ ചെയർമാൻ, പ്രസിഡന്റ്, ജനറൽ സെക്രട്ടറി, ട്രഷറർ, ഭാരവാഹികൾ, NRK, വനിതാ, യൂത്ത്, ആരോഗ്യ-മെഡിക്കൽ, ബിസിനസ് ഫോറങ്ങൾ |
 | forms.json | Any project | ഏതെങ്കിലും പദ്ധതി |
+| home.json | Former Chairman | മുൻ ചെയർമാൻ |
+| home.json | Former President | മുൻ പ്രസിഡന്റ് |
 | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |
+| role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |
 | role-groups.json | Co-Convener | കോ-കൺവീനർ |
 | role-groups.json | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |
 | role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |
@@ -1324,10 +1336,10 @@ with the content in src/content are left out, so each translation lives in one p
 | get involved | 61 | 61 |
 | wmc-ml-nav.js | 52 | 40 |
 | home DICT_ML | 436 | 214 |
-| wmc-ml-dict.js | 1048 | 642 |
+| wmc-ml-dict.js | 1048 | 644 |
 | wmc-ml.js rules | 23 | 23 |
 
-Written: 1296 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 347. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
+Written: 1298 messages per language. Same English as an earlier message: 201. Left out because the Malayalam is stored with the content: 345. Not used (placeholder, demo, citation, unknown or staff-only): 60, listed under "message not used" above.
 
 <details><summary>English texts left out because they are stored with the content</summary>
 
@@ -1477,8 +1489,6 @@ Written: 1296 messages per language. Same English as an earlier message: 201. Le
 - America – South Jersey
 - Vice President – Org
 - Middle East – Bahrain
-- Dallas / North Texas
-- First Global President, 1995
 - Global & Conference Chairman
 - Global President
 - Global General Secretary

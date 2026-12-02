@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { AssetPath, LocalizedText, MapPoint, Slug } from "./common.ts";
+import { AssetPath, LocalizedText, MapPoint, SafeText, Slug } from "./common.ts";
 import { Picture } from "./records.ts";
 
 /** A labelled point on the home world map (country dot or region marker). */
@@ -27,6 +27,21 @@ export const HomeContent = z
     flagship: z.object({ projectId: Slug, image: Picture }).strict(),
     /** Project ids listed beside the flagship project, in reference order. */
     projectIds: z.array(Slug).min(1),
+    /** "Honouring Our Legacy": distinguished former Chairmen and President, WMC's card text. */
+    legacy: z
+      .array(
+        z
+          .object({
+            personId: Slug,
+            /** Name as WMC's card shows it. */
+            name: SafeText,
+            position: LocalizedText,
+            period: LocalizedText,
+            photo: AssetPath,
+          })
+          .strict(),
+      )
+      .min(1),
   })
   .strict();
 export type HomeContent = z.infer<typeof HomeContent>;

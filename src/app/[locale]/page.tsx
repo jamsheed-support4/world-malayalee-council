@@ -8,6 +8,7 @@ import { ForumsSection, ProjectsSection } from "@/components/sections/home/Forum
 import { HeroBanner } from "@/components/sections/home/HeroBanner";
 import { HomeLoader } from "@/components/sections/home/HomeLoader";
 import { JourneySection } from "@/components/sections/home/JourneySection";
+import { LegacySection } from "@/components/sections/home/LegacySection";
 import { LegacyHashRedirect } from "@/components/sections/home/LegacyHashRedirect";
 import {
   ChannelsNewsletter,
@@ -24,6 +25,7 @@ import {
   getEvents,
   getForums,
   getHomeContent,
+  getLegacyLeaders,
   getImage,
   getLeadership,
   getMilestones,
@@ -122,6 +124,10 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
     })),
   );
 
+  const legacyCards = await Promise.all(
+    (await getLegacyLeaders()).map(async (c) => ({ ...c, image: await getImage(c.photo) })),
+  );
+
   const journey = await Promise.all(
     conferences.map(async (c) => ({ ...c, picture: await getImage(c.image?.src) })),
   );
@@ -158,6 +164,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <FocusAreas />
       <ImpactFigures />
       <CouncilSection groups={council} term={term.label} />
+      <LegacySection cards={legacyCards} />
       <WorldMapSection
         map={home.map}
         mapImage={mapImage}

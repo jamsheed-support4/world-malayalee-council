@@ -5,3 +5,8 @@ import { homeContent } from "./load.ts";
 export async function getHomeContent(): Promise<HomeContent> {
   return homeContent;
 }
+
+/** "Honouring Our Legacy" on the home page: distinguished former Chairmen and President. */
+export async function getLegacyLeaders(): Promise<HomeContent["legacy"]> {
+  return homeContent.legacy;
+}

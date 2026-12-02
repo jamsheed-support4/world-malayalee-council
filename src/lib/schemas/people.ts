@@ -86,6 +86,8 @@ export const RoleGroupEntry = z
     place: LocalizedText.nullable(),
     /** Name as this list shows it, when it differs from the person's main spelling. */
     name: SafeText.optional(),
+    /** Other seats shown on the same line, e.g. "Dr. P.A. Ibrahim Haji / Dr. Vijayalekshmy". */
+    with: z.array(Slug).min(1).optional(),
   })
   .strict();
 export type RoleGroupEntry = z.infer<typeof RoleGroupEntry>;

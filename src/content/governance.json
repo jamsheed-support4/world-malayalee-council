@@ -351,6 +351,11 @@
       "groupId": "global-presidents",
       "ended": { "en": "in the order printed", "ml": "അച്ചടിച്ച ക്രമത്തിൽ" },
       "source": { "en": "WMC records.", "ml": "WMC രേഖകൾ." }
+    },
+    {
+      "groupId": "global-general-secretaries",
+      "ended": { "en": "in the order printed", "ml": "അച്ചടിച്ച ക്രമത്തിൽ" },
+      "source": { "en": "WMC records.", "ml": "WMC രേഖകൾ." }
     }
   ],
   "dallas": {

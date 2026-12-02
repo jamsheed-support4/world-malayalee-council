@@ -68,6 +68,12 @@ import {
   SUPPLIED_PHOTO_ONLY,
   SUPPLIED_PHOTO_FILE,
 } from "./extract/supplied-leadership.ts";
+import {
+  FORMER_LEADER_PERSON_ID,
+  FORMER_LEADERS,
+  GENERAL_SECRETARIES_TERM,
+  LEGACY_CARDS,
+} from "./extract/supplied-legacy.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const CONTENT = join(ROOT, "src", "content");
@@ -221,6 +227,7 @@ const PERSON_ID: Record<string, string> = {
   "A.M. Shareef Anchal": "a-m-shareef",
   "Shabu Mustafa": "shabu-musthafa",
   "Unnikrishnan V A": "unnikrishnan",
+  ...FORMER_LEADER_PERSON_ID,
 };
 
 /**
@@ -497,21 +504,45 @@ govStatic.forEach(([title, rows]) => {
     list(g, { bodyId, termId: "2024-26", name, position, place });
   }
 }
-for (const [marker, id, title, seat] of [
-  ["const CHAIRS =", "global-chairpersons", "Global Chairpersons since 1995", "Global Chairperson"],
-  ["const PRESIDENTS =", "global-presidents", "Global Presidents since 1995", "Global President"],
-] as const) {
-  const g = group(id, title, "global-council", null);
-  for (const [n, name, place, period] of gov<string[][]>(marker)) {
-    list(g, {
-      bodyId: "global-council",
-      termId: null,
-      name,
-      position: n!,
-      seatPosition: seat,
-      place: place === "-" ? null : place,
-      period: period || null,
+// Former Chairpersons, Presidents and General Secretaries: WMC's official list (2 December 2026,
+// scripts/extract/supplied-legacy.ts) replaces the reference's CHAIRS and PRESIDENTS lists.
+{
+  const shown = (rows: string[][]) =>
+    rows.map(([, name, place, period]) =>
+      [name, place, period].filter((v) => v && v !== "-").join(", "),
+    );
+  const reference: Record<string, string[]> = {
+    "global-chairpersons": shown(gov<string[][]>("const CHAIRS =")),
+    "global-presidents": shown(gov<string[][]>("const PRESIDENTS =")),
+  };
+  for (const { id, title, seat, lines } of FORMER_LEADERS) {
+    const g = group(id, title, "global-council", null);
+    lines.forEach((line, i) => {
+      const options = {
+        bodyId: "global-council",
+        termId: null,
+        position: String(i + 1),
+        seatPosition: seat,
+        place: line.place,
+        period: line.period,
+      };
+      list(g, { ...options, name: line.name });
+      if (line.with) {
+        // A second holder on the same line: their own seat, listed with the first.
+        list(g, { ...options, name: line.with });
+        const co = g.entries.pop()!;
+        g.entries.at(-1)!.with = [co.roleId];
+      }
     });
+    const after = lines.map((l) =>
+      [l.with ? `${l.name} / ${l.with}` : l.name, l.place, l.period].filter(Boolean).join(", "),
+    );
+    note(
+      "supplied: former leaders list (WMC, 2 December 2026)",
+      `role group ${id}`,
+      reference[id]?.join("; ") ?? "",
+      after.join("; "),
+    );
   }
 }
 
@@ -684,7 +715,12 @@ const regions: Region[] = NET.regions.map((r) => {
   const xy = REGION_XY[r.name];
   if (!xy) throw new Error(`No map position for ${r.name}`);
   for (const t of INACTIVE_REGION_TERMS[slug] ?? [])
-    note("supplied: region not active in the term (WMC)", `${where} status`, "Active", `not active ${t}`);
+    note(
+      "supplied: region not active in the term (WMC)",
+      `${where} status`,
+      "Active",
+      `not active ${t}`,
+    );
   return {
     slug,
     name: localized(r.name, where),
@@ -1225,13 +1261,23 @@ const affiliates: Affiliate[] = (() => {
   if (!region?.intro) throw new Error("Europe region: no intro");
   if (region.intro.en !== EUROPE_INTRO.before)
     throw new Error(`Europe region intro changed in the reference: ${region.intro.en}`);
-  note("supplied: Europe Region description", `region ${EUROPE_REGION} intro`, region.intro.en, EUROPE_INTRO.en);
+  note(
+    "supplied: Europe Region description",
+    `region ${EUROPE_REGION} intro`,
+    region.intro.en,
+    EUROPE_INTRO.en,
+  );
   region.intro = localized(EUROPE_INTRO.en, `region ${EUROPE_REGION} intro`);
 
   for (const [slug, areas] of Object.entries(EUROPE_AREAS)) {
     const p = provinces.find((x) => x.slug === slug);
     if (!p || p.regionSlug !== EUROPE_REGION) throw new Error(`Europe areas: no province ${slug}`);
-    note("supplied: area covered", `province ${slug} areas`, p.aliases.slice(0, 5).join(", "), areas.join(", "));
+    note(
+      "supplied: area covered",
+      `province ${slug} areas`,
+      p.aliases.slice(0, 5).join(", "),
+      areas.join(", "),
+    );
     p.areas = [...areas];
   }
   // The areas are search terms of their province only.
@@ -1244,7 +1290,9 @@ const affiliates: Affiliate[] = (() => {
         .flatMap(([, areas]) => areas.flatMap(terms)),
     );
     const own = p.areas.flatMap(terms);
-    p.aliases = [...new Set([...p.aliases.filter((a) => !elsewhere.has(a) || own.includes(a)), ...own])];
+    p.aliases = [
+      ...new Set([...p.aliases.filter((a) => !elsewhere.has(a) || own.includes(a)), ...own]),
+    ];
     note("supplied: area search terms", `province ${p.slug} aliases`, before, p.aliases.join(", "));
   }
 
@@ -1291,7 +1339,21 @@ if (!site.success) {
 const records = site.data.records;
 const resources = site.data.resources;
 // Home-page-only data (map, flagship project).
-const home = HomeContent.parse(extractHome(records.projects));
+const home = HomeContent.parse({
+  ...extractHome(records.projects),
+  // "Honouring Our Legacy" (WMC, 2 December 2026; scripts/extract/supplied-legacy.ts).
+  legacy: LEGACY_CARDS.map((c) => {
+    if (!organisation.people.some((p) => p.id === c.personId))
+      throw new Error(`legacy card: no person "${c.personId}"`);
+    return {
+      personId: c.personId,
+      name: c.name,
+      position: { en: c.position },
+      period: { en: c.period },
+      photo: c.photo,
+    };
+  }),
+});
 // About and Governance page lists and texts.
 const about = AboutContent.parse(
   extractAbout(
@@ -1300,7 +1362,13 @@ const about = AboutContent.parse(
     keralaUnitCount,
   ),
 );
-const governance = GovernanceContent.parse(extractGovernance());
+const governanceRaw = extractGovernance();
+governanceRaw.pastTerms.push({
+  groupId: GENERAL_SECRETARIES_TERM.groupId,
+  ended: { ...GENERAL_SECRETARIES_TERM.ended },
+  source: { ...GENERAL_SECRETARIES_TERM.source },
+});
+const governance = GovernanceContent.parse(governanceRaw);
 
 mkdirSync(CONTENT, { recursive: true });
 const prettierConfig = (await resolveConfig(join(CONTENT, "people.json"))) ?? {};
@@ -1439,8 +1507,13 @@ const table: Array<readonly [string, string, string, string]> = [
   ["Role lists", String(organisation.roleGroups.length), "", ""],
   count("Global Council 2026–28", entriesOf("global-council-2026-28-"), "17 (4 + 9 + 4)"),
   count("Global Council 2024–26", entriesOf("global-council-2024-26"), "17"),
-  count("Global Chairpersons", entriesOf("global-chairpersons"), "10"),
-  count("Global Presidents", entriesOf("global-presidents"), "6"),
+  count("Global Chairpersons", entriesOf("global-chairpersons"), "11 lines (WMC list)"),
+  count("Global Presidents", entriesOf("global-presidents"), "10 lines (WMC list)"),
+  count(
+    "Global General Secretaries",
+    entriesOf("global-general-secretaries"),
+    "11 lines (WMC list)",
+  ),
   count(
     "Dallas 2026 committee",
     entriesOf("dallas-2026-committee"),

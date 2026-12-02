@@ -120,7 +120,13 @@ export const ML_CONTENT_DRAFTS: Readonly<Record<string, Readonly<Record<string, 
       "ഗ്ലോബൽ ചെയർമാൻ, പ്രസിഡന്റ്, ജനറൽ സെക്രട്ടറി, ട്രഷറർ, ഭാരവാഹികൾ, NRK, വനിതാ, യൂത്ത്, ആരോഗ്യ-മെഡിക്കൽ, ബിസിനസ് ഫോറങ്ങൾ",
     "Any project": "ഏതെങ്കിലും പദ്ധതി",
   },
+  // Former leaders and "Honouring Our Legacy" (WMC, 2 December 2026; supplied-legacy.ts).
+  "home.json": {
+    "Former Chairman": "മുൻ ചെയർമാൻ",
+    "Former President": "മുൻ പ്രസിഡന്റ്",
+  },
   "role-groups.json": {
+    "Global General Secretaries since 1995": "1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ",
     "Global Advisory Board Chairman": "ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ",
     "Co-Convener": "കോ-കൺവീനർ",
     "Previous term 2024–26": "മുൻ കാലാവധി 2024–26",
@@ -500,6 +506,8 @@ export const DRAFT_MESSAGE_KEYS: readonly string[] = [
   "NotFound.kicker",
   "NotFound.title",
   "HomePage.councilTabs",
+  "HomePage.legacyTitle",
+  "HomePage.legacySubtitle",
   "HomePage.swipeHint",
   "HomePage.mapAlt",
   "HomePage.finderPlaceholder",

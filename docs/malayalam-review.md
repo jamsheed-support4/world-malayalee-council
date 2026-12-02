@@ -27,15 +27,15 @@ regenerated.
 
 ## Summary
 
-2924 texts: 892 drafts, 2029 from the reference, 3 English only. Reviewed: 0.
+2928 texts: 897 drafts, 2028 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
 | [Site-wide (header, footer, shared labels)](#site-wide-header-footer-shared-labels) | 17 | 386 | 3 | 0 |
-| [Home](#home) | 24 | 506 | 0 | 0 |
+| [Home](#home) | 28 | 506 | 0 | 0 |
 | [About](#about) | 23 | 149 | 0 | 0 |
-| [Governance and By-Laws](#governance-and-by-laws) | 89 | 196 | 0 | 0 |
-| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 128 | 161 | 0 | 0 |
+| [Governance and By-Laws](#governance-and-by-laws) | 89 | 198 | 0 | 0 |
+| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 129 | 158 | 0 | 0 |
 | [Global Network](#global-network) | 82 | 127 | 0 | 0 |
 | [Forums](#forums) | 35 | 33 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
@@ -51,7 +51,7 @@ regenerated.
 
 Scanned 218 Malayalam pages in out/ (static HTML, as served). Text inside
 `lang="en"` (names and texts WMC has not translated) is expected and only counted:
-6580 such texts.
+6743 such texts.
 
 53 distinct texts on 46 pages are English (or contain English words) without `lang="en"`.
 
@@ -535,6 +535,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-09a94498 | Draft | message Metadata.homeTitle | World Malayalee Council \| One community, beyond borders | വേൾഡ് മലയാളി കൗൺസിൽ \| അതിരുകൾക്കപ്പുറം ഒരു സമൂഹം |  |  |
 | M-d9caae77 | Draft | message Metadata.homeDescription | The World Malayalee Council connects Malayalees in 30+ countries through culture, service and support for Kerala. Non-sectarian and non-political since 1995. | സംസ്കാരം, സേവനം, കേരളത്തിനുള്ള പിന്തുണ എന്നിവയിലൂടെ 30-ലധികം രാജ്യങ്ങളിലെ മലയാളികളെ വേൾഡ് മലയാളി കൗൺസിൽ ബന്ധിപ്പിക്കുന്നു. 1995 മുതൽ മതേതരവും രാഷ്ട്രീയേതരവും. |  |  |
 | M-eae0b52f | Draft | message HomePage.councilTabs | Global Council groups | ഗ്ലോബൽ കൗൺസിൽ വിഭാഗങ്ങൾ |  |  |
+| M-d494402c | Draft | message HomePage.legacyTitle | Honouring Our Legacy | നമ്മുടെ പൈതൃകത്തിന് ആദരം |  |  |
+| M-12233385 | Draft | message HomePage.legacySubtitle | Distinguished Former Chairmen & President | വിശിഷ്ട മുൻ ചെയർമാൻമാരും പ്രസിഡന്റും |  |  |
 | M-e43e7b1e | Draft | message HomePage.swipeHint | Swipe the map to explore ↔ | ഭൂപടം കാണാൻ സ്വൈപ്പ് ചെയ്യുക ↔ |  |  |
 | M-ca798005 | Draft | message HomePage.mapAlt | World map showing the six WMC Regional Councils, the provinces and the countries with a WMC presence, with the headquarters in Carrollton, Texas, USA and New Jersey, USA, where WMC was founded in 1995 | ആറ് WMC മേഖലാ കൗൺസിലുകളും പ്രവിശ്യകളും WMC സാന്നിധ്യമുള്ള രാജ്യങ്ങളും കാണിക്കുന്ന ലോക ഭൂപടം; ആസ്ഥാനം കാരൾട്ടൺ, ടെക്സസ്, യു.എസ്.എ; 1995-ൽ WMC സ്ഥാപിതമായ ന്യൂജഴ്‌സി, യു.എസ്.എ |  |  |
 | M-1efb0eb5 | Draft | message HomePage.finderPlaceholder | Country, city or province, e.g. Dubai, Kochi, Texas | രാജ്യം, നഗരം അല്ലെങ്കിൽ പ്രവിശ്യ, ഉദാ. Dubai, Kochi, Texas |  |  |
@@ -556,6 +558,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-02e9bb76 | Draft | message HomePage.nlDoneTitle | Subscription confirmed | സബ്സ്ക്രിപ്ഷൻ സ്ഥിരീകരിച്ചു |  |  |
 | M-6e5307f6 | Draft | message HomePage.nlDoneText | {email} will receive the Global Secretariat newsletter. Every issue carries an unsubscribe link. | {email}-ന് ഗ്ലോബൽ സെക്രട്ടേറിയറ്റ് വാർത്താക്കുറിപ്പ് ലഭിക്കും. ഓരോ ലക്കത്തിലും അൺസബ്സ്ക്രൈബ് ലിങ്ക് ഉണ്ടാകും. |  |  |
 | M-a4ef1c51 | Draft | message HomePage.loading | Loading | ലോഡ് ചെയ്യുന്നു |  |  |
+| C-78047c47 | Draft | home.json (2 places) | Former Chairman | മുൻ ചെയർമാൻ |  |  |
+| C-aa9c8cf2 | Draft | home.json | Former President | മുൻ പ്രസിഡന്റ് |  |  |
 | M-9748bd58 | Reference | message HomePage.heroEyebrow | Our heritage. Our people. Our future. | നമ്മുടെ പൈതൃകം. നമ്മുടെ ജനത. നമ്മുടെ ഭാവി. |  |  |
 | M-b3cb5cf8 | Reference | message HomePage.hqLabel | Headquarters · Carrollton, Texas, USA | ആസ്ഥാനം · കാരൾട്ടൺ, ടെക്സസ്, യു.എസ്.എ |  |  |
 | M-9465d131 | Reference | message HomePage.hqLegend | Headquarters, Carrollton, Texas, USA | ആസ്ഥാനം, കാരൾട്ടൺ, ടെക്സസ്, യു.എസ്.എ |  |  |
@@ -1404,6 +1408,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | M-799fb463 | Reference | message Governance.theIndependentBodyThatRuns | The independent body that runs every election of the Council. | കൗൺസിലിന്റെ എല്ലാ തിരഞ്ഞെടുപ്പുകളും നടത്തുന്ന സ്വതന്ത്ര സമിതി. |  |  |
 | M-a2e522a8 | Reference | message Governance.seniorMembersWhoAdviseThe | Senior members who advise the Council and resolve disputes. | കൗൺസിലിനെ ഉപദേശിക്കുകയും തർക്കങ്ങൾ പരിഹരിക്കുകയും ചെയ്യുന്ന മുതിർന്ന അംഗങ്ങൾ. |  |  |
 | M-88a8b20c | Reference | message Governance.theRulesTheCouncilIs | The rules the Council is governed by, current version, amendments and archive. | കൗൺസിലിനെ നിയന്ത്രിക്കുന്ന ചട്ടങ്ങൾ, നിലവിലെ പതിപ്പ്, ഭേദഗതികൾ, ആർക്കൈവ്. |  |  |
+| M-7de36e30 | Reference | message Governance.dallasNorthTexas | Dallas / North Texas | ഡാളസ് / നോർത്ത് ടെക്സസ് |  |  |
+| M-e9f1f027 | Reference | message Governance.firstGlobalPresident1995 | First Global President, 1995 | ആദ്യ ഗ്ലോബൽ പ്രസിഡന്റ്, 1995 |  |  |
 | M-b5a71556 | Reference | message Governance.byLawsArticleViiiIi | By-Laws, Article VIII §II | ബൈലോ, ആർട്ടിക്കിൾ VIII §II |  |  |
 | M-a4bef8dd | Reference | message Governance.byLawsArticleViiiIii | By-Laws, Article VIII §III | ബൈലോ, ആർട്ടിക്കിൾ VIII §III |  |  |
 | M-9e6c1cf3 | Reference | message Governance.byLawsArticleViiiIv | By-Laws, Article VIII §IV | ബൈലോ, ആർട്ടിക്കിൾ VIII §IV |  |  |
@@ -1506,8 +1512,8 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-ddcc283d | Reference | governance.json | Represents the Council’s mission and goodwill, as appointed by the Global Executive Council. | ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിൽ നിയമിച്ചതുപ്രകാരം കൗൺസിലിന്റെ ദൗത്യത്തെയും സൗമനസ്യത്തെയും പ്രതിനിധീകരിക്കുന്നു. |  |  |
 | C-dacf05f8 | Reference | governance.json | Appointment by the Global Executive Council | ഗ്ലോബൽ എക്സിക്യൂട്ടീവ് കൗൺസിലിന്റെ നിയമനം |  |  |
 | C-a0cf2512 | Reference | governance.json | Duties as assigned by the Executive Council. | എക്സിക്യൂട്ടീവ് കൗൺസിൽ ഏൽപ്പിക്കുന്ന ചുമതലകൾ. |  |  |
-| C-369eb350 | Reference | governance.json (2 places) | in the order printed | അച്ചടിച്ച ക്രമത്തിൽ |  |  |
-| C-11bc725f | Reference | governance.json | WMC records. | WMC രേഖകൾ. |  |  |
+| C-369eb350 | Reference | governance.json (3 places) | in the order printed | അച്ചടിച്ച ക്രമത്തിൽ |  |  |
+| C-11bc725f | Reference | governance.json (2 places) | WMC records. | WMC രേഖകൾ. |  |  |
 | C-d52efaef | Reference | governance.json (2 places) | Article IX §II | ആർട്ടിക്കിൾ IX §II |  |  |
 | C-765097f9 | Reference | governance.json | NEC review | NEC പരിശോധന |  |  |
 | C-50e38913 | Reference | governance.json | The Election Commission checks every nomination and rejects incomplete or ineligible ones, giving reasons. | തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ എല്ലാ നാമനിർദ്ദേശങ്ങളും പരിശോധിച്ച് അപൂർണ്ണമോ യോഗ്യതയില്ലാത്തതോ ആയവ കാരണം കാണിച്ച് തള്ളുന്നു. |  |  |
@@ -1588,6 +1594,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-07799ae3 | Draft | bodies.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
 | C-bfbd509c | Draft | bodies.json | Brampton Province | ബ്രാംപ്ടൺ പ്രവിശ്യ |  |  |
 | C-76184cf7 | Draft | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
+| C-5a4b6e9c | Draft | role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |  |  |
 | C-37f04ce2 | Draft | role-groups.json (3 places) | Co-Convener | കോ-കൺവീനർ |  |  |
 | C-3cac5f24 | Draft | role-groups.json (33 places) | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |  |  |
 | C-b1fe29d7 | Draft | role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
@@ -1659,7 +1666,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-3ec2ac9b | Draft | role-groups.json | International Business Forum President | അന്താരാഷ്ട്ര ബിസിനസ് ഫോറം പ്രസിഡന്റ് |  |  |
 | C-14260f51 | Draft | role-groups.json | Current | നിലവിലുള്ളത് |  |  |
 | C-69c3b2b0 | Draft | role-groups.json | Other Appointed / Honorary Roles | മറ്റ് നിയമിത / ഓണററി ചുമതലകൾ |  |  |
-| C-0dc1f40b | Draft | roles.json (10 places) | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |  |  |
+| C-0dc1f40b | Draft | roles.json (12 places) | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |  |  |
 | C-07902939 | Draft | roles.json | Founder Member | സ്ഥാപക അംഗം |  |  |
 | C-675efa85 | Draft | roles.json (2 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-6b98d78b | Reference | bodies.json | Global Council | ഗ്ലോബൽ കൗൺസിൽ |  |  |
@@ -1716,8 +1723,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-e318a938 | Reference | role-groups.json (2 places) | Chief NEC | ചീഫ് NEC |  |  |
 | C-e1d5bac0 | Reference | role-groups.json (4 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-5a49b19a | Reference | role-groups.json | Global Chairpersons since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ചെയർപേഴ്സൺമാർ |  |  |
-| C-1a0fb583 | Reference | role-groups.json (2 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |
-| C-be55057a | Reference | role-groups.json | Dallas / North Texas | ഡാളസ് / നോർത്ത് ടെക്സസ് |  |  |
+| C-1a0fb583 | Reference | role-groups.json (5 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |
 | C-396bb98d | Reference | role-groups.json | Global Presidents since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ പ്രസിഡന്റുമാർ |  |  |
 | C-884c9a1b | Reference | role-groups.json | Dallas 2026 organising committee | ഡാളസ് 2026 സംഘാടക സമിതി |  |  |
 | C-068b0586 | Reference | role-groups.json | Global & Conference Chairman | ഗ്ലോബൽ & സമ്മേളന ചെയർമാൻ |  |  |
@@ -1790,12 +1796,10 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-d5037a4f | Reference | roles.json (2 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
 | C-819fbd55 | Reference | roles.json (2 places) | Chief NEC | ചീഫ് NEC |  |  |
 | C-69e96a44 | Reference | roles.json (4 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
-| C-0d97c62e | Reference | roles.json (2 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |
-| C-74bee517 | Reference | roles.json | Dallas / North Texas | ഡാളസ് / നോർത്ത് ടെക്സസ് |  |  |
-| C-2a5f56cc | Reference | roles.json (7 places) | Global President | ഗ്ലോബൽ പ്രസിഡന്റ് |  |  |
-| C-9ddc1115 | Reference | roles.json | First Global President, 1995 | ആദ്യ ഗ്ലോബൽ പ്രസിഡന്റ്, 1995 |  |  |
+| C-0d97c62e | Reference | roles.json (5 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |
+| C-2a5f56cc | Reference | roles.json (11 places) | Global President | ഗ്ലോബൽ പ്രസിഡന്റ് |  |  |
+| C-9225e074 | Reference | roles.json (12 places) | Global General Secretary | ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി |  |  |
 | C-e3a40aa3 | Reference | roles.json | Global & Conference Chairman | ഗ്ലോബൽ & സമ്മേളന ചെയർമാൻ |  |  |
-| C-9225e074 | Reference | roles.json | Global General Secretary | ഗ്ലോബൽ ജനറൽ സെക്രട്ടറി |  |  |
 | C-e767fbe6 | Reference | roles.json | Global Treasurer | ഗ്ലോബൽ ട്രഷറർ |  |  |
 | C-27357a9e | Reference | roles.json | Conference General Convener | സമ്മേളന ജനറൽ കൺവീനർ |  |  |
 | C-7f0df8ef | Reference | roles.json | Co-Convener & Sponsorship Committee Coordinator | കോ-കൺവീനർ & സ്പോൺസർഷിപ്പ് കമ്മിറ്റി കോ-ഓർഡിനേറ്റർ |  |  |
@@ -2277,7 +2281,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-9248ada8 | Reference | events.json | 15th Biennial Global Conference, Dallas | 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം, ഡാളസ് |  |  |
 | C-6361d984 | Reference | events.json (2 places) | Global | ആഗോളം |  |  |
 | C-7aa2395a | Reference | events.json (2 places) | Global conference | ആഗോള സമ്മേളനം |  |  |
-| C-d8f4cf6f | Reference | events.json | Co-Conveners Ninan Mathai, Jolly M Padayattil, Babu Thanglathil, Prof. Sam Mannikarottu, Adv. M.G. Sreejith, Anish James | കോ-കൺവീനർമാർ നൈനാൻ മത്തായി, ജോളി എം. പടയാട്ടിൽ, ബാബു തങ്ങലത്തിൽ, പ്രൊഫ. സാം മണ്ണിക്കരോട്ട്, അഡ്വ. എം.ജി. ശ്രീജിത്ത്, അനീഷ് ജെയിംസ് |  |  |
+| C-130f4948 | Reference | events.json | Co-Conveners Ninan Mathai, Jolly M Padayattil, Babu Thanglathil, Prof. Sam Luke Mannikarottu, Adv. M.G. Sreejith, Anish James | കോ-കൺവീനർമാർ നൈനാൻ മത്തായി, ജോളി എം. പടയാട്ടിൽ, ബാബു തങ്ങലത്തിൽ, പ്രൊഫ. സാം മണ്ണിക്കരോട്ട്, അഡ്വ. എം.ജി. ശ്രീജിത്ത്, അനീഷ് ജെയിംസ് |  |  |
 | C-7accc8de | Reference | events.json | Elect the Global Council 2026–28 | ഗ്ലോബൽ കൗൺസിൽ 2026–28 തിരഞ്ഞെടുക്കുക |  |  |
 | C-523a1356 | Reference | events.json | Mark 30 years of the World Malayalee Council | വേൾഡ് മലയാളി കൗൺസിലിന്റെ 30 വർഷം ആഘോഷിക്കുക |  |  |
 | C-a414c61a | Reference | events.json | Review the work of the 2024–26 term | 2024–26 കാലാവധിയിലെ പ്രവർത്തനം അവലോകനം ചെയ്യുക |  |  |
@@ -2656,7 +2660,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-1d2c1233 | Reference | gallery.json (4 places) | Dubai Province | ദുബായ് പ്രവിശ്യ |  |  |
 | C-7659b75c | Reference | gallery.json | Global Youth Forum | ഗ്ലോബൽ യൂത്ത് ഫോറം |  |  |
 | C-6e08be44 | Reference | publications.json | 15th Biennial Global Conference Souvenir, Dallas 2026 | 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളന സുവനീർ, ഡാളസ് 2026 |  |  |
-| C-86cec6b7 | Reference | publications.json | 15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony | 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം · 228 പേജുകൾ · ചീഫ് എഡിറ്റർ പ്രൊഫ. സാം മണ്ണിക്കരോട്ട് · അസോസിയേറ്റ് എഡിറ്റർ മേഴ്സി തടത്തിൽ · എഡിറ്റോറിയൽ അംഗം സ്മിത സോണി |  |  |
+| C-e8c53a37 | Reference | publications.json | 15th Biennial Global Conference · 228 pages · Chief Editor Prof. Sam Luke Mannikarottu · Associate Editor Mercy Thadathil · Editorial Member Smitha Sony | 15-ാമത് ദ്വൈവാർഷിക ആഗോള സമ്മേളനം · 228 പേജുകൾ · ചീഫ് എഡിറ്റർ പ്രൊഫ. സാം മണ്ണിക്കരോട്ട് · അസോസിയേറ്റ് എഡിറ്റർ മേഴ്സി തടത്തിൽ · എഡിറ്റോറിയൽ അംഗം സ്മിത സോണി |  |  |
 | C-94633bac | Reference | publications.json | August 2026 | 2026 ഓഗസ്റ്റ് |  |  |
 | C-7361d0ee | Reference | publications.json | America – North Texas | അമേരിക്ക – നോർത്ത് ടെക്സസ് |  |  |
 | C-1f55a73f | Reference | publications.json | Middle East – Sharjah | മിഡിൽ ഈസ്റ്റ് – ഷാർജ |  |  |

@@ -19,6 +19,8 @@ export type ListedRole = {
   period: LocalizedText | null;
   /** undefined: no note. null: the card shows <NeedData /> where the note is. */
   note: LocalizedText | null | undefined;
+  /** Other holders shown on the same line ("A / B"), as the list shows them. */
+  coHolders: Array<{ personId: string | null; name: string | null }>;
 };
 
 /** A titled leadership list, as a page displays it. */
@@ -48,6 +50,11 @@ function resolve(group: RoleGroup): RoleList {
         place: entry.place,
         period: role.period,
         note: role.note,
+        coHolders: (entry.with ?? []).map((id) => {
+          const co = index.role.get(id) as Role;
+          const p = co.personId ? index.person.get(co.personId) : undefined;
+          return { personId: co.personId, name: p?.name ?? null };
+        }),
       };
     }),
   };

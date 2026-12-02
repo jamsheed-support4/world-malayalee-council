@@ -57,6 +57,7 @@ const COPIES: Record<string, string> = {
 /** Widths per output group. A width larger than the original is never made. */
 const WIDTHS: Record<string, number[]> = {
   people: [160, 320, 480, 640],
+  legacy: [160, 320, 480, 640],
   journey: [240, 480],
   hero: [640, 828, 1080, 1600],
   map: [960, 1600, 2000],
@@ -85,6 +86,9 @@ function outputName(path: string, personByPhoto: Map<string, string>): string {
   if (fixed) return fixed;
   const person = personByPhoto.get(path);
   if (person) return `people/${person}`;
+  // Former leaders' portraits for the home page's "Honouring Our Legacy" cards.
+  if (path.startsWith("source-images/leadership/"))
+    return `legacy/${slug(basename(path, extname(path)))}`;
   const parts = path
     .replace(/^assets\//, "")
     .split("/")
