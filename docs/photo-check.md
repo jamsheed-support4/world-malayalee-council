@@ -213,9 +213,9 @@ Check these first: the photo was found under a different name than the person's 
 | Bahas Hussain | `source-images/leadership/bahas-hussain.jpg` | supplied by WMC (November 2026) |
 | Binoy Meenadom | `source-images/leadership/binoy-meenadom.jpg` | supplied by WMC (November 2026) |
 | Raghu Prakasan | `source-images/leadership/raghu-prakasan.png` | supplied by WMC (November 2026) |
-| Dr. K Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
-| Dr. Anand R Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
-| Dr. V S Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
+| Dr. K. Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
+| Dr. Anand R. Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
+| Dr. V. S. Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
 | Dr. Shaiju D. Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |
 
 ## 6. Same name with posts in more than one region
@@ -433,7 +433,7 @@ but with one photo per person they now follow the person everywhere.
 | Bahas Hussain | `source-images/leadership/bahas-hussain.jpg` | supplied by WMC (November 2026) |
 | Binoy Meenadom | `source-images/leadership/binoy-meenadom.jpg` | supplied by WMC (November 2026) |
 | Raghu Prakasan | `source-images/leadership/raghu-prakasan.png` | supplied by WMC (November 2026) |
-| Dr. K Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
-| Dr. Anand R Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
-| Dr. V S Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
+| Dr. K. Gopinath Menon | `source-images/leadership/k-gopinath-menon.png` | supplied by WMC (November 2026) |
+| Dr. Anand R. Nair | `source-images/leadership/anand-r-nair.png` | supplied by WMC (November 2026) |
+| Dr. V. S. Jayakumar | `source-images/leadership/v-s-jayakumar.png` | supplied by WMC (November 2026) |
 | Dr. Shaiju D. Alfi | `source-images/leadership/shaiju-david-alfi.png` | supplied by WMC (November 2026) |

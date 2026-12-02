@@ -309,11 +309,11 @@ Home page section "Honouring Our Legacy" below the Global Council photos, and th
 
 A Members section on the forum page (`/forums/education`): five 2026–28 member cards (photo, name, one-line title) that open to show a short profile, from `scripts/extract/supplied-leadership.ts` and `src/content/profiles.json`. Any forum can have one (`membersGroupId` on the forum). **Not confirmed by WMC yet: do not push or publish until WMC confirms the list.** Questions for WMC:
 
-- **Confirm the five members** for 2026–28: Dr. Shemily P. John, Dr. K Gopinath Menon, Dr. Anand R Nair, Dr. V S Jayakumar, Dr. Shaiju D. Alfi.
+- **Confirm the five members** for 2026–28: Dr. Shemily P. John, Dr. K. Gopinath Menon, Dr. Anand R. Nair, Dr. V. S. Jayakumar, Dr. Shaiju D. Alfi.
 - **Dr. Shemily P. John's 2026–28 post:** she was Education Forum President 2024–26 and is listed as a Member until WMC gives her post.
 - **Titles and profiles** (English) were supplied on 2 December 2026 and are on the cards (`SUPPLIED_PROFILES`). Dr. Shaiju D. Alfi's name is his own spelling (first given as "Shaiju David Alfi"; id `shaiju-david-alfi` kept). Malayalam profiles, if WMC wants them, go in the same place.
 - **General Secretary 2024–26: Riya Koshy or Riya Bijith?** The forum card and the 2024–26 list name "Riya Koshy" (reference Forums page); the Sharjah Province page and the Sharjah project say "Riya Bijith served as Global Education Forum General Secretary". The site has two people. Same person (which spelling), or two?
-- Dr. V S Jayakumar is a new record, not linked to Jayakumar Balakrishna (Riyadh): different people (project owner).
+- Dr. V. S. Jayakumar is a new record, not linked to Jayakumar Balakrishna (Riyadh): different people (project owner).
 - **Malayalam drafts** for "Members" and "Profile" are on the review list.
 
 ## Done

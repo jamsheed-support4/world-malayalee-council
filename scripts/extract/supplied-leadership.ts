@@ -79,7 +79,7 @@
 //   not to be published before WMC confirms): five members, shown as cards in the forum page's
 //   Members section (photo, name, one-line title, profile), not in the sidebar Leadership box.
 //   Dr. Shemily P. John (Education Forum President 2024–26) keeps her record and is listed as a
-//   Member until WMC gives her 2026–28 post. Different people: Dr. V S Jayakumar is not
+//   Member until WMC gives her 2026–28 post. Different people: Dr. V. S. Jayakumar is not
 //   Jayakumar Balakrishna (Riyadh). The other four are new records. Titles and profiles
 //   supplied the same day (English only). "Dr. Shaiju D. Alfi" is his own spelling (first
 //   given as "Dr. Shaiju David Alfi"); his record keeps the id shaiju-david-alfi (PERSON_ID in
@@ -456,19 +456,19 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     ...EDUCATION,
   },
   {
-    name: "Dr. K Gopinath Menon",
+    name: "Dr. K. Gopinath Menon",
     position: "Member",
     place: "Principal, The New Indian School",
     ...EDUCATION,
   },
   {
-    name: "Dr. Anand R Nair",
+    name: "Dr. Anand R. Nair",
     position: "Member",
     place: "Principal, Birla Public School, Qatar",
     ...EDUCATION,
   },
   {
-    name: "Dr. V S Jayakumar",
+    name: "Dr. V. S. Jayakumar",
     position: "Member",
     place:
       "Former Professor & Head, Department of Physics, Mar Ivanios College, Trivandrum; Hon. Secretary, ICOPVS",
