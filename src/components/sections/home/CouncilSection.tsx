@@ -174,10 +174,13 @@ export async function CouncilSection({
           ) : (
             <div
               className={cx(
-                "grid grid-cols-2 gap-3 tablet:gap-5",
-                // Principal officers 4-up; the executive and the standalone positions 5-up (a full
-                // row is spread across the width as in the reference; a short row fills from the left).
-                i === 0 ? "wide:grid-cols-4 wide:gap-6" : "wide:grid-cols-5",
+                // Centred rows of fixed-width cards: a full row spans the width as before, a short
+                // row (or the last one) sits in the middle. Two per row below 1041px; then the
+                // principal officers 4-up and the other groups 5-up.
+                "flex flex-wrap justify-center gap-3 *:w-[calc((100%-12px)/2)] tablet:gap-5 tablet:*:w-[calc((100%-20px)/2)]",
+                i === 0
+                  ? "wide:gap-6 wide:*:w-[calc((100%-72px)/4)]"
+                  : "wide:*:w-[calc((100%-80px)/5)]",
               )}
             >
               {g.entries.map((m) => (
