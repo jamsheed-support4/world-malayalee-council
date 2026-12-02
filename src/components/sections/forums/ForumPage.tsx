@@ -378,9 +378,12 @@ export function ForumPage({
     </div>
   );
 
+  // Source order is About, Leadership, sections, so phones show Leadership right after About.
+  // From 901px without members, a grid puts the sidebar beside both About and the sections; the
+  // second row is 1fr, so a tall sidebar adds no space between About and Activities.
   const top = (
-    <div className={COLUMNS}>
-      <div className="min-w-0">
+    <div className={members ? COLUMNS : `${COLUMNS} min-[901px]:grid-rows-[auto_1fr] min-[901px]:gap-y-0`}>
+      <div className="min-w-0 min-[901px]:col-start-1 min-[901px]:row-start-1">
         {forum.core ? (
           <PillTabs
             label={t("levels")}
@@ -394,9 +397,14 @@ export function ForumPage({
         ) : (
           global
         )}
-        {members ? null : sections}
       </div>
-      <aside>
+      <aside
+        className={
+          members
+            ? undefined
+            : "min-[901px]:col-start-2 min-[901px]:row-span-2 min-[901px]:row-start-1"
+        }
+      >
         {/* Compact: the president's photo on the left, the lists and source on the right. */}
         <section className="border border-t-4 border-gold-border border-t-kasavu bg-white px-[18px] pt-4 pb-3.5">
           <h2 className={`${SECTION_H2} mb-2`}>
@@ -437,6 +445,9 @@ export function ForumPage({
           </div>
         </section>
       </aside>
+      {members ? null : (
+        <div className="min-w-0 min-[901px]:col-start-1 min-[901px]:row-start-2">{sections}</div>
+      )}
     </div>
   );
 
