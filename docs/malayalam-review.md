@@ -27,7 +27,7 @@ regenerated.
 
 ## Summary
 
-2935 texts: 914 drafts, 2018 from the reference, 3 English only. Reviewed: 0.
+2933 texts: 912 drafts, 2018 from the reference, 3 English only. Reviewed: 0.
 
 | Page | Drafts | Reference | English only | Reviewed |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ regenerated.
 | [Home](#home) | 28 | 506 | 0 | 0 |
 | [About](#about) | 23 | 149 | 0 | 0 |
 | [Governance and By-Laws](#governance-and-by-laws) | 89 | 198 | 0 | 0 |
-| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 138 | 153 | 0 | 0 |
+| [Leadership lists (Governance, Global Network, Forums)](#leadership-lists-governance-global-network-forums) | 136 | 153 | 0 | 0 |
 | [Global Network](#global-network) | 82 | 127 | 0 | 0 |
 | [Forums](#forums) | 43 | 28 | 0 | 0 |
 | [Impact](#impact) | 48 | 61 | 0 | 0 |
@@ -1604,7 +1604,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-76184cf7 | Draft | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
 | C-5a4b6e9c | Draft | role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |  |  |
 | C-37f04ce2 | Draft | role-groups.json (3 places) | Co-Convener | കോ-കൺവീനർ |  |  |
-| C-0e2a1e72 | Draft | role-groups.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |  |  |
 | C-3cac5f24 | Draft | role-groups.json (33 places) | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |  |  |
 | C-b1fe29d7 | Draft | role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |  |  |
 | C-0840f27b | Draft | role-groups.json (3 places) | Region Chairman | മേഖലാ ചെയർമാൻ |  |  |
@@ -1675,7 +1674,6 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-14260f51 | Draft | role-groups.json | Current | നിലവിലുള്ളത് |  |  |
 | C-dfddfa03 | Draft | roles.json | Bangalore, India | ബെംഗളൂരു, ഇന്ത്യ |  |  |
 | C-0dc1f40b | Draft | roles.json (12 places) | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |  |  |
-| C-c636a6c8 | Draft | roles.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |  |  |
 | C-07902939 | Draft | roles.json | Founder Member | സ്ഥാപക അംഗം |  |  |
 | C-675efa85 | Draft | roles.json (2 places) | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |  |  |
 | C-6b98d78b | Reference | bodies.json | Global Council | ഗ്ലോബൽ കൗൺസിൽ |  |  |
@@ -1724,7 +1722,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-92a1fde6 | Reference | role-groups.json | Vice President – Admin | വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ |  |  |
 | C-ca15903b | Reference | role-groups.json | America – South Jersey | അമേരിക്ക – സൗത്ത് ജഴ്‌സി |  |  |
 | C-e2fb832e | Reference | role-groups.json (2 places) | Vice President – Org | വൈസ് പ്രസിഡന്റ് – ഓർഗ്. |  |  |
-| C-2ec9da78 | Reference | role-groups.json (3 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
+| C-2ec9da78 | Reference | role-groups.json (4 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
 | C-e318a938 | Reference | role-groups.json (2 places) | Chief NEC | ചീഫ് NEC |  |  |
 | C-e1d5bac0 | Reference | role-groups.json (4 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-5a49b19a | Reference | role-groups.json | Global Chairpersons since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ചെയർപേഴ്സൺമാർ |  |  |
@@ -1797,7 +1795,7 @@ Types: 0 UI labels still in English, 0 other texts, and
 | C-016be3e7 | Reference | roles.json | Vice President – Admin | വൈസ് പ്രസിഡന്റ് – അഡ്മിൻ |  |  |
 | C-46a2e554 | Reference | roles.json | America – South Jersey | അമേരിക്ക – സൗത്ത് ജഴ്‌സി |  |  |
 | C-ca5e9a24 | Reference | roles.json (2 places) | Vice President – Org | വൈസ് പ്രസിഡന്റ് – ഓർഗ്. |  |  |
-| C-d5037a4f | Reference | roles.json (2 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
+| C-d5037a4f | Reference | roles.json (3 places) | Middle East – Bahrain | മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ |  |  |
 | C-819fbd55 | Reference | roles.json (2 places) | Chief NEC | ചീഫ് NEC |  |  |
 | C-69e96a44 | Reference | roles.json (4 places) | Women’s Forum President | വനിതാ ഫോറം പ്രസിഡന്റ് |  |  |
 | C-0d97c62e | Reference | roles.json (5 places) | New Jersey | ന്യൂജഴ്‌സി |  |  |

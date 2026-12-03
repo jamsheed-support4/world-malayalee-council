@@ -104,6 +104,8 @@ const isAuditor = (position: string) => /^(?:global )?auditor$/i.test(position.t
 const SPECIAL_PROJECTS = /^special-projects?(?:-|$)/;
 const COORDINATION_COUNCIL = /^coordination-council-/;
 const IWCC = "iwcc";
+/** The Global forums whose President and Secretary sit on the Executive Council (By-Laws). */
+const GLOBAL_EC_FORUMS: ReadonlySet<string> = new Set(["forum-women", "forum-youth"]);
 
 export type DerivedBodies = { bodies: CouncilBody[]; votingRights: boolean };
 
@@ -141,8 +143,9 @@ export function deriveBodies(role: Role, body: Body): DerivedBodies {
       set.add("cabinet");
   } else if (body.id === "advisory-board" || body.id === "global-honorary") {
     set.add("standalone");
-  } else if (body.type === "forum" && body.regionSlug === null) {
-    // The Global Women's and Youth Forums; regional forum wings have a region.
+  } else if (GLOBAL_EC_FORUMS.has(body.id)) {
+    // The Global Women's and Youth Forums only (By-Laws); regional forum wings and the
+    // specialised (International) forums count towards no body.
     if (is("President", "Secretary")) set.add("executive-council");
   } else if (body.id === "kerala-council") {
     if (is("Chairman", "President", "Secretary")) set.add("executive-council");

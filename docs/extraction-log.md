@@ -66,7 +66,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1298 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1591 text fields have Malayalam from the reference dictionary.
+Malayalam: 1593 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (32)
 
@@ -459,23 +459,13 @@ Malayalam: 1591 text fields have Malayalam from the reference dictionary.
 | province-fujairah-2026-28 · President | zareena | binoy-meenadom |
 | province-ras-al-khaimah-2026-28 · President | anil-thalavady | anil-placheril |
 
-## supplied: not on the council (5)
-
-| Where | Before | After |
-|---|---|---|
-| forum-education-2026-28-1 · President |  | supplied · forum-education-2026-28 · President |
-| forum-nrk-2026-28-1 · President |  | supplied · forum-nrk-2026-28 · President |
-| forum-nrk-2026-28-2 · Secretary |  | supplied · forum-nrk-2026-28 · Secretary |
-| forum-health-medical-2026-28-1 · President |  | supplied · forum-health-medical-2026-28 · President |
-| forum-art-culture-2026-28-1 · President |  | supplied · forum-art-culture-2026-28 · President |
-
 ## supplied: place (3)
 
 | Where | Before | After |
 |---|---|---|
 | global-council-2026-28-3 · General Secretary | Middle East – Umm Al Quwain | Bangalore, India |
 | global-council-2026-28-9 · Vice President – Organisation | Middle East – Umm Al Quwain | Middle East |
-| election-commission-2026-28-1 · Chief NEC | (none) | Bahrain Province |
+| election-commission-2026-28-1 · Chief NEC | (none) | Middle East – Bahrain |
 
 ## supplied: appointment confirmed (1)
 
@@ -916,7 +906,7 @@ Malayalam: 1591 text fields have Malayalam from the reference dictionary.
 | governance | The list of amendments, with dates and articles changed, will be published once confirmed by the Secretariat. |  |
 | governance | Earlier terms, back to 1995, will be added as the archive is authenticated. |  |
 
-## Malayalam draft (awaiting native review) (318)
+## Malayalam draft (awaiting native review) (316)
 
 | Where | Before | After |
 |---|---|---|
@@ -1001,7 +991,6 @@ Malayalam: 1591 text fields have Malayalam from the reference dictionary.
 | role-groups.json | Global Advisory Board Chairman | ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ |
 | role-groups.json | Global General Secretaries since 1995 | 1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ |
 | role-groups.json | Co-Convener | കോ-കൺവീനർ |
-| role-groups.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |
 | role-groups.json | Previous term 2024–26 | മുൻ കാലാവധി 2024–26 |
 | role-groups.json | Former Advisory Board Chairman | മുൻ ഉപദേശക സമിതി ചെയർമാൻ |
 | role-groups.json | Region Chairman | മേഖലാ ചെയർമാൻ |
@@ -1072,7 +1061,6 @@ Malayalam: 1591 text fields have Malayalam from the reference dictionary.
 | role-groups.json | Current | നിലവിലുള്ളത് |
 | roles.json | Bangalore, India | ബെംഗളൂരു, ഇന്ത്യ |
 | roles.json | Global Chairperson | ഗ്ലോബൽ ചെയർപേഴ്സൺ |
-| roles.json | Bahrain Province | ബഹ്റൈൻ പ്രവിശ്യ |
 | roles.json | Founder Member | സ്ഥാപക അംഗം |
 | roles.json | Global Goodwill Ambassador | ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ |
 | bodies.json | Africa Regional Council | ആഫ്രിക്ക മേഖലാ കൗൺസിൽ |

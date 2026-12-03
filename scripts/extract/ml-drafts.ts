@@ -128,7 +128,6 @@ export const ML_CONTENT_DRAFTS: Readonly<Record<string, Readonly<Record<string, 
   "role-groups.json": {
     // WMC corrections, 3 December 2026 (places on 2026–28 posts).
     "Bangalore, India": "ബെംഗളൂരു, ഇന്ത്യ",
-    "Bahrain Province": "ബഹ്റൈൻ പ്രവിശ്യ",
     "Global General Secretaries since 1995": "1995 മുതലുള്ള ഗ്ലോബൽ ജനറൽ സെക്രട്ടറിമാർ",
     "Global Advisory Board Chairman": "ഗ്ലോബൽ ഉപദേശക സമിതി ചെയർമാൻ",
     "Co-Convener": "കോ-കൺവീനർ",
@@ -210,7 +209,6 @@ export const ML_CONTENT_DRAFTS: Readonly<Record<string, Readonly<Record<string, 
   "roles.json": {
     // WMC corrections, 3 December 2026 (places on 2026–28 posts).
     "Bangalore, India": "ബെംഗളൂരു, ഇന്ത്യ",
-    "Bahrain Province": "ബഹ്റൈൻ പ്രവിശ്യ",
     "Global Chairperson": "ഗ്ലോബൽ ചെയർപേഴ്സൺ",
     "Founder Member": "സ്ഥാപക അംഗം",
     "Global Goodwill Ambassador": "ഗ്ലോബൽ ഗുഡ്‌വിൽ അംബാസഡർ",

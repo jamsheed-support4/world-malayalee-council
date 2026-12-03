@@ -855,7 +855,7 @@
     "termId": "2026-28",
     "personId": "james-john",
     "position": { "en": "Chief NEC", "ml": "ചീഫ് NEC" },
-    "place": { "en": "Bahrain Province", "ml": "ബഹ്റൈൻ പ്രവിശ്യ" },
+    "place": { "en": "Middle East – Bahrain", "ml": "മിഡിൽ ഈസ്റ്റ് – ബഹ്റൈൻ" },
     "period": null
   },
   {
@@ -5790,8 +5790,7 @@
     "personId": "shemily-p-john",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": { "en": "Head of General Studies Unit, University College of Bahrain" },
-    "period": null,
-    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+    "period": null
   },
   {
     "id": "forum-education-2026-28-2",
@@ -5838,8 +5837,7 @@
     "personId": "johnson-baby",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": { "en": "Umm Al Quwain, Middle East" },
-    "period": null,
-    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+    "period": null
   },
   {
     "id": "forum-nrk-2026-28-2",
@@ -5848,8 +5846,7 @@
     "personId": "amaldev-o-k",
     "position": { "en": "Secretary", "ml": "സെക്രട്ടറി" },
     "place": null,
-    "period": null,
-    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+    "period": null
   },
   {
     "id": "forum-health-medical-2026-28-1",
@@ -5858,8 +5855,7 @@
     "personId": "bibin-baby",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": { "en": "UK" },
-    "period": null,
-    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+    "period": null
   },
   {
     "id": "forum-art-culture-2026-28-1",
@@ -5868,7 +5864,6 @@
     "personId": "sooraj-lal-t-s",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": { "en": "Dubai Province, Middle East" },
-    "period": null,
-    "bodiesOverride": { "remove": ["executive-council", "cabinet"] }
+    "period": null
   }
 ]

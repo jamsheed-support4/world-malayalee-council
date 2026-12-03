@@ -23,6 +23,7 @@ import {
   getConferences,
   getCurrentTerm,
   getEvents,
+  getForumCurrentHead,
   getForums,
   getHomeContent,
   getLegacyLeaders,
@@ -106,6 +107,12 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
     getThemes(),
     getSiteContact(),
   ]);
+  // Home forum rows: each forum's current-term head where the data has one.
+  const forumHeads = Object.fromEntries(
+    await Promise.all(
+      forums.map(async (f) => [f.slug, await getForumCurrentHead(f.slug)] as const),
+    ),
+  );
 
   const [logo, hero, heroMobile, mapImage, flagshipImage] = await Promise.all([
     requireImage("assets/opt/wmc-logo.webp"),
@@ -173,7 +180,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         provincesCount={stats.provinces.value}
         helpdesk={contact.emails.helpdesk}
       />
-      <ForumsSection forums={forums} />
+      <ForumsSection forums={forums} heads={forumHeads} />
       <ProjectsSection
         flagship={flagship}
         flagshipImage={flagshipImage}

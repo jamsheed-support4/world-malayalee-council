@@ -1,10 +1,15 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Container, Img, LocalText, NeedData } from "@/components/ui";
 import { Link } from "@/i18n/navigation";
+import type { ForumHead } from "@/lib/data";
 import type { Forum, ImageInfo, LocalizedText, Project } from "@/lib/schemas/index.ts";
+import { PersonName } from "../shared/Text";
 import { Decor } from "./Decor";
 
-/** Home wording for each forum row (message keys in `Home`); null head: <NeedData />. */
+/**
+ * Home wording for each forum row (message keys in `Home`). `head` is the 2024–26 line, shown only
+ * when the data has no current-term head for the forum (WMC, 3 December 2026); null: <NeedData />.
+ */
 const FORUM_ROWS: Record<string, { purpose: string; head: string | null }> = {
   "health-medical": { purpose: "activeSinceJuly2022About", head: "n202426DrJimmyLonappan2" },
   education: { purpose: "learningSuppliesForOrphansIn2", head: "n202426DrShemilyP2" },
@@ -35,8 +40,32 @@ const H2 =
 const INTRO =
   "m-0 mb-10 max-w-[60ch] font-serif text-lg leading-[1.6] text-body max-tablet:mb-[22px]";
 
-/** Women's and Youth Forums as cards, then the specialised forums as a two-column list. */
-export async function ForumsSection({ forums }: { forums: Forum[] }) {
+/** "2026–28: Johnson Baby · Umm Al Quwain, Middle East": the forum's current-term head. */
+function HeadLine({ head }: { head: ForumHead }) {
+  return (
+    <>
+      {head.term}: {head.name ? <PersonName>{head.name}</PersonName> : <NeedData />}
+      {head.place ? (
+        <>
+          {" · "}
+          <LocalText text={head.place} />
+        </>
+      ) : null}
+    </>
+  );
+}
+
+/**
+ * Women's and Youth Forums as cards, then the specialised forums as a two-column list. `heads`:
+ * each forum's current-term head by slug, null when the data has none.
+ */
+export async function ForumsSection({
+  forums,
+  heads,
+}: {
+  forums: Forum[];
+  heads: Record<string, ForumHead | null>;
+}) {
   const t = await getTranslations("Home");
   const featured = forums.filter((f) => FEATURED[f.slug]);
   const rows = forums.filter((f) => !FEATURED[f.slug]);
@@ -94,6 +123,7 @@ export async function ForumsSection({ forums }: { forums: Forum[] }) {
         <ul className="m-0 grid list-none grid-cols-1 p-0 tablet:grid-cols-2 tablet:gap-x-12">
           {rows.map((f) => {
             const row = FORUM_ROWS[f.slug];
+            const head = heads[f.slug];
             return (
               <li
                 key={f.slug}
@@ -109,7 +139,7 @@ export async function ForumsSection({ forums }: { forums: Forum[] }) {
                     </p>
                   ) : null}
                   <p className="mt-1.5 mb-0 text-[13px] leading-snug font-medium text-muted">
-                    {row?.head ? t(row.head) : <NeedData />}
+                    {head ? <HeadLine head={head} /> : row?.head ? t(row.head) : <NeedData />}
                   </p>
                 </div>
                 <Link

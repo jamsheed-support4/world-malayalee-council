@@ -86,7 +86,8 @@
 //   scripts/extract-content.ts) and the photo file of that name.
 // - WMC corrections, 3 December 2026:
 //   - Places on the 2026–28 posts (SUPPLIED_PLACES): Christopher Varghese "Bangalore, India",
-//     Rajesh Pillai "Middle East" (Umm Al Quwain removed), Chief NEC James John "Bahrain Province".
+//     Rajesh Pillai "Middle East" (Umm Al Quwain removed), Chief NEC James John "Middle East – Bahrain"
+//     (the Global Council style; WMC gave "Bahrain Province").
 //     The 2024–26 lists keep the places they showed for that term.
 //   - Home page Global Council: the Advisory Board Chairman (Gopala Pillai) and the Goodwill
 //     Ambassador (Andrew Pappachen) are shown right after the CPST cards (GLOBAL_AFTER_CPST);
@@ -100,9 +101,9 @@
 //     Sooraj Lal (the 2024–26 President "Sooraj Lal T.S.", one record, reference spelling kept);
 //     International Education Forum President Dr. Shemily P. John (her record and profile; her
 //     Members card now shows the post). The forum card on /forums shows the 2026–28 president
-//     (SUPPLIED_FORUM_CARDS). These forum posts are not Executive Council seats (By-Laws: only the
-//     Global Women's and Youth Forum President and Secretary are), so each carries
-//     `bodiesOverride` and the Executive Council and Cabinet counts stay as they were.
+//     (SUPPLIED_FORUM_CARDS). These forum posts are not Executive Council seats: the By-Laws name
+//     only the Global Women's and Youth Forum President and Secretary (deriveBodies in
+//     src/lib/data/leadership-bodies.ts).
 //   - Forum names: the specialised forums take the "International" prefix (SUPPLIED_FORUM_NAMES);
 //     the slugs stay. The Women's and Youth Forums keep their names (the site calls them the
 //     Global forums, apart from the International ones).
@@ -166,12 +167,7 @@ export type SuppliedAppointment = {
    * the post's place (a forum member's one-line title).
    */
   place?: string | null;
-  /** Leadership bodies the post does not count towards, against the derived rule. */
-  bodiesOverride?: { remove: ReadonlyArray<"office-bearers" | "executive-council" | "cabinet"> };
 };
-
-/** Not an Executive Council or Cabinet seat (a specialised forum's office bearer). */
-const NOT_ON_COUNCIL = { bodiesOverride: { remove: ["executive-council", "cabinet"] } } as const;
 
 /**
  * Place corrections on a post (WMC, 3 December 2026), in every list that shows it. The post is
@@ -198,7 +194,7 @@ export const SUPPLIED_PLACES = [
     bodyId: "election-commission",
     termId: "2026-28",
     position: "Chief NEC",
-    place: "Bahrain Province",
+    place: "Middle East – Bahrain",
     confirmed: true,
   },
 ] as const;
@@ -591,7 +587,6 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     name: "Dr. Shemily P. John",
     position: "President",
     place: "Head of General Studies Unit, University College of Bahrain",
-    ...NOT_ON_COUNCIL,
     ...EDUCATION,
   },
   {
@@ -626,14 +621,12 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     place: "Umm Al Quwain, Middle East",
     bodyId: "forum-nrk",
     groupId: "forum-nrk-2026-28",
-    ...NOT_ON_COUNCIL,
   },
   {
     name: "Amaldev O.K",
     position: "Secretary",
     bodyId: "forum-nrk",
     groupId: "forum-nrk-2026-28",
-    ...NOT_ON_COUNCIL,
   },
   {
     name: "Dr. Bibin Baby",
@@ -641,7 +634,6 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     place: "UK",
     bodyId: "forum-health-medical",
     groupId: "forum-health-medical-2026-28",
-    ...NOT_ON_COUNCIL,
   },
   {
     name: "Sooraj Lal T.S.",
@@ -649,7 +641,6 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
     place: "Dubai Province, Middle East",
     bodyId: "forum-art-culture",
     groupId: "forum-art-culture-2026-28",
-    ...NOT_ON_COUNCIL,
   },
   // The same seat as her Members card above (one post, two lists).
   {

@@ -53,6 +53,33 @@ export async function getForumLeadership(slug: string): Promise<RoleList[]> {
   return (await getRoleLists(forum.bodyId)).filter((l) => l.id !== forum.membersGroupId);
 }
 
+/** A forum's head in a term: the President in the forum's own list for that term. */
+export type ForumHead = {
+  /** Term label, e.g. "2026–28". */
+  term: string;
+  /** null: unknown, render <NeedData />. */
+  name: string | null;
+  place: LocalizedText | null;
+};
+
+/**
+ * The forum's President in the current term, from its own leadership list (not a regional wing,
+ * not the Members list). null when the data has no current-term President.
+ */
+export async function getForumCurrentHead(slug: string): Promise<ForumHead | null> {
+  const forum = index.forum.get(slug);
+  const term = organisation.terms.find((t) => t.current);
+  if (!forum || !term) return null;
+  for (const list of await getForumLeadership(slug)) {
+    if (list.termId !== term.id) continue;
+    const head = list.entries.find(
+      (e) => e.bodyId === forum.bodyId && /^president$/i.test(e.position.en.trim()),
+    );
+    if (head) return { term: term.label, name: head.name, place: head.place };
+  }
+  return null;
+}
+
 /** The forum's Members section, or null when the forum has none. */
 export async function getForumMembers(slug: string): Promise<ForumMembers | null> {
   const forum = index.forum.get(slug);

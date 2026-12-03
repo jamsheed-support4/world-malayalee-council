@@ -1167,12 +1167,6 @@ const affiliates: Affiliate[] = (() => {
   }
 
   const supplied = new Set<string>();
-  /** The post counts towards fewer leadership bodies than the derived rule gives. */
-  const override = (role: Role, a: (typeof SUPPLIED_APPOINTMENTS)[number], at: string) => {
-    if (!a.bodiesOverride) return;
-    role.bodiesOverride = { remove: [...a.bodiesOverride.remove] };
-    note("supplied: not on the council", `${role.id} · ${a.position}`, "", at);
-  };
   for (const a of SUPPLIED_APPOINTMENTS) {
     const at = `supplied · ${a.groupId} · ${a.position}`;
     const g = groups.get(a.groupId);
@@ -1208,7 +1202,6 @@ const affiliates: Affiliate[] = (() => {
         );
       }
       if (a.note) role.note = localized(a.note, at);
-      override(role, a, at);
       supplied.add(id);
     } else {
       list(g, {
@@ -1222,7 +1215,6 @@ const affiliates: Affiliate[] = (() => {
       });
       const role = roles.find((x) => x.id === g.entries.at(-1)!.roleId)!;
       note("supplied: post added", `${g.id} · ${a.position}`, "", role.personId!);
-      override(role, a, at);
       supplied.add(role.personId!);
     }
   }
