@@ -707,18 +707,34 @@
   { "id": "vk-sajeevan", "name": "Adv. VK.Sajeevan", "photo": null },
   { "id": "williams-joseph", "name": "Williams Joseph", "photo": null },
   { "id": "mohamed-zahir-pc", "name": "Mohamed Zahir PC", "photo": null },
-  { "id": "kuriakose-varghese", "name": "Adv. Kuriakose Varghese", "photo": null },
+  {
+    "id": "kuriakose-varghese",
+    "name": "Adv. Kuriakose Varghese",
+    "photo": "source-images/leadership/kuriakose-varghese.png"
+  },
   {
     "id": "casius-c-issac",
     "name": "Casius C. Issac",
     "photo": "assets/opt/members/casius-c-issac.jpg"
   },
-  { "id": "biju-tv", "name": "Biju TV", "photo": null },
+  { "id": "biju-tv", "name": "Biju TV", "photo": "source-images/leadership/t-v-biju.png" },
   { "id": "shyam", "name": "Adv Shyam", "photo": null },
-  { "id": "narayanan-nambiar", "name": "Narayanan Nambiar", "photo": null },
+  {
+    "id": "narayanan-nambiar",
+    "name": "Narayanan Nambiar",
+    "photo": "source-images/leadership/narayanan-nambiar.jpeg"
+  },
   { "id": "moby-k-babu", "name": "Moby K Babu", "photo": "assets/opt/members/moby-k-babu.jpg" },
-  { "id": "k-m-stanly", "name": "Dr. K. M. Stanly", "photo": null },
-  { "id": "chinson-cherian", "name": "Chinson Cherian", "photo": null },
+  {
+    "id": "k-m-stanly",
+    "name": "Dr. K. M. Stanly",
+    "photo": "source-images/leadership/dr-stanley.png"
+  },
+  {
+    "id": "chinson-cherian",
+    "name": "Chinson Cherian",
+    "photo": "source-images/leadership/chosen.png"
+  },
   {
     "id": "p-c-cherian",
     "name": "P C Cherian",
@@ -739,10 +755,10 @@
     "name": "Benny Abraham",
     "photo": "source-images/leadership/benny-abraham.jpg"
   },
-  { "id": "subin-roy", "name": "Subin Roy", "photo": null },
+  { "id": "subin-roy", "name": "Subin Roy", "photo": "source-images/leadership/subin-roy.png" },
   { "id": "k-a-varghese", "name": "K.A. Varghese", "photo": "assets/opt/members/k-a-varghese.jpg" },
-  { "id": "joji", "name": "Joji", "photo": null },
-  { "id": "nandu", "name": "Nandu", "photo": null },
+  { "id": "joji", "name": "Joji", "photo": "source-images/leadership/joji.png" },
+  { "id": "nandu", "name": "Nandu", "photo": "source-images/leadership/nandu.png" },
   { "id": "gunasekharan", "name": "Gunasekharan", "photo": null },
   { "id": "ganesh", "name": "Ganesh", "photo": "assets/opt/members/ganesh.jpg" },
   { "id": "selven", "name": "Selven", "photo": null },

@@ -3728,6 +3728,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/chosen.png": {
+    "base": "/images/people/chinson-cherian",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/cyril-cherian.jpg": {
     "base": "/images/people/cyril-cherian",
     "width": 640,
@@ -3806,6 +3821,21 @@
     "base": "/images/people/dhanesh-krishna",
     "width": 640,
     "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/dr-stanley.png": {
+    "base": "/images/people/k-m-stanly",
+    "width": 640,
+    "height": 1147,
     "widths": [
       160,
       320,
@@ -4102,6 +4132,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/joji.png": {
+    "base": "/images/people/joji",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/jose-attupuram.jpg": {
     "base": "/images/people/jose-attupuram",
     "width": 640,
@@ -4178,6 +4223,21 @@
   },
   "source-images/leadership/keny-dsilva.png": {
     "base": "/images/people/keny-dsilva",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/kuriakose-varghese.png": {
+    "base": "/images/people/kuriakose-varghese",
     "width": 640,
     "height": 857,
     "widths": [
@@ -4335,6 +4395,35 @@
       320,
       480,
       640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/nandu.png": {
+    "base": "/images/people/nandu",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/narayanan-nambiar.jpeg": {
+    "base": "/images/people/narayanan-nambiar",
+    "width": 413,
+    "height": 532,
+    "widths": [
+      160,
+      320,
+      413
     ],
     "formats": [
       "avif",
@@ -4938,6 +5027,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/subin-roy.png": {
+    "base": "/images/people/subin-roy",
+    "width": 640,
+    "height": 640,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/sujish-thomas-jacob.jpg": {
     "base": "/images/people/sujish-thomas-jacob",
     "width": 640,
@@ -5036,6 +5140,21 @@
       160,
       320,
       332
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "source-images/leadership/t-v-biju.png": {
+    "base": "/images/people/biju-tv",
+    "width": 640,
+    "height": 857,
+    "widths": [
+      160,
+      320,
+      480,
+      640
     ],
     "formats": [
       "avif",

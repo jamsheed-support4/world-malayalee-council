@@ -3311,10 +3311,11 @@
     "id": "province-uk-north-west-2026-28-1",
     "bodyId": "province-uk-north-west",
     "termId": "2026-28",
-    "personId": "sebastian-joseph",
+    "personId": "lidheshraj-thomas",
     "position": { "en": "President", "ml": "പ്രസിഡന്റ്" },
     "place": null,
-    "period": null
+    "period": null,
+    "note": { "en": "Founder Member", "ml": "സ്ഥാപക അംഗം" }
   },
   {
     "id": "province-uk-north-west-2026-28-2",
@@ -3338,11 +3339,10 @@
     "id": "province-uk-north-west-2026-28-4",
     "bodyId": "province-uk-north-west",
     "termId": "2026-28",
-    "personId": "lidheshraj-thomas",
-    "position": { "en": "Chairperson" },
+    "personId": "sebastian-joseph",
+    "position": { "en": "Chairman", "ml": "ചെയർമാൻ" },
     "place": null,
-    "period": null,
-    "note": { "en": "Founder Member", "ml": "സ്ഥാപക അംഗം" }
+    "period": null
   },
   {
     "id": "province-uk-north-west-2024-26-1",
