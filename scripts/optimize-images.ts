@@ -72,10 +72,13 @@ const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-/** Every "assets/…" or "source-images/…" image path (png, jpg, jpeg, webp) in a JSON tree. */
+/**
+ * Every "assets/…", "source-images/…" or "/images/…" image path (png, jpg, jpeg, webp) in a JSON
+ * tree. "/images/…" is an original placed in public/images/ (a supplied gallery photo).
+ */
 function collect(tree: unknown, out: Set<string>): void {
   if (typeof tree === "string") {
-    if (/^(?:assets|source-images)\/\S+\.(png|jpe?g|webp)$/i.test(tree)) out.add(tree);
+    if (/^(?:assets\/|source-images\/|\/images\/)\S+\.(png|jpe?g|webp)$/i.test(tree)) out.add(tree);
   } else if (Array.isArray(tree)) tree.forEach((v) => collect(v, out));
   else if (tree && typeof tree === "object") Object.values(tree).forEach((v) => collect(v, out));
 }
@@ -89,6 +92,12 @@ function outputName(path: string, personByPhoto: Map<string, string>): string {
   // Former leaders' portraits for the home page's "Honouring Our Legacy" cards.
   if (path.startsWith("source-images/leadership/"))
     return `legacy/${slug(basename(path, extname(path)))}`;
+  // Originals placed in public/images/<folder>/: the variants go to public/images/gallery/<folder>/,
+  // so the originals' own folder is left as it is.
+  if (path.startsWith("/images/")) {
+    const folder = path.slice("/images/".length).split("/")[0]!;
+    return `gallery/${slug(folder)}/${slug(basename(path, extname(path)))}`;
+  }
   const parts = path
     .replace(/^assets\//, "")
     .split("/")
@@ -123,7 +132,9 @@ async function bestSource(path: string): Promise<{ file: string; width: number; 
   const files = (
     path.startsWith("source-images/")
       ? [join(ROOT, path)]
-      : [join(REFERENCE, path), ...candidates(path)]
+      : path.startsWith("/images/")
+        ? [join(PUBLIC, path)]
+        : [join(REFERENCE, path), ...candidates(path)]
   ).filter(existsSync);
   if (files.length === 0) throw new Error(`Missing source for ${path}`);
   let best: { file: string; width: number; height: number } | null = null;

@@ -169,6 +169,15 @@
       "headline": { "en": "Onam celebration and family get-together" },
       "image": "assets/press/p09.jpg",
       "people": []
+    },
+    {
+      "id": "p13",
+      "publication": { "en": "Malayalam Newspaper" },
+      "dateline": { "en": "North Province · Office-bearers" },
+      "topic": "leadership",
+      "headline": { "en": "World Malayalee Council North Province Office-Bearers" },
+      "image": "assets/press/p13.jpg",
+      "people": []
     }
   ],
   "topics": [

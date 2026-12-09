@@ -74,7 +74,7 @@ office bearers yet, so none are listed.
 | 39 | Prof. Dr. Benesh Joseph | President | Frankfurt Province, Europe Regional Council | Provincial |  |
 | 40 | Dhanesh Krishna | President | Baden Württemberg Province, Europe Regional Council | Provincial |  |
 | 41 | Babu Thottapilly | President | UK Province, Europe Regional Council | Provincial |  |
-| 42 | Sebastian Joseph | President | UK North West Province, Europe Regional Council | Provincial |  |
+| 42 | Lidheshraj Thomas | President | UK North West Province, Europe Regional Council | Provincial |  |
 | 43 | Pradeep Joseph | President | Belfast Province, Europe Regional Council | Provincial |  |
 | 44 | Shybu Joseph | President | Ireland Province, Europe Regional Council | Provincial |  |
 | 45 | Lijo Joseph | President | Cork Ireland Province, Europe Regional Council | Provincial |  |

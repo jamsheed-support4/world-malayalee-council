@@ -1201,6 +1201,13 @@ const affiliates: Affiliate[] = (() => {
           id,
         );
       }
+      if (a.label) {
+        const position = localized(a.label, at);
+        note("supplied: seat label", `${g.id} · ${label}`, label, a.label);
+        role.position = position;
+        for (const x of groups.values())
+          for (const e of x.entries) if (e.roleId === role.id) e.position = position;
+      }
       if (a.note) role.note = localized(a.note, at);
       supplied.add(id);
     } else {
@@ -1734,7 +1741,12 @@ const table: Array<readonly [string, string, string, string]> = [
   ["WMC news", String(records.news.length), "", "25"],
   ["Press: online", String(records.press.online.length), "", "4"],
   ["Press: social", String(records.press.social.length), "", "5"],
-  ["Press: print clippings", String(records.press.print.length), "", "11"],
+  [
+    "Press: print clippings",
+    String(records.press.print.length),
+    "",
+    "13 (p14 not used: gallery photo)",
+  ],
   ["Press: clipping topics", String(records.press.topics.length), "", "5"],
   ["Milestones (dated)", String(records.history.milestones.length), "", "15"],
   ["Milestones (undated)", String(records.history.undated.length), "", "5"],
@@ -1746,7 +1758,7 @@ const table: Array<readonly [string, string, string, string]> = [
     "",
     "15",
   ],
-  ["Gallery albums", String(resources.gallery.length), "", "28"],
+  ["Gallery albums", String(resources.gallery.length), "", "28 (+ 2 supplied)"],
   [
     "Gallery photos",
     String(resources.gallery.reduce((n, a) => n + a.photos.length, 0)),

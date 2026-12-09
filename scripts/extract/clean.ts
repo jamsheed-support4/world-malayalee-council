@@ -91,7 +91,7 @@ export const NAME_ALIGN: Readonly<Record<string, string>> = {
   // Project decision, 16 November 2026 (WMC leadership update, scripts/extract/supplied-leadership.ts):
   // the UK Province President 2026–28 and the Europe Region General Secretary 2024–26 are one person;
   // the German Province Chairman 2026–28 and Vice Chairman 2024–26 are one person; the UK North West
-  // Chairman 2024–26 and President (now Chairman) 2026–28 are one person.
+  // Chairman 2024–26 and President 2026–28 are one person.
   "Babu Thomas Thottapillil": "Babu Thottapilly",
   "Babu Elambaseril": "Babu Elambasseril",
   "Lidheeshraj Thomas": "Lidheshraj Thomas",

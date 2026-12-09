@@ -241,6 +241,51 @@
     ]
   },
   {
+    "id": "kottayam-press-conference",
+    "title": { "en": "Kottayam Press Conference" },
+    "region": "India",
+    "year": "2026",
+    "photos": [
+      {
+        "src": "assets/press/p14.jpg",
+        "caption": {
+          "en": "World Malayalee Council representatives at the press conference, Kottayam Press Club"
+        },
+        "credit": "WMC",
+        "rights": "Credit only"
+      }
+    ]
+  },
+  {
+    "id": "kottarakkara-unit-inauguration",
+    "title": { "en": "Inauguration of WMC Kottarakkara Provincial Unit" },
+    "region": "India",
+    "year": "2025",
+    "place": { "en": "Kottarakkara, Kerala, India · 25 September 2025" },
+    "photos": [
+      {
+        "src": "/images/Inauguration/kottarakkara-inauguration-01.jpg",
+        "caption": {
+          "en": "Members gather around the nilavilakku at the inauguration of the Kottarakkara Provincial Unit"
+        },
+        "credit": "WMC",
+        "rights": "Credit only"
+      },
+      {
+        "src": "/images/Inauguration/kottarakkara-inauguration-02.jpg",
+        "caption": { "en": "Members with the World Malayalee Council Kottarakkara Unit banner" },
+        "credit": "WMC",
+        "rights": "Credit only"
+      },
+      {
+        "src": "/images/Inauguration/kottarakkara-inauguration-03.jpg",
+        "caption": { "en": "Members attending the inauguration meeting" },
+        "credit": "WMC",
+        "rights": "Credit only"
+      }
+    ]
+  },
+  {
     "id": "tvm2024",
     "title": {
       "en": "14th Biennial Global Conference 2024",

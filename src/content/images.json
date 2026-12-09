@@ -1,4 +1,46 @@
 {
+  "/images/Inauguration/kottarakkara-inauguration-01.jpg": {
+    "base": "/images/gallery/inauguration/kottarakkara-inauguration-01",
+    "width": 1018,
+    "height": 478,
+    "widths": [
+      480,
+      960,
+      1018
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "/images/Inauguration/kottarakkara-inauguration-02.jpg": {
+    "base": "/images/gallery/inauguration/kottarakkara-inauguration-02",
+    "width": 1600,
+    "height": 787,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "/images/Inauguration/kottarakkara-inauguration-03.jpg": {
+    "base": "/images/gallery/inauguration/kottarakkara-inauguration-03",
+    "width": 1600,
+    "height": 864,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "assets/conference-group.jpeg": {
     "base": "/images/press/social-group",
     "width": 1320,
@@ -1478,6 +1520,34 @@
       480,
       960,
       983
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "assets/press/p13.jpg": {
+    "base": "/images/press/p13",
+    "width": 1327,
+    "height": 781,
+    "widths": [
+      480,
+      960,
+      1327
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "assets/press/p14.jpg": {
+    "base": "/images/press/p14",
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      480,
+      960,
+      1280
     ],
     "formats": [
       "avif",

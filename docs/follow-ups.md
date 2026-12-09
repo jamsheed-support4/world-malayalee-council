@@ -329,6 +329,10 @@ Applied by `pnpm extract` from `scripts/extract/supplied-leadership.ts` (decisio
 - [ ] **Women's and Youth Forums** keep their names (no "International" prefix): the site calls them the Global forums. Confirm with WMC.
 - [ ] **Malayalam drafts** for the six renamed forums ("അന്താരാഷ്ട്ര …"), "Bangalore, India" and "Bahrain Province" are on the review list.
 
+## 31. Photos set by hand outside `pnpm extract` (9 December 2026)
+
+Eight photo links exist only in `src/content/people.json`: Adv. Kuriakose Varghese, Biju TV (`t-v-biju.png`), Narayanan Nambiar, Dr. K. M. Stanly (`dr-stanley.png`), Chinson Cherian (`chosen.png`), Subin Roy, Joji and Nandu. `pnpm extract` sets them back to `null`, so after every extract run they must be restored by hand (done on 9 December 2026, for the UK North West change). Fix: add them to the pipeline (`SUPPLIED_PHOTO_FILE` or the supplied lists in `scripts/extract/supplied-leadership.ts`) so extract produces them.
+
 ## Done
 
 - **1. Photo used for Anil Thalavady (Ras Al Khaimah)**: closed 2 December 2026. WMC: the 2026–28 President is Anil Placheril, with a new photo that replaces the reference file `anil-placheril.jpg` (no longer shown). Anil Thalavady's record is kept without a post or photo; the reference photo stays unlinked from it (`PHOTO_OVERRIDES`).

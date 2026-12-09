@@ -12,8 +12,9 @@
 //   2024–26). The spellings are aligned in NAME_ALIGN (scripts/extract/clean.ts).
 // - Different people: Rajesh Sivathanu Pillai is not Global VP Rajesh Pillai; James Mathew
 //   (Europe Associate Treasurer) is not James Mathew (Ajman Treasurer 2024–26).
-// - UK North West 2026–28: Lidheshraj Thomas is Chairman (Founder Member) and Sebastian Joseph
-//   replaces him as President.
+// - UK North West 2026–28 (project owner, 9 December 2026; replaces the 16 November decision):
+//   Sebastian Joseph is Chairman (the empty Chairperson seat, shown as "Chairman", so it is listed
+//   first) and Lidheshraj Thomas (Founder Member) stays President, as the reference shows him.
 // - Brampton is a new province in the America region (no longer an Ontario search term).
 // - An empty seat keeps its reference label ("Chairperson") when the update fills it.
 // - Photos: originals in source-images/leadership/<person-id>.<ext>; they replace any earlier
@@ -159,6 +160,8 @@ export type SuppliedAppointment = {
   groupId: string;
   /** Fill the empty seat with this label (the label stays as the reference shows it). */
   seat?: string;
+  /** With `seat`: show the seat under this label instead of the reference's. */
+  label?: string;
   /** Replace the person in the seat with this label. */
   replaces?: string;
   note?: string;
@@ -432,13 +435,19 @@ export const SUPPLIED_APPOINTMENTS: SuppliedAppointment[] = [
   { name: "Sunny Kattappana", position: "Treasurer", seat: "Treasurer", ...P("belfast") },
   // UK North West Province
   {
-    name: "Lidheshraj Thomas",
+    name: "Sebastian Joseph",
     position: "Chairman",
     seat: "Chairperson",
+    label: "Chairman",
+    ...P("uk-north-west"),
+  },
+  {
+    name: "Lidheshraj Thomas",
+    position: "President",
+    seat: "President",
     note: "Founder Member",
     ...P("uk-north-west"),
   },
-  { name: "Sebastian Joseph", position: "President", replaces: "President", ...P("uk-north-west") },
   { name: "Simon Mathew", position: "Secretary", seat: "Secretary", ...P("uk-north-west") },
   { name: "Sajith Thomas", position: "Treasurer", seat: "Treasurer", ...P("uk-north-west") },
   // Europe Region

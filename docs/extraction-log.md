@@ -43,15 +43,15 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | WMC news | 25 |  | 25 |
 | Press: online | 4 |  | 4 |
 | Press: social | 5 |  | 5 |
-| Press: print clippings | 11 |  | 11 |
+| Press: print clippings | 12 |  | 13 (p14 not used: gallery photo) |
 | Press: clipping topics | 5 |  | 5 |
 | Milestones (dated) | 15 |  | 15 |
 | Milestones (undated) | 5 |  | 5 |
 | Milestone categories | 5 |  | 5 (+ All) |
 | Global conferences | 15 |  | 15 |
 | Conferences with landmark image | 15 |  | 15 |
-| Gallery albums | 28 |  | 28 |
-| Gallery photos | 143 |  | 143 ("All albums (143 photos)") |
+| Gallery albums | 30 |  | 28 (+ 2 supplied) |
+| Gallery photos | 147 |  | 143 ("All albums (143 photos)") |
 | Gallery photos with Malayalam caption | 46 |  |  |
 | YouTube videos | 2 |  | 2 (+ 3 demo items, not used) |
 | Souvenir 2026 | 1 |  | 1 |
@@ -66,7 +66,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Messages (per language) | 1298 |  |  |
 | Person links in batch 2 records | 57 |  |  |
 
-Malayalam: 1593 text fields have Malayalam from the reference dictionary.
+Malayalam: 1595 text fields have Malayalam from the reference dictionary.
 
 ## name: 2026–28 spelling (32)
 
@@ -412,7 +412,7 @@ Malayalam: 1593 text fields have Malayalam from the reference dictionary.
 | province-belfast-2026-28 · Chairperson | (empty) | anil-paul-kunnakattu |
 | province-belfast-2026-28 · Secretary | (empty) | joby-george |
 | province-belfast-2026-28 · Treasurer | (empty) | sunny-kattappana |
-| province-uk-north-west-2026-28 · Chairperson | (empty) | lidheshraj-thomas |
+| province-uk-north-west-2026-28 · Chairperson | (empty) | sebastian-joseph |
 | province-uk-north-west-2026-28 · Secretary | (empty) | simon-mathew |
 | province-uk-north-west-2026-28 · Treasurer | (empty) | sajith-thomas |
 | kerala-council-2026-28 · Treasurer | (empty) | lissy-biju |
@@ -450,11 +450,16 @@ Malayalam: 1593 text fields have Malayalam from the reference dictionary.
 | province-bahrain-2026-28 · Secretary | (empty) | vijesh-kondedath |
 | province-bahrain-2026-28 · Treasurer | (empty) | usha-suresh |
 
-## supplied: seat holder replaced (4)
+## supplied: seat label (1)
 
 | Where | Before | After |
 |---|---|---|
-| province-uk-north-west-2026-28 · President | lidheshraj-thomas | sebastian-joseph |
+| province-uk-north-west-2026-28 · Chairperson | Chairperson | Chairman |
+
+## supplied: seat holder replaced (3)
+
+| Where | Before | After |
+|---|---|---|
 | region-middle-east-2026-28 · Region Secretary | johnson-baby | chandra-pratap |
 | province-fujairah-2026-28 · President | zareena | binoy-meenadom |
 | province-ras-al-khaimah-2026-28 · President | anil-thalavady | anil-placheril |
@@ -568,8 +573,8 @@ Malayalam: 1593 text fields have Malayalam from the reference dictionary.
 | person pradeep-joseph | assets/opt/members/pradeep-joseph.jpg | source-images/leadership/pradeep-joseph.jpg |
 | person joby-george | none | source-images/leadership/joby-george.jpg |
 | person sunny-kattappana | none | source-images/leadership/sunny-kattappana.jpg |
-| person lidheshraj-thomas | assets/opt/members/lidheshraj-thomas.jpg | source-images/leadership/lidheshraj-thomas.jpg |
 | person sebastian-joseph | none | source-images/leadership/sebastian-joseph.jpg |
+| person lidheshraj-thomas | assets/opt/members/lidheshraj-thomas.jpg | source-images/leadership/lidheshraj-thomas.jpg |
 | person simon-mathew | none | source-images/leadership/simon-mathew.jpg |
 | person sajith-thomas | none | source-images/leadership/sajith-thomas.jpg |
 | person raju-kunnakattu | none | source-images/leadership/raju-kunnakattu.jpg |
@@ -791,6 +796,19 @@ Malayalam: 1593 text fields have Malayalam from the reference dictionary.
 | event trivandrum-2024 report | report identical to summary | null |
 | event me-oath-2024 report | report identical to summary | null |
 | event orlando-2024 report | report identical to summary | null |
+
+## left out: press print row (gallery photo) (1)
+
+| Where | Before | After |
+|---|---|---|
+| press print p14 | World Malayalee Council Press Conference at Kottayam Press Club |  |
+
+## supplied: album added (2)
+
+| Where | Before | After |
+|---|---|---|
+| gallery kottayam-press-conference |  | Kottayam Press Conference |
+| gallery kottarakkara-unit-inauguration |  | Inauguration of WMC Kottarakkara Provincial Unit |
 
 ## demo text removed (5)
 

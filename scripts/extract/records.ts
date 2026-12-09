@@ -2,7 +2,7 @@
 // Called from scripts/extract-content.ts after the organisation data is built, so
 // people named in these records can be linked to existing person records.
 // Batch 2 never creates people. The only changes are those in docs/content-inventory.md §4.
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import type {
   Conference,
@@ -69,6 +69,17 @@ function pair(en: string, ml: string | undefined, where: string): LT {
 }
 
 export function assetExists(path: string, where: string): string {
+  // An original placed in public/images/ (a supplied gallery photo), by its site path. The live
+  // host is case-sensitive and Windows is not, so every name must match the disk exactly.
+  if (path.startsWith("/images/")) {
+    let dir = join(REFERENCE, "..", "public");
+    for (const name of path.slice(1).split("/")) {
+      if (!existsSync(dir) || !readdirSync(dir).includes(name))
+        throw new Error(`${where}: missing file public${path} (names are case-sensitive)`);
+      dir = join(dir, name);
+    }
+    return path;
+  }
   if (!existsSync(join(REFERENCE, path))) throw new Error(`${where}: missing asset ${path}`);
   return path;
 }
@@ -474,10 +485,23 @@ function extractNews(link: ReturnType<typeof makeLinker>): NewsItem[] {
 
 // ---------------------------------------------------------------- Press coverage
 
+/**
+ * Print rows of the reference the site leaves out. p14 is a photo of the Kottayam Press Club press
+ * conference, shown as the gallery album "Kottayam Press Conference", not a clipping (project
+ * owner, 9 December 2026; scripts/extract/supplied-gallery.ts).
+ */
+const PRINT_LEFT_OUT = new Set(["p14"]);
+
 function extractPress(link: ReturnType<typeof makeLinker>): PressCoverage {
   const ONLINE = pageLiteral<string[][]>(NEWS, "const PRESS_ONLINE =");
   const SOCIAL = pageLiteral<string[][]>(NEWS, "const PRESS_SOCIAL =");
-  const PRINT = pageLiteral<string[][]>(NEWS, "const PRESS_PRINT =");
+  const PRINT = pageLiteral<string[][]>(NEWS, "const PRESS_PRINT =").filter(
+    ([id, , , , headline]) => {
+      if (!PRINT_LEFT_OUT.has(id!)) return true;
+      note("left out: press print row (gallery photo)", `press print ${id}`, headline!, "");
+      return false;
+    },
+  );
   const TOPICS = pageLiteral<string[]>(NEWS, "const PRESS_TOPICS =");
   const topicSlug = (t: string) => slugify(t);
   return {
