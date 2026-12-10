@@ -1,0 +1,35 @@
+name: Deploy to Linode
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+concurrency: deploy-production
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install
+        run: |
+          if [ -f pnpm-lock.yaml ]; then npm install -g pnpm && pnpm install --frozen-lockfile; else npm ci; fi
+
+      - name: Build
+        run: npm run build
+
+      - name: Upload to server
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "$DEPLOY_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H 66.228.48.205 >> ~/.ssh/known_hosts
+          rsync -rlvz --chmod=D755,F644 -e "ssh -i ~/.ssh/deploy_key" out/ root@66.228.48.205:/
