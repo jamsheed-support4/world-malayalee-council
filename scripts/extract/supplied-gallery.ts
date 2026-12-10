@@ -12,6 +12,16 @@
 //   Three photos (a fourth was mentioned but not supplied), used from public/images/Inauguration/
 //   as they are; the image script writes their variants to public/images/gallery/inauguration/.
 //   Captions describe what each photo shows; no names were given. Credit as above.
+//
+// Photos added to existing albums (SUPPLIED_PHOTOS), after the album's own photos:
+// - Pinarayi Vijayan's message (project owner, 10 December 2026), No. 515/Press/CMO/24, 20 June
+//   2024, for the 14th Biennial Global Conference: in tvm2024 (the reference has no separate 2024
+//   messages album). Original: public/images/gallery/2024/pin-vij.jpeg.
+// - Joe Biden's letter (project owner, 10 December 2026) to the members of WMC America Region on
+//   25 years of their formation and service: in r-america. Undated; signed as President (so 2021 to
+//   January 2025), not a greeting to the 15th conference (wishes2026), whose Souvenir pages also
+//   look different. Original: public/images/gallery/2026/joe-biden.jpeg. The "America Region · "
+//   caption lead follows the region albums' captions (the cards show the text after it).
 
 /** An album in the reference's own ALBUMS form, and the album it follows. */
 export const SUPPLIED_ALBUMS = [
@@ -57,5 +67,25 @@ export const SUPPLIED_ALBUMS = [
         ],
       ] as [string, string, string][],
     },
+  },
+];
+
+/** A photo (in the reference's own [src, caption, credit] form) added to the end of an album. */
+export const SUPPLIED_PHOTOS: { albumId: string; photo: [string, string, string] }[] = [
+  {
+    albumId: "tvm2024",
+    photo: [
+      "/images/gallery/2024/pin-vij.jpeg",
+      "Message from Chief Minister Pinarayi Vijayan for the 14th Biennial Global Conference, 20 June 2024",
+      "WMC · Credit only",
+    ],
+  },
+  {
+    albumId: "r-america",
+    photo: [
+      "/images/gallery/2026/joe-biden.jpeg",
+      "America Region · Message from President Joe Biden congratulating the America Region on 25 years of formation and service to the community",
+      "WMC · Credit only",
+    ],
   },
 ];

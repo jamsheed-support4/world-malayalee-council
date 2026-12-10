@@ -29,7 +29,7 @@ import {
   slugify,
 } from "./clean.ts";
 import { assetExists, lt } from "./records.ts";
-import { SUPPLIED_ALBUMS } from "./supplied-gallery.ts";
+import { SUPPLIED_ALBUMS, SUPPLIED_PHOTOS } from "./supplied-gallery.ts";
 import {
   evaluate,
   literalAfter,
@@ -137,6 +137,12 @@ function extractGallery(): { albums: Album[]; referencePhotos: number } {
     if (at < 0) throw new Error(`supplied album ${s.album.id}: no album ${s.after}`);
     ALBUMS.splice(at + 1, 0, s.album);
     note("supplied: album added", `gallery ${s.album.id}`, "", s.album.event);
+  }
+  for (const s of SUPPLIED_PHOTOS) {
+    const album = ALBUMS.find((a) => a.id === s.albumId);
+    if (!album?.list) throw new Error(`supplied photo ${s.photo[0]}: no album ${s.albumId}`);
+    album.list = [...album.list, s.photo];
+    note("supplied: photo added", `gallery ${s.albumId}`, "", s.photo[0]);
   }
 
   const albums = ALBUMS.map((a): Album => {

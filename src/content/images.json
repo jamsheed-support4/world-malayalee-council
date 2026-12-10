@@ -41,6 +41,34 @@
       "webp"
     ]
   },
+  "/images/gallery/2024/pin-vij.jpeg": {
+    "base": "/images/gallery/gallery/pin-vij",
+    "width": 1332,
+    "height": 1600,
+    "widths": [
+      480,
+      960,
+      1332
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "/images/gallery/2026/joe-biden.jpeg": {
+    "base": "/images/gallery/gallery/joe-biden",
+    "width": 1065,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1065
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "assets/conference-group.jpeg": {
     "base": "/images/press/social-group",
     "width": 1320,

@@ -553,6 +553,14 @@
         "caption": { "en": "Address at the valedictory function", "ml": "സമാപന ചടങ്ങിലെ പ്രസംഗം" },
         "credit": "WMC",
         "rights": "Credit only"
+      },
+      {
+        "src": "/images/gallery/2024/pin-vij.jpeg",
+        "caption": {
+          "en": "Message from Chief Minister Pinarayi Vijayan for the 14th Biennial Global Conference, 20 June 2024"
+        },
+        "credit": "WMC",
+        "rights": "Credit only"
       }
     ]
   },
@@ -658,6 +666,14 @@
       {
         "src": "assets/x/gallery/regions/america-region.webp",
         "caption": { "en": "America Region", "ml": "അമേരിക്ക മേഖല" },
+        "credit": "WMC",
+        "rights": "Credit only"
+      },
+      {
+        "src": "/images/gallery/2026/joe-biden.jpeg",
+        "caption": {
+          "en": "America Region · Message from President Joe Biden congratulating the America Region on 25 years of formation and service to the community"
+        },
         "credit": "WMC",
         "rights": "Credit only"
       }

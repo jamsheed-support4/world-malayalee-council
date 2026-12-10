@@ -51,7 +51,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Global conferences | 15 |  | 15 |
 | Conferences with landmark image | 15 |  | 15 |
 | Gallery albums | 30 |  | 28 (+ 2 supplied) |
-| Gallery photos | 147 |  | 143 ("All albums (143 photos)") |
+| Gallery photos | 149 |  | 143 ("All albums (143 photos)") |
 | Gallery photos with Malayalam caption | 46 |  |  |
 | YouTube videos | 2 |  | 2 (+ 3 demo items, not used) |
 | Souvenir 2026 | 1 |  | 1 |
@@ -809,6 +809,13 @@ Malayalam: 1595 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | gallery kottayam-press-conference |  | Kottayam Press Conference |
 | gallery kottarakkara-unit-inauguration |  | Inauguration of WMC Kottarakkara Provincial Unit |
+
+## supplied: photo added (2)
+
+| Where | Before | After |
+|---|---|---|
+| gallery tvm2024 |  | /images/gallery/2024/pin-vij.jpeg |
+| gallery r-america |  | /images/gallery/2026/joe-biden.jpeg |
 
 ## demo text removed (5)
 
