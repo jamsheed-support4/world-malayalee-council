@@ -34,7 +34,7 @@ Every change made to reference content, grouped by rule (docs/content-inventory.
 | Forums | 9 |  | 9 + IWCC affiliate |
 | Affiliates | 1 |  | 1 (IWCC) |
 | Bodies | 75 |  |  |
-| People with photo | 196 |  |  |
+| People with photo | 197 |  |  |
 | Impact themes | 8 |  | 8 |
 | Projects | 28 |  | 28 (All projects 28) |
 | Project detail pages | 7 |  | 7 (route-map table E lists 6) |
@@ -543,7 +543,7 @@ Malayalam: 1595 text fields have Malayalam from the reference dictionary.
 |---|---|---|
 | global-council-2026-28-12 · Associate Treasurer |  | Coordinator, WMC Housing Project |
 
-## supplied: photo (122)
+## supplied: photo (123)
 
 | Where | Before | After |
 |---|---|---|
@@ -669,6 +669,7 @@ Malayalam: 1595 text fields have Malayalam from the reference dictionary.
 | person reshma-puthen | assets/opt/members/reshma-puthen.jpg | source-images/leadership/reshma-puthan.jpg |
 | person ancy-thalachalloor | assets/opt/members/ancy-thalachalloor.jpg | source-images/leadership/ancy-thalachelloor.jpg |
 | person ninan-mathai | assets/opt/members/ninan-mathai.jpg | source-images/leadership/ninan-mathai.jpg |
+| person shyam | none | source-images/leadership/adv-shyam.png |
 
 ## supplied: moved to standalone list (1)
 

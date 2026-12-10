@@ -13,13 +13,13 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 
 ## Summary
 
-- People with a photo: 196 of 434
+- People with a photo: 197 of 434
 - Photo slots checked: 135
-- New photo where the reference showed initials: 6
+- New photo where the reference showed initials: 7
 - Same slot, different photo file: 8
 - Photo the reference showed but the person now lacks: 1
 - People merged from different spellings: 23
-- Photos matched by another spelling or the loose lookup: 127
+- Photos matched by another spelling or the loose lookup: 128
 - Same name with posts in more than one region: 0
 - Photo files named after someone else: see section 7
 
@@ -28,6 +28,7 @@ and Executive Committee) is text only, so no photo is added there unless a page 
 | Person | Photo | Where | Name there | Photo matched by |
 |---|---|---|---|---|
 | Jeena John | `source-images/leadership/jeena-john.jpg` | Global Network: Provincial committee (province-sussex-2026-28) | Jeena John | supplied by WMC (November 2026) |
+| Adv Shyam | `source-images/leadership/adv-shyam.png` | Global Network: Provincial committee (province-delhi-2026-28) | Adv Shyam | supplied by WMC (November 2026) |
 | P C Cherian | `source-images/leadership/p-c-cherian.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | P C Cherian | supplied by WMC (November 2026) |
 | Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | Shiju Thomas | supplied by WMC (November 2026) |
 | Benny Abraham | `source-images/leadership/benny-abraham.jpg` | Global Network: Provincial committee (province-mumbai-2026-28) | Benny Abraham | supplied by WMC (November 2026) |
@@ -146,6 +147,7 @@ Check these first: the photo was found under a different name than the person's 
 | Boban Thomas | `source-images/leadership/boban-thomas.jpg` | supplied by WMC (November 2026) |
 | Usha Suresh | `source-images/leadership/usha-suresh.png` | supplied by WMC (November 2026) |
 | Vijesh Kondedath | `source-images/leadership/vijesh-kondedath.png` | supplied by WMC (November 2026) |
+| Adv Shyam | `source-images/leadership/adv-shyam.png` | supplied by WMC (November 2026) |
 | P C Cherian | `source-images/leadership/p-c-cherian.jpg` | supplied by WMC (November 2026) |
 | Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |
 | Shiju Thomas | `source-images/leadership/shiju-thomas.jpg` | supplied by WMC (November 2026) |
@@ -359,6 +361,7 @@ but with one photo per person they now follow the person everywhere.
 | Kesavan V | `assets/opt/members/kesavan-v.jpg` | Global Network photos, name "Kesavan V" |
 | Swapnalekha | `assets/opt/members/swapnalekha.jpg` | Global Network photos, name "Swapnalekha" |
 | Casius C. Issac | `assets/opt/members/casius-c-issac.jpg` | Global Network photos, name "Casius C. Issac" |
+| Adv Shyam | `source-images/leadership/adv-shyam.png` | supplied by WMC (November 2026) |
 | Moby K Babu | `assets/opt/members/moby-k-babu.jpg` | Global Network photos, name "Moby K Babu" |
 | P C Cherian | `source-images/leadership/p-c-cherian.jpg` | supplied by WMC (November 2026) |
 | Jinu M Jacob | `source-images/leadership/jinu-m-jacob.jpg` | supplied by WMC (November 2026) |

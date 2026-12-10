@@ -121,7 +121,8 @@ export const SUPPLIED_PHOTO_DIR = "source-images/leadership";
  * Reshma Puthan, photo 22 November 2026 (same seat as the reference); the North Texas Province
  * President Ancy Thalachelloor, photo 24 November 2026 (same seat as the reference); the
  * Philadelphia Province President Ninan Mathai, photo 26 November 2026 (same seat as the
- * reference). The file in SUPPLIED_PHOTO_DIR
+ * reference); the Delhi Province Treasurer Adv Shyam, photo 10 December 2026 (project owner; same
+ * seat as the reference). The file in SUPPLIED_PHOTO_DIR
  * is named by person id (or SUPPLIED_PHOTO_FILE) and replaces the reference photo everywhere the
  * person appears.
  */
@@ -137,6 +138,7 @@ export const SUPPLIED_PHOTO_ONLY = [
   "reshma-puthen",
   "ancy-thalachalloor",
   "ninan-mathai",
+  "shyam",
 ] as const;
 
 /** Supplied photo files not named by person id. */
@@ -147,6 +149,7 @@ export const SUPPLIED_PHOTO_FILE: Readonly<Record<string, string>> = {
   "ancy-thalachalloor": "ancy-thalachelloor",
   "shabu-musthafa": "shabu-mustafa",
   unnikrishnan: "unnikrishnan-v-a",
+  shyam: "adv-shyam",
 };
 
 export type SuppliedAppointment = {

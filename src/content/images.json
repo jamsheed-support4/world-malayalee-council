@@ -3451,6 +3451,21 @@
       "webp"
     ]
   },
+  "source-images/leadership/adv-shyam.png": {
+    "base": "/images/people/shyam",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      160,
+      320,
+      480,
+      640
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
   "source-images/leadership/aji-panicker.jpg": {
     "base": "/images/people/aji-panicker",
     "width": 640,
