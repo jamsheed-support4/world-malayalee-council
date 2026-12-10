@@ -333,6 +333,10 @@ Applied by `pnpm extract` from `scripts/extract/supplied-leadership.ts` (decisio
 
 Eight photo links exist only in `src/content/people.json`: Adv. Kuriakose Varghese, Biju TV (`t-v-biju.png`), Narayanan Nambiar, Dr. K. M. Stanly (`dr-stanley.png`), Chinson Cherian (`chosen.png`), Subin Roy, Joji and Nandu. `pnpm extract` sets them back to `null`, so after every extract run they must be restored by hand (done on 9 December 2026, for the UK North West change). Fix: add them to the pipeline (`SUPPLIED_PHOTO_FILE` or the supplied lists in `scripts/extract/supplied-leadership.ts`) so extract produces them.
 
+## 32. Home council group headings (project owner, 10 December 2026)
+
+Agreed difference from the reference, asked for by the project owner. On the home page's Global Council section, the four group headings (Principal officers, Executive, Other Appointed / Honorary Roles, Forum office bearers) were small grey left-aligned labels (14px Source Sans, `text-muted`). They are now centred Cormorant Garamond headings in forest green, semibold, 24px on phones rising to 34px from about 900px, so always larger than the card names (18px on phones, 26px at most). Kasavu rules: one short rule under the heading on phones (a two-line title would push side rules to the screen edges), one on each side from 641px. Space below each heading: 24px on phones, 32px from 641px, 40px from 1041px. One class, `GROUP_TITLE` in `src/components/sections/home/CouncilSection.tsx`; the headings' text and the tab labels are unchanged. Checked in `pnpm dev` at 320, 375, 641, 768, 1040 and 1440px, English and Malayalam: no sideways scroll. A hydration-mismatch error showed twice in the run straight after the edit, while the dev server was recompiling, and not in 13 later loads at the same widths.
+
 ## Done
 
 - **1. Photo used for Anil Thalavady (Ras Al Khaimah)**: closed 2 December 2026. WMC: the 2026–28 President is Anil Placheril, with a new photo that replaces the reference file `anil-placheril.jpg` (no longer shown). Anil Thalavady's record is kept without a post or photo; the reference photo stays unlinked from it (`PHOTO_OVERRIDES`).

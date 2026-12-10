@@ -138,7 +138,14 @@ function ForumCard({ member }: { member: CouncilMember }) {
   );
 }
 
-const GROUP_TITLE = "m-0 mb-5 text-sm leading-none font-semibold tracking-[0.08em] text-muted";
+/**
+ * Group heading (Principal officers, Executive, Other Appointed / Honorary Roles, Forum Office
+ * Bearers): centred display type in forest green, larger than the card names (26px at most).
+ * Phones: a short kasavu rule under the heading (a two-line title would push side rules to the
+ * edges); from 641px: a rule on each side.
+ */
+const GROUP_TITLE =
+  "m-0 mb-6 flex flex-col items-center justify-center gap-3 text-center font-display text-[clamp(24px,2vw_+_16px,34px)] leading-[1.15] font-semibold text-balance text-forest before:hidden before:h-px before:w-12 before:flex-none before:bg-kasavu after:h-px after:w-12 after:flex-none after:bg-kasavu tablet:mb-8 tablet:flex-row tablet:gap-4 tablet:before:block wide:mb-10 wide:before:w-16 wide:after:w-16";
 
 /** Cards per row: the fewest rows at `max` per row, with the same number in each (8 at 5 → 4 + 4). */
 const perRow = (count: number, max: number) =>
