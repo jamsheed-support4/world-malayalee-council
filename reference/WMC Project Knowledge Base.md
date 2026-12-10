@@ -294,7 +294,7 @@ Karunya Bhavanam (6 houses, 2024–25, ME Region); Philadelphia mass wedding (25
 |---|---|---|
 | Full logo | `assets/wmc-logo-v2.png`, `assets/opt/wmc-logo.webp` | Supplied horizontal logo |
 | Emblem only | `assets/wmc-logo-icon.png` | Cut from logo for header |
-| Hero images | `assets/hero-banner-clean.png`, `assets/opt/hero-1200/2400.webp`, `assets/hero-kerala*.jpg` | Kerala panorama |
+| Hero images | `assets/hero-banner-clean.png`, `assets/opt/hero-1200/2400.webp`, `assets/hero-kerala*.png` | Kerala panorama |
 | Leader portraits | `assets/opt/leaders/*`, `assets/x/opt/members/*` | Global, regional, provincial |
 | Journey landmarks | `assets/journey/*` (15) | 1995 Liberty … 2026 Wyndham DFW |
 | Gallery | `assets/gallery/{2016,2018,2024,2026,dallas-2026,rak-onam-2026,regions}` | |

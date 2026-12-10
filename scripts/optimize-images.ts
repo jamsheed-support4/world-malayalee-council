@@ -35,7 +35,7 @@ const QUALITY = { avif: 52, webp: 80 } as const;
 
 /** Images that are not in content files but are used by the shell or the home page. */
 const FIXED: Record<string, string> = {
-  "assets/hero-kerala.jpg": "hero/kerala",
+  "assets/hero-kerala.png": "hero/kerala",
   "assets/hero-kerala-mobile.jpg": "hero/kerala-mobile",
   "assets/opt/world-map-gold.webp": "map/world-map-gold",
   "assets/opt/project-mangalyam.png": "projects/mangalyam",
