@@ -30,6 +30,8 @@ function longDate(iso: string, locale: string): string {
   }).format(new Date(Date.UTC(y!, (m ?? 1) - 1, d ?? 1)));
 }
 
+const HIDE_AMERICA_COMMITTEES = true;
+
 export function ProvincePage({
   province,
   countryRegion,
@@ -43,6 +45,11 @@ export function ProvincePage({
   const tg = useTranslations("GlobalNetwork");
   const tc = useTranslations("Common");
   const locale = useLocale();
+
+  const isAmericaRegion = province.regionSlug === "america";
+
+  const showCommitteeDetails =
+    !isAmericaRegion || !HIDE_AMERICA_COMMITTEES;
 
   const hasActivities = province.activities.length > 0;
 
@@ -70,7 +77,10 @@ export function ProvincePage({
   const area = (province.areas.length ? province.areas : province.aliases.slice(0, 5)).join(", ");
   const register = `/get-involved/membership?region=${province.regionSlug}&province=${province.slug}`;
   const intro = [
-    presidentName ? t("presidentIntro", { name: presidentName }) : null,
+    // presidentName ? t("presidentIntro", { name: presidentName }) : null,
+    showCommitteeDetails && presidentName
+      ? t("presidentIntro", { name: presidentName })
+      : null,
     hasActivities ? t("activitiesCover") : null,
   ]
     .filter(Boolean)
@@ -110,7 +120,7 @@ export function ProvincePage({
         </p>
       ) : null}
 
-      {province.status === "Active" ? (
+      {/* {province.status === "Active" ? (
         <section
           aria-labelledby="committee-h"
           className="mb-[34px] border border-t-3 border-gold-border border-t-kasavu bg-white px-[26px] py-6 max-tablet:px-[18px]"
@@ -141,7 +151,100 @@ export function ProvincePage({
             <NeedData />
           )}
         </section>
+      ) : null} */}
+
+
+      {province.status === "Active" ? (
+        showCommitteeDetails ? (
+          <section
+            aria-labelledby="committee-h"
+            className="mb-[34px] border border-t-3 border-gold-border border-t-kasavu bg-white px-[26px] py-6 max-tablet:px-[18px]"
+          >
+            <div className="mb-[18px] grid gap-2">
+              <h2
+                id="committee-h"
+                className="m-0 flex flex-wrap items-center gap-3 font-display text-[30px] leading-[1.1] font-semibold text-forest"
+              >
+                {t("provincialCommittee")}
+                <span className="rounded-full bg-forest px-2.5 py-[5px] font-sans text-[11.5px] leading-none font-bold text-white">
+                  {term}
+                </span>
+              </h2>
+              <p className="m-0 max-w-[92ch] text-[13px] leading-[1.6] text-muted">
+                {history}
+              </p>
+            </div>
+
+            {committee ? (
+              <CommitteeCards
+                entries={committee.entries}
+                lead={committee.lead}
+                meta={
+                  <>
+                    <LocalText text={province.short} /> · {term}
+                  </>
+                }
+              />
+            ) : (
+              <NeedData />
+            )}
+          </section>
+        ) : (
+
+          <section
+            aria-labelledby="committee-h"
+            className="mb-[34px] rounded-lg border border-gold-border border-t-4 border-t-kasavu bg-cream-warm px-6 py-10 text-center max-tablet:px-4"
+          >
+            <div className="mx-auto flex max-w-[650px] flex-col items-center">
+
+              {/* Committee icon */}
+              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full border border-gold-border bg-white text-forest">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+
+              {/* Status */}
+              <span className="mb-3 rounded-full border border-gold-border bg-white px-3 py-1 text-[10px] font-bold tracking-[0.12em] text-gold-text">
+                TEMPORARILY UNAVAILABLE
+              </span>
+
+              <h2
+                id="committee-h"
+                className="m-0 mb-3 font-display text-[30px] font-semibold leading-tight text-forest"
+              >
+                Province Members
+              </h2>
+
+              <h3 className="m-0 mb-2 text-base font-semibold text-forest">
+                Committee Details Under Revision
+              </h3>
+
+              <p className="m-0 max-w-[600px] text-[14px] leading-[1.8] text-muted">
+                The office-bearer details will be updated following the upcoming
+                elections. Thank you for your understanding.
+              </p>
+
+            </div>
+          </section>
+
+        )
       ) : null}
+
 
       <div className="grid grid-cols-[minmax(0,1.6fr)_minmax(min(260px,100%),1fr)] items-start gap-7 max-[900px]:grid-cols-1">
         <div className="min-w-0">
